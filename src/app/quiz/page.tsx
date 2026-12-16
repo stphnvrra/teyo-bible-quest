@@ -3,7 +3,7 @@
 import { useEffect, useState, useCallback, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
-import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
+import { useQueryClient } from '@tanstack/react-query';
 import { Button } from '@/components/ui/Button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 import { Progress } from '@/components/ui/Progress';
@@ -12,8 +12,10 @@ import { Alert } from '@/components/ui/Alert';
 import { Separator } from '@/components/ui/Separator';
 import { BookOpen, CheckCircle, XCircle, Loader2, ArrowLeft, ArrowRight, Sparkles, Target } from 'lucide-react';
 import { BrandWordmark } from '@/components/layout/brand-wordmark';
+import { FaithLoader } from '@/components/ui/FaithLoader';
 import { formatRelativeTime } from '@/lib/utils';
 import { useGameAudio } from '@/hooks/use-game-audio';
+import { checkQuizAnswer } from '@/lib/game/client-utils';
 
 interface QuizQuestion {
   id: string;
@@ -31,17 +33,17 @@ interface QuizQuestion {
 }
 
 interface QuizSession {
-  id: string;
+  sessionId: string;
+  questions: QuizQuestion[];
   mode: string;
   topic?: string;
   difficulty?: string;
   totalQuestions: number;
-  startedAt: string;
 }
 
 interface AnswerResult {
   isCorrect: boolean;
-  correctAnswer: string;
+  correctAnswerId: string | number;
   explanation: string;
   scriptureReference: string;
   translation?: string;
@@ -61,7 +63,14 @@ function QuizPage() {
   const questionCount = parseInt(searchParams.get('count') || '10');
 
   // State
-  const [session, setSession] = useState<QuizSession | null>(null);
+  const [session, setSession] = useState<{
+    sessionId: string;
+    questions: QuizQuestion[];
+    mode: string;
+    topic?: string;
+    difficulty?: string;
+    totalQuestions: number;
+  } | null>(null);
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, { selected: string | number; correct: boolean; timeSpent: number }>>({});
@@ -70,13 +79,14 @@ function QuizPage() {
   const [sessionComplete, setSessionComplete] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
+  const [startTime, setStartTime] = useState<number>(Date.now());
 
   const currentQuestion = questions[currentIndex];
   const isLastQuestion = currentIndex === questions.length - 1;
   const answeredCount = Object.keys(answers).length;
   const correctCount = Object.values(answers).filter(a => a.correct).length;
 
-  // Fetch questions and create session
+  // Fetch questions and create session using PRELOAD endpoint
   useEffect(() => {
     const startQuiz = async () => {
       setLoading(true);
@@ -88,7 +98,7 @@ function QuizPage() {
         if (topic) params.append('topic', topic);
         if (difficulty) params.append('difficulty', difficulty);
 
-        const response = await fetch(`/api/quiz?${params.toString()}`, {
+        const response = await fetch(`/api/quiz/preload?${params.toString()}`, {
           method: 'POST',
         });
         const result = await response.json();
@@ -97,8 +107,9 @@ function QuizPage() {
           throw new Error(result.error?.message || 'Failed to start quiz');
         }
 
-        setSession(result.data.session);
+        setSession(result.data);
         setQuestions(result.data.questions);
+        setStartTime(Date.now());
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Failed to start quiz');
       } finally {
@@ -109,67 +120,56 @@ function QuizPage() {
     startQuiz();
   }, [mode, topic, difficulty, questionCount]);
 
-  // Submit answer mutation
-  const submitAnswerMutation = useMutation({
-    mutationFn: async ({ sessionId, questionId, selectedOptionId, timeSpentMs }: {
-      sessionId: string;
-      questionId: string;
-      selectedOptionId?: string;
-      timeSpentMs?: number;
-    }) => {
-      const response = await fetch('/api/quiz', {
-        method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ sessionId, questionId, selectedOptionId, timeSpentMs }),
-      });
-      const result = await response.json();
-      if (!result.success) throw new Error(result.error?.message || 'Failed to submit answer');
-      return result.data;
-    },
-    onSuccess: (data) => {
-      setFeedback(data);
-      setShowFeedback(true);
-      
-      // Play sound effects
-      if (data.isCorrect) {
-        playCorrect();
-        playXP();
-        // Check for streak
-        // This would need streak tracking from the API
-      } else {
-        playIncorrect();
-      }
-      
-      // Update local answer state
-      setAnswers(prev => ({
-        ...prev,
-        [currentQuestion?.id || '']: {
-          selected: data.correctAnswer,
-          correct: data.isCorrect,
-          timeSpent: 0,
-        },
-      }));
-    },
-    onError: (error) => {
-      setError(error instanceof Error ? error.message : 'Failed to submit answer');
-    },
-  });
-
-  const handleAnswerSelect = (optionId: string | number) => {
+  // Local answer checking - INSTANT validation, no server wait
+  const handleAnswerSelect = useCallback((optionId: string | number) => {
     if (showFeedback || answers[currentQuestion?.id || '']) return;
-    
-    playClick();
-    
-    const startTime = Date.now(); // In real app, track from question start
-    submitAnswerMutation.mutate({
-      sessionId: session?.id || '',
-      questionId: currentQuestion?.id || '',
-      selectedOptionId: String(optionId),
-      timeSpentMs: Date.now() - startTime,
-    });
-  };
 
-  const handleNext = () => {
+    playClick();
+
+    const question = currentQuestion;
+    if (!question) return;
+
+    // Local validation - INSTANT, no server wait
+    const { isCorrect, correctAnswerId, explanation, scriptureReference, translation } = checkQuizAnswer(
+      question,
+      optionId
+    );
+
+    const xpEarned = isCorrect ? 10 : 2;
+
+    const result: AnswerResult = {
+      isCorrect,
+      correctAnswerId,
+      explanation,
+      scriptureReference,
+      translation,
+      xpEarned,
+    };
+
+    // Immediate feedback - NO SERVER WAIT
+    setFeedback(result);
+    setShowFeedback(true);
+
+    // Play sound
+    if (isCorrect) {
+      playCorrect();
+      playXP();
+    } else {
+      playIncorrect();
+    }
+
+    // Update local answer state
+    setAnswers(prev => ({
+      ...prev,
+      [currentQuestion?.id || '']: {
+        selected: optionId,
+        correct: isCorrect,
+        timeSpent: 0,
+      },
+    }));
+  }, [currentQuestion, answers, showFeedback]);
+
+  const handleNext = useCallback(() => {
     if (isLastQuestion) {
       completeSession();
     } else {
@@ -177,23 +177,26 @@ function QuizPage() {
       setFeedback(null);
       setCurrentIndex(prev => prev + 1);
     }
-  };
+  }, [isLastQuestion]);
 
   const completeSession = async () => {
-    if (!session) return;
-    
+    const sessionId = session?.sessionId;
+    if (!sessionId) return;
+
     try {
+      playCompletion();
+      playStreak();
+
+      // Submit final session result asynchronously
       const response = await fetch('/api/quiz', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ sessionId: session.id, complete: true }),
+        body: JSON.stringify({ sessionId, complete: true }),
       });
       const result = await response.json();
+
       if (result.success) {
-        playCompletion();
-        playStreak();
         setSessionComplete(true);
-        // Invalidate queries to refresh dashboard
         queryClient.invalidateQueries({ queryKey: ['user'] });
       }
     } catch (err) {
@@ -203,15 +206,15 @@ function QuizPage() {
 
   if (loading) {
     return (
-      <main className="min-h-screen bg-slate-950 flex items-center justify-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-4 border-blue-500 border-t-transparent" />
+      <main className="game-screen flex items-center justify-center min-h-screen">
+        <FaithLoader fullScreen size="lg" />
       </main>
     );
   }
 
   if (error) {
     return (
-      <main className="min-h-screen bg-slate-950 flex items-center justify-center p-4">
+      <main className="game-screen flex items-center justify-center p-4">
         <div className="text-center max-w-md">
           <Alert variant="danger" className="mb-6">
             {error}
@@ -227,9 +230,9 @@ function QuizPage() {
 
   if (!currentQuestion || questions.length === 0) {
     return (
-      <main className="min-h-screen bg-slate-950 flex items-center justify-center p-4">
+      <main className="game-screen flex items-center justify-center p-4">
         <div className="text-center">
-          <p className="text-slate-400">No questions available for this configuration.</p>
+          <p className="text-text-secondary">No questions available for this configuration.</p>
           <Button onClick={() => router.back()} className="mt-4">Go Back</Button>
         </div>
       </main>
@@ -349,7 +352,7 @@ function QuizPage() {
                         key={idx}
                         className="inline-block min-w-[5rem] text-center bg-amber-400/20 border-2 border-dashed border-amber-400 text-amber-300 px-3 py-0.5 rounded-lg font-extrabold mx-1.5 align-baseline"
                       >
-                        {showFeedback && feedback ? feedback.correctAnswer : '_____'}
+                        {showFeedback && feedback ? feedback.correctAnswerId : '_____'}
                       </span>
                     ) : (
                       <span key={idx}>{part}</span>
@@ -366,7 +369,7 @@ function QuizPage() {
               {currentQuestion.type === 'fill_blank' ? (
                 <div className="space-y-3">
                   {currentQuestion.fillBlankOptions?.map((option, index) => {
-                    const correctIdx = feedback?.correctAnswer !== undefined ? Number(feedback.correctAnswer) : currentQuestion.correctFillBlankIndex;
+                    const correctIdx = feedback?.correctAnswerId !== undefined ? Number(feedback.correctAnswerId) : currentQuestion.correctFillBlankIndex;
                     const isCorrect = showFeedback && index === correctIdx;
                     const isIncorrect =
                       showFeedback &&
@@ -407,12 +410,12 @@ function QuizPage() {
                     const isTrue =
                       option.id.toLowerCase() === 'true' ||
                       option.text.toLowerCase() === 'true';
-                    const correctId = feedback?.correctAnswer ?? currentQuestion.correctOptionId;
-                    const isCorrect = showFeedback && option.id === correctId;
+                    const correctId = feedback?.correctAnswerId ?? currentQuestion.correctOptionId;
+                    const isCorrect = showFeedback && String(option.id) === String(correctId);
                     const isIncorrect =
                       showFeedback &&
-                      option.id === answers[currentQuestion.id]?.selected &&
-                      option.id !== currentQuestion.correctOptionId;
+                      String(option.id) === String(answers[currentQuestion.id]?.selected) &&
+                      String(option.id) !== String(currentQuestion.correctOptionId);
 
                     return (
                       <button
@@ -439,11 +442,11 @@ function QuizPage() {
               ) : currentQuestion.type === 'multiple_choice' ? (
                 <div className="space-y-3">
                   {currentQuestion.options?.map((option) => {
-                    const correctId = feedback?.correctAnswer ?? currentQuestion.correctOptionId;
-                    const isCorrect = showFeedback && option.id === correctId;
+                    const correctId = feedback?.correctAnswerId ?? currentQuestion.correctOptionId;
+                    const isCorrect = showFeedback && String(option.id) === String(correctId);
                     const isIncorrect =
                       showFeedback &&
-                      option.id === answers[currentQuestion.id]?.selected &&
+                      String(option.id) === String(answers[currentQuestion.id]?.selected) &&
                       !isCorrect;
                     return (
                       <button
@@ -475,54 +478,54 @@ function QuizPage() {
                   })}
                 </div>
               ) : null}
+            </div>
 
-              {/* Feedback */}
-              {showFeedback && feedback && (
-                <div className="mt-6 animate-slide-up">
-                  <Separator className="my-4" />
-                  <div className={`p-4 rounded-xl ${feedback.isCorrect ? 'bg-green-500/10 border-green-500/30' : 'bg-red-500/10 border-red-500/30'}`}>
-                    <div className="flex items-center gap-3 mb-3">
-                      {feedback.isCorrect ? (
-                        <CheckCircle className="w-6 h-6 text-green-500" />
-                      ) : (
-                        <XCircle className="w-6 h-6 text-red-500" />
-                      )}
-                      <div>
-                        <p className="font-bold text-text-primary">
-                          {feedback.isCorrect ? 'Correct!' : 'Not Quite'}
-                        </p>
-                        <p className="text-sm text-slate-400">
-                          {feedback.isCorrect 
-                            ? `+${feedback.xpEarned} XP earned` 
-                            : `The correct answer was: ${feedback.correctAnswer}`}
-                        </p>
-                      </div>
-                    </div>
-                    <div className="pt-3 border-t border-slate-700/50">
-                      <p className="text-sm text-slate-300 mb-2">{feedback.explanation}</p>
-                      <p className="text-xs text-slate-500">
-                        📖 {feedback.scriptureReference}
-                        {feedback.translation && ` (${feedback.translation})`}
+            {/* Feedback */}
+            {showFeedback && feedback && (
+              <div className="mt-6 animate-slide-up">
+                <Separator className="my-4" />
+                <div className={`p-4 rounded-xl ${feedback.isCorrect ? 'bg-green-500/10 border-green-500/30' : 'bg-red-500/10 border-red-500/30'}`}>
+                  <div className="flex items-center gap-3 mb-3">
+                    {feedback.isCorrect ? (
+                      <CheckCircle className="w-6 h-6 text-green-500" />
+                    ) : (
+                      <XCircle className="w-6 h-6 text-red-500" />
+                    )}
+                    <div>
+                      <p className="font-bold text-text-primary">
+                        {feedback.isCorrect ? 'Correct!' : 'Not Quite'}
+                      </p>
+                      <p className="text-sm text-slate-400">
+                        {feedback.isCorrect
+                          ? `+${feedback.xpEarned} XP earned`
+                          : `The correct answer was: ${feedback.correctAnswerId}`}
                       </p>
                     </div>
                   </div>
+                  <div className="pt-3 border-t border-slate-700/50">
+                    <p className="text-sm text-slate-300 mb-2">{feedback.explanation}</p>
+                    <p className="text-xs text-slate-500">
+                      📖 {feedback.scriptureReference}
+                      {feedback.translation && ` (${feedback.translation})`}
+                    </p>
+                  </div>
                 </div>
-              )}
+              </div>
+            )}
 
-              {/* Navigation */}
-              {showFeedback && (
-                <div className="mt-6 flex justify-end animate-slide-up delay-2">
-                  <Button
-                    onClick={handleNext}
-                    size="lg"
-                    className="gap-2 bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
-                  >
-                    {isLastQuestion ? 'Finish Quiz' : 'Next Question'}
-                      <ArrowRight className="w-4 h-4" />
-                    </Button>
-                </div>
-              )}
-            </div>
+            {/* Navigation */}
+            {showFeedback && (
+              <div className="mt-6 flex justify-end animate-slide-up delay-2">
+                <Button
+                  onClick={handleNext}
+                  size="lg"
+                  className="gap-2 bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+                >
+                  {isLastQuestion ? 'Finish Quiz' : 'Next Question'}
+                    <ArrowRight className="w-4 h-4" />
+                </Button>
+              </div>
+            )}
           </CardContent>
         </Card>
       </div>
@@ -532,7 +535,7 @@ function QuizPage() {
 
 export default function QuizPageWrapper() {
   return (
-    <Suspense fallback={<div className="game-screen flex items-center justify-center min-h-screen"><Loader2 className="w-8 h-8 text-blue-500 animate-spin" /></div>}>
+    <Suspense fallback={<div className="game-screen flex items-center justify-center min-h-screen"><FaithLoader fullScreen size="lg" /></div>}>
       <QuizPage />
     </Suspense>
   );

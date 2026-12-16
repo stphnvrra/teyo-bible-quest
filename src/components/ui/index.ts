@@ -5,3 +5,4 @@ export { Progress, CircularProgress, type ProgressProps, type CircularProgressPr
 export { Badge, type BadgeProps } from './Badge';
 export { Alert, type AlertProps } from './Alert';
 export { Separator, type SeparatorProps } from './Separator';
+export { FaithLoader, InlineLoader, type FaithLoaderProps } from './FaithLoader';

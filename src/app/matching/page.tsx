@@ -10,8 +10,10 @@ import { Badge } from '@/components/ui/Badge';
 import { Separator } from '@/components/ui/Separator';
 import { Target, CheckCircle, XCircle, Loader2, ArrowLeft, ArrowRight, Sparkles, RotateCcw, Trophy } from 'lucide-react';
 import { BrandWordmark } from '@/components/layout/brand-wordmark';
+import { FaithLoader } from '@/components/ui/FaithLoader';
 import { formatRelativeTime } from '@/lib/utils';
 import { useGameAudio } from '@/hooks/use-game-audio';
+import { checkMatch } from '@/lib/game/preload-game';
 
 interface MatchingPair {
   leftId: string;
@@ -21,13 +23,14 @@ interface MatchingPair {
 }
 
 interface MatchingSession {
-  id: string;
+  sessionId: string;
   totalPairs: number;
   startedAt: string;
 }
 
 interface MatchingGameData {
-  session: MatchingSession;
+  sessionId: string;
+  session: { totalPairs: number };
   leftItems: { id: string; text: string }[];
   rightItems: { id: string; text: string }[];
   correctMatches: { leftId: string; rightId: string }[];
@@ -55,47 +58,226 @@ function MatchingPageContent() {
   const topic = searchParams.get('topic') || '';
 
   // State
-  const [gameData, setGameData] = useState<MatchingGameData | null>(null);
+  const [gameData, setGameData] = useState<{
+    sessionId: string;
+    session: { totalPairs: number };
+    leftItems: { id: string; text: string }[];
+    rightItems: { id: string; text: string }[];
+    correctMatches: { leftId: string; rightId: string }[];
+  } | null>(null);
   const [selectedLeft, setSelectedLeft] = useState<string | null>(null);
   const [selectedRight, setSelectedRight] = useState<string | null>(null);
   const [matches, setMatches] = useState<Record<string, string>>({});
   const [incorrectAttempts, setIncorrectAttempts] = useState<Record<string, number>>({});
   const [correctMatches, setCorrectMatches] = useState<Record<string, string>>({});
-  const [isComplete, setIsComplete] = useState(false);
+  const [isComplete, setIsComplete] = useState<boolean>(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [startTime, setStartTime] = useState<number>(Date.now());
 
-  const matchedCount = Object.keys(matches).length;
+  // Start game using PRELOAD endpoint
+  useEffect(() => {
+    const startGame = async () => {
+      setLoading(true);
+      try {
+        const response = await fetch('/api/matching/preload', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ pairCount, topic }),
+        });
+        const result = await response.json();
 
-  // Start game mutation
-  const startGameMutation = useMutation({
-    mutationFn: async () => {
+        if (!result.success) {
+          throw new Error(result.error?.message || 'Failed to start game');
+        }
+
+        setGameData(result.data);
+        setCorrectMatches(
+          result.data.correctMatches.reduce((acc: Record<string, string>, m: { leftId: string; rightId: string }) => {
+            acc[m.leftId] = m.rightId;
+            return acc;
+          }, {})
+        );
+        setStartTime(Date.now());
+        setLoading(false);
+      } catch (err) {
+        setError(err instanceof Error ? err.message : 'Failed to start game');
+        setLoading(false);
+      }
+    };
+
+    startGame();
+  }, [pairCount, topic]);
+
+  // Local match checking - INSTANT
+  const handleMatchAttempt = useCallback((leftId: string, rightId: string) => {
+    const correctMatch = correctMatches[leftId] === rightId;
+
+    if (correctMatch) {
+      setMatches(prev => ({ ...prev, [leftId]: rightId }));
+      playMatch();
+      playXP();
+      setSelectedLeft(null);
+      setSelectedRight(null);
+    } else {
+      // Track incorrect attempt
+      setIncorrectAttempts(prev => ({
+        ...prev,
+        [leftId]: (prev[leftId] || 0) + 1,
+      }));
+      playMismatch();
+      // Clear selection after brief delay
+      setTimeout(() => {
+        setSelectedLeft(null);
+        setSelectedRight(null);
+      }, 500);
+    }
+  }, [correctMatches]);
+
+  const handleLeftClick = useCallback((id: string) => {
+    if (matches[id] || isComplete) return;
+
+    if (selectedLeft === id) {
+      setSelectedLeft(null);
+    } else {
+      setSelectedLeft(id);
+      playClick();
+      // Auto-match if right is already selected
+      if (selectedRight) {
+        handleMatchAttempt(id, selectedRight);
+      }
+    }
+  }, [selectedLeft, selectedRight, matches, isComplete, handleMatchAttempt]);
+
+  const handleRightClick = useCallback((id: string) => {
+    if (Object.values(matches).includes(id) || isComplete) return;
+
+    if (selectedRight === id) {
+      setSelectedRight(null);
+    } else {
+      setSelectedRight(id);
+      playClick();
+      // Auto-match if left is already selected
+      if (selectedLeft) {
+        handleMatchAttempt(selectedLeft, id);
+      }
+    }
+  }, [selectedLeft, selectedRight, matches, isComplete, handleMatchAttempt]);
+
+  const handleComplete = async () => {
+    if (!gameData) return;
+    const timeSeconds = Math.floor((Date.now() - startTime) / 1000);
+
+    playCompletion();
+    playXP();
+
+    try {
       const response = await fetch('/api/matching', {
-        method: 'POST',
+        method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ pairCount, topic }),
+        body: JSON.stringify({
+          sessionId: gameData.sessionId,
+          pairsMatched: matchedCount,
+          totalPairs: gameData.correctMatches.length,
+          timeSeconds,
+        }),
       });
       const result = await response.json();
-      if (!result.success) throw new Error(result.error?.message || 'Failed to start game');
-      return result.data;
-    },
-    onSuccess: (data) => {
-      setGameData(data);
-      setCorrectMatches(
-        data.correctMatches.reduce((acc: Record<string, string>, m: { leftId: string; rightId: string }) => {
-          acc[m.leftId] = m.rightId;
-          return acc;
-        }, {})
-      );
-      setStartTime(Date.now());
-      setLoading(false);
-    },
-    onError: (err) => {
-      setError(err instanceof Error ? err.message : 'Failed to start game');
-      setLoading(false);
-    },
-  });
+
+      if (result.success) {
+        queryClient.invalidateQueries({ queryKey: ['user-stats'] });
+        setIsComplete(true);
+      }
+    } catch (err) {
+      console.error('Failed to complete game:', err);
+    }
+  };
+
+  const matchedCount = Object.keys(matches).length;
+
+  const getItemClasses = (id: string, isLeft: boolean) => {
+    const isMatched = isLeft ? matches[id] : Object.values(matches).includes(id);
+    const isSelected = isLeft ? selectedLeft === id : selectedRight === id;
+    const incorrectCount = isLeft ? incorrectAttempts[id] : 0;
+
+    let classes = 'match-item ';
+    if (isMatched) classes += 'matched ';
+    if (isSelected) classes += 'selected ';
+    if (incorrectCount > 0 && !isMatched) classes += 'incorrect ';
+
+    return classes;
+  };
+
+  // Render loading/error/empty states with FaithLoader
+  if (loading) {
+    return (
+      <main className="game-screen">
+        <header className="border-b border-border bg-background/80 backdrop-blur-sm sticky top-0 z-40">
+          <div className="page-container flex items-center justify-between h-16">
+            <div className="flex items-center gap-4">
+              <Button variant="ghost" size="sm" onClick={() => router.back()}>
+                <ArrowLeft className="w-4 h-4" />
+              </Button>
+              <BrandWordmark size="compact" />
+            </div>
+          </div>
+        </header>
+        <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center">
+          <div className="text-center">
+            <FaithLoader size="md" message="Setting up your game..." />
+          </div>
+        </div>
+      </main>
+    );
+  }
+
+  if (error) {
+    return (
+      <main className="game-screen">
+        <header className="border-b border-border bg-background/80 backdrop-blur-sm sticky top-0 z-40">
+          <div className="page-container flex items-center justify-between h-16">
+            <div className="flex items-center gap-4">
+              <Button variant="ghost" size="sm" onClick={() => router.back()}>
+                <ArrowLeft className="w-4 h-4" />
+              </Button>
+              <BrandWordmark size="compact" />
+            </div>
+          </div>
+        </header>
+        <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center p-4">
+          <div className="text-center">
+            <p className="text-red-500 mb-4">Error: {error}</p>
+            <Button onClick={() => router.back()}>
+              <ArrowLeft className="w-4 h-4 mr-2" />
+              Go Back
+            </Button>
+          </div>
+        </div>
+      </main>
+    );
+  }
+
+  if (!gameData) {
+    return (
+      <main className="game-screen">
+        <header className="border-b border-border bg-background/80 backdrop-blur-sm sticky top-0 z-40">
+          <div className="page-container flex items-center justify-between h-16">
+            <div className="flex items-center gap-4">
+              <Button variant="ghost" size="sm" onClick={() => router.back()}>
+                <ArrowLeft className="w-4 h-4" />
+              </Button>
+              <BrandWordmark size="compact" />
+            </div>
+          </div>
+        </header>
+        <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center">
+          <div className="text-center">
+            <p className="text-text-secondary">Loading game...</p>
+          </div>
+        </div>
+      </main>
+    );
+  }
 
   // Complete game mutation
   const completeMutation = useMutation({
@@ -117,155 +299,8 @@ function MatchingPageContent() {
     },
   });
 
-  // Start game on mount
-  useEffect(() => {
-    startGameMutation.mutate();
-  }, [pairCount, topic]);
-
-  const handleLeftClick = (id: string) => {
-    if (matches[id] || isComplete) return;
-    
-    if (selectedLeft === id) {
-      setSelectedLeft(null);
-    } else {
-      setSelectedLeft(id);
-      playClick();
-      // Auto-match if right is already selected
-      if (selectedRight) {
-        handleMatchAttempt(selectedLeft || id, selectedRight!);
-      }
-    }
-  };
-
-  const handleRightClick = (id: string) => {
-    if (Object.values(matches).includes(id) || isComplete) return;
-    
-    if (selectedRight === id) {
-      setSelectedRight(null);
-    } else {
-      setSelectedRight(id);
-      playClick();
-      // Auto-match if left is already selected
-      if (selectedLeft) {
-        handleMatchAttempt(selectedLeft!, selectedRight!);
-      }
-    }
-  };
-
-  const handleMatchAttempt = (leftId: string, rightId: string) => {
-    // Find correct match
-    const correctMatch = correctMatches[leftId] === rightId;
-    
-    if (correctMatch) {
-      setMatches(prev => ({ ...prev, [leftId]: rightId }));
-      playMatch();
-      playXP();
-      setSelectedLeft(null);
-      setSelectedRight(null);
-    } else {
-      // Track incorrect attempt
-      setIncorrectAttempts(prev => ({
-        ...prev,
-        [leftId]: (prev[leftId] || 0) + 1,
-      }));
-      playMismatch();
-      // Clear selection after brief delay
-      setTimeout(() => {
-        setSelectedLeft(null);
-        setSelectedRight(null);
-      }, 500);
-    }
-  };
-
-  const handleComplete = () => {
-    if (!gameData) return;
-    const timeSeconds = Math.floor((Date.now() - startTime) / 1000);
-    
-    playCompletion();
-    playXP();
-    
-    completeMutation.mutate({
-      sessionId: gameData.session.id,
-      pairsMatched: matchedCount,
-      totalPairs: gameData.session.totalPairs,
-      timeSeconds,
-    });
-    setIsComplete(true);
-  };
-
-  const getItemClasses = (id: string, isLeft: boolean) => {
-    const isMatched = isLeft ? matches[id] : Object.values(matches).includes(id);
-    const isSelected = isLeft ? selectedLeft === id : selectedRight === id;
-    const incorrectCount = isLeft ? incorrectAttempts[id] : 0;
-    
-    let classes = 'match-item ';
-    if (isMatched) classes += 'matched ';
-    if (isSelected) classes += 'selected ';
-    if (incorrectCount > 0 && !isMatched) classes += 'incorrect ';
-    
-    return classes;
-  };
-
-  const header = (
-    <header className="border-b border-border bg-background/80 backdrop-blur-sm sticky top-0 z-40">
-      <div className="page-container flex items-center justify-between h-16">
-        <div className="flex items-center gap-4">
-          <Button variant="ghost" size="sm" onClick={() => router.back()}>
-            <ArrowLeft className="w-4 h-4" />
-          </Button>
-          <BrandWordmark size="compact" />
-        </div>
-      </div>
-    </header>
-  );
-
-  if (loading) {
-    return (
-      <main className="game-screen">
-        {header}
-        <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center">
-          <div className="text-center">
-            <div className="animate-spin rounded-full h-12 w-12 border-4 border-primary border-t-transparent mx-auto mb-4" />
-            <p className="text-text-secondary">Setting up your game...</p>
-          </div>
-        </div>
-      </main>
-    );
-  }
-
-  if (error) {
-    return (
-      <main className="game-screen">
-        {header}
-        <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center p-4">
-          <div className="text-center">
-            <p className="text-red-500 mb-4">Error: {error}</p>
-            <Button onClick={() => router.back()}>
-              <ArrowLeft className="w-4 h-4 mr-2" />
-              Go Back
-            </Button>
-          </div>
-        </div>
-      </main>
-    );
-  }
-
-  if (!gameData) {
-    return (
-      <main className="game-screen">
-        {header}
-        <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center">
-          <div className="text-center">
-            <p className="text-text-secondary">Loading game...</p>
-          </div>
-        </div>
-      </main>
-    );
-  }
-
   return (
     <main className="game-screen">
-      {/* Header */}
       <header className="border-b border-border bg-background/80 backdrop-blur-sm sticky top-0 z-40">
         <div className="page-container flex items-center justify-between h-16">
           <div className="flex items-center gap-4">
@@ -274,7 +309,7 @@ function MatchingPageContent() {
             </Button>
             <BrandWordmark size="compact" />
           </div>
-          
+
           <div className="flex-1 flex items-center justify-center">
             <div className="flex items-center gap-4">
               <span className="text-sm font-medium text-text-secondary">
@@ -283,7 +318,7 @@ function MatchingPageContent() {
               <Progress value={matchedCount} max={gameData.session.totalPairs} size="md" color="primary" className="w-48" />
             </div>
           </div>
-          
+
           <div className="flex items-center gap-4">
             <span className="font-mono text-lg font-bold text-text-primary">
               {matchedCount} / {gameData.session.totalPairs}
@@ -339,7 +374,7 @@ function MatchingPageContent() {
                   <button
                     key={item.id}
                     onClick={() => handleRightClick(item.id)}
-                    disabled={Object.values(matches).includes(item.id) || isComplete}
+                    disabled={!!Object.values(matches).includes(item.id) || isComplete}
                     className={`${getItemClasses(item.id, false)} flex items-center justify-between p-3 rounded-xl transition-all duration-200 
                       bg-slate-800/50 border-2 
                       ${matches[item.id] ? 'border-green-500 bg-green-500/10' : 
@@ -407,7 +442,7 @@ function MatchingPageContent() {
 
 export default function MatchingPage() {
   return (
-    <Suspense fallback={<div className="game-screen flex items-center justify-center min-h-screen"><Loader2 className="w-8 h-8 text-blue-500 animate-spin" /></div>}>
+    <Suspense fallback={<div className="game-screen flex items-center justify-center min-h-screen"><FaithLoader fullScreen size="lg" /></div>}>
       <MatchingPageContent />
     </Suspense>
   );
