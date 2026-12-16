@@ -192,19 +192,26 @@ export async function GET(request: NextRequest) {
     const total = allRanked.length;
     const paged = allRanked.slice(query.offset, query.offset + query.limit);
 
-    return NextResponse.json({
-      success: true,
-      data: paged,
-      meta: {
-        total,
-        limit: query.limit,
-        offset: query.offset,
-        hasMore: query.offset + query.limit < total,
-        myEntry,
-        optedIn: true,
-        noticeSeen: true,
+    return NextResponse.json(
+      {
+        success: true,
+        data: paged,
+        meta: {
+          total,
+          limit: query.limit,
+          offset: query.offset,
+          hasMore: query.offset + query.limit < total,
+          myEntry,
+          optedIn: true,
+          noticeSeen: true,
+        },
       },
-    });
+      {
+        headers: {
+          'Cache-Control': 'private, max-age=15, stale-while-revalidate=30',
+        },
+      }
+    );
   } catch (error) {
     console.error('Leaderboard error:', error);
     if (error instanceof z.ZodError) {

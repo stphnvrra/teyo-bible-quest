@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { unstable_cache } from 'next/cache';
 import { z } from 'zod';
 import { createServerSupabaseClient, createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { calculateLevel, XP_VALUES } from '@/lib/utils';
@@ -68,27 +69,34 @@ export async function POST(request: NextRequest) {
     const supabase = await createServerSupabaseClient();
     const adminSupabase = createAdminSupabaseClient();
 
-    // Build question query using admin client on server (correct answers are stripped before returning)
-    let query = adminSupabase
-      .from('questions')
-      .select('id, type, question_text, options, correct_option_id, match_pairs, fill_blank_options, correct_fill_blank_index')
-      .eq('review_status', 'approved');
+    const getCachedQuestions = unstable_cache(
+      async () => {
+        let query = adminSupabase
+          .from('questions')
+          .select('id, type, question_text, options, correct_option_id, match_pairs, fill_blank_options, correct_fill_blank_index')
+          .eq('review_status', 'approved');
 
-    if (topic) query = query.eq('topic', topic);
-    if (difficulty) query = query.eq('difficulty', difficulty);
-    if (mode === 'quiz' || mode === 'daily_challenge' || mode === 'practice_mistakes') {
-      query = query.in('type', ['multiple_choice', 'true_false', 'fill_blank']);
-    } else if (mode === 'matching') {
-      query = query.eq('type', 'match_pairs');
-    }
+        if (topic) query = query.eq('topic', topic);
+        if (difficulty) query = query.eq('difficulty', difficulty);
+        if (mode === 'quiz' || mode === 'daily_challenge' || mode === 'practice_mistakes') {
+          query = query.in('type', ['multiple_choice', 'true_false', 'fill_blank']);
+        } else if (mode === 'matching') {
+          query = query.eq('type', 'match_pairs');
+        }
 
-    if (questionIds && questionIds.length > 0) {
-      query = query.in('id', questionIds);
-    } else {
-      query = query.limit(questionCount * 3); // Get extra for randomization
-    }
+        if (questionIds && questionIds.length > 0) {
+          query = query.in('id', questionIds);
+        } else {
+          query = query.limit(questionCount * 3);
+        }
 
-    const { data: questions, error: questionsError } = await query;
+        return query;
+      },
+      ['quiz-questions', mode, topic ?? '', difficulty ?? '', String(questionCount), (questionIds ?? []).join(',')],
+      { revalidate: 300, tags: ['questions'] }
+    );
+
+    const { data: questions, error: questionsError } = await getCachedQuestions();
 
     if (questionsError) {
       console.error('Quiz questions fetch error:', questionsError);
