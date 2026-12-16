@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/Button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 import { Progress } from '@/components/ui/Progress';
 import { Badge } from '@/components/ui/Badge';
+import { Alert } from '@/components/ui/Alert';
 import { Separator } from '@/components/ui/Separator';
 import { Target, CheckCircle, XCircle, Loader2, ArrowLeft, ArrowRight, Sparkles, RotateCcw, Trophy } from 'lucide-react';
 import { BrandWordmark } from '@/components/layout/brand-wordmark';
@@ -76,6 +77,7 @@ function MatchingPageContent() {
   const [startTime, setStartTime] = useState<number>(Date.now());
   const [isFinishing, setIsFinishing] = useState(false);
   const [isSavingMatch, setIsSavingMatch] = useState(false);
+  const [finishError, setFinishError] = useState<string | null>(null);
 
   // Start game using PRELOAD endpoint
   useEffect(() => {
@@ -205,6 +207,7 @@ function MatchingPageContent() {
     playXP();
 
     setIsFinishing(true);
+    setFinishError('');
 
     try {
       const response = await fetch('/api/matching', {
@@ -227,8 +230,7 @@ function MatchingPageContent() {
       }
     } catch (err) {
       console.error('Failed to complete game:', err);
-      setError(err instanceof Error ? err.message : 'Failed to complete game');
-    } finally {
+      setFinishError(err instanceof Error ? err.message : 'Failed to complete game');
       setIsFinishing(false);
     }
   };
@@ -451,6 +453,11 @@ function MatchingPageContent() {
                     {isFinishing ? 'Finishing...' : 'Finish Game'}
                     <ArrowRight className="w-4 h-4" />
                   </Button>
+                )}
+                {finishError && (
+                  <Alert variant="danger" className="mt-4">
+                    {finishError}
+                  </Alert>
                 )}
               </div>
             </div>

@@ -210,19 +210,24 @@ function QuizPage() {
     }
   }, [isLastQuestion]);
 
+  const [finishError, setFinishError] = useState<string | null>(null);
+
   const completeSession = async () => {
     if (isFinishing) return;
     
     const sessionId = session?.sessionId;
-    if (!sessionId) return;
+    if (!sessionId) {
+      setError('No active session');
+      return;
+    }
 
     setIsFinishing(true);
+    setError('');
 
     try {
       playCompletion();
       playStreak();
 
-      // Submit final session result asynchronously
       const response = await fetch('/api/quiz', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
@@ -234,12 +239,12 @@ function QuizPage() {
         setSessionComplete(true);
         queryClient.invalidateQueries({ queryKey: ['user'] });
       } else {
-        throw new Error(result.error?.message || 'Failed to complete quiz');
+        setError(result.error?.message || 'Failed to complete quiz');
+        setIsFinishing(false);
       }
     } catch (err) {
       console.error('Failed to complete session:', err);
-      // Could add toast notification here
-    } finally {
+      setError(err instanceof Error ? err.message : 'Failed to complete quiz');
       setIsFinishing(false);
     }
   };
@@ -278,6 +283,12 @@ function QuizPage() {
       </main>
     );
   }
+
+  {finishError && (
+    <Alert variant="danger" className="mb-6">
+      {finishError}
+    </Alert>
+  )}
 
   if (sessionComplete) {
     const nextDifficulty =

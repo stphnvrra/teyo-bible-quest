@@ -191,12 +191,84 @@ export async function POST(request: NextRequest) {
   }
 }
 
-// PATCH for submitting answers
+// PATCH for submitting answers or completing a session
 export async function PATCH(request: NextRequest) {
   try {
     const user = await requireAuth();
     const rawBody = await request.json().catch(() => ({}));
     const body = rawBody && typeof rawBody === 'object' ? rawBody : {};
+
+    // Handle session completion
+    if (body.complete === true) {
+      const { sessionId } = body;
+      if (!sessionId) {
+        return NextResponse.json(
+          { success: false, error: { code: 'VALIDATION_ERROR', message: 'Session ID required' } },
+          { status: 400 }
+        );
+      }
+
+      const supabase = await createServerSupabaseClient();
+
+      const { data: session, error: sessionError } = await supabase
+        .from('quiz_sessions')
+        .select('id, user_id, mode, total_questions, correct_answers, score, xp_earned')
+        .eq('id', sessionId)
+        .eq('user_id', user.id)
+        .single();
+
+      if (sessionError || !session) {
+        return NextResponse.json(
+          { success: false, error: { code: 'SESSION_NOT_FOUND', message: 'Quiz session not found' } },
+          { status: 404 }
+        );
+      }
+
+      const xpEarned = session.correct_answers * XP_VALUES.correctAnswer + session.total_questions * XP_VALUES.participation;
+
+      const { error: xpError } = await (supabase as unknown as {
+        rpc: (fn: string, args: Record<string, unknown>) => Promise<{ error: unknown }>;
+      }).rpc('award_user_xp', {
+        p_user_id: user.id,
+        p_quiz_attempt_id: sessionId,
+        p_question_id: sessionId,
+        p_xp_delta: xpEarned,
+        p_correct_delta: session.correct_answers,
+        p_questions_delta: session.total_questions,
+        p_quizzes_delta: 1,
+      });
+
+      if (xpError) {
+        console.error('Session XP award error:', xpError);
+      }
+
+      const { error: updateError } = await supabase
+        .from('quiz_sessions')
+        .update({
+          completed_at: new Date().toISOString(),
+          xp_earned: xpEarned,
+        })
+        .eq('id', sessionId);
+
+      if (updateError) {
+        return NextResponse.json(
+          { success: false, error: { code: 'DATABASE_ERROR', message: 'Failed to complete session' } },
+          { status: 500 }
+        );
+      }
+
+      return NextResponse.json({
+        success: true,
+        data: {
+          sessionId,
+          totalQuestions: session.total_questions,
+          correctAnswers: session.correct_answers,
+          xpEarned,
+          completed: true,
+        },
+      });
+    }
+
     const validation = submitAnswerSchema.safeParse(body);
 
     if (!validation.success) {
