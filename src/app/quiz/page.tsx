@@ -270,14 +270,14 @@ function QuizPage() {
   return (
     <main className="game-screen">
       {/* Header */}
-      <header className="border-b border-border bg-background/80 backdrop-blur-sm sticky top-0 z-40">
-        <div className="page-container flex items-center justify-between h-16">
-          <div className="flex items-center gap-3">
+      <header className="border-b-2 border-[#17264A] bg-[#FFD43B]/95 backdrop-blur-sm sticky top-0 z-40 px-4 py-3">
+        <div className="max-w-3xl mx-auto flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
             <Link href="/dashboard">
               <Button
                 variant="outline"
                 size="sm"
-                className="gap-1.5 border-2 border-[#17264A] shadow-[0_3px_0_#17264A] active:translate-y-[2px] active:shadow-[0_1px_0_#17264A] font-bold"
+                className="gap-1.5 bg-white border-2 border-[#17264A] shadow-[0_3px_0_#17264A] active:translate-y-[2px] active:shadow-[0_1px_0_#17264A] font-bold"
               >
                 <ArrowLeft className="w-4 h-4" />
                 <span>Back</span>
@@ -285,36 +285,23 @@ function QuizPage() {
             </Link>
             <BrandWordmark size="compact" />
           </div>
-          
-          <div className="flex-1 flex items-center justify-center">
-            <div className="flex items-center gap-4">
-              <span className="text-sm font-medium text-text-secondary">
-                Question {currentIndex + 1} of {questions.length}
-              </span>
-              <Progress value={progress} max={100} size="md" color="primary" className="w-48" />
-            </div>
-          </div>
-          
-          {session && (
-            <div className="flex items-center gap-2">
-              <Badge variant="outline" className="text-xs">
-                {session.mode}
+
+          <div className="flex items-center gap-2">
+            <span className="inline-flex items-center rounded-full bg-white border-2 border-[#17264A] px-3 py-1 font-display font-bold text-xs sm:text-sm text-[#17264A] shadow-[0_2px_0_#17264A] whitespace-nowrap">
+              Q {currentIndex + 1} / {questions.length}
+            </span>
+            {session?.difficulty && (
+              <Badge
+                variant={session.difficulty === 'hard' ? 'danger' : session.difficulty === 'medium' ? 'warning' : 'success'}
+                className="text-xs hidden sm:inline-flex"
+              >
+                {session.difficulty}
               </Badge>
-              {session.topic && (
-                <Badge variant="primary" className="text-xs">
-                  {session.topic}
-                </Badge>
-              )}
-              {session.difficulty && (
-                <Badge 
-                  variant={session.difficulty === 'hard' ? 'danger' : session.difficulty === 'medium' ? 'warning' : 'success'} 
-                  className="text-xs"
-                >
-                  {session.difficulty}
-                </Badge>
-              )}
-            </div>
-          )}
+            )}
+          </div>
+        </div>
+        <div className="max-w-3xl mx-auto mt-2.5">
+          <Progress value={progress} max={100} size="md" color="primary" className="w-full" />
         </div>
       </header>
 
@@ -359,7 +346,8 @@ function QuizPage() {
               {currentQuestion.type === 'fill_blank' ? (
                 <div className="space-y-3">
                   {currentQuestion.fillBlankOptions?.map((option, index) => {
-                    const isCorrect = showFeedback && index === currentQuestion.correctFillBlankIndex;
+                    const correctIdx = feedback?.correctAnswer !== undefined ? Number(feedback.correctAnswer) : currentQuestion.correctFillBlankIndex;
+                    const isCorrect = showFeedback && index === correctIdx;
                     const isIncorrect =
                       showFeedback &&
                       answers[currentQuestion.id]?.selected === index &&
@@ -399,7 +387,8 @@ function QuizPage() {
                     const isTrue =
                       option.id.toLowerCase() === 'true' ||
                       option.text.toLowerCase() === 'true';
-                    const isCorrect = showFeedback && option.id === currentQuestion.correctOptionId;
+                    const correctId = feedback?.correctAnswer ?? currentQuestion.correctOptionId;
+                    const isCorrect = showFeedback && option.id === correctId;
                     const isIncorrect =
                       showFeedback &&
                       option.id === answers[currentQuestion.id]?.selected &&
@@ -430,7 +419,8 @@ function QuizPage() {
               ) : currentQuestion.type === 'multiple_choice' ? (
                 <div className="space-y-3">
                   {currentQuestion.options?.map((option) => {
-                    const isCorrect = showFeedback && option.id === currentQuestion.correctOptionId;
+                    const correctId = feedback?.correctAnswer ?? currentQuestion.correctOptionId;
+                    const isCorrect = showFeedback && option.id === correctId;
                     const isIncorrect =
                       showFeedback &&
                       option.id === answers[currentQuestion.id]?.selected &&
@@ -500,29 +490,18 @@ function QuizPage() {
               )}
 
               {/* Navigation */}
-              <div className="mt-8 flex items-center justify-between animate-slide-up delay-2">
-                <Button 
-                  variant="ghost" 
-                  onClick={() => router.back()}
-                  disabled={showFeedback}
-                >
-                  <ArrowLeft className="w-4 h-4 mr-2" />
-                  Quit Quiz
-                </Button>
-                
-                <div className="flex items-center gap-3">
-                  
-                  {showFeedback && (
-                    <Button 
-                      onClick={handleNext}
-                      className="gap-2"
-                    >
-                      {isLastQuestion ? 'Finish Quiz' : 'Next Question'}
+              {showFeedback && (
+                <div className="mt-6 flex justify-end animate-slide-up delay-2">
+                  <Button
+                    onClick={handleNext}
+                    size="lg"
+                    className="gap-2 bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+                  >
+                    {isLastQuestion ? 'Finish Quiz' : 'Next Question'}
                       <ArrowRight className="w-4 h-4" />
                     </Button>
-                  )}
                 </div>
-              </div>
+              )}
             </div>
           </CardContent>
         </Card>

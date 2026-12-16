@@ -6,6 +6,7 @@ import { validatePassword, isValidUsername, isValidEmail } from '@/lib/utils';
 // Registration schema (username + password + optional compressed avatar)
 const registerSchema = z.object({
   username: z.string().min(3).max(20).regex(/^[a-zA-Z0-9_]+$/),
+  fullName: z.string().min(1, 'Full name is required').max(50),
   password: z.string().min(8),
   confirmPassword: z.string(),
   avatarUrl: z
@@ -38,7 +39,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { username, password, avatarUrl } = validation.data;
+    const { username, fullName, password, avatarUrl } = validation.data;
 
     // Additional validation
     if (!isValidUsername(username)) {
@@ -138,7 +139,7 @@ export async function POST(request: NextRequest) {
       .upsert({
         id: authData.user.id,
         username: username.toLowerCase(),
-        display_name: username,
+        display_name: fullName.trim(),
         email: null,
         avatar_url: avatarUrl || null,
         is_admin: false,

@@ -65,6 +65,7 @@ export default function RegisterPage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [step, setStep] = useState<1 | 2 | 3>(1);
+  const [fullName, setFullName] = useState('');
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
@@ -84,6 +85,10 @@ export default function RegisterPage() {
 
   const handleNextStep1 = () => {
     setError(null);
+    if (!fullName.trim()) {
+      setError('Please enter your full name.');
+      return;
+    }
     if (!usernameValid) {
       setError('Username must be 3–20 characters (letters, numbers, and underscores only).');
       return;
@@ -129,6 +134,7 @@ export default function RegisterPage() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          fullName: fullName.trim(),
           username: username.trim(),
           password,
           confirmPassword,
@@ -222,13 +228,23 @@ export default function RegisterPage() {
               </div>
 
               <Input
+                label="Full Name"
+                type="text"
+                value={fullName}
+                onChange={(e) => setFullName(e.target.value)}
+                placeholder="e.g. David Cruz"
+                autoComplete="name"
+                autoFocus
+                required
+              />
+
+              <Input
                 label="Username"
                 type="text"
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 placeholder="e.g. david_quest"
                 autoComplete="username"
-                autoFocus
                 required
               />
 
@@ -257,7 +273,7 @@ export default function RegisterPage() {
                     Create Your Password
                   </h2>
                   <p className="text-xs text-[#43516B]">
-                    At least 8 characters with uppercase, lowercase, and a number.
+                    At least 8 characters.
                   </p>
                 </div>
               </div>

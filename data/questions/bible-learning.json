@@ -1,0 +1,774 @@
+[
+  {
+    "id": "5d7f33b1-f9e6-4c9f-b180-449d3547209e",
+    "type": "true_false",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "covenants",
+    "difficulty": "easy",
+    "question": "God gave the rainbow as a sign of His covenant never again to destroy the earth with a flood.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "After the flood, God established a covenant with Noah and every living creature, placing a rainbow in the clouds as a lasting sign of His promise.",
+    "scriptureReference": "Genesis 9:12-16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "noah",
+      "covenant",
+      "genesis"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "5be6ec53-733d-48aa-9413-adf17a09d2d2",
+    "type": "true_false",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "commandments",
+    "difficulty": "easy",
+    "question": "The Ten Commandments were given to Moses on Mount Sinai.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "God called Moses up Mount Sinai and gave him the two stone tablets containing the Ten Commandments to guide Israel's worship and community life.",
+    "scriptureReference": "Exodus 19:20-20:17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "ten-commandments",
+      "sinai"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "72cfc41e-c9e4-4aa1-8d44-fd200ca7ff6d",
+    "type": "true_false",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "beatitudes",
+    "difficulty": "medium",
+    "question": "In the Beatitudes, Jesus taught that the meek will inherit the earth.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "In the Sermon on the Mount, Jesus blessed those who are humble and gentle ('the meek'), promising they will inherit the earth.",
+    "scriptureReference": "Matthew 5:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "beatitudes",
+      "sermon-on-the-mount",
+      "jesus"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "c78824b6-98a5-41b2-a9b9-ee292f55820b",
+    "type": "true_false",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "In the Parable of the Good Samaritan, a priest and a Levite stopped to help the injured traveler before the Samaritan arrived.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "false",
+    "explanation": "Both the priest and the Levite passed by on the other side; it was the Samaritan who showed mercy and cared for the injured man, teaching us who our neighbor is.",
+    "scriptureReference": "Luke 10:30-37",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "good-samaritan",
+      "parables",
+      "mercy"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "dca1288b-41f6-4b1f-b021-3af43c83aa45",
+    "type": "true_false",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "Jesus' first recorded miracle in the Gospel of John was turning water into wine at a wedding in Cana.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "At the wedding in Cana of Galilee, Jesus turned six stone jars of water into fine wine, revealing His glory so that His disciples believed in Him.",
+    "scriptureReference": "John 2:1-11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "cana",
+      "john"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "46989b34-a25f-4ee0-b78f-8c74a89ca956",
+    "type": "true_false",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "early-church",
+    "difficulty": "medium",
+    "question": "On the Day of Pentecost, the Holy Spirit came upon the believers, enabling them to speak in other languages.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "On Pentecost, the Holy Spirit filled the disciples, and visitors from many nations heard them declaring the wonders of God in their own languages.",
+    "scriptureReference": "Acts 2:1-11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "holy-spirit",
+      "acts"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "85ae20af-ebdb-4bdf-9f86-570b8f9c9469",
+    "type": "true_false",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "David defeated Goliath using Saul's heavy bronze armor and a royal sword.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "false",
+    "explanation": "David refused Saul's armor because he was not used to it, and instead trusted in the Lord with a sling and five smooth stones.",
+    "scriptureReference": "1 Samuel 17:38-49",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "goliath",
+      "faith"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "2a85af95-5745-4f2e-a112-8173fc90cb71",
+    "type": "true_false",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "christian-living",
+    "difficulty": "medium",
+    "question": "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control are called the Fruit of the Spirit.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "Paul lists these nine virtues in Galatians 5:22-23 as the character qualities the Holy Spirit produces in a believer's life.",
+    "scriptureReference": "Galatians 5:22-23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "fruit-of-the-spirit",
+      "christian-living",
+      "paul"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "5b63a2d7-5dcd-40e6-8856-91fdacea3f30",
+    "type": "fill_blank",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "teachings",
+    "difficulty": "easy",
+    "question": "Jesus summarized the greatest commandment as: 'Love the Lord your God with all your heart and with all your ______ and with all your mind.'",
+    "fillBlankOptions": [
+      "soul",
+      "strength",
+      "wealth",
+      "voice"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "Jesus quoted Deuteronomy 6:5, teaching that wholehearted love for God and loving our neighbor are the foundation of all Scripture.",
+    "scriptureReference": "Matthew 22:37-39",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "great-commandment",
+      "love",
+      "jesus"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "ecec07b8-3b93-4737-8c67-0e90fe83ecee",
+    "type": "fill_blank",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "worship",
+    "difficulty": "easy",
+    "question": "Psalm 23 begins: 'The Lord is my ______, I lack nothing.'",
+    "fillBlankOptions": [
+      "shepherd",
+      "fortress",
+      "king",
+      "teacher"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "David compares God to a caring shepherd who guides, provides for, and protects His sheep even through dark valleys.",
+    "scriptureReference": "Psalm 23:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalm-23",
+      "shepherd",
+      "david"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "985b4063-e995-43db-8396-f5c7c4c60ef4",
+    "type": "fill_blank",
+    "testament": "new",
+    "book": "Ephesians",
+    "topic": "christian-living",
+    "difficulty": "medium",
+    "question": "In Ephesians 6, Paul urges believers to put on the full ______ of God so they can take their stand against spiritual evil.",
+    "fillBlankOptions": [
+      "armor",
+      "robe",
+      "crown",
+      "mantle"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "The Armor of God includes truth, righteousness, peace, faith, salvation, and the Word of God—the Spirit's sword.",
+    "scriptureReference": "Ephesians 6:11-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "armor-of-god",
+      "ephesians",
+      "spiritual-growth"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "84d8595e-c219-4d73-b559-50eff6e9bfbb",
+    "type": "fill_blank",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Proverbs 3:5 teaches: 'Trust in the Lord with all your heart and lean not on your own ______.'",
+    "fillBlankOptions": [
+      "understanding",
+      "strength",
+      "riches",
+      "plans"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "True biblical wisdom begins with trusting God's guidance rather than relying solely on human reasoning.",
+    "scriptureReference": "Proverbs 3:5-6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "proverbs",
+      "wisdom",
+      "trust"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "db52c2cc-1014-40f7-a5c2-8e5764718019",
+    "type": "fill_blank",
+    "testament": "new",
+    "book": "Philippians",
+    "topic": "christian-living",
+    "difficulty": "easy",
+    "question": "Paul wrote in Philippians 4:13: 'I can do all this through him who gives me ______.'",
+    "fillBlankOptions": [
+      "strength",
+      "wisdom",
+      "peace",
+      "joy"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "Written from prison, Paul's words remind believers that Christ empowers us to endure both abundance and hardship.",
+    "scriptureReference": "Philippians 4:12-13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "philippians",
+      "strength",
+      "paul"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "5a4a1a75-e1da-4e7f-9b76-2bfea78045d9",
+    "type": "fill_blank",
+    "testament": "new",
+    "book": "John",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "Jesus told Thomas: 'I am the way and the ______ and the life. No one comes to the Father except through me.'",
+    "fillBlankOptions": [
+      "truth",
+      "light",
+      "door",
+      "word"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "In John 14:6, Jesus reveals that He Himself is the path to God, the embodiment of God's truth, and the source of eternal life.",
+    "scriptureReference": "John 14:6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "jesus",
+      "salvation",
+      "john"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "28c3fa2c-e64e-4c45-810f-447df6829f47",
+    "type": "fill_blank",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "courage",
+    "difficulty": "medium",
+    "question": "God commanded Joshua: 'Be strong and _______. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.'",
+    "fillBlankOptions": [
+      "courageous",
+      "patient",
+      "humble",
+      "watchful"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "As Joshua prepared to lead Israel into the Promised Land, God anchored his courage in God's constant presence and Word.",
+    "scriptureReference": "Joshua 1:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "joshua",
+      "courage",
+      "promised-land"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "6ebb6ed1-10bb-4168-9d79-95683dbb6c35",
+    "type": "fill_blank",
+    "testament": "new",
+    "book": "1 Corinthians",
+    "topic": "love",
+    "difficulty": "medium",
+    "question": "In 1 Corinthians 13, Paul concludes: 'And now these three remain: faith, hope and love. But the greatest of these is ______.'",
+    "fillBlankOptions": [
+      "love",
+      "faith",
+      "hope",
+      "grace"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "While faith and hope are essential in this life, love endures forever because God Himself is love.",
+    "scriptureReference": "1 Corinthians 13:13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "corinthians",
+      "paul"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "926a0374-57b8-401e-b5be-5c609dd9a7cf",
+    "type": "match_pairs",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "events",
+    "difficulty": "medium",
+    "question": "Match each Old Testament person with the key event or role God called them to.",
+    "matchPairs": [
+      {
+        "left": "Noah",
+        "right": "Built the ark before the flood"
+      },
+      {
+        "left": "Moses",
+        "right": "Led Israel out of Egypt"
+      },
+      {
+        "left": "Esther",
+        "right": "Saved her people as queen"
+      },
+      {
+        "left": "Daniel",
+        "right": "Prayed faithfully in the lions' den"
+      }
+    ],
+    "explanation": "God used ordinary people who trusted Him in extraordinary moments throughout Old Testament history.",
+    "scriptureReference": "Hebrews 11:7-33",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "old-testament",
+      "heroes-of-faith",
+      "matching"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "4f3f9eef-27de-4bfa-8656-1f2b85cb16ac",
+    "type": "match_pairs",
+    "testament": "new",
+    "book": "Ephesians",
+    "topic": "christian-living",
+    "difficulty": "medium",
+    "question": "Match each piece of the Armor of God with what it represents.",
+    "matchPairs": [
+      {
+        "left": "Belt",
+        "right": "Truth"
+      },
+      {
+        "left": "Breastplate",
+        "right": "Righteousness"
+      },
+      {
+        "left": "Shield",
+        "right": "Faith"
+      },
+      {
+        "left": "Helmet",
+        "right": "Salvation"
+      }
+    ],
+    "explanation": "Paul uses Roman soldier armor in Ephesians 6 to illustrate how God's truth, righteousness, faith, and salvation protect believers.",
+    "scriptureReference": "Ephesians 6:14-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "armor-of-god",
+      "ephesians",
+      "matching"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "4f227a35-f88a-493c-891c-f986e2c59a47",
+    "type": "match_pairs",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "Match each parable of Jesus with its central lesson.",
+    "matchPairs": [
+      {
+        "left": "Prodigal Son",
+        "right": "The Father's forgiving love"
+      },
+      {
+        "left": "Good Samaritan",
+        "right": "Showing mercy to our neighbor"
+      },
+      {
+        "left": "Mustard Seed",
+        "right": "Small faith growing into God's kingdom"
+      },
+      {
+        "left": "Lost Sheep",
+        "right": "God rejoices over one repentant sinner"
+      }
+    ],
+    "explanation": "Jesus used everyday stories (parables) to reveal deep truths about God's heart and His kingdom.",
+    "scriptureReference": "Luke 10 & 15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "jesus",
+      "matching"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "fa1bf15f-c85c-41e9-9df6-d25945de54b4",
+    "type": "match_pairs",
+    "testament": "new",
+    "book": "John",
+    "topic": "christ",
+    "difficulty": "medium",
+    "question": "Match each 'I Am' statement of Jesus with its meaning.",
+    "matchPairs": [
+      {
+        "left": "Bread of Life",
+        "right": "Satisfies spiritual hunger"
+      },
+      {
+        "left": "Light of the World",
+        "right": "Guides us out of darkness"
+      },
+      {
+        "left": "Good Shepherd",
+        "right": "Lays down His life for His sheep"
+      },
+      {
+        "left": "True Vine",
+        "right": "Source of spiritual fruitfulness"
+      }
+    ],
+    "explanation": "In the Gospel of John, Jesus' 'I Am' statements reveal His divine nature and how He sustains believers.",
+    "scriptureReference": "John 6, 8, 10, 15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "i-am-statements",
+      "jesus",
+      "matching"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "9fd4dea8-0b33-4054-b6bf-2257bdafce37",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "In the Parable of the Sower, what does the seed falling on good soil represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "People who hear God's Word, understand it, and produce a fruitful harvest"
+      },
+      {
+        "id": "b",
+        "text": "People who hear the Word but forget it immediately"
+      },
+      {
+        "id": "c",
+        "text": "People who only believe during easy times"
+      },
+      {
+        "id": "d",
+        "text": "People who are choked by worries and wealth"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Jesus explained that the good soil represents a receptive heart that hears, understands, and obeys God's Word, bearing lasting spiritual fruit.",
+    "scriptureReference": "Matthew 13:23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "sower",
+      "jesus"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "b21223db-e2a6-4500-93f2-1da35b3eab37",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Micah",
+    "topic": "prophets",
+    "difficulty": "medium",
+    "question": "According to Micah 6:8, what three things does the Lord require of His people?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Act justly, love mercy, and walk humbly with your God"
+      },
+      {
+        "id": "b",
+        "text": "Build temples, fast daily, and memorize laws"
+      },
+      {
+        "id": "c",
+        "text": "Offer thousands of rams and rivers of oil"
+      },
+      {
+        "id": "d",
+        "text": "Seek wealth, honor kings, and win battles"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Micah 6:8 teaches that God desires justice, mercy, and humble obedience far more than empty outward rituals.",
+    "scriptureReference": "Micah 6:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "micah",
+      "justice",
+      "mercy"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "0031d954-9a9b-4a49-9421-29119717f835",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "teachings",
+    "difficulty": "easy",
+    "question": "What is the main purpose of the Great Commission given by Jesus to His disciples?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make disciples of all nations, baptizing and teaching them to obey Jesus"
+      },
+      {
+        "id": "b",
+        "text": "To build a physical kingdom in Jerusalem"
+      },
+      {
+        "id": "c",
+        "text": "To keep the Gospel secret within Israel"
+      },
+      {
+        "id": "d",
+        "text": "To collect taxes for the temple"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Before ascending, Jesus commissioned His followers to share the Gospel worldwide and disciple believers with the promise of His presence.",
+    "scriptureReference": "Matthew 28:18-20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "great-commission",
+      "discipleship",
+      "jesus"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  },
+  {
+    "id": "769bc983-de3a-47c8-9619-470f0f3203ca",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "loyalty",
+    "difficulty": "medium",
+    "question": "What famous commitment did Ruth make to her mother-in-law Naomi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'Where you go I will go... Your people will be my people and your God my God.'"
+      },
+      {
+        "id": "b",
+        "text": "'I will return to Moab and send you silver each year.'"
+      },
+      {
+        "id": "c",
+        "text": "'I will stay in Bethlehem only until the harvest ends.'"
+      },
+      {
+        "id": "d",
+        "text": "'Ask Boaz to send me back to my father's house.'"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ruth's faithful loyalty to Naomi and trust in the God of Israel led to her becoming the great-grandmother of King David and an ancestor of Jesus.",
+    "scriptureReference": "Ruth 1:16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "ruth",
+      "naomi",
+      "faithfulness"
+    ],
+    "createdAt": "2026-12-16T13:04:32.008Z",
+    "updatedAt": "2026-12-16T13:04:32.008Z"
+  }
+]
