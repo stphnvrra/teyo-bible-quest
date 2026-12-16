@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/Card';
 import { Alert } from '@/components/ui/Alert';
-import { User, Lock, Shield, Trash2, Eye, EyeOff, Loader2, ArrowLeft, Volume2 } from 'lucide-react';
+import { User, Lock, Shield, Trash2, Eye, EyeOff, Loader2, ArrowLeft, Volume2, LogOut } from 'lucide-react';
 
 interface ProfileData {
   username: string;
