@@ -80,6 +80,8 @@ function QuizPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [startTime, setStartTime] = useState<number>(Date.now());
+  const [isFinishing, setIsFinishing] = useState(false);
+  const [isSubmittingAnswer, setIsSubmittingAnswer] = useState(false);
 
   const currentQuestion = questions[currentIndex];
   const isLastQuestion = currentIndex === questions.length - 1;
@@ -120,54 +122,83 @@ function QuizPage() {
     startQuiz();
   }, [mode, topic, difficulty, questionCount]);
 
-  // Local answer checking - INSTANT validation, no server wait
-  const handleAnswerSelect = useCallback((optionId: string | number) => {
-    if (showFeedback || answers[currentQuestion?.id || '']) return;
+  // Submit answer to server and save XP immediately
+  const handleAnswerSelect = useCallback(async (optionId: string | number) => {
+    if (showFeedback || answers[currentQuestion?.id || ''] || isSubmittingAnswer || !currentQuestion) return;
 
+    setIsSubmittingAnswer(true);
     playClick();
 
     const question = currentQuestion;
-    if (!question) return;
+    const startTime = Date.now();
 
-    // Local validation - INSTANT, no server wait
-    const { isCorrect, correctAnswerId, explanation, scriptureReference, translation } = checkQuizAnswer(
-      question,
-      optionId
-    );
+    try {
+      // Local validation - INSTANT
+      const { isCorrect, correctAnswerId, explanation, scriptureReference, translation } = checkQuizAnswer(
+        question,
+        optionId
+      );
 
-    const xpEarned = isCorrect ? 10 : 2;
+      const xpEarned = isCorrect ? 10 : 2;
 
-    const result: AnswerResult = {
-      isCorrect,
-      correctAnswerId,
-      explanation,
-      scriptureReference,
-      translation,
-      xpEarned,
-    };
+      const result: AnswerResult = {
+        isCorrect,
+        correctAnswerId,
+        explanation,
+        scriptureReference,
+        translation,
+        xpEarned,
+      };
 
-    // Immediate feedback - NO SERVER WAIT
-    setFeedback(result);
-    setShowFeedback(true);
+      // Immediate feedback - NO SERVER WAIT
+      setFeedback(result);
+      setShowFeedback(true);
 
-    // Play sound
-    if (isCorrect) {
-      playCorrect();
-      playXP();
-    } else {
-      playIncorrect();
+      // Play sound
+      if (isCorrect) {
+        playCorrect();
+        playXP();
+      } else {
+        playIncorrect();
+      }
+
+      // Update local answer state immediately
+      setAnswers(prev => ({
+        ...prev,
+        [currentQuestion?.id || '']: {
+          selected: optionId,
+          correct: isCorrect,
+          timeSpent: Date.now() - startTime,
+        },
+      }));
+
+      // Submit to server to save XP immediately
+      const sessionId = session?.sessionId;
+      if (sessionId) {
+        try {
+          const response = await fetch('/api/quiz', {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ 
+              sessionId, 
+              questionId: question.id, 
+              selectedOptionId: String(optionId), 
+              timeSpentMs: Date.now() - startTime 
+            }),
+          });
+          const result = await response.json();
+          
+          if (!result.success) {
+            console.warn('Failed to save answer to server:', result.error?.message);
+          }
+        } catch (err) {
+          console.warn('Failed to save answer to server:', err);
+        }
+      }
+    } finally {
+      setIsSubmittingAnswer(false);
     }
-
-    // Update local answer state
-    setAnswers(prev => ({
-      ...prev,
-      [currentQuestion?.id || '']: {
-        selected: optionId,
-        correct: isCorrect,
-        timeSpent: 0,
-      },
-    }));
-  }, [currentQuestion, answers, showFeedback]);
+  }, [currentQuestion, answers, showFeedback, session?.sessionId]);
 
   const handleNext = useCallback(() => {
     if (isLastQuestion) {
@@ -180,8 +211,12 @@ function QuizPage() {
   }, [isLastQuestion]);
 
   const completeSession = async () => {
+    if (isFinishing) return;
+    
     const sessionId = session?.sessionId;
     if (!sessionId) return;
+
+    setIsFinishing(true);
 
     try {
       playCompletion();
@@ -198,9 +233,14 @@ function QuizPage() {
       if (result.success) {
         setSessionComplete(true);
         queryClient.invalidateQueries({ queryKey: ['user'] });
+      } else {
+        throw new Error(result.error?.message || 'Failed to complete quiz');
       }
     } catch (err) {
       console.error('Failed to complete session:', err);
+      // Could add toast notification here
+    } finally {
+      setIsFinishing(false);
     }
   };
 
@@ -379,7 +419,7 @@ function QuizPage() {
                       <button
                         key={index}
                         onClick={() => handleAnswerSelect(index)}
-                        disabled={showFeedback}
+                        disabled={showFeedback || isSubmittingAnswer}
                         className={`w-full text-left rounded-2xl border-2 border-[#17264A] shadow-[0_4px_0_#17264A] p-4 sm:p-5 transition-all active:translate-y-[2px] active:shadow-[0_2px_0_#17264A] ${
                           isCorrect
                             ? 'bg-emerald-500/20 border-emerald-400 text-white'
@@ -421,7 +461,7 @@ function QuizPage() {
                       <button
                         key={option.id}
                         onClick={() => handleAnswerSelect(option.id)}
-                        disabled={showFeedback}
+                        disabled={showFeedback || isSubmittingAnswer}
                         className={`rounded-2xl border-2 border-[#17264A] shadow-[0_5px_0_#17264A] p-6 sm:p-8 transition-all active:translate-y-[3px] active:shadow-[0_2px_0_#17264A] flex items-center justify-center gap-3 text-white font-extrabold text-xl sm:text-2xl tracking-wide ${
                           isTrue
                             ? 'bg-emerald-500 hover:bg-emerald-400'
@@ -452,7 +492,7 @@ function QuizPage() {
                       <button
                         key={option.id}
                         onClick={() => handleAnswerSelect(option.id)}
-                        disabled={showFeedback}
+                        disabled={showFeedback || isSubmittingAnswer}
                         className={`w-full text-left rounded-2xl border-2 border-[#17264A] shadow-[0_4px_0_#17264A] p-4 sm:p-5 transition-all active:translate-y-[2px] active:shadow-[0_2px_0_#17264A] ${
                           isCorrect
                             ? 'bg-[#8AD927]/25 border-[#6CB514] text-[#17264A]'
@@ -519,6 +559,7 @@ function QuizPage() {
                 <Button
                   onClick={handleNext}
                   size="lg"
+                  disabled={isFinishing}
                   className="gap-2 bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
                 >
                   {isLastQuestion ? 'Finish Quiz' : 'Next Question'}

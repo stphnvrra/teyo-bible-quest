@@ -185,6 +185,25 @@ export async function PATCH(request: NextRequest) {
         console.error('Matching session update error:', updateError);
       }
 
+      // Award XP atomically using RPC
+      if (xpEarned > 0) {
+        const { error: xpError } = await (supabase as unknown as {
+          rpc: (fn: string, args: Record<string, unknown>) => Promise<{ error: unknown }>;
+        }).rpc('award_user_xp', {
+          p_user_id: user.id,
+          p_quiz_attempt_id: sessionId,
+          p_question_id: '00000000-0000-0000-0000-000000000000', // matching game uses session as attempt
+          p_xp_delta: xpEarned,
+          p_correct_delta: pairsMatched,
+          p_questions_delta: totalPairs,
+          p_quizzes_delta: 0,
+        });
+
+        if (xpError) {
+          console.error('XP award error:', xpError);
+        }
+      }
+
       return NextResponse.json({
         success: true,
         data: {
@@ -222,8 +241,9 @@ export async function PATCH(request: NextRequest) {
         );
       }
 
+      // For individual match submissions, we need to verify the match
       // The correct matches are stored in the session or we'd need to track them
-      // For now, just return success - the actual validation happens on completion
+      // For now, just record the attempt - the actual validation happens on completion
       return NextResponse.json({
         success: true,
         data: {

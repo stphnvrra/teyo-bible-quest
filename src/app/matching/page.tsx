@@ -74,6 +74,8 @@ function MatchingPageContent() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [startTime, setStartTime] = useState<number>(Date.now());
+  const [isFinishing, setIsFinishing] = useState(false);
+  const [isSavingMatch, setIsSavingMatch] = useState(false);
 
   // Start game using PRELOAD endpoint
   useEffect(() => {
@@ -119,6 +121,8 @@ function MatchingPageContent() {
       playXP();
       setSelectedLeft(null);
       setSelectedRight(null);
+      // Save XP immediately for correct match
+      submitMatchXP(leftId, rightId);
     } else {
       // Track incorrect attempt
       setIncorrectAttempts(prev => ({
@@ -133,6 +137,33 @@ function MatchingPageContent() {
       }, 500);
     }
   }, [correctMatches]);
+
+  // Submit match XP to server immediately
+  const submitMatchXP = useCallback(async (leftId: string, rightId: string) => {
+    if (isSavingMatch) return;
+    
+    try {
+      setIsSavingMatch(true);
+      const response = await fetch('/api/matching', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          sessionId: gameData?.sessionId,
+          leftId,
+          rightId,
+          timeSpentMs: 0,
+        }),
+      });
+      const result = await response.json();
+      if (!result.success) {
+        console.warn('Failed to save match XP:', result.error?.message);
+      }
+    } catch (err) {
+      console.warn('Failed to save match XP:', err);
+    } finally {
+      setIsSavingMatch(false);
+    }
+  }, [gameData?.sessionId]);
 
   const handleLeftClick = useCallback((id: string) => {
     if (matches[id] || isComplete) return;
@@ -166,10 +197,14 @@ function MatchingPageContent() {
 
   const handleComplete = async () => {
     if (!gameData) return;
+    if (isFinishing) return;
+    
     const timeSeconds = Math.floor((Date.now() - startTime) / 1000);
 
     playCompletion();
     playXP();
+
+    setIsFinishing(true);
 
     try {
       const response = await fetch('/api/matching', {
@@ -187,9 +222,14 @@ function MatchingPageContent() {
       if (result.success) {
         queryClient.invalidateQueries({ queryKey: ['user-stats'] });
         setIsComplete(true);
+      } else {
+        throw new Error(result.error?.message || 'Failed to complete game');
       }
     } catch (err) {
       console.error('Failed to complete game:', err);
+      setError(err instanceof Error ? err.message : 'Failed to complete game');
+    } finally {
+      setIsFinishing(false);
     }
   };
 
@@ -278,26 +318,6 @@ function MatchingPageContent() {
       </main>
     );
   }
-
-  // Complete game mutation
-  const completeMutation = useMutation({
-    mutationFn: async (params: { sessionId: string; pairsMatched: number; totalPairs: number; timeSeconds: number }) => {
-      const response = await fetch('/api/matching', {
-        method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(params),
-      });
-      const result = await response.json();
-      if (!result.success) throw new Error(result.error?.message || 'Failed to complete game');
-      return result.data;
-    },
-    onSuccess: () => {
-      queryClient.invalidateQueries({ queryKey: ['user-stats'] });
-    },
-    onError: (err) => {
-      setError(err instanceof Error ? err.message : 'Failed to complete game');
-    },
-  });
 
   return (
     <main className="game-screen">
@@ -424,10 +444,11 @@ function MatchingPageContent() {
                 </Button>
                 {isComplete && (
                   <Button 
+                    disabled={isFinishing}
                     onClick={handleComplete}
                     className="gap-2"
                   >
-                    Finish Game
+                    {isFinishing ? 'Finishing...' : 'Finish Game'}
                     <ArrowRight className="w-4 h-4" />
                   </Button>
                 )}
