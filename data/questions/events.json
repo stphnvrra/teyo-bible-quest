@@ -1,0 +1,4217 @@
+[
+  {
+    "id": "3b3736e4-bf4b-45d2-8b71-17b216729a47",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the first day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light"
+      },
+      {
+        "id": "b",
+        "text": "Sky"
+      },
+      {
+        "id": "c",
+        "text": "Land and plants"
+      },
+      {
+        "id": "d",
+        "text": "Sun, moon, and stars"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 1:3-5: 'And God said, \"Let there be light,\" and there was light. God separated the light from the darkness.' This was day one.",
+    "scriptureReference": "Genesis 1:3-5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "day1",
+      "light"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "a0d2e701-39ee-4363-ada8-0671f70883e9",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "easy",
+    "question": "How long did it rain during Noah's flood?",
+    "options": [
+      {
+        "id": "a",
+        "text": "7 days"
+      },
+      {
+        "id": "b",
+        "text": "40 days and 40 nights"
+      },
+      {
+        "id": "c",
+        "text": "100 days"
+      },
+      {
+        "id": "d",
+        "text": "1 year"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 7:12: 'And rain fell on the earth forty days and forty nights.' The flood waters prevailed for 150 days total (Genesis 7:24).",
+    "scriptureReference": "Genesis 7:12, 24",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "noah",
+      "flood",
+      "40-days"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "e48944c6-777e-43dd-8150-cf760a5308de",
+    "type": "true_false",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "babel",
+    "difficulty": "easy",
+    "question": "The Tower of Babel was built to reach heaven.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 11:4: 'Then they said, \"Come, let us build ourselves a city and a tower with its top in the heavens, and let us make a name for ourselves.\"' God confused their languages and scattered them.",
+    "scriptureReference": "Genesis 11:1-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "babel",
+      "tower",
+      "languages"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "5229865b-7c65-4b83-b659-c7648d5a8d0b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "plagues",
+    "difficulty": "medium",
+    "question": "What was the first plague God sent on Egypt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Frogs"
+      },
+      {
+        "id": "b",
+        "text": "Blood"
+      },
+      {
+        "id": "c",
+        "text": "Lice"
+      },
+      {
+        "id": "d",
+        "text": "Flies"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The first plague turned the Nile River and all Egypt's water into blood (Exodus 7:14-24). This was a direct challenge to the Egyptian god Hapi, god of the Nile.",
+    "scriptureReference": "Exodus 7:14-24",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "plagues",
+      "egypt",
+      "nile",
+      "blood"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "c5344ca4-5cb4-41a7-8a3d-aa7a45800ae1",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "red-sea",
+    "difficulty": "easy",
+    "question": "How did the Israelites cross the Red Sea?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They swam across"
+      },
+      {
+        "id": "b",
+        "text": "God parted the waters"
+      },
+      {
+        "id": "c",
+        "text": "They built boats"
+      },
+      {
+        "id": "d",
+        "text": "They went around it"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Exodus 14:21-22: 'Moses stretched out his hand over the sea, and the Lord drove the sea back by a strong east wind all night and made the sea dry land, and the waters were divided.'",
+    "scriptureReference": "Exodus 14:21-22",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "red-sea",
+      "exodus",
+      "miracle",
+      "moses"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "ab281719-2daf-4bc0-97a6-de861142f543",
+    "type": "match_pairs",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "plagues",
+    "difficulty": "hard",
+    "question": "Match each plague with its order (1-10):",
+    "matchPairs": [
+      {
+        "left": "Water to blood",
+        "right": "1st plague"
+      },
+      {
+        "left": "Frogs",
+        "right": "2nd plague"
+      },
+      {
+        "left": "Lice/gnats",
+        "right": "3rd plague"
+      },
+      {
+        "left": "Flies",
+        "right": "4th plague"
+      },
+      {
+        "left": "Death of livestock",
+        "right": "5th plague"
+      },
+      {
+        "left": "Boils",
+        "right": "6th plague"
+      },
+      {
+        "left": "Hail",
+        "right": "7th plague"
+      },
+      {
+        "left": "Locusts",
+        "right": "8th plague"
+      },
+      {
+        "left": "Darkness",
+        "right": "9th plague"
+      },
+      {
+        "left": "Death of firstborn",
+        "right": "10th plague"
+      }
+    ],
+    "explanation": "The ten plagues in order: 1) Water to blood (Ex 7:14-24), 2) Frogs (Ex 8:1-15), 3) Lice/gnats (Ex 8:16-19), 4) Flies (Ex 8:20-32), 5) Livestock death (Ex 9:1-7), 6) Boils (Ex 9:8-12), 7) Hail (Ex 9:13-35), 8) Locusts (Ex 10:1-20), 9) Darkness (Ex 10:21-29), 10) Death of firstborn (Ex 11-12).",
+    "scriptureReference": "Exodus 7-12",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "plagues",
+      "ten-plagues",
+      "exodus",
+      "egypt"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "4f9fe3f5-4e53-47ae-8787-c2962d2fd19d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "jericho",
+    "difficulty": "medium",
+    "question": "How many times did the Israelites march around Jericho before the walls fell?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 times"
+      },
+      {
+        "id": "b",
+        "text": "7 times"
+      },
+      {
+        "id": "c",
+        "text": "13 times"
+      },
+      {
+        "id": "d",
+        "text": "40 times"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Joshua 6:3-4: They marched once a day for six days, then seven times on the seventh day (6 + 7 = 13 total circuits). On the seventh circuit, the priests blew trumpets and the people shouted, and the walls fell.",
+    "scriptureReference": "Joshua 6:3-20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "jericho",
+      "joshua",
+      "walls",
+      "marching"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "dd631fdc-4aaa-415f-977e-c1717e11e4ef",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "medium",
+    "question": "Where did Elijah challenge the prophets of Baal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mount Sinai"
+      },
+      {
+        "id": "b",
+        "text": "Mount Carmel"
+      },
+      {
+        "id": "c",
+        "text": "Mount Zion"
+      },
+      {
+        "id": "d",
+        "text": "Mount Nebo"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 18:19-40: Elijah challenged 450 prophets of Baal on Mount Carmel. God answered by fire, consuming the sacrifice, wood, stones, and even the water in the trench.",
+    "scriptureReference": "1 Kings 18:19-40",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "carmel",
+      "baal",
+      "fire"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "7197c00e-749d-401d-9562-4e874ec319c2",
+    "type": "true_false",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "Jesus fed 5,000 men plus women and children with five loaves and two fish.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 14:13-21: Jesus fed about 5,000 men, besides women and children, with five loaves and two fish, with twelve baskets of leftovers.",
+    "scriptureReference": "Matthew 14:13-21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "feeding-5000",
+      "miracle",
+      "loaves-fishes"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "6cf45f3d-cee2-469e-9682-668e681e4e57",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Which miracle is recorded ONLY in John's Gospel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Feeding the 5,000"
+      },
+      {
+        "id": "b",
+        "text": "Walking on water"
+      },
+      {
+        "id": "c",
+        "text": "Raising Lazarus"
+      },
+      {
+        "id": "d",
+        "text": "Calming the storm"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The raising of Lazarus (John 11:1-44) is unique to John's Gospel. The other three are in the Synoptic Gospels (Matthew, Mark, Luke).",
+    "scriptureReference": "John 11:1-44",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "lazarus",
+      "john",
+      "unique-miracle",
+      "resurrection"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "b6a7ea74-0bf8-4036-9517-0aae55977853",
+    "type": "fill_blank",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "medium",
+    "question": "On the day of Pentecost, the disciples were filled with the ______ and began to speak in other tongues.",
+    "fillBlankOptions": [
+      "Holy Spirit",
+      "power",
+      "wisdom",
+      "courage"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "Acts 2:4: 'And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance.'",
+    "scriptureReference": "Acts 2:4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "holy-spirit",
+      "tongues",
+      "acts"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "387cb90b-4b17-4b79-b642-715cb1a7c708",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "conversion",
+    "difficulty": "medium",
+    "question": "Who was the first Gentile convert to Christianity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cornelius"
+      },
+      {
+        "id": "b",
+        "text": "The Ethiopian eunuch"
+      },
+      {
+        "id": "c",
+        "text": "Lydia"
+      },
+      {
+        "id": "d",
+        "text": "The Philippian jailer"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Cornelius, a Roman centurion, was the first Gentile convert. Peter preached to him and his household, and the Holy Spirit fell on them (Acts 10). The Ethiopian eunuch (Acts 8) was also an early convert.",
+    "scriptureReference": "Acts 10:1-48",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "cornelius",
+      "gentile",
+      "conversion",
+      "peter"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "bbcd71ad-441d-4dd2-94a1-0cc50a170c46",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the second day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light"
+      },
+      {
+        "id": "b",
+        "text": "Sky (firmament)"
+      },
+      {
+        "id": "c",
+        "text": "Land and plants"
+      },
+      {
+        "id": "d",
+        "text": "Animals"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 1:6-8 describes God creating the firmament (sky) to separate waters above from waters below.",
+    "scriptureReference": "Genesis 1:6-8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.795Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "e7071c8c-ff02-49e6-b497-7d0aa50d1c91",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the third day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light"
+      },
+      {
+        "id": "b",
+        "text": "Sky"
+      },
+      {
+        "id": "c",
+        "text": "Land, seas, and plants"
+      },
+      {
+        "id": "d",
+        "text": "Sun and moon"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Genesis 1:9-13: God gathered waters to reveal dry land, created seas, and caused the earth to bring forth vegetation.",
+    "scriptureReference": "Genesis 1:9-13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "e2c901c6-e72e-43ae-9ba2-85a388ffad1d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the fifth day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Land animals"
+      },
+      {
+        "id": "b",
+        "text": "Sea creatures and birds"
+      },
+      {
+        "id": "c",
+        "text": "Humans"
+      },
+      {
+        "id": "d",
+        "text": "Plants"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 1:20-23: God created sea creatures and birds on the fifth day.",
+    "scriptureReference": "Genesis 1:20-23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "1e5a2e50-05b2-4b29-bc01-b6fa3c0dc00c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the sixth day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fish"
+      },
+      {
+        "id": "b",
+        "text": "Birds"
+      },
+      {
+        "id": "c",
+        "text": "Land animals and humans"
+      },
+      {
+        "id": "d",
+        "text": "Stars"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Genesis 1:24-31: God created land animals and then humans in His image on the sixth day.",
+    "scriptureReference": "Genesis 1:24-31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "abfe7887-7404-4162-b827-57b215388837",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God do on the seventh day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Created angels"
+      },
+      {
+        "id": "b",
+        "text": "Rested"
+      },
+      {
+        "id": "c",
+        "text": "Created Eden"
+      },
+      {
+        "id": "d",
+        "text": "Spoke to Adam"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 2:2-3: God rested on the seventh day and blessed it, making it holy.",
+    "scriptureReference": "Genesis 2:2-3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "abc0af62-6dd5-4e06-b97a-36ea363c5bc5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "From what did God form the first man?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dust of the ground"
+      },
+      {
+        "id": "b",
+        "text": "A rib"
+      },
+      {
+        "id": "c",
+        "text": "Clay"
+      },
+      {
+        "id": "d",
+        "text": "Water"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 2:7: \"Then the Lord God formed the man of dust from the ground and breathed into his nostrils the breath of life.\"",
+    "scriptureReference": "Genesis 2:7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "21a9c46a-72bd-44d4-939d-3b15192517eb",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "medium",
+    "question": "Where was the Garden of Eden located?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Egypt"
+      },
+      {
+        "id": "b",
+        "text": "Mesopotamia (between Tigris and Euphrates)"
+      },
+      {
+        "id": "c",
+        "text": "Canaan"
+      },
+      {
+        "id": "d",
+        "text": "Sinai"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 2:10-14 describes a river from Eden dividing into four rivers including Tigris and Euphrates, placing it in Mesopotamia.",
+    "scriptureReference": "Genesis 2:10-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "2714e161-e6a5-4d06-a8c5-0e663013932c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What was the name of the first woman?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eve"
+      },
+      {
+        "id": "b",
+        "text": "Lilith"
+      },
+      {
+        "id": "c",
+        "text": "Sarah"
+      },
+      {
+        "id": "d",
+        "text": "Rebekah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 3:20: \"The man called his wife's name Eve, because she was the mother of all living.\"",
+    "scriptureReference": "Genesis 3:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "c03d70ab-aad5-46c0-b0e2-3d7b8155c5e1",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "medium",
+    "question": "What fruit did Eve eat from the forbidden tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apple"
+      },
+      {
+        "id": "b",
+        "text": "Fig"
+      },
+      {
+        "id": "c",
+        "text": "The Bible doesn't specify"
+      },
+      {
+        "id": "d",
+        "text": "Pomegranate"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Genesis 3:6 says \"the fruit of the tree\" but never identifies it as an apple. The apple tradition came later.",
+    "scriptureReference": "Genesis 3:6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "14e987e7-9057-4b91-8277-b58d2aa4470c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "Who was the first murderer in the Bible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cain"
+      },
+      {
+        "id": "b",
+        "text": "Abel"
+      },
+      {
+        "id": "c",
+        "text": "Seth"
+      },
+      {
+        "id": "d",
+        "text": "Lamech"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 4:8: Cain rose up against his brother Abel and killed him.",
+    "scriptureReference": "Genesis 4:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "3000c104-4406-4a4e-bc5a-e669da963fc4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "medium",
+    "question": "How old was Noah when the flood began?",
+    "options": [
+      {
+        "id": "a",
+        "text": "500"
+      },
+      {
+        "id": "b",
+        "text": "600"
+      },
+      {
+        "id": "c",
+        "text": "700"
+      },
+      {
+        "id": "d",
+        "text": "800"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 7:6: \"Noah was six hundred years old when the flood of waters came upon the earth.\"",
+    "scriptureReference": "Genesis 7:6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "bc662aed-79c8-42ec-85ec-bc7bf72c22de",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "medium",
+    "question": "How many of each clean animal did Noah take on the ark?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two"
+      },
+      {
+        "id": "b",
+        "text": "Seven pairs"
+      },
+      {
+        "id": "c",
+        "text": "One pair"
+      },
+      {
+        "id": "d",
+        "text": "Seven"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 7:2-3: \"Take with you seven pairs of all clean animals... and a pair of the animals that are not clean.\"",
+    "scriptureReference": "Genesis 7:2-3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "2b63fad0-bcce-4b8a-9816-3ae74c3edf37",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "medium",
+    "question": "What bird did Noah send out first from the ark?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dove"
+      },
+      {
+        "id": "b",
+        "text": "Raven"
+      },
+      {
+        "id": "c",
+        "text": "Sparrow"
+      },
+      {
+        "id": "d",
+        "text": "Eagle"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 8:7: \"And he sent forth a raven, and it went to and fro until the waters were dried up from the earth.\"",
+    "scriptureReference": "Genesis 8:7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "74f91d29-dd82-47ad-bb41-3f037b6c21e2",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "medium",
+    "question": "What did the dove bring back on its second trip?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "An olive leaf"
+      },
+      {
+        "id": "c",
+        "text": "A twig"
+      },
+      {
+        "id": "d",
+        "text": "A fish"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 8:11: \"And the dove came back to him in the evening, and behold, in her mouth was a freshly plucked olive leaf.\"",
+    "scriptureReference": "Genesis 8:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "07f4c70d-65cc-4df4-957e-f45f5e887f40",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "easy",
+    "question": "What was the sign of God's covenant with Noah?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A star"
+      },
+      {
+        "id": "b",
+        "text": "A rainbow"
+      },
+      {
+        "id": "c",
+        "text": "A cloud"
+      },
+      {
+        "id": "d",
+        "text": "A dove"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 9:13-17: God set His bow (rainbow) in the cloud as a sign of the covenant never to flood the earth again.",
+    "scriptureReference": "Genesis 9:13-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "20634c3a-13f1-4659-a6b6-801f661bf8cb",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "hard",
+    "question": "Who was the commander of the Lord's army that Joshua met?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An angel"
+      },
+      {
+        "id": "b",
+        "text": "Michael the archangel"
+      },
+      {
+        "id": "c",
+        "text": "Pre-incarnate Christ (theophany)"
+      },
+      {
+        "id": "d",
+        "text": "Gabriel"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Joshua 5:14-15: \"As commander of the army of the Lord I have now come... Take off your sandals from your feet, for the place where you are standing is holy.\" Similar to Moses at burning bush.",
+    "scriptureReference": "Joshua 5:13-15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "de221bf1-0aea-49db-93bd-151b6077a930",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "easy",
+    "question": "What city was the first conquered in Canaan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ai"
+      },
+      {
+        "id": "b",
+        "text": "Jericho"
+      },
+      {
+        "id": "c",
+        "text": "Hebron"
+      },
+      {
+        "id": "d",
+        "text": "Bethel"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Joshua 6: Jericho was the first city conquered after crossing the Jordan.",
+    "scriptureReference": "Joshua 6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "721bf1c9-707a-449c-ae5c-ad9c49e1fa88",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "easy",
+    "question": "Who hid the spies in Jericho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rahab"
+      },
+      {
+        "id": "b",
+        "text": "Ruth"
+      },
+      {
+        "id": "c",
+        "text": "Deborah"
+      },
+      {
+        "id": "d",
+        "text": "Jael"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Joshua 2: Rahab the prostitute hid the two spies and helped them escape. She is in Jesus' genealogy (Matthew 1:5).",
+    "scriptureReference": "Joshua 2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "1e2f2ba1-b7a6-4712-b33f-14d769aa284d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "easy",
+    "question": "What happened to the walls of Jericho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They were climbed"
+      },
+      {
+        "id": "b",
+        "text": "They were burned"
+      },
+      {
+        "id": "c",
+        "text": "They fell down flat"
+      },
+      {
+        "id": "d",
+        "text": "They were tunneled under"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Joshua 6:20: \"The wall fell down flat, so that the people went up into the city, every man straight before him.\"",
+    "scriptureReference": "Joshua 6:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "cf9756a9-f757-440b-86b2-8b735efec352",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "medium",
+    "question": "Why did Israel lose the first battle of Ai?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Outnumbered"
+      },
+      {
+        "id": "b",
+        "text": "Achan's sin (took devoted things)"
+      },
+      {
+        "id": "c",
+        "text": "Poor strategy"
+      },
+      {
+        "id": "d",
+        "text": "No water"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Joshua 7:1, 11: \"Israel has sinned... They have taken some of the devoted things... That is why the people of Israel cannot stand before their enemies.\"",
+    "scriptureReference": "Joshua 7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "a1ca6930-e13c-401c-b9ce-d56593f651e7",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "medium",
+    "question": "What did Joshua command the sun to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rise early"
+      },
+      {
+        "id": "b",
+        "text": "Stand still"
+      },
+      {
+        "id": "c",
+        "text": "Set later"
+      },
+      {
+        "id": "d",
+        "text": "Shine brighter"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Joshua 10:12-13: \"Sun, stand still at Gibeon... And the sun stood still, and the moon stopped, until the nation took vengeance on their enemies.\"",
+    "scriptureReference": "Joshua 10:12-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "20ec013d-c849-499a-a1fe-9682ec772087",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "medium",
+    "question": "How was the land divided among the tribes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By lot"
+      },
+      {
+        "id": "b",
+        "text": "By size of tribe"
+      },
+      {
+        "id": "c",
+        "text": "By Joshua's choice"
+      },
+      {
+        "id": "d",
+        "text": "By conquest order"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Joshua 14:2: \"Their inheritance was by lot, just as the Lord had commanded by the hand of Moses for the nine and one-half tribes.\"",
+    "scriptureReference": "Joshua 14:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "159f30e9-aa37-4569-a298-75fbfcee9ccf",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ezra",
+    "topic": "return",
+    "difficulty": "easy",
+    "question": "Who issued the decree allowing Jews to return to Jerusalem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nebuchadnezzar"
+      },
+      {
+        "id": "b",
+        "text": "Cyrus king of Persia"
+      },
+      {
+        "id": "c",
+        "text": "Darius"
+      },
+      {
+        "id": "d",
+        "text": "Artaxerxes"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ezra 1:1: \"In the first year of Cyrus king of Persia... the Lord stirred up the spirit of Cyrus... to build him a house at Jerusalem.\"",
+    "scriptureReference": "Ezra 1:1-4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "return",
+      "ezra",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "f799f177-dd0f-4425-8879-83e4da5a98ad",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ezra",
+    "topic": "return",
+    "difficulty": "medium",
+    "question": "Who led the first return from exile?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ezra"
+      },
+      {
+        "id": "b",
+        "text": "Nehemiah"
+      },
+      {
+        "id": "c",
+        "text": "Zerubbabel"
+      },
+      {
+        "id": "d",
+        "text": "Haggai"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Ezra 2:2: \"They came with Zerubbabel...\" The first return (538 BC) was led by Zerubbabel (governor) and Jeshua (high priest).",
+    "scriptureReference": "Ezra 2:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "return",
+      "ezra",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "61d52763-cc74-4202-b9eb-9851c238f01c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ezra",
+    "topic": "return",
+    "difficulty": "medium",
+    "question": "What was rebuilt first in Jerusalem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The wall"
+      },
+      {
+        "id": "b",
+        "text": "The palace"
+      },
+      {
+        "id": "c",
+        "text": "The altar and temple foundation"
+      },
+      {
+        "id": "d",
+        "text": "Houses"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Ezra 3:2-6: Jeshua and Zerubbabel built the altar first, then laid the temple foundation (Ezra 3:10).",
+    "scriptureReference": "Ezra 3:2-6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "return",
+      "ezra",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "78997a80-d8b8-4be3-8972-ab8faac6786f",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Nehemiah",
+    "topic": "wall",
+    "difficulty": "easy",
+    "question": "What was Nehemiah's position in the Persian court?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cupbearer to the king"
+      },
+      {
+        "id": "b",
+        "text": "Governor"
+      },
+      {
+        "id": "c",
+        "text": "General"
+      },
+      {
+        "id": "d",
+        "text": "Scribe"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Nehemiah 1:11: \"I was cupbearer to the king.\"",
+    "scriptureReference": "Nehemiah 1:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wall",
+      "nehemiah",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "4610a5d7-f8f4-4f27-bb21-30cc814d9dcd",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Nehemiah",
+    "topic": "wall",
+    "difficulty": "easy",
+    "question": "How long did it take to rebuild the wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "52 days"
+      },
+      {
+        "id": "b",
+        "text": "52 weeks"
+      },
+      {
+        "id": "c",
+        "text": "52 months"
+      },
+      {
+        "id": "d",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Nehemiah 6:15: \"The wall was finished on the twenty-fifth day of the month Elul, in fifty-two days.\"",
+    "scriptureReference": "Nehemiah 6:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wall",
+      "nehemiah",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "b543ab6b-8bf9-4dba-8f38-9ce40e3a7827",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Nehemiah",
+    "topic": "wall",
+    "difficulty": "medium",
+    "question": "Who opposed the rebuilding of the wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sanballat and Tobiah"
+      },
+      {
+        "id": "b",
+        "text": "Ezra and Zerubbabel"
+      },
+      {
+        "id": "c",
+        "text": "Haggai and Zechariah"
+      },
+      {
+        "id": "d",
+        "text": "The priests"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Nehemiah 2:19; 4:1-3: Sanballat the Horonite, Tobiah the Ammonite, and Geshem the Arab mocked and opposed the work.",
+    "scriptureReference": "Nehemiah 2:19; 4:1-3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wall",
+      "nehemiah",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "b4274507-9e4a-404b-a799-e699ee0354ed",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What was Jesus' first miracle in Matthew?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Healing a leper"
+      },
+      {
+        "id": "b",
+        "text": "Healing the centurion's servant"
+      },
+      {
+        "id": "c",
+        "text": "Calming the storm"
+      },
+      {
+        "id": "d",
+        "text": "Feeding the 5,000"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 8:1-4: Jesus healed a leper who said \"Lord, if you will, you can make me clean.\" (John 2:1-11 records the first miracle chronologically - water to wine).",
+    "scriptureReference": "Matthew 8:1-4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "matthew",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "6ebaeb54-a2b0-474f-a0f6-5f9485aab7fb",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "What did Jesus say to the storm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peace! Be still!"
+      },
+      {
+        "id": "b",
+        "text": "Stop!"
+      },
+      {
+        "id": "c",
+        "text": "Calm down!"
+      },
+      {
+        "id": "d",
+        "text": "In the name of God, stop!"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Mark 4:39: \"He awoke and rebuked the wind and said to the sea, 'Peace! Be still!' And the wind ceased, and there was a great calm.\" (Matthew 8:26 says \"rebuked the winds and the sea\").",
+    "scriptureReference": "Mark 4:39",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "a64fc3e7-5186-428e-82ea-7bdfc1bac661",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who did Jesus raise from the dead in Matthew?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lazarus"
+      },
+      {
+        "id": "b",
+        "text": "Jairus' daughter"
+      },
+      {
+        "id": "c",
+        "text": "The widow's son"
+      },
+      {
+        "id": "d",
+        "text": "Both B and C"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 9:18-26: Jairus' daughter. (Lazarus in John 11; widow's son in Luke 7).",
+    "scriptureReference": "Matthew 9:18-26",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "matthew",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "65355896-8f64-4892-8ac2-4e2c28dfaf25",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "What did the woman with the issue of blood do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Touched Jesus' garment"
+      },
+      {
+        "id": "b",
+        "text": "Asked for prayer"
+      },
+      {
+        "id": "c",
+        "text": "Fell at his feet"
+      },
+      {
+        "id": "d",
+        "text": "Shouted from the crowd"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 9:20-22: \"She said to herself, \"If I only touch his garment, I will be made well.\" Jesus turned and said, \"Take heart, daughter; your faith has made you well.\"",
+    "scriptureReference": "Matthew 9:20-22",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "9ee94380-9b7a-43e7-ad4b-5772878b116d",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Mark",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What is Mark's favorite word?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Love"
+      },
+      {
+        "id": "b",
+        "text": "Immediately (euthys)"
+      },
+      {
+        "id": "c",
+        "text": "Faith"
+      },
+      {
+        "id": "d",
+        "text": "Kingdom"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Mark uses \"immediately\" (Greek euthys) over 40 times, creating a fast-paced, action-oriented narrative.",
+    "scriptureReference": "Mark 1:10,12,18,20,21...",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "mark",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "fd9e9b53-359e-4846-93e5-187f60deb3ba",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Mark",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "What is the shortest Gospel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Matthew"
+      },
+      {
+        "id": "b",
+        "text": "Mark"
+      },
+      {
+        "id": "c",
+        "text": "Luke"
+      },
+      {
+        "id": "d",
+        "text": "John"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Mark has 16 chapters, shortest of the four Gospels.",
+    "scriptureReference": "Canonical",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "mark",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "8d4994d0-ce40-4451-a20a-f2c90fad55d8",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Mark",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What is unique about Mark's ending?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ends at 16:8 with fear/silence"
+      },
+      {
+        "id": "b",
+        "text": "No resurrection appearance"
+      },
+      {
+        "id": "c",
+        "text": "Both A and B"
+      },
+      {
+        "id": "d",
+        "text": "Ends with ascension"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Mark 16:8: \"They went out and fled from the tomb, for trembling and astonishment had seized them, and they said nothing to anyone, for they were afraid.\" Longer ending (16:9-20) is likely later addition.",
+    "scriptureReference": "Mark 16:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "mark",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "fffe0f0b-5e00-48e5-8073-e93bde9d43a7",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Mark",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who is the \"young man\" at the tomb in Mark 16?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An angel"
+      },
+      {
+        "id": "b",
+        "text": "Jesus"
+      },
+      {
+        "id": "c",
+        "text": "John Mark (author)"
+      },
+      {
+        "id": "d",
+        "text": "Unknown"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Mark 16:5: \"Entering the tomb, they saw a young man sitting on the right side, dressed in a white robe.\" Matthew 28:2-3 calls him an angel.",
+    "scriptureReference": "Mark 16:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "mark",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "9d6b3de4-4f74-4f29-8351-8679b445ebbc",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who did Jesus raise at Nain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jairus' daughter"
+      },
+      {
+        "id": "b",
+        "text": "A widow's only son"
+      },
+      {
+        "id": "c",
+        "text": "Lazarus"
+      },
+      {
+        "id": "d",
+        "text": "A centurion's servant"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Luke 7:11-17: Jesus touched the bier, said \"Young man, I say to you, arise.\" The dead man sat up and spoke.",
+    "scriptureReference": "Luke 7:11-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "7a6184b1-2cb7-405a-bfd4-aa70156d3d14",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who were the 72 (or 70) sent out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disciples"
+      },
+      {
+        "id": "b",
+        "text": "Apostles"
+      },
+      {
+        "id": "c",
+        "text": "Others appointed"
+      },
+      {
+        "id": "d",
+        "text": "Pharisees"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Luke 10:1: \"After this the Lord appointed seventy-two others and sent them on ahead of him, two by two, into every town and place where he himself was about to go.\"",
+    "scriptureReference": "Luke 10:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "5a25e9cc-8576-4334-8888-5a982128013b",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who did Jesus heal at Bethesda?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A blind man"
+      },
+      {
+        "id": "b",
+        "text": "A lame man (38 years)"
+      },
+      {
+        "id": "c",
+        "text": "A deaf man"
+      },
+      {
+        "id": "d",
+        "text": "A leper"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John 5:5: \"One man was there who had been an invalid for thirty-eight years.\" Jesus said \"Rise, take up your bed and walk.\"",
+    "scriptureReference": "John 5:1-15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "015f733e-a7e2-4ed3-88c1-ee11eaba31fa",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who did Jesus heal born blind?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bartimaeus"
+      },
+      {
+        "id": "b",
+        "text": "A man in John 9"
+      },
+      {
+        "id": "c",
+        "text": "A man in Mark 8"
+      },
+      {
+        "id": "d",
+        "text": "A man in Luke 18"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John 9:1: \"As he passed by, he saw a man blind from birth.\" Jesus made mud, anointed eyes, sent to Siloam. Man saw.",
+    "scriptureReference": "John 9:1-41",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "4d0ef9c0-d74a-4efb-b91c-d15e986a1c47",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What was the Pharisees' reaction to the healing of the blind man?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Believed"
+      },
+      {
+        "id": "b",
+        "text": "Investigated and expelled him"
+      },
+      {
+        "id": "c",
+        "text": "Praised God"
+      },
+      {
+        "id": "d",
+        "text": "Ignored it"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John 9:22: Parents feared the Jews (agreed to put out of synagogue anyone confessing Jesus as Christ). 9:34: \"They cast him out.\"",
+    "scriptureReference": "John 9:13-34",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "876e578a-d254-4ce8-85df-5c4265c8f5ab",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What did Jesus say about the blind man's blindness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Punishment for sin"
+      },
+      {
+        "id": "b",
+        "text": "That the works of God might be displayed"
+      },
+      {
+        "id": "c",
+        "text": "Caused by parents' sin"
+      },
+      {
+        "id": "d",
+        "text": "Random"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John 9:3: \"Neither this man nor his parents sinned, but that the works of God might be displayed in him.\"",
+    "scriptureReference": "John 9:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "ac22a40a-2747-45b7-a1df-72ea048fbd0e",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "What did Jesus say at Lazarus's tomb?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Lazarus, come out!\""
+      },
+      {
+        "id": "b",
+        "text": "\"Rise up!\""
+      },
+      {
+        "id": "c",
+        "text": "\"Awake!\""
+      },
+      {
+        "id": "d",
+        "text": "\"Live!\""
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "John 11:43: \"When he had said these things, he cried out with a loud voice, \"Lazarus, come out!\"",
+    "scriptureReference": "John 11:43",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "37a9a49e-dfe3-4c6f-b4e8-c7972802eeff",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "medium",
+    "question": "How many believers were in the upper room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "12"
+      },
+      {
+        "id": "b",
+        "text": "70"
+      },
+      {
+        "id": "c",
+        "text": "120"
+      },
+      {
+        "id": "d",
+        "text": "500"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Acts 1:15: \"The company of persons was in all about 120.\"",
+    "scriptureReference": "Acts 1:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "76f46ac4-f6fc-40eb-93ac-51564f5bb4a3",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "easy",
+    "question": "What sound came from heaven at Pentecost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thunder"
+      },
+      {
+        "id": "b",
+        "text": "A mighty rushing wind"
+      },
+      {
+        "id": "c",
+        "text": "Trumpets"
+      },
+      {
+        "id": "d",
+        "text": "Voices"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 2:2: \"Suddenly there came from heaven a sound like a mighty rushing wind, and it filled the entire house.\"",
+    "scriptureReference": "Acts 2:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "52508e28-516e-4e7c-8266-9943f2e6d923",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "easy",
+    "question": "What appeared on each person?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fire"
+      },
+      {
+        "id": "b",
+        "text": "Tongues of fire"
+      },
+      {
+        "id": "c",
+        "text": "Light"
+      },
+      {
+        "id": "d",
+        "text": "Oil"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 2:3: \"Divided tongues as of fire appeared to them and rested on each one of them.\"",
+    "scriptureReference": "Acts 2:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "c5cb9aec-fb54-4128-b956-6885339e3df2",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "easy",
+    "question": "What happened when they were filled with the Spirit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They prophesied"
+      },
+      {
+        "id": "b",
+        "text": "They spoke in other tongues"
+      },
+      {
+        "id": "c",
+        "text": "They healed"
+      },
+      {
+        "id": "d",
+        "text": "They preached"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 2:4: \"They were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance.\"",
+    "scriptureReference": "Acts 2:4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "52828a8a-a852-45df-98f3-723d37e9d43b",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "easy",
+    "question": "How many were added that day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "300"
+      },
+      {
+        "id": "b",
+        "text": "3000"
+      },
+      {
+        "id": "c",
+        "text": "5000"
+      },
+      {
+        "id": "d",
+        "text": "120"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 2:41: \"Those who received his word were baptized, and there were added that day about three thousand souls.\"",
+    "scriptureReference": "Acts 2:41",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "c2c79221-bf03-444e-b6be-a375a666191b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the second day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light"
+      },
+      {
+        "id": "b",
+        "text": "Sky (firmament)"
+      },
+      {
+        "id": "c",
+        "text": "Land and plants"
+      },
+      {
+        "id": "d",
+        "text": "Animals"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 1:6-8 describes God creating the firmament (sky) to separate waters above from waters below.",
+    "scriptureReference": "Genesis 1:6-8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.953Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "f31a7337-688a-4d84-b69b-bdaccb9f17eb",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the third day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light"
+      },
+      {
+        "id": "b",
+        "text": "Sky"
+      },
+      {
+        "id": "c",
+        "text": "Land, seas, and plants"
+      },
+      {
+        "id": "d",
+        "text": "Sun and moon"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Genesis 1:9-13: God gathered waters to reveal dry land, created seas, and caused the earth to bring forth vegetation.",
+    "scriptureReference": "Genesis 1:9-13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "8d4ff8ca-03dd-4451-b880-00176e28e133",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the fifth day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Land animals"
+      },
+      {
+        "id": "b",
+        "text": "Sea creatures and birds"
+      },
+      {
+        "id": "c",
+        "text": "Humans"
+      },
+      {
+        "id": "d",
+        "text": "Plants"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 1:20-23: God created sea creatures and birds on the fifth day.",
+    "scriptureReference": "Genesis 1:20-23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "a7d2164b-e2e8-422c-8794-c8a7dc8843e6",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God create on the sixth day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fish"
+      },
+      {
+        "id": "b",
+        "text": "Birds"
+      },
+      {
+        "id": "c",
+        "text": "Land animals and humans"
+      },
+      {
+        "id": "d",
+        "text": "Stars"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Genesis 1:24-31: God created land animals and then humans in His image on the sixth day.",
+    "scriptureReference": "Genesis 1:24-31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "b5f06663-fa8c-4162-8731-453d81e8415e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What did God do on the seventh day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Created angels"
+      },
+      {
+        "id": "b",
+        "text": "Rested"
+      },
+      {
+        "id": "c",
+        "text": "Created Eden"
+      },
+      {
+        "id": "d",
+        "text": "Spoke to Adam"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 2:2-3: God rested on the seventh day and blessed it, making it holy.",
+    "scriptureReference": "Genesis 2:2-3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "409ba6c1-5eac-4582-bbbd-1b688e461b59",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "From what did God form the first man?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dust of the ground"
+      },
+      {
+        "id": "b",
+        "text": "A rib"
+      },
+      {
+        "id": "c",
+        "text": "Clay"
+      },
+      {
+        "id": "d",
+        "text": "Water"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 2:7: \"Then the Lord God formed the man of dust from the ground and breathed into his nostrils the breath of life.\"",
+    "scriptureReference": "Genesis 2:7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "ca1fbd2b-ac33-4d3b-bd45-92a1500490d3",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "medium",
+    "question": "Where was the Garden of Eden located?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Egypt"
+      },
+      {
+        "id": "b",
+        "text": "Mesopotamia (between Tigris and Euphrates)"
+      },
+      {
+        "id": "c",
+        "text": "Canaan"
+      },
+      {
+        "id": "d",
+        "text": "Sinai"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 2:10-14 describes a river from Eden dividing into four rivers including Tigris and Euphrates, placing it in Mesopotamia.",
+    "scriptureReference": "Genesis 2:10-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "0161d279-5c5b-4ca3-985d-0dd385e4a7e5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "What was the name of the first woman?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eve"
+      },
+      {
+        "id": "b",
+        "text": "Lilith"
+      },
+      {
+        "id": "c",
+        "text": "Sarah"
+      },
+      {
+        "id": "d",
+        "text": "Rebekah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 3:20: \"The man called his wife's name Eve, because she was the mother of all living.\"",
+    "scriptureReference": "Genesis 3:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "616a8bbc-d921-455f-8b82-7ea265843070",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "medium",
+    "question": "What fruit did Eve eat from the forbidden tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apple"
+      },
+      {
+        "id": "b",
+        "text": "Fig"
+      },
+      {
+        "id": "c",
+        "text": "The Bible doesn't specify"
+      },
+      {
+        "id": "d",
+        "text": "Pomegranate"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Genesis 3:6 says \"the fruit of the tree\" but never identifies it as an apple. The apple tradition came later.",
+    "scriptureReference": "Genesis 3:6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "415e1299-cc0e-45d8-b02a-0a7a69ed44c3",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "creation",
+    "difficulty": "easy",
+    "question": "Who was the first murderer in the Bible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cain"
+      },
+      {
+        "id": "b",
+        "text": "Abel"
+      },
+      {
+        "id": "c",
+        "text": "Seth"
+      },
+      {
+        "id": "d",
+        "text": "Lamech"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 4:8: Cain rose up against his brother Abel and killed him.",
+    "scriptureReference": "Genesis 4:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "creation",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "b1d05e98-fc38-4f2e-b366-8c310ba1a912",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "medium",
+    "question": "How old was Noah when the flood began?",
+    "options": [
+      {
+        "id": "a",
+        "text": "500"
+      },
+      {
+        "id": "b",
+        "text": "600"
+      },
+      {
+        "id": "c",
+        "text": "700"
+      },
+      {
+        "id": "d",
+        "text": "800"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 7:6: \"Noah was six hundred years old when the flood of waters came upon the earth.\"",
+    "scriptureReference": "Genesis 7:6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "eede9b78-927e-445d-92b1-359643c838c8",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "medium",
+    "question": "How many of each clean animal did Noah take on the ark?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two"
+      },
+      {
+        "id": "b",
+        "text": "Seven pairs"
+      },
+      {
+        "id": "c",
+        "text": "One pair"
+      },
+      {
+        "id": "d",
+        "text": "Seven"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 7:2-3: \"Take with you seven pairs of all clean animals... and a pair of the animals that are not clean.\"",
+    "scriptureReference": "Genesis 7:2-3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d4710f5b-a140-4024-bbbd-aed88bdf1f00",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "medium",
+    "question": "What bird did Noah send out first from the ark?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dove"
+      },
+      {
+        "id": "b",
+        "text": "Raven"
+      },
+      {
+        "id": "c",
+        "text": "Sparrow"
+      },
+      {
+        "id": "d",
+        "text": "Eagle"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 8:7: \"And he sent forth a raven, and it went to and fro until the waters were dried up from the earth.\"",
+    "scriptureReference": "Genesis 8:7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "ed9f5adf-c49d-40e1-a208-ed691b261173",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "medium",
+    "question": "What did the dove bring back on its second trip?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "An olive leaf"
+      },
+      {
+        "id": "c",
+        "text": "A twig"
+      },
+      {
+        "id": "d",
+        "text": "A fish"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 8:11: \"And the dove came back to him in the evening, and behold, in her mouth was a freshly plucked olive leaf.\"",
+    "scriptureReference": "Genesis 8:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "00fa3347-a234-4b0a-b734-4d5fa8bed49a",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "flood",
+    "difficulty": "easy",
+    "question": "What was the sign of God's covenant with Noah?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A star"
+      },
+      {
+        "id": "b",
+        "text": "A rainbow"
+      },
+      {
+        "id": "c",
+        "text": "A cloud"
+      },
+      {
+        "id": "d",
+        "text": "A dove"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 9:13-17: God set His bow (rainbow) in the cloud as a sign of the covenant never to flood the earth again.",
+    "scriptureReference": "Genesis 9:13-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "flood",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "ef531280-7c20-49a9-a1a2-4f80bd425f0e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "hard",
+    "question": "Who was the commander of the Lord's army that Joshua met?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An angel"
+      },
+      {
+        "id": "b",
+        "text": "Michael the archangel"
+      },
+      {
+        "id": "c",
+        "text": "Pre-incarnate Christ (theophany)"
+      },
+      {
+        "id": "d",
+        "text": "Gabriel"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Joshua 5:14-15: \"As commander of the army of the Lord I have now come... Take off your sandals from your feet, for the place where you are standing is holy.\" Similar to Moses at burning bush.",
+    "scriptureReference": "Joshua 5:13-15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "222e399f-61e8-4ea1-85bb-7a994f72203e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "easy",
+    "question": "What city was the first conquered in Canaan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ai"
+      },
+      {
+        "id": "b",
+        "text": "Jericho"
+      },
+      {
+        "id": "c",
+        "text": "Hebron"
+      },
+      {
+        "id": "d",
+        "text": "Bethel"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Joshua 6: Jericho was the first city conquered after crossing the Jordan.",
+    "scriptureReference": "Joshua 6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d7cd16a8-78bb-4b8e-80ad-8f9e4299014c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "easy",
+    "question": "Who hid the spies in Jericho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rahab"
+      },
+      {
+        "id": "b",
+        "text": "Ruth"
+      },
+      {
+        "id": "c",
+        "text": "Deborah"
+      },
+      {
+        "id": "d",
+        "text": "Jael"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Joshua 2: Rahab the prostitute hid the two spies and helped them escape. She is in Jesus' genealogy (Matthew 1:5).",
+    "scriptureReference": "Joshua 2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "96e7b1a0-ffb9-4178-b346-9746f80e479b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "easy",
+    "question": "What happened to the walls of Jericho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They were climbed"
+      },
+      {
+        "id": "b",
+        "text": "They were burned"
+      },
+      {
+        "id": "c",
+        "text": "They fell down flat"
+      },
+      {
+        "id": "d",
+        "text": "They were tunneled under"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Joshua 6:20: \"The wall fell down flat, so that the people went up into the city, every man straight before him.\"",
+    "scriptureReference": "Joshua 6:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "1cf9b3bd-2ab0-4e23-9b28-ab0f5458139d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "medium",
+    "question": "Why did Israel lose the first battle of Ai?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Outnumbered"
+      },
+      {
+        "id": "b",
+        "text": "Achan's sin (took devoted things)"
+      },
+      {
+        "id": "c",
+        "text": "Poor strategy"
+      },
+      {
+        "id": "d",
+        "text": "No water"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Joshua 7:1, 11: \"Israel has sinned... They have taken some of the devoted things... That is why the people of Israel cannot stand before their enemies.\"",
+    "scriptureReference": "Joshua 7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "14534704-3a67-4fac-ac5a-72885785cbd6",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "medium",
+    "question": "What did Joshua command the sun to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rise early"
+      },
+      {
+        "id": "b",
+        "text": "Stand still"
+      },
+      {
+        "id": "c",
+        "text": "Set later"
+      },
+      {
+        "id": "d",
+        "text": "Shine brighter"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Joshua 10:12-13: \"Sun, stand still at Gibeon... And the sun stood still, and the moon stopped, until the nation took vengeance on their enemies.\"",
+    "scriptureReference": "Joshua 10:12-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "47d52ff8-6f66-4fc3-80d2-82081bb3a560",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "conquest",
+    "difficulty": "medium",
+    "question": "How was the land divided among the tribes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By lot"
+      },
+      {
+        "id": "b",
+        "text": "By size of tribe"
+      },
+      {
+        "id": "c",
+        "text": "By Joshua's choice"
+      },
+      {
+        "id": "d",
+        "text": "By conquest order"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Joshua 14:2: \"Their inheritance was by lot, just as the Lord had commanded by the hand of Moses for the nine and one-half tribes.\"",
+    "scriptureReference": "Joshua 14:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "conquest",
+      "joshua",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "737bdef4-2de9-41e9-a845-d1153cbe1746",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ezra",
+    "topic": "return",
+    "difficulty": "easy",
+    "question": "Who issued the decree allowing Jews to return to Jerusalem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nebuchadnezzar"
+      },
+      {
+        "id": "b",
+        "text": "Cyrus king of Persia"
+      },
+      {
+        "id": "c",
+        "text": "Darius"
+      },
+      {
+        "id": "d",
+        "text": "Artaxerxes"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ezra 1:1: \"In the first year of Cyrus king of Persia... the Lord stirred up the spirit of Cyrus... to build him a house at Jerusalem.\"",
+    "scriptureReference": "Ezra 1:1-4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "return",
+      "ezra",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "9997af8e-c14c-4b30-b44f-b12fd4aeb00c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ezra",
+    "topic": "return",
+    "difficulty": "medium",
+    "question": "Who led the first return from exile?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ezra"
+      },
+      {
+        "id": "b",
+        "text": "Nehemiah"
+      },
+      {
+        "id": "c",
+        "text": "Zerubbabel"
+      },
+      {
+        "id": "d",
+        "text": "Haggai"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Ezra 2:2: \"They came with Zerubbabel...\" The first return (538 BC) was led by Zerubbabel (governor) and Jeshua (high priest).",
+    "scriptureReference": "Ezra 2:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "return",
+      "ezra",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "fda73a9d-1bcb-4b67-8ea0-eb48169f8211",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ezra",
+    "topic": "return",
+    "difficulty": "medium",
+    "question": "What was rebuilt first in Jerusalem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The wall"
+      },
+      {
+        "id": "b",
+        "text": "The palace"
+      },
+      {
+        "id": "c",
+        "text": "The altar and temple foundation"
+      },
+      {
+        "id": "d",
+        "text": "Houses"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Ezra 3:2-6: Jeshua and Zerubbabel built the altar first, then laid the temple foundation (Ezra 3:10).",
+    "scriptureReference": "Ezra 3:2-6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "return",
+      "ezra",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "16a6fbf4-f91f-4dac-8a04-93f042f9e492",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Nehemiah",
+    "topic": "wall",
+    "difficulty": "easy",
+    "question": "What was Nehemiah's position in the Persian court?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cupbearer to the king"
+      },
+      {
+        "id": "b",
+        "text": "Governor"
+      },
+      {
+        "id": "c",
+        "text": "General"
+      },
+      {
+        "id": "d",
+        "text": "Scribe"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Nehemiah 1:11: \"I was cupbearer to the king.\"",
+    "scriptureReference": "Nehemiah 1:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wall",
+      "nehemiah",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "5035e1b9-cc20-41b0-b26d-22d22064f47e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Nehemiah",
+    "topic": "wall",
+    "difficulty": "easy",
+    "question": "How long did it take to rebuild the wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "52 days"
+      },
+      {
+        "id": "b",
+        "text": "52 weeks"
+      },
+      {
+        "id": "c",
+        "text": "52 months"
+      },
+      {
+        "id": "d",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Nehemiah 6:15: \"The wall was finished on the twenty-fifth day of the month Elul, in fifty-two days.\"",
+    "scriptureReference": "Nehemiah 6:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wall",
+      "nehemiah",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "5bc41ec2-519e-45c0-a78a-597671edefa5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Nehemiah",
+    "topic": "wall",
+    "difficulty": "medium",
+    "question": "Who opposed the rebuilding of the wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sanballat and Tobiah"
+      },
+      {
+        "id": "b",
+        "text": "Ezra and Zerubbabel"
+      },
+      {
+        "id": "c",
+        "text": "Haggai and Zechariah"
+      },
+      {
+        "id": "d",
+        "text": "The priests"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Nehemiah 2:19; 4:1-3: Sanballat the Horonite, Tobiah the Ammonite, and Geshem the Arab mocked and opposed the work.",
+    "scriptureReference": "Nehemiah 2:19; 4:1-3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wall",
+      "nehemiah",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "cb3ad2ba-e09b-4ff5-ae69-7659cb107ae8",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What was Jesus' first miracle in Matthew?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Healing a leper"
+      },
+      {
+        "id": "b",
+        "text": "Healing the centurion's servant"
+      },
+      {
+        "id": "c",
+        "text": "Calming the storm"
+      },
+      {
+        "id": "d",
+        "text": "Feeding the 5,000"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 8:1-4: Jesus healed a leper who said \"Lord, if you will, you can make me clean.\" (John 2:1-11 records the first miracle chronologically - water to wine).",
+    "scriptureReference": "Matthew 8:1-4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "matthew",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "52d41491-dd22-4f59-b73d-d1051191aec2",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "What did Jesus say to the storm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peace! Be still!"
+      },
+      {
+        "id": "b",
+        "text": "Stop!"
+      },
+      {
+        "id": "c",
+        "text": "Calm down!"
+      },
+      {
+        "id": "d",
+        "text": "In the name of God, stop!"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Mark 4:39: \"He awoke and rebuked the wind and said to the sea, 'Peace! Be still!' And the wind ceased, and there was a great calm.\" (Matthew 8:26 says \"rebuked the winds and the sea\").",
+    "scriptureReference": "Mark 4:39",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "391c799c-aa5c-453f-8c4d-fc75cdfeab67",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who did Jesus raise from the dead in Matthew?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lazarus"
+      },
+      {
+        "id": "b",
+        "text": "Jairus' daughter"
+      },
+      {
+        "id": "c",
+        "text": "The widow's son"
+      },
+      {
+        "id": "d",
+        "text": "Both B and C"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 9:18-26: Jairus' daughter. (Lazarus in John 11; widow's son in Luke 7).",
+    "scriptureReference": "Matthew 9:18-26",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "matthew",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "56c32082-5c6a-48fe-af92-849da367c97a",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "What did the woman with the issue of blood do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Touched Jesus' garment"
+      },
+      {
+        "id": "b",
+        "text": "Asked for prayer"
+      },
+      {
+        "id": "c",
+        "text": "Fell at his feet"
+      },
+      {
+        "id": "d",
+        "text": "Shouted from the crowd"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 9:20-22: \"She said to herself, \"If I only touch his garment, I will be made well.\" Jesus turned and said, \"Take heart, daughter; your faith has made you well.\"",
+    "scriptureReference": "Matthew 9:20-22",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "a3b06131-b9af-4216-a405-0c156ac149f3",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Mark",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What is Mark's favorite word?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Love"
+      },
+      {
+        "id": "b",
+        "text": "Immediately (euthys)"
+      },
+      {
+        "id": "c",
+        "text": "Faith"
+      },
+      {
+        "id": "d",
+        "text": "Kingdom"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Mark uses \"immediately\" (Greek euthys) over 40 times, creating a fast-paced, action-oriented narrative.",
+    "scriptureReference": "Mark 1:10,12,18,20,21...",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "mark",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "8c2c4812-c769-4fa0-b8e5-9124a96dcaf8",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Mark",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "What is the shortest Gospel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Matthew"
+      },
+      {
+        "id": "b",
+        "text": "Mark"
+      },
+      {
+        "id": "c",
+        "text": "Luke"
+      },
+      {
+        "id": "d",
+        "text": "John"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Mark has 16 chapters, shortest of the four Gospels.",
+    "scriptureReference": "Canonical",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "mark",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "59126695-c618-4c50-92e4-951b9229d199",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Mark",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What is unique about Mark's ending?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ends at 16:8 with fear/silence"
+      },
+      {
+        "id": "b",
+        "text": "No resurrection appearance"
+      },
+      {
+        "id": "c",
+        "text": "Both A and B"
+      },
+      {
+        "id": "d",
+        "text": "Ends with ascension"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Mark 16:8: \"They went out and fled from the tomb, for trembling and astonishment had seized them, and they said nothing to anyone, for they were afraid.\" Longer ending (16:9-20) is likely later addition.",
+    "scriptureReference": "Mark 16:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "mark",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "31c449ac-e11d-47f2-8dda-eceef63a2675",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Mark",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who is the \"young man\" at the tomb in Mark 16?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An angel"
+      },
+      {
+        "id": "b",
+        "text": "Jesus"
+      },
+      {
+        "id": "c",
+        "text": "John Mark (author)"
+      },
+      {
+        "id": "d",
+        "text": "Unknown"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Mark 16:5: \"Entering the tomb, they saw a young man sitting on the right side, dressed in a white robe.\" Matthew 28:2-3 calls him an angel.",
+    "scriptureReference": "Mark 16:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "mark",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "7dbde273-e61f-43df-95c9-1f2af962f8e9",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who did Jesus raise at Nain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jairus' daughter"
+      },
+      {
+        "id": "b",
+        "text": "A widow's only son"
+      },
+      {
+        "id": "c",
+        "text": "Lazarus"
+      },
+      {
+        "id": "d",
+        "text": "A centurion's servant"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Luke 7:11-17: Jesus touched the bier, said \"Young man, I say to you, arise.\" The dead man sat up and spoke.",
+    "scriptureReference": "Luke 7:11-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "e2e1fb13-1c8a-4e39-9906-ee1ff7f616c2",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who were the 72 (or 70) sent out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disciples"
+      },
+      {
+        "id": "b",
+        "text": "Apostles"
+      },
+      {
+        "id": "c",
+        "text": "Others appointed"
+      },
+      {
+        "id": "d",
+        "text": "Pharisees"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Luke 10:1: \"After this the Lord appointed seventy-two others and sent them on ahead of him, two by two, into every town and place where he himself was about to go.\"",
+    "scriptureReference": "Luke 10:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "5ecf3ac3-fb39-428e-a7ba-c16dd8e407a7",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who did Jesus heal at Bethesda?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A blind man"
+      },
+      {
+        "id": "b",
+        "text": "A lame man (38 years)"
+      },
+      {
+        "id": "c",
+        "text": "A deaf man"
+      },
+      {
+        "id": "d",
+        "text": "A leper"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John 5:5: \"One man was there who had been an invalid for thirty-eight years.\" Jesus said \"Rise, take up your bed and walk.\"",
+    "scriptureReference": "John 5:1-15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "59b5cb6c-b4f3-4745-8b24-bff2c11c2212",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "Who did Jesus heal born blind?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bartimaeus"
+      },
+      {
+        "id": "b",
+        "text": "A man in John 9"
+      },
+      {
+        "id": "c",
+        "text": "A man in Mark 8"
+      },
+      {
+        "id": "d",
+        "text": "A man in Luke 18"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John 9:1: \"As he passed by, he saw a man blind from birth.\" Jesus made mud, anointed eyes, sent to Siloam. Man saw.",
+    "scriptureReference": "John 9:1-41",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "c23c85d1-42d1-4491-b23c-c293e09eb6b7",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What was the Pharisees' reaction to the healing of the blind man?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Believed"
+      },
+      {
+        "id": "b",
+        "text": "Investigated and expelled him"
+      },
+      {
+        "id": "c",
+        "text": "Praised God"
+      },
+      {
+        "id": "d",
+        "text": "Ignored it"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John 9:22: Parents feared the Jews (agreed to put out of synagogue anyone confessing Jesus as Christ). 9:34: \"They cast him out.\"",
+    "scriptureReference": "John 9:13-34",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "69eff4df-c0d6-4a91-abec-6a305e72afcb",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "medium",
+    "question": "What did Jesus say about the blind man's blindness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Punishment for sin"
+      },
+      {
+        "id": "b",
+        "text": "That the works of God might be displayed"
+      },
+      {
+        "id": "c",
+        "text": "Caused by parents' sin"
+      },
+      {
+        "id": "d",
+        "text": "Random"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John 9:3: \"Neither this man nor his parents sinned, but that the works of God might be displayed in him.\"",
+    "scriptureReference": "John 9:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "6cc0f58b-6ed8-4b80-b624-dea7729ab1d0",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "miracles",
+    "difficulty": "easy",
+    "question": "What did Jesus say at Lazarus's tomb?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Lazarus, come out!\""
+      },
+      {
+        "id": "b",
+        "text": "\"Rise up!\""
+      },
+      {
+        "id": "c",
+        "text": "\"Awake!\""
+      },
+      {
+        "id": "d",
+        "text": "\"Live!\""
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "John 11:43: \"When he had said these things, he cried out with a loud voice, \"Lazarus, come out!\"",
+    "scriptureReference": "John 11:43",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "miracles",
+      "john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "25570fc2-3329-499f-b914-0130e1a1b18e",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "medium",
+    "question": "How many believers were in the upper room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "12"
+      },
+      {
+        "id": "b",
+        "text": "70"
+      },
+      {
+        "id": "c",
+        "text": "120"
+      },
+      {
+        "id": "d",
+        "text": "500"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Acts 1:15: \"The company of persons was in all about 120.\"",
+    "scriptureReference": "Acts 1:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "75c67ffe-cdfe-4259-8250-55ab6551ab53",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "easy",
+    "question": "What sound came from heaven at Pentecost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thunder"
+      },
+      {
+        "id": "b",
+        "text": "A mighty rushing wind"
+      },
+      {
+        "id": "c",
+        "text": "Trumpets"
+      },
+      {
+        "id": "d",
+        "text": "Voices"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 2:2: \"Suddenly there came from heaven a sound like a mighty rushing wind, and it filled the entire house.\"",
+    "scriptureReference": "Acts 2:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "824adfda-e86b-42ff-9ab4-ae44b9a2953a",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "easy",
+    "question": "What appeared on each person?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fire"
+      },
+      {
+        "id": "b",
+        "text": "Tongues of fire"
+      },
+      {
+        "id": "c",
+        "text": "Light"
+      },
+      {
+        "id": "d",
+        "text": "Oil"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 2:3: \"Divided tongues as of fire appeared to them and rested on each one of them.\"",
+    "scriptureReference": "Acts 2:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "b9259f57-c245-456a-8394-e6a8fe3579a6",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "easy",
+    "question": "What happened when they were filled with the Spirit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They prophesied"
+      },
+      {
+        "id": "b",
+        "text": "They spoke in other tongues"
+      },
+      {
+        "id": "c",
+        "text": "They healed"
+      },
+      {
+        "id": "d",
+        "text": "They preached"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 2:4: \"They were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance.\"",
+    "scriptureReference": "Acts 2:4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "ab56cbe6-e019-42f3-9d49-a48f21093f92",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "pentecost",
+    "difficulty": "easy",
+    "question": "How many were added that day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "300"
+      },
+      {
+        "id": "b",
+        "text": "3000"
+      },
+      {
+        "id": "c",
+        "text": "5000"
+      },
+      {
+        "id": "d",
+        "text": "120"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 2:41: \"Those who received his word were baptized, and there were added that day about three thousand souls.\"",
+    "scriptureReference": "Acts 2:41",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pentecost",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  }
+]

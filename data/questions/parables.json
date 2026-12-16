@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "51dc3906-34da-4e9a-b8bd-4358659c4f1b",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "Which parable tells of a son who returns home to his father?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Good Samaritan"
+      },
+      {
+        "id": "b",
+        "text": "The Prodigal Son"
+      },
+      {
+        "id": "c",
+        "text": "The Sower"
+      },
+      {
+        "id": "d",
+        "text": "The Lost Sheep"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The Parable of the Prodigal Son (Luke 15:11-32) tells of a younger son who demands his inheritance, squanders it, and returns home repentant. His father welcomes him with open arms, illustrating God's grace.",
+    "scriptureReference": "Luke 15:11-32",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "prodigal-son",
+      "forgiveness",
+      "grace",
+      "repentance"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "ec2ba3a9-5b18-46b5-afc0-65185bdaee10",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "In the Parable of the Good Samaritan, who helped the injured man?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A priest"
+      },
+      {
+        "id": "b",
+        "text": "A Levite"
+      },
+      {
+        "id": "c",
+        "text": "A Samaritan"
+      },
+      {
+        "id": "d",
+        "text": "A Pharisee"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The priest and Levite passed by, but a Samaritan (despised by Jews) stopped to help, bandaging wounds and paying for care (Luke 10:30-37). Jesus taught that our 'neighbor' is anyone in need.",
+    "scriptureReference": "Luke 10:30-37",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "good-samaritan",
+      "neighbor",
+      "compassion"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "c1626427-69b8-4d9e-a209-03527fe2a296",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "In the Parable of the Talents, what did the master do with the servant who buried his talent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Praised him for being careful"
+      },
+      {
+        "id": "b",
+        "text": "Gave him more talents"
+      },
+      {
+        "id": "c",
+        "text": "Took the talent away and cast him out"
+      },
+      {
+        "id": "d",
+        "text": "Did nothing"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Matthew 25:26-30: The master called the servant 'wicked and lazy,' took his talent, gave it to the one with ten talents, and cast the worthless servant into outer darkness.",
+    "scriptureReference": "Matthew 25:14-30",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "talents",
+      "stewardship",
+      "judgment"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "3e18c6ee-f9c0-4e7a-9b3b-1d4c3e7c5a4a",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "Which parable contrasts a Pharisee and a tax collector praying in the temple?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Pharisee and the Tax Collector"
+      },
+      {
+        "id": "b",
+        "text": "The Two Debtors"
+      },
+      {
+        "id": "c",
+        "text": "The Unjust Judge"
+      },
+      {
+        "id": "d",
+        "text": "The Friend at Midnight"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Luke 18:9-14: The Pharisee boasted of his righteousness; the tax collector humbly asked for mercy. Jesus said the tax collector went home justified, teaching humility before God.",
+    "scriptureReference": "Luke 18:9-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "pharisee-tax-collector",
+      "humility",
+      "prayer",
+      "justification"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "10a78a1e-1d83-4fb2-8910-83b3fb9ddc74",
+    "type": "match_pairs",
+    "testament": "new",
+    "book": "Various",
+    "topic": "parables",
+    "difficulty": "hard",
+    "question": "Match each parable with its main theme:",
+    "matchPairs": [
+      {
+        "left": "The Lost Sheep",
+        "right": "God seeks the lost"
+      },
+      {
+        "left": "The Mustard Seed",
+        "right": "Kingdom starts small, grows large"
+      },
+      {
+        "left": "The Ten Virgins",
+        "right": "Be prepared for Christ's return"
+      },
+      {
+        "left": "The Unforgiving Servant",
+        "right": "Forgive as you are forgiven"
+      },
+      {
+        "left": "The Rich Fool",
+        "right": "Life isn't about possessions"
+      },
+      {
+        "left": "The Workers in the Vineyard",
+        "right": "God's grace is generous to all"
+      }
+    ],
+    "explanation": "The Lost Sheep (Luke 15:3-7) shows God's pursuit. Mustard Seed (Matt 13:31-32) shows Kingdom growth. Ten Virgins (Matt 25:1-13) teaches readiness. Unforgiving Servant (Matt 18:21-35) teaches forgiveness. Rich Fool (Luke 12:16-21) warns against greed. Workers (Matt 20:1-16) shows grace.",
+    "scriptureReference": "Luke 15:3-7; Matthew 13:31-32; 25:1-13; 18:21-35; Luke 12:16-21; 20:1-16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "themes",
+      "kingdom",
+      "grace"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "4fbfbbbe-6b76-40cc-9572-d0aa211d75e6",
+    "type": "fill_blank",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "In the Parable of the Lost Coin, the woman had ______ silver coins and lost one.",
+    "fillBlankOptions": [
+      "10",
+      "5",
+      "12",
+      "7"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "Luke 15:8: 'Or suppose a woman has ten silver coins and loses one. Doesn't she light a lamp, sweep the house and search carefully until she finds it?'",
+    "scriptureReference": "Luke 15:8-10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "lost-coin",
+      "ten-coins",
+      "searching"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "3c9574f8-a31d-4d2c-a6a5-62ee408fc021",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "hard",
+    "question": "Which parable is found ONLY in Matthew's Gospel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Good Samaritan"
+      },
+      {
+        "id": "b",
+        "text": "The Prodigal Son"
+      },
+      {
+        "id": "c",
+        "text": "The Workers in the Vineyard"
+      },
+      {
+        "id": "d",
+        "text": "The Lost Sheep"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The Workers in the Vineyard (Matthew 20:1-16) is unique to Matthew. The Good Samaritan and Prodigal Son are in Luke only. The Lost Sheep appears in both Matthew 18 and Luke 15.",
+    "scriptureReference": "Matthew 20:1-16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "workers-vineyard",
+      "matthew-unique",
+      "grace"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "2be7a806-ec93-48af-8c13-1a66d7515106",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "Where is the Parable of the Sower?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Matthew 13"
+      },
+      {
+        "id": "b",
+        "text": "Matthew 5"
+      },
+      {
+        "id": "c",
+        "text": "Matthew 18"
+      },
+      {
+        "id": "d",
+        "text": "Matthew 25"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 13:3-9: The Parable of the Sower (also in Mark 4, Luke 8).",
+    "scriptureReference": "Matthew 13:3-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "7a5a636b-292a-4330-8d0a-e2721fd584c3",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "What do the weeds represent in the Parable of the Weeds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bad habits"
+      },
+      {
+        "id": "b",
+        "text": "The sons of the evil one"
+      },
+      {
+        "id": "c",
+        "text": "Doubts"
+      },
+      {
+        "id": "d",
+        "text": "Sins"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 13:38: \"The field is the world, and the good seed is the sons of the kingdom. The weeds are the sons of the evil one.\"",
+    "scriptureReference": "Matthew 13:38",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "ba28d4c2-0597-4f03-b75b-30b628159e8c",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "What is the kingdom of heaven like in Matthew 13:31?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mustard seed"
+      },
+      {
+        "id": "b",
+        "text": "A pearl"
+      },
+      {
+        "id": "c",
+        "text": "A treasure"
+      },
+      {
+        "id": "d",
+        "text": "A net"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 13:31-32: \"The kingdom of heaven is like a grain of mustard seed... the smallest of all seeds, but when it has grown it is larger than all the garden plants.\"",
+    "scriptureReference": "Matthew 13:31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "0be2abe4-e159-41c5-9b8b-d4dcde3787a5",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "What did the man do when he found the treasure in the field?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Told everyone"
+      },
+      {
+        "id": "b",
+        "text": "Hid it, sold all he had, bought the field"
+      },
+      {
+        "id": "c",
+        "text": "Took it and left"
+      },
+      {
+        "id": "d",
+        "text": "Ignored it"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 13:44: \"The kingdom of heaven is like treasure hidden in a field, which a man found and covered up. Then in his joy he goes and sells all that he has and buys that field.\"",
+    "scriptureReference": "Matthew 13:44",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "3cad32d3-3409-4e2b-895a-7fddde2738fb",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "Which parable is about forgiving others?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Talents"
+      },
+      {
+        "id": "b",
+        "text": "The Unforgiving Servant"
+      },
+      {
+        "id": "c",
+        "text": "The Ten Virgins"
+      },
+      {
+        "id": "d",
+        "text": "The Sheep and Goats"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 18:21-35: The Unforgiving Servant. Peter asked \"how often shall my brother sin... forgive?\" Jesus said 70x7, then told this parable.",
+    "scriptureReference": "Matthew 18:21-35",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "0c9b0686-946b-4246-a755-fe896ea5921d",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "How many times did Jesus say to forgive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "7"
+      },
+      {
+        "id": "b",
+        "text": "70"
+      },
+      {
+        "id": "c",
+        "text": "77"
+      },
+      {
+        "id": "d",
+        "text": "70 times 7"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Matthew 18:22: \"I do not say to you seven times, but seventy-seven times\" (or seventy times seven).",
+    "scriptureReference": "Matthew 18:22",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "22287f08-01f3-44d1-9c3b-e2c707be4d1f",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "Which parable is unique to Luke?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Sower"
+      },
+      {
+        "id": "b",
+        "text": "The Good Samaritan"
+      },
+      {
+        "id": "c",
+        "text": "The Mustard Seed"
+      },
+      {
+        "id": "d",
+        "text": "The Talents"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The Good Samaritan (Luke 10:25-37) is unique to Luke. So are the Prodigal Son, Lost Coin, Rich Man and Lazarus, Pharisee and Tax Collector, etc.",
+    "scriptureReference": "Luke 10:25-37",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "8a965d1b-40df-4a13-a381-90588159c51d",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "In the Prodigal Son, what did the father give the returning son?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A lecture"
+      },
+      {
+        "id": "b",
+        "text": "Best robe, ring, sandals, feast"
+      },
+      {
+        "id": "c",
+        "text": "A portion of inheritance"
+      },
+      {
+        "id": "d",
+        "text": "A servant"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Luke 15:22-23: \"Bring quickly the best robe, and put it on him, and put a ring on his hand, and shoes on his feet. And bring the fattened calf and kill it, and let us eat and celebrate.\"",
+    "scriptureReference": "Luke 15:22-23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "luke",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "6341b5f0-88ea-4182-8784-125b1e5165ee",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "In the Rich Man and Lazarus, where did Lazarus go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heaven"
+      },
+      {
+        "id": "b",
+        "text": "Abraham's bosom"
+      },
+      {
+        "id": "c",
+        "text": "Paradise"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Luke 16:22: \"The poor man died and was carried by the angels to Abraham's side.\" (KJV: Abraham's bosom).",
+    "scriptureReference": "Luke 16:22",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "305a8bc5-9ebd-4539-9f44-aedffbd94ac1",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "Where did the rich man go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heaven"
+      },
+      {
+        "id": "b",
+        "text": "Hades"
+      },
+      {
+        "id": "c",
+        "text": "Purgatory"
+      },
+      {
+        "id": "d",
+        "text": "Nothingness"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Luke 16:23: \"In Hades, being in torment, he lifted up his eyes and saw Abraham far off and Lazarus at his side.\"",
+    "scriptureReference": "Luke 16:23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "d4820455-c55d-4beb-89a1-a7d696da7fc5",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "Where is the Parable of the Sower?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Matthew 13"
+      },
+      {
+        "id": "b",
+        "text": "Matthew 5"
+      },
+      {
+        "id": "c",
+        "text": "Matthew 18"
+      },
+      {
+        "id": "d",
+        "text": "Matthew 25"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 13:3-9: The Parable of the Sower (also in Mark 4, Luke 8).",
+    "scriptureReference": "Matthew 13:3-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "323be53e-146b-40d9-acb3-e0b4ed4a0933",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "What do the weeds represent in the Parable of the Weeds?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bad habits"
+      },
+      {
+        "id": "b",
+        "text": "The sons of the evil one"
+      },
+      {
+        "id": "c",
+        "text": "Doubts"
+      },
+      {
+        "id": "d",
+        "text": "Sins"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 13:38: \"The field is the world, and the good seed is the sons of the kingdom. The weeds are the sons of the evil one.\"",
+    "scriptureReference": "Matthew 13:38",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "0b41f364-0c65-4f32-9dc9-8772b88348d7",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "What is the kingdom of heaven like in Matthew 13:31?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mustard seed"
+      },
+      {
+        "id": "b",
+        "text": "A pearl"
+      },
+      {
+        "id": "c",
+        "text": "A treasure"
+      },
+      {
+        "id": "d",
+        "text": "A net"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Matthew 13:31-32: \"The kingdom of heaven is like a grain of mustard seed... the smallest of all seeds, but when it has grown it is larger than all the garden plants.\"",
+    "scriptureReference": "Matthew 13:31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "caa3890a-b6be-4cba-b02a-0c9b1c0446b4",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "What did the man do when he found the treasure in the field?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Told everyone"
+      },
+      {
+        "id": "b",
+        "text": "Hid it, sold all he had, bought the field"
+      },
+      {
+        "id": "c",
+        "text": "Took it and left"
+      },
+      {
+        "id": "d",
+        "text": "Ignored it"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 13:44: \"The kingdom of heaven is like treasure hidden in a field, which a man found and covered up. Then in his joy he goes and sells all that he has and buys that field.\"",
+    "scriptureReference": "Matthew 13:44",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "e01d9dec-bcef-420f-95c9-4fe651b1022f",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "Which parable is about forgiving others?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Talents"
+      },
+      {
+        "id": "b",
+        "text": "The Unforgiving Servant"
+      },
+      {
+        "id": "c",
+        "text": "The Ten Virgins"
+      },
+      {
+        "id": "d",
+        "text": "The Sheep and Goats"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 18:21-35: The Unforgiving Servant. Peter asked \"how often shall my brother sin... forgive?\" Jesus said 70x7, then told this parable.",
+    "scriptureReference": "Matthew 18:21-35",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "a760c990-460e-482b-a324-420bf1d0629b",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Matthew",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "How many times did Jesus say to forgive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "7"
+      },
+      {
+        "id": "b",
+        "text": "70"
+      },
+      {
+        "id": "c",
+        "text": "77"
+      },
+      {
+        "id": "d",
+        "text": "70 times 7"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Matthew 18:22: \"I do not say to you seven times, but seventy-seven times\" (or seventy times seven).",
+    "scriptureReference": "Matthew 18:22",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "matthew",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "5177184b-b5f6-4cad-a782-243ec9c89f93",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "Which parable is unique to Luke?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Sower"
+      },
+      {
+        "id": "b",
+        "text": "The Good Samaritan"
+      },
+      {
+        "id": "c",
+        "text": "The Mustard Seed"
+      },
+      {
+        "id": "d",
+        "text": "The Talents"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The Good Samaritan (Luke 10:25-37) is unique to Luke. So are the Prodigal Son, Lost Coin, Rich Man and Lazarus, Pharisee and Tax Collector, etc.",
+    "scriptureReference": "Luke 10:25-37",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "58db7005-8cfa-4ef1-88df-aa5b22324ffb",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "easy",
+    "question": "In the Prodigal Son, what did the father give the returning son?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A lecture"
+      },
+      {
+        "id": "b",
+        "text": "Best robe, ring, sandals, feast"
+      },
+      {
+        "id": "c",
+        "text": "A portion of inheritance"
+      },
+      {
+        "id": "d",
+        "text": "A servant"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Luke 15:22-23: \"Bring quickly the best robe, and put it on him, and put a ring on his hand, and shoes on his feet. And bring the fattened calf and kill it, and let us eat and celebrate.\"",
+    "scriptureReference": "Luke 15:22-23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "luke",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "e5b90853-5c73-4747-848a-22863ad0243d",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "In the Rich Man and Lazarus, where did Lazarus go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heaven"
+      },
+      {
+        "id": "b",
+        "text": "Abraham's bosom"
+      },
+      {
+        "id": "c",
+        "text": "Paradise"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Luke 16:22: \"The poor man died and was carried by the angels to Abraham's side.\" (KJV: Abraham's bosom).",
+    "scriptureReference": "Luke 16:22",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "4a709682-dfcc-4bf2-ba8e-c78398568f60",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "parables",
+    "difficulty": "medium",
+    "question": "Where did the rich man go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heaven"
+      },
+      {
+        "id": "b",
+        "text": "Hades"
+      },
+      {
+        "id": "c",
+        "text": "Purgatory"
+      },
+      {
+        "id": "d",
+        "text": "Nothingness"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Luke 16:23: \"In Hades, being in torment, he lifted up his eyes and saw Abraham far off and Lazarus at his side.\"",
+    "scriptureReference": "Luke 16:23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "parables",
+      "luke",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  }
+]

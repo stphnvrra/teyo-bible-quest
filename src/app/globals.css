@@ -1,26 +1,486 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ==========================================================================
+   TEYO BIBLE QUEST — DESIGN SYSTEM TOKENS (YELLOW-FIRST)
+   Single source of truth for colors, typography, spacing, and radius.
+   Documented in DESIGN.md at the repo root.
+   ========================================================================== */
+
+@theme {
+  /* ---- Brand palette ---- */
+  --color-brand-yellow: #FFD43B;
+  --color-yellow-light: #FFE782;
+  --color-yellow-dark: #E8B900;
+  --color-deep-navy: #17264A;
+  --color-navy-dark: #101B38;
+  --color-brand-blue: #1646A0;
+  --color-teyo-blue: #2879D8;
+  --color-blue-light: #45A1F2;
+  --color-brand-cyan: #45C7E8;
+  --color-brand-orange: #FF922E;
+  --color-brand-green: #8AD927;
+  --color-brand-red: #F04455;
+  --color-brand-purple: #9B75E8;
+  --color-warm-cream: #FFF9E8;
+
+  /* ---- Background tokens (yellow-dominant) ---- */
+  --color-background: #FFD43B;
+  --color-background-secondary: #FFE782;
+  --color-background-tertiary: #FFF1B8;
+
+  /* ---- Surfaces (white / cream content cards) ---- */
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #FFF9E8;
+  --color-surface-elevated: #FFFFFF;
+  --color-surface-dark: #17264A;
+  --color-surface-dark-secondary: #22375F;
+
+  /* ---- Foreground (navy typography) ---- */
+  --color-text-primary: #17264A;
+  --color-text-secondary: #43516B;
+  --color-text-muted: #69758B;
+  --color-foreground: #17264A;
+  --color-foreground-secondary: #43516B;
+  --color-foreground-muted: #69758B;
+
+  /* ---- Interactive & semantic ---- */
+  --color-primary: #2879D8;
+  --color-primary-hover: #1F66BB;
+  --color-primary-foreground: #FFFFFF;
+  --color-accent: #45C7E8;
+  --color-success: #8AD927;
+  --color-success-foreground: #17264A;
+  --color-warning: #FF922E;
+  --color-danger: #F04455;
+  --color-special: #9B75E8;
+
+  /* ---- Borders ---- */
+  --color-border: #E4C34C;
+  --color-border-light: #F0E4B8;
+  --color-border-dark: #17264A;
+
+  /* ---- Typography ---- */
+  --font-sans: var(--font-nunito-sans), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-fredoka), var(--font-nunito-sans), ui-sans-serif,
+    system-ui, sans-serif;
+
+  /* ---- Radius (friendly, not pill-shaped) ---- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+
+  /* ---- Legacy palette compatibility layer ----
+     Existing pages reference slate, blue, green, etc. color utilities.
+     These are aliased to the TEYO yellow-first palette so the whole app
+     picks up the brand colors consistently. New code should use the
+     semantic tokens above (bg-surface, text-text-primary, border-border,
+     bg-primary, ...). */
+  /* Neutrals: slate-950/900 were page backgrounds -> yellow surfaces.
+     slate-800 was cards -> white. slate-700/600 were borders -> yellow borders.
+     slate-400/500 were secondary text -> navy-gray text.
+     slate-100..300 were primary text -> deep navy. */
+  --color-slate-50: #FFFDF2;
+  --color-slate-100: #17264A;
+  --color-slate-200: #17264A;
+  --color-slate-300: #17264A;
+  --color-slate-400: #43516B;
+  --color-slate-500: #69758B;
+  --color-slate-600: #E8B900;
+  --color-slate-700: #E4C34C;
+  --color-slate-800: #FFFFFF;
+  --color-slate-900: #FFF9E8;
+  --color-slate-950: #FFD43B;
+
+  /* Blue -> TEYO blue family (darker steps for readable text on light) */
+  --color-blue-300: #1F66BB;
+  --color-blue-400: #1F66BB;
+  --color-blue-500: #2879D8;
+  --color-blue-600: #1F66BB;
+  --color-blue-700: #1646A0;
+  --color-blue-800: #123682;
+  --color-blue-900: #102A66;
+
+  /* Green -> brand green (darker text steps) */
+  --color-green-300: #5C9410;
+  --color-green-400: #5C9410;
+  --color-green-500: #6FB51B;
+  --color-green-600: #5C9410;
+  --color-green-700: #4A7A0D;
+  --color-emerald-300: #5C9410;
+  --color-emerald-400: #5C9410;
+  --color-emerald-500: #6FB51B;
+  --color-emerald-600: #5C9410;
+
+  /* Yellow/amber -> gold family (dark enough for text on light surfaces;
+     NEVER use as text on white or yellow — use orange/warning for that) */
+  --color-yellow-300: #E8B900;
+  --color-yellow-400: #C99400;
+  --color-yellow-500: #E8B900;
+  --color-yellow-600: #A87E00;
+  --color-amber-300: #C99400;
+  --color-amber-400: #C99400;
+  --color-amber-500: #E8B900;
+  --color-amber-600: #A87E00;
+
+  /* Orange -> brand orange (rewards, streaks) */
+  --color-orange-300: #E67B1B;
+  --color-orange-400: #E67B1B;
+  --color-orange-500: #FF922E;
+  --color-orange-600: #D96F12;
+  --color-orange-700: #B85C0C;
+
+  /* Red -> brand red (incorrect & destructive) */
+  --color-red-300: #D62E44;
+  --color-red-400: #D62E44;
+  --color-red-500: #F04455;
+  --color-red-600: #D62E44;
+  --color-red-700: #B92439;
+
+  /* Purple -> brand purple (special achievements) */
+  --color-purple-300: #7C4FD6;
+  --color-purple-400: #7C4FD6;
+  --color-purple-500: #9B75E8;
+  --color-purple-600: #7C4FD6;
+  --color-purple-700: #6438BC;
+  --color-indigo-400: #7C4FD6;
+  --color-indigo-500: #9B75E8;
+  --color-indigo-600: #7C4FD6;
+
+  /* Cyan -> bright cyan (highlights) */
+  --color-cyan-300: #1F93B8;
+  --color-cyan-400: #2FB3D6;
+  --color-cyan-500: #1F93B8;
+
+  /* Gray -> navy-gray family */
+  --color-gray-100: #FFF9E8;
+  --color-gray-200: #F0E4B8;
+  --color-gray-300: #43516B;
+  --color-gray-400: #69758B;
+  --color-gray-500: #69758B;
+  --color-gray-600: #E4C34C;
+  --color-gray-700: #E4C34C;
+  --color-gray-800: #FFFFFF;
+  --color-gray-900: #FFF9E8;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Display font for game titles and major headings */
+  h1, h2, h3 {
+    letter-spacing: -0.01em;
+  }
+
+  /* Visible keyboard focus (accessibility) */
+  *:focus-visible {
+    outline: 3px solid var(--color-primary-hover);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: color-mix(in srgb, var(--color-primary) 25%, transparent);
+    color: var(--color-text-primary);
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-background-tertiary);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-yellow-dark);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #D4A800;
+  }
+
+  /* Respect reduced-motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* ---- Game card: standard white content card ---- */
+  .game-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    box-shadow: 0 4px 16px -6px rgb(23 38 74 / 0.12);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .game-card:hover {
+    border-color: var(--color-yellow-dark);
+    box-shadow: 0 6px 20px -6px rgb(23 38 74 / 0.16);
+  }
+
+  /* ---- Answer option: quiz answer states (white cards, navy text) ---- */
+  .answer-card {
+    position: relative;
+    width: 100%;
+    text-align: left;
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    transition: border-color 0.15s ease, background-color 0.15s ease,
+      box-shadow 0.15s ease, transform 0.1s ease;
+    cursor: pointer;
+    color: var(--color-text-primary);
+    box-shadow: 0 2px 8px -4px rgb(23 38 74 / 0.1);
+  }
+  @media (min-width: 768px) {
+    .answer-card {
+      padding: 20px 24px;
+    }
+  }
+  .answer-card:hover:not(.correct):not(.incorrect):not(.disabled) {
+    background-color: var(--color-surface-secondary);
+    border-color: var(--color-yellow-dark);
+    box-shadow: 0 4px 12px -4px rgb(23 38 74 / 0.16);
+  }
+  .answer-card:active:not(.disabled) {
+    transform: scale(0.99);
+  }
+  .answer-card:focus-visible {
+    outline: 3px solid var(--color-primary-hover);
+    outline-offset: 2px;
+  }
+  .answer-card.selected {
+    border-color: var(--color-primary);
+    background-color: color-mix(in srgb, var(--color-primary) 8%, #FFFFFF);
+  }
+  .answer-card.correct {
+    border-color: var(--color-success);
+    background-color: color-mix(in srgb, var(--color-success) 14%, #FFFFFF);
+    cursor: default;
+  }
+  .answer-card.incorrect {
+    border-color: var(--color-danger);
+    background-color: color-mix(in srgb, var(--color-danger) 10%, #FFFFFF);
+    cursor: default;
+  }
+  .answer-card.disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  /* ---- Progress ---- */
+  .progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: var(--color-background-tertiary);
+    border-radius: 9999px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    border-radius: 9999px;
+    transition: width 0.5s ease-out;
+  }
+  .xp-bar {
+    width: 100%;
+    height: 12px;
+    background-color: var(--color-background-tertiary);
+    border-radius: 9999px;
+    overflow: hidden;
+  }
+  .xp-fill {
+    height: 100%;
+    background-color: var(--color-warning);
+    border-radius: 9999px;
+    transition: width 0.7s ease-out;
+  }
+
+  /* ---- Game screen container (yellow page background) ---- */
+  .game-screen {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-background);
+  }
+
+  /* ---- Page container: responsive padding (16/24/32) ---- */
+  .page-container {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 24px;
+    padding-bottom: 32px;
+  }
+  @media (min-width: 768px) {
+    .page-container {
+      padding-left: 24px;
+      padding-right: 24px;
+      padding-top: 32px;
+    }
+  }
+  @media (min-width: 1024px) {
+    .page-container {
+      padding-left: 32px;
+      padding-right: 32px;
+    }
+  }
+
+  /* ---- Forms ---- */
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .form-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    margin-bottom: 6px;
+  }
+  .form-input {
+    width: 100%;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 12px 16px;
+    color: var(--color-text-primary);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .form-input::placeholder {
+    color: var(--color-text-muted);
+  }
+  .form-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 25%, transparent);
+  }
+  .form-input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .form-error {
+    margin-top: 6px;
+    font-size: 14px;
+    color: var(--color-danger);
+  }
+  .form-helper {
+    margin-top: 6px;
+    font-size: 14px;
+    color: var(--color-text-muted);
+  }
+
+  /* ---- TEYO brand wordmark ----
+     "TEYO" renders as white text on a deep-navy chip so it reads clearly
+     against yellow backgrounds (yellow-on-yellow would be invisible).
+     "Bible" is deep navy; "Quest" is brand blue. */
+  .teyo-wordmark {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    color: var(--color-text-primary);
+  }
+  .teyo-wordmark-teyo {
+    display: inline-block;
+    background-color: var(--color-deep-navy);
+    color: #FFFFFF;
+    padding: 0.05em 0.3em 0.12em;
+    border-radius: 0.28em;
+  }
+  .teyo-wordmark-quest {
+    color: var(--color-brand-blue);
+  }
+}
+
+@layer utilities {
+  /* Text gradients — restrained brand usage (dark enough for light surfaces) */
+  .text-gradient {
+    background-image: linear-gradient(90deg, var(--color-brand-blue), var(--color-teyo-blue));
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-gold {
+    background-image: linear-gradient(90deg, #C99400, var(--color-warning));
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* ---- Gentle animations (kept subtle; reduced-motion respected globally) ---- */
+  .animate-in {
+    animation: teyo-fade-up 0.3s ease-out forwards;
+  }
+  .animate-slide-up {
+    animation: teyo-fade-up 0.4s ease-out forwards;
+  }
+  .animate-scale-in {
+    animation: teyo-scale-in 0.2s ease-out forwards;
+  }
+
+  @keyframes teyo-fade-up {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes teyo-scale-in {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  /* Staggered delays */
+  .delay-1 { animation-delay: 0.1s; }
+  .delay-2 { animation-delay: 0.2s; }
+  .delay-3 { animation-delay: 0.3s; }
+  .delay-4 { animation-delay: 0.4s; }
+  .delay-5 { animation-delay: 0.5s; }
+
+  /* Hide scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Touch target minimum */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Safe area insets */
+  .safe-top { padding-top: env(safe-area-inset-top); }
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+  .safe-left { padding-left: env(safe-area-inset-left); }
+  .safe-right { padding-right: env(safe-area-inset-right); }
 }

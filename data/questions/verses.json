@@ -1,0 +1,3779 @@
+[
+  {
+    "id": "a3463840-f017-4f3b-a9b0-1c866895f35e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "Which psalm begins 'The Lord is my shepherd; I shall not want'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 1"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 23"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 51"
+      },
+      {
+        "id": "d",
+        "text": "Psalm 119"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Psalm 23, attributed to David, is one of the most well-known psalms. It portrays God as a caring shepherd who provides, guides, and protects.",
+    "scriptureReference": "Psalm 23:1",
+    "translation": "KJV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalm23",
+      "shepherd",
+      "david",
+      "comfort"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "d9a584c2-f33c-4c32-8dcd-39eeccfb562c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "medium",
+    "question": "Complete the verse: 'Trust in the Lord with all your heart and lean not on your own ______.'",
+    "options": [
+      {
+        "id": "a",
+        "text": "understanding"
+      },
+      {
+        "id": "b",
+        "text": "wisdom"
+      },
+      {
+        "id": "c",
+        "text": "strength"
+      },
+      {
+        "id": "d",
+        "text": "knowledge"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Proverbs 3:5: 'Trust in the Lord with all your heart and lean not on your own understanding.' This is a key verse on trusting God rather than human wisdom.",
+    "scriptureReference": "Proverbs 3:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "proverbs3:5",
+      "trust",
+      "wisdom"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "6aba486f-b0c8-43d1-bc24-d386e827d13d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Isaiah",
+    "topic": "prophecy",
+    "difficulty": "medium",
+    "question": "Which verse says 'For unto us a child is born, unto us a son is given'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Isaiah 7:14"
+      },
+      {
+        "id": "b",
+        "text": "Isaiah 9:6"
+      },
+      {
+        "id": "c",
+        "text": "Isaiah 53:5"
+      },
+      {
+        "id": "d",
+        "text": "Isaiah 40:31"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Isaiah 9:6: 'For to us a child is born, to us a son is given, and the government will be on his shoulders. And he will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.'",
+    "scriptureReference": "Isaiah 9:6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "isaiah9:6",
+      "messianic-prophecy",
+      "christmas"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "64f11a3a-942d-434c-8851-0db2d7cd2525",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "jesus-identity",
+    "difficulty": "easy",
+    "question": "Complete the verse: 'For God so loved the world that he gave his one and only ______, that whoever believes in him shall not perish but have eternal life.'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Son"
+      },
+      {
+        "id": "b",
+        "text": "Spirit"
+      },
+      {
+        "id": "c",
+        "text": "Word"
+      },
+      {
+        "id": "d",
+        "text": "Truth"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "John 3:16 is one of the most famous verses in the Bible, summarizing the gospel message of God's love and salvation through Jesus.",
+    "scriptureReference": "John 3:16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "john3:16",
+      "gospel",
+      "salvation",
+      "gods-love"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "00992cd6-7da6-41fd-8e5c-3ca75ec7beb8",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "medium",
+    "question": "Which verse says 'The wages of sin is death, but the gift of God is eternal life'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Romans 3:23"
+      },
+      {
+        "id": "b",
+        "text": "Romans 5:8"
+      },
+      {
+        "id": "c",
+        "text": "Romans 6:23"
+      },
+      {
+        "id": "d",
+        "text": "Romans 10:9"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Romans 6:23: 'For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.' This contrasts earned punishment with God's free gift.",
+    "scriptureReference": "Romans 6:23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "romans6:23",
+      "sin",
+      "eternal-life",
+      "gift"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "110aaa3e-3238-45be-b60f-5f3e021c370d",
+    "type": "true_false",
+    "testament": "new",
+    "book": "Philippians",
+    "topic": "christian-living",
+    "difficulty": "easy",
+    "question": "Philippians 4:13 says 'I can do all things through Christ who strengthens me.'",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Philippians 4:13: 'I can do all things through Christ who strengthens me.' Paul writes this in the context of learning contentment in all circumstances.",
+    "scriptureReference": "Philippians 4:13",
+    "translation": "NKJV",
+    "reviewStatus": "approved",
+    "tags": [
+      "philippians4:13",
+      "strength",
+      "contentment",
+      "christ"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "a640577c-599e-4ff3-b2f7-30ac48bf6d96",
+    "type": "fill_blank",
+    "testament": "old",
+    "book": "Jeremiah",
+    "topic": "promises",
+    "difficulty": "medium",
+    "question": "Complete the verse: 'For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a ______.'",
+    "fillBlankOptions": [
+      "future",
+      "promise",
+      "destiny",
+      "blessing"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "Jeremiah 29:11: 'For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a future.'",
+    "scriptureReference": "Jeremiah 29:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "jeremiah29:11",
+      "hope",
+      "future",
+      "gods-plans"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "9b7816b9-6a73-45f3-b9b8-d995efbdfa02",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Ephesians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "According to Ephesians 2:8-9, how are we saved?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By works"
+      },
+      {
+        "id": "b",
+        "text": "By grace through faith"
+      },
+      {
+        "id": "c",
+        "text": "By keeping the law"
+      },
+      {
+        "id": "d",
+        "text": "By baptism alone"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ephesians 2:8-9: 'For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God—not by works, so that no one can boast.'",
+    "scriptureReference": "Ephesians 2:8-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "ephesians2:8-9",
+      "grace",
+      "faith",
+      "salvation"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "931b1d84-8588-4a63-9f45-8b88a4653954",
+    "type": "match_pairs",
+    "testament": "new",
+    "book": "Various",
+    "topic": "memory-verses",
+    "difficulty": "hard",
+    "question": "Match each famous verse with its reference:",
+    "matchPairs": [
+      {
+        "left": "In the beginning was the Word",
+        "right": "John 1:1"
+      },
+      {
+        "left": "The Lord is my shepherd",
+        "right": "Psalm 23:1"
+      },
+      {
+        "left": "I can do all things through Christ",
+        "right": "Philippians 4:13"
+      },
+      {
+        "left": "For God so loved the world",
+        "right": "John 3:16"
+      },
+      {
+        "left": "Trust in the Lord with all your heart",
+        "right": "Proverbs 3:5"
+      },
+      {
+        "left": "Be still and know that I am God",
+        "right": "Psalm 46:10"
+      }
+    ],
+    "explanation": "These are some of the most memorized verses in the Bible. John 1:1 establishes Christ's divinity. Psalm 23:1 is the Shepherd Psalm. Philippians 4:13 speaks of strength in Christ. John 3:16 is the gospel in a nutshell. Proverbs 3:5 teaches trust. Psalm 46:10 calls for stillness before God.",
+    "scriptureReference": "John 1:1; Psalm 23:1; Philippians 4:13; John 3:16; Proverbs 3:5; Psalm 46:10",
+    "translation": "Various",
+    "reviewStatus": "approved",
+    "tags": [
+      "memory-verses",
+      "famous-verses",
+      "scripture-memory"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "5155ea01-bd64-47a2-ac39-d0291c83443f",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "medium",
+    "question": "Which verse says 'God is love'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 John 4:8"
+      },
+      {
+        "id": "b",
+        "text": "1 John 4:16"
+      },
+      {
+        "id": "c",
+        "text": "John 3:16"
+      },
+      {
+        "id": "d",
+        "text": "Romans 5:8"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 4:8: 'Whoever does not love does not know God, because God is love.' This is repeated in 1 John 4:16: 'God is love.'",
+    "scriptureReference": "1 John 4:8, 16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "1john4:8",
+      "god-is-love",
+      "love"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "5670f4ab-ed9b-4e92-a40d-a107cf3eb028",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Joshua",
+    "topic": "courage",
+    "difficulty": "medium",
+    "question": "Complete the verse: 'Have I not commanded you? Be strong and ______. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.'",
+    "options": [
+      {
+        "id": "a",
+        "text": "courageous"
+      },
+      {
+        "id": "b",
+        "text": "bold"
+      },
+      {
+        "id": "c",
+        "text": "fearless"
+      },
+      {
+        "id": "d",
+        "text": "valiant"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Joshua 1:9: 'Have I not commanded you? Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.'",
+    "scriptureReference": "Joshua 1:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "joshua1:9",
+      "courage",
+      "strength",
+      "gods-presence"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "c6c3b238-ff5d-474d-b1e1-bf9f8ff3f8c0",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "Who wrote the most psalms?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Moses"
+      },
+      {
+        "id": "c",
+        "text": "Asaph"
+      },
+      {
+        "id": "d",
+        "text": "Solomon"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "David is attributed with 73 psalms in the titles (though some debate exact number).",
+    "scriptureReference": "Psalm titles",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "78995992-8946-488f-872a-beb7dc74689b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "Which psalm is the longest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 23"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 51"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 119"
+      },
+      {
+        "id": "d",
+        "text": "Psalm 150"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Psalm 119 has 176 verses, an acrostic poem using all 22 Hebrew letters.",
+    "scriptureReference": "Psalm 119",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "7447241b-8c43-4383-82c4-66a4d8895da4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "medium",
+    "question": "Which psalm is the shortest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 1"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 117"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 23"
+      },
+      {
+        "id": "d",
+        "text": "Psalm 150"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Psalm 117 has only 2 verses, the shortest chapter in the Bible.",
+    "scriptureReference": "Psalm 117",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "8e61b491-0015-4f3f-a146-13c2f0ea12eb",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "What is Psalm 51 about?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Creation"
+      },
+      {
+        "id": "b",
+        "text": "David's repentance after Bathsheba"
+      },
+      {
+        "id": "c",
+        "text": "The Messiah"
+      },
+      {
+        "id": "d",
+        "text": "Praise"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Psalm 51 superscription: \"A Psalm of David, when Nathan the prophet went to him, after he had gone in to Bathsheba.\"",
+    "scriptureReference": "Psalm 51",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "91dd562f-32bc-41e1-96c2-3da72456b69c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "Which psalm begins \"The Lord is my shepherd\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 1"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 23"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 51"
+      },
+      {
+        "id": "d",
+        "text": "Psalm 119"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Psalm 23:1: \"The Lord is my shepherd; I shall not want.\"",
+    "scriptureReference": "Psalm 23:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "be2c192f-f100-4936-9a75-158cf1f883c4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "hard",
+    "question": "Which psalm is a Messianic prophecy quoted in the New Testament?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 2"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 22"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 110"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Psalm 2:7 (Heb 1:5; 5:5); Psalm 22 (crucifixion details); Psalm 110:1 (most quoted OT verse in NT - Matt 22:44; Heb 1:13).",
+    "scriptureReference": "Psalms 2, 22, 110",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "61576539-2be5-4577-844b-769ccaa036fd",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "What type of psalm is Psalm 150?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lament"
+      },
+      {
+        "id": "b",
+        "text": "Thanksgiving"
+      },
+      {
+        "id": "c",
+        "text": "Praise/Hallelujah"
+      },
+      {
+        "id": "d",
+        "text": "Wisdom"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Psalm 150 is the final psalm, a pure call to praise: \"Praise the Lord! Praise God in his sanctuary...\"",
+    "scriptureReference": "Psalm 150",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "a344e0ac-f89f-47ed-a173-6147320cf84a",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Who wrote most of Proverbs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Solomon"
+      },
+      {
+        "id": "c",
+        "text": "Hezekiah"
+      },
+      {
+        "id": "d",
+        "text": "Agur"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 1:1: \"The proverbs of Solomon, son of David, king of Israel.\" Also 10:1; 25:1 (Hezekiah's men copied).",
+    "scriptureReference": "Proverbs 1:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "9d9bc818-ee74-490a-aff1-7c64761ef22e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "What is the beginning of wisdom?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Knowledge"
+      },
+      {
+        "id": "b",
+        "text": "Fear of the Lord"
+      },
+      {
+        "id": "c",
+        "text": "Education"
+      },
+      {
+        "id": "d",
+        "text": "Experience"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 1:7: \"The fear of the Lord is the beginning of knowledge; fools despise wisdom and instruction.\"",
+    "scriptureReference": "Proverbs 1:7; 9:10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "e781d26b-5fc8-4405-a4ca-a2866450da29",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Complete: \"A soft answer turns away ______\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "anger"
+      },
+      {
+        "id": "b",
+        "text": "wrath"
+      },
+      {
+        "id": "c",
+        "text": "strife"
+      },
+      {
+        "id": "d",
+        "text": "all of the above"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 15:1: \"A soft answer turns away wrath, but a harsh word stirs up anger.\"",
+    "scriptureReference": "Proverbs 15:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "1da75f32-fdf6-44b9-b4da-65f12e5d96f4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Complete: \"Pride goes before ______\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "a fall"
+      },
+      {
+        "id": "b",
+        "text": "destruction"
+      },
+      {
+        "id": "c",
+        "text": "shame"
+      },
+      {
+        "id": "d",
+        "text": "honor"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 16:18: \"Pride goes before destruction, and a haughty spirit before a fall.\"",
+    "scriptureReference": "Proverbs 16:18",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "0e73245b-75af-479b-8c22-7ebe1fd0818e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Who is described in Proverbs 31?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A wise king"
+      },
+      {
+        "id": "b",
+        "text": "A virtuous woman"
+      },
+      {
+        "id": "c",
+        "text": "A fool"
+      },
+      {
+        "id": "d",
+        "text": "A lazy man"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 31:10: \"An excellent wife who can find? She is far more precious than jewels.\"",
+    "scriptureReference": "Proverbs 31:10-31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "121a40a0-85fa-494f-8358-16b3db7c04fc",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "medium",
+    "question": "What does \"iron sharpens iron\" refer to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blacksmithing"
+      },
+      {
+        "id": "b",
+        "text": "Friendship sharpening character"
+      },
+      {
+        "id": "c",
+        "text": "Warfare"
+      },
+      {
+        "id": "d",
+        "text": "Tools"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 27:17: \"Iron sharpens iron, and one man sharpens another.\" Mutual edification among friends.",
+    "scriptureReference": "Proverbs 27:17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "70151ac0-2c04-439e-a694-4142a3619201",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ecclesiastes",
+    "topic": "wisdom",
+    "difficulty": "medium",
+    "question": "Who is the \"Preacher\" (Qoheleth)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Solomon"
+      },
+      {
+        "id": "c",
+        "text": "Hezekiah"
+      },
+      {
+        "id": "d",
+        "text": "Unknown"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ecclesiastes 1:1: \"The words of the Preacher, the son of David, king in Jerusalem.\" Traditionally Solomon.",
+    "scriptureReference": "Ecclesiastes 1:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "ecclesiastes",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "30f4010c-bbcf-4175-a35d-d3fc6a74a94d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ecclesiastes",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "What is the key word/theme of Ecclesiastes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wisdom"
+      },
+      {
+        "id": "b",
+        "text": "Vanity (hevel)"
+      },
+      {
+        "id": "c",
+        "text": "Joy"
+      },
+      {
+        "id": "d",
+        "text": "Law"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ecclesiastes 1:2: \"Vanity of vanities, says the Preacher, vanity of vanities! All is vanity.\" (hevel = vapor/breath/futility).",
+    "scriptureReference": "Ecclesiastes 1:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "ecclesiastes",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "24cc9de1-4b3e-4d77-ad73-06032d7af139",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ecclesiastes",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Complete: \"There is a time for everything, and a season for ______\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "every activity under heaven"
+      },
+      {
+        "id": "b",
+        "text": "every purpose"
+      },
+      {
+        "id": "c",
+        "text": "every man"
+      },
+      {
+        "id": "d",
+        "text": "every work"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ecclesiastes 3:1: \"For everything there is a season, and a time for every matter under heaven.\"",
+    "scriptureReference": "Ecclesiastes 3:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "ecclesiastes",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "2b7eb6bb-03e5-4909-a8bf-64783d4162ea",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ecclesiastes",
+    "topic": "wisdom",
+    "difficulty": "medium",
+    "question": "What is the conclusion of Ecclesiastes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eat, drink, be merry"
+      },
+      {
+        "id": "b",
+        "text": "Fear God and keep his commandments"
+      },
+      {
+        "id": "c",
+        "text": "All is meaningless"
+      },
+      {
+        "id": "d",
+        "text": "Wisdom is better than folly"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ecclesiastes 12:13-14: \"The end of the matter; all has been heard. Fear God and keep his commandments, for this is the whole duty of man.\"",
+    "scriptureReference": "Ecclesiastes 12:13-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "ecclesiastes",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "7c160ca4-a9c1-486f-a976-26ce3eccf425",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Song of Solomon",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "Who wrote Song of Solomon?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Solomon"
+      },
+      {
+        "id": "c",
+        "text": "Hezekiah"
+      },
+      {
+        "id": "d",
+        "text": "Unknown"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Song of Solomon 1:1: \"The Song of Songs, which is Solomon's.\"",
+    "scriptureReference": "Song of Solomon 1:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "song of solomon",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "cb964bed-a3e8-46b1-8634-b3e63b44a323",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Song of Solomon",
+    "topic": "love",
+    "difficulty": "medium",
+    "question": "What is the main theme?",
+    "options": [
+      {
+        "id": "a",
+        "text": "God's love for Israel"
+      },
+      {
+        "id": "b",
+        "text": "Marital love"
+      },
+      {
+        "id": "c",
+        "text": "Christ and the Church"
+      },
+      {
+        "id": "d",
+        "text": "All are valid interpretations"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Historically: marital love. Jewish interpretation: God and Israel. Christian interpretation: Christ and Church. All three are valid hermeneutical approaches.",
+    "scriptureReference": "Song of Solomon",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "song of solomon",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "802a1c07-19ce-48c4-9a82-b71a909b1f04",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What is the theme of Romans?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Justification by faith"
+      },
+      {
+        "id": "b",
+        "text": "The righteousness of God"
+      },
+      {
+        "id": "c",
+        "text": "Both A and B"
+      },
+      {
+        "id": "d",
+        "text": "Christian living"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Romans 1:16-17: \"The gospel... is the power of God for salvation... For in it the righteousness of God is revealed from faith for faith.\"",
+    "scriptureReference": "Romans 1:16-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "8121e0b5-24fd-4e75-b0ee-62e909baee80",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What does Romans 3:23 say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All have sinned"
+      },
+      {
+        "id": "b",
+        "text": "All are justified"
+      },
+      {
+        "id": "c",
+        "text": "All will be saved"
+      },
+      {
+        "id": "d",
+        "text": "All are righteous"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Romans 3:23: \"For all have sinned and fall short of the glory of God.\"",
+    "scriptureReference": "Romans 3:23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "5f6757e0-ee8c-482d-8330-9e4862a00533",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "How are we justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By works"
+      },
+      {
+        "id": "b",
+        "text": "By faith"
+      },
+      {
+        "id": "c",
+        "text": "By baptism"
+      },
+      {
+        "id": "d",
+        "text": "By law"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Romans 3:28: \"We hold that one is justified by faith apart from works of the law.\" 5:1: \"Since we have been justified by faith, we have peace with God.\"",
+    "scriptureReference": "Romans 3:28; 5:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "fc1d85c7-1ce8-464c-96f7-94f0cbc66c98",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "medium",
+    "question": "Who is the example of justification by faith?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moses"
+      },
+      {
+        "id": "b",
+        "text": "Abraham"
+      },
+      {
+        "id": "c",
+        "text": "David"
+      },
+      {
+        "id": "d",
+        "text": "Noah"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Romans 4: Abraham believed God, and it was counted to him as righteousness (Gen 15:6). Before circumcision, before law.",
+    "scriptureReference": "Romans 4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "48b19ae3-87b4-4229-8b87-f9c262ceee00",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What does Romans 5:8 say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "God loves the righteous"
+      },
+      {
+        "id": "b",
+        "text": "Christ died for the ungodly"
+      },
+      {
+        "id": "c",
+        "text": "We must earn salvation"
+      },
+      {
+        "id": "d",
+        "text": "Sin is not serious"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Romans 5:8: \"But God shows his love for us in that while we were still sinners, Christ died for us.\"",
+    "scriptureReference": "Romans 5:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "48a70853-b1ab-4113-b981-a1f9b80011d1",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "medium",
+    "question": "What are the two Adams in Romans 5?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adam and Noah"
+      },
+      {
+        "id": "b",
+        "text": "Adam and Abraham"
+      },
+      {
+        "id": "c",
+        "text": "Adam and Christ"
+      },
+      {
+        "id": "d",
+        "text": "Adam and Moses"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Romans 5:12-21: Adam = sin/death entered. Christ = grace/life. \"As in Adam all die, so in Christ shall all be made alive\" (1 Cor 15:22).",
+    "scriptureReference": "Romans 5:12-21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "161e79b4-67e0-42d5-941a-17843bb71caf",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What does Romans 6:23 say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The wages of sin is death"
+      },
+      {
+        "id": "b",
+        "text": "The gift of God is eternal life"
+      },
+      {
+        "id": "c",
+        "text": "Both"
+      },
+      {
+        "id": "d",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Romans 6:23: \"For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.\"",
+    "scriptureReference": "Romans 6:23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "46b38730-00ca-493f-bb52-b4da9ccb31a4",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "medium",
+    "question": "What is the struggle in Romans 7?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wanting to do good but doing evil"
+      },
+      {
+        "id": "b",
+        "text": "Faith vs works"
+      },
+      {
+        "id": "c",
+        "text": "Jew vs Gentile"
+      },
+      {
+        "id": "d",
+        "text": "Law vs grace"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Romans 7:15: \"For I do not understand my own actions. For I do not do what I want, but I do the very thing I hate.\"",
+    "scriptureReference": "Romans 7:15-25",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "d9945a02-f6d6-4198-be48-75fc5df3986e",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What is the key verse of Romans 8?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No condemnation"
+      },
+      {
+        "id": "b",
+        "text": "All things work together for good"
+      },
+      {
+        "id": "c",
+        "text": "More than conquerors"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Romans 8:1: \"There is therefore now no condemnation for those who are in Christ Jesus.\" 8:28: \"All things work together for good.\" 8:37: \"More than conquerors.\"",
+    "scriptureReference": "Romans 8:1,28,37",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "5abe93c7-e4d5-49db-ba9d-3fd43229b49a",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What can separate us from God's love?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Death"
+      },
+      {
+        "id": "b",
+        "text": "Life"
+      },
+      {
+        "id": "c",
+        "text": "Angels"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Romans 8:38-39: \"Neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers... shall be able to separate us from the love of God in Christ Jesus our Lord.\"",
+    "scriptureReference": "Romans 8:38-39",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "2c435625-a843-46c8-9257-4b0f671af1c2",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "easy",
+    "question": "What is the main issue in Galatians?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Judaizers requiring circumcision"
+      },
+      {
+        "id": "b",
+        "text": "Immorality"
+      },
+      {
+        "id": "c",
+        "text": "False teachers denying resurrection"
+      },
+      {
+        "id": "d",
+        "text": "Division over leaders"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 1:6-7: \"You are deserting him who called you in the grace of Christ and are turning to a different gospel... There are some who trouble you and want to distort the gospel of Christ.\"",
+    "scriptureReference": "Galatians 1:6-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "48d7e4ca-fddd-401d-ab3a-ef9f57031ceb",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "How did Paul receive the gospel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "From the apostles"
+      },
+      {
+        "id": "b",
+        "text": "By revelation of Jesus Christ"
+      },
+      {
+        "id": "c",
+        "text": "From Scripture"
+      },
+      {
+        "id": "d",
+        "text": "From Gamaliel"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Galatians 1:11-12: \"The gospel that was preached by me is not man's gospel... I received it through a revelation of Jesus Christ.\"",
+    "scriptureReference": "Galatians 1:11-12",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "0e70d4cc-06f2-4eb0-b4c6-cbb27643337a",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "easy",
+    "question": "What does Paul say about justification?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By faith in Christ, not works of law"
+      },
+      {
+        "id": "b",
+        "text": "By faith + works"
+      },
+      {
+        "id": "c",
+        "text": "By circumcision"
+      },
+      {
+        "id": "d",
+        "text": "By keeping feast days"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 2:16: \"We know that a person is not justified by works of the law but through faith in Jesus Christ... by works of the law no one will be justified.\"",
+    "scriptureReference": "Galatians 2:16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "ea8296f8-e6c8-4e6e-907c-15f09ecc9f3c",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "easy",
+    "question": "What does \"I have been crucified with Christ\" mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "I died physically"
+      },
+      {
+        "id": "b",
+        "text": "My old self died; Christ lives in me"
+      },
+      {
+        "id": "c",
+        "text": "I am a martyr"
+      },
+      {
+        "id": "d",
+        "text": "I follow the cross"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Galatians 2:20: \"I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God.\"",
+    "scriptureReference": "Galatians 2:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "e623d410-2087-4723-a924-cbed633a7b18",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "What is the law's purpose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To save"
+      },
+      {
+        "id": "b",
+        "text": "To show sin, guardian until Christ"
+      },
+      {
+        "id": "c",
+        "text": "To give life"
+      },
+      {
+        "id": "d",
+        "text": "To replace faith"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Galatians 3:24: \"The law was our guardian until Christ came, in order that we might be justified by faith.\"",
+    "scriptureReference": "Galatians 3:19-25",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "ae75d5c9-326e-46d2-b0c2-e3a4691588c6",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "What are the works of the flesh?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sexual immorality, idolatry, sorcery, enmity, strife, jealousy, anger, rivalries, dissensions, divisions, envy, drunkenness, orgies"
+      },
+      {
+        "id": "b",
+        "text": "Faith, hope, love"
+      },
+      {
+        "id": "c",
+        "text": "Prayer, fasting, giving"
+      },
+      {
+        "id": "d",
+        "text": "Baptism, communion, church attendance"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 5:19-21 lists the works of the flesh. Contrasted with fruit of the Spirit (5:22-23).",
+    "scriptureReference": "Galatians 5:19-21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "e06fb95c-1cbe-41d2-9e85-73c9f0454f52",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "easy",
+    "question": "What is the fruit of the Spirit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control"
+      },
+      {
+        "id": "b",
+        "text": "Gifts, talents, abilities"
+      },
+      {
+        "id": "c",
+        "text": "Signs and wonders"
+      },
+      {
+        "id": "d",
+        "text": "Knowledge, wisdom, understanding"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 5:22-23: \"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\"",
+    "scriptureReference": "Galatians 5:22-23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "2ef1e1fb-58f1-4b50-9a69-06f45a615bd5",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "What does Paul say about sowing and reaping?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sow to flesh → corruption; sow to Spirit → eternal life"
+      },
+      {
+        "id": "b",
+        "text": "Sow money → get rich"
+      },
+      {
+        "id": "c",
+        "text": "Sow good works → earn salvation"
+      },
+      {
+        "id": "d",
+        "text": "Sow seed → get harvest"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 6:7-8: \"Do not be deceived: God is not mocked. For whatever one sows, that will he also reap. For the one who sows to his own flesh will from the flesh reap corruption, but the one who sows to the Spirit will from the Spirit reap eternal life.\"",
+    "scriptureReference": "Galatians 6:7-8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "08893846-c8dd-497e-ad7d-1bd952540880",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "What is the test of knowing God?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep his commandments"
+      },
+      {
+        "id": "b",
+        "text": "Have spiritual experiences"
+      },
+      {
+        "id": "c",
+        "text": "Speak in tongues"
+      },
+      {
+        "id": "d",
+        "text": "Give money"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 2:3: \"By this we know that we have come to know him, if we keep his commandments.\"",
+    "scriptureReference": "1 John 2:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "a32965cd-3be3-427f-a36a-3232516f19f1",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "What is the message from the beginning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Love one another"
+      },
+      {
+        "id": "b",
+        "text": "Believe in Jesus"
+      },
+      {
+        "id": "c",
+        "text": "Repent"
+      },
+      {
+        "id": "d",
+        "text": "Be baptized"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 3:11: \"For this is the message that you have heard from the beginning, that we should love one another.\"",
+    "scriptureReference": "1 John 3:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "e41d0162-a9cb-4414-98fa-614d7f8bbb0f",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "What is God?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light"
+      },
+      {
+        "id": "b",
+        "text": "Love"
+      },
+      {
+        "id": "c",
+        "text": "Both"
+      },
+      {
+        "id": "d",
+        "text": "Spirit"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "1 John 1:5: \"God is light, and in him is no darkness at all.\" 4:8: \"Anyone who does not love does not know God, because God is love.\" 4:16 repeats.",
+    "scriptureReference": "1 John 1:5; 4:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "4ae5584a-1605-4050-9a3d-f1c572c1e92c",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "medium",
+    "question": "How do we know we love God's children?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By loving God and obeying his commandments"
+      },
+      {
+        "id": "b",
+        "text": "By feelings"
+      },
+      {
+        "id": "c",
+        "text": "By church attendance"
+      },
+      {
+        "id": "d",
+        "text": "By giving"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 5:2: \"By this we know that we love the children of God, when we love God and obey his commandments.\"",
+    "scriptureReference": "1 John 5:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "a09a7c56-3905-4d35-863d-f5f2030bed78",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "What is the victory that overcomes the world?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Our faith"
+      },
+      {
+        "id": "b",
+        "text": "Our works"
+      },
+      {
+        "id": "c",
+        "text": "Our knowledge"
+      },
+      {
+        "id": "d",
+        "text": "Our love"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 5:4: \"For everyone who has been born of God overcomes the world. And this is the victory that has overcome the world—our faith.\"",
+    "scriptureReference": "1 John 5:4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "c1df06cc-cc15-4ce0-ac55-80f82ad7016b",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "hard",
+    "question": "What are the three that testify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spirit, water, blood"
+      },
+      {
+        "id": "b",
+        "text": "Father, Son, Spirit"
+      },
+      {
+        "id": "c",
+        "text": "Faith, hope, love"
+      },
+      {
+        "id": "d",
+        "text": "Law, prophets, writings"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 5:7-8: \"There are three that testify: the Spirit and the water and the blood; and these three agree.\" (Johannine Comma in KJV not in earliest manuscripts).",
+    "scriptureReference": "1 John 5:7-8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "0615e1dd-c76a-4d95-ae76-99a6503526a7",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "Who wrote the most psalms?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Moses"
+      },
+      {
+        "id": "c",
+        "text": "Asaph"
+      },
+      {
+        "id": "d",
+        "text": "Solomon"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "David is attributed with 73 psalms in the titles (though some debate exact number).",
+    "scriptureReference": "Psalm titles",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "9f7a583e-c47f-4e69-98de-b069723920bc",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "Which psalm is the longest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 23"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 51"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 119"
+      },
+      {
+        "id": "d",
+        "text": "Psalm 150"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Psalm 119 has 176 verses, an acrostic poem using all 22 Hebrew letters.",
+    "scriptureReference": "Psalm 119",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d8b0fb5d-052d-4f2a-8b05-4ac00bca7d4a",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "medium",
+    "question": "Which psalm is the shortest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 1"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 117"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 23"
+      },
+      {
+        "id": "d",
+        "text": "Psalm 150"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Psalm 117 has only 2 verses, the shortest chapter in the Bible.",
+    "scriptureReference": "Psalm 117",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "0c712860-72b5-46f8-89df-9f816419d324",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "What is Psalm 51 about?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Creation"
+      },
+      {
+        "id": "b",
+        "text": "David's repentance after Bathsheba"
+      },
+      {
+        "id": "c",
+        "text": "The Messiah"
+      },
+      {
+        "id": "d",
+        "text": "Praise"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Psalm 51 superscription: \"A Psalm of David, when Nathan the prophet went to him, after he had gone in to Bathsheba.\"",
+    "scriptureReference": "Psalm 51",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "73e2d104-8b14-4fa7-b423-872bbebaa370",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "Which psalm begins \"The Lord is my shepherd\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 1"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 23"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 51"
+      },
+      {
+        "id": "d",
+        "text": "Psalm 119"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Psalm 23:1: \"The Lord is my shepherd; I shall not want.\"",
+    "scriptureReference": "Psalm 23:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "95360c6c-6275-4fc7-9f57-002fb0c3ecca",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "hard",
+    "question": "Which psalm is a Messianic prophecy quoted in the New Testament?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psalm 2"
+      },
+      {
+        "id": "b",
+        "text": "Psalm 22"
+      },
+      {
+        "id": "c",
+        "text": "Psalm 110"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Psalm 2:7 (Heb 1:5; 5:5); Psalm 22 (crucifixion details); Psalm 110:1 (most quoted OT verse in NT - Matt 22:44; Heb 1:13).",
+    "scriptureReference": "Psalms 2, 22, 110",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "f03252b6-8163-42b6-a044-222f9c5b6b2a",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Psalms",
+    "topic": "psalms",
+    "difficulty": "easy",
+    "question": "What type of psalm is Psalm 150?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lament"
+      },
+      {
+        "id": "b",
+        "text": "Thanksgiving"
+      },
+      {
+        "id": "c",
+        "text": "Praise/Hallelujah"
+      },
+      {
+        "id": "d",
+        "text": "Wisdom"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Psalm 150 is the final psalm, a pure call to praise: \"Praise the Lord! Praise God in his sanctuary...\"",
+    "scriptureReference": "Psalm 150",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "psalms",
+      "psalms",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "ff3a4795-28b2-4b45-979b-cc40c9bf5d6f",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Who wrote most of Proverbs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Solomon"
+      },
+      {
+        "id": "c",
+        "text": "Hezekiah"
+      },
+      {
+        "id": "d",
+        "text": "Agur"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 1:1: \"The proverbs of Solomon, son of David, king of Israel.\" Also 10:1; 25:1 (Hezekiah's men copied).",
+    "scriptureReference": "Proverbs 1:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "0067d43d-9171-4f5a-8e5d-ec7924fbcc7f",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "What is the beginning of wisdom?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Knowledge"
+      },
+      {
+        "id": "b",
+        "text": "Fear of the Lord"
+      },
+      {
+        "id": "c",
+        "text": "Education"
+      },
+      {
+        "id": "d",
+        "text": "Experience"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 1:7: \"The fear of the Lord is the beginning of knowledge; fools despise wisdom and instruction.\"",
+    "scriptureReference": "Proverbs 1:7; 9:10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "1feb1110-1c01-4954-8dc6-d071d21005e0",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Complete: \"A soft answer turns away ______\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "anger"
+      },
+      {
+        "id": "b",
+        "text": "wrath"
+      },
+      {
+        "id": "c",
+        "text": "strife"
+      },
+      {
+        "id": "d",
+        "text": "all of the above"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 15:1: \"A soft answer turns away wrath, but a harsh word stirs up anger.\"",
+    "scriptureReference": "Proverbs 15:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "3418dd5b-b56e-4731-adb6-048c65df2409",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Complete: \"Pride goes before ______\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "a fall"
+      },
+      {
+        "id": "b",
+        "text": "destruction"
+      },
+      {
+        "id": "c",
+        "text": "shame"
+      },
+      {
+        "id": "d",
+        "text": "honor"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 16:18: \"Pride goes before destruction, and a haughty spirit before a fall.\"",
+    "scriptureReference": "Proverbs 16:18",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "4b0aa79e-0dfc-4c7f-80ad-2c85c91b0294",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Who is described in Proverbs 31?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A wise king"
+      },
+      {
+        "id": "b",
+        "text": "A virtuous woman"
+      },
+      {
+        "id": "c",
+        "text": "A fool"
+      },
+      {
+        "id": "d",
+        "text": "A lazy man"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 31:10: \"An excellent wife who can find? She is far more precious than jewels.\"",
+    "scriptureReference": "Proverbs 31:10-31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "5c23f9d4-4951-4163-81e6-a3681ffb02ed",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Proverbs",
+    "topic": "wisdom",
+    "difficulty": "medium",
+    "question": "What does \"iron sharpens iron\" refer to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blacksmithing"
+      },
+      {
+        "id": "b",
+        "text": "Friendship sharpening character"
+      },
+      {
+        "id": "c",
+        "text": "Warfare"
+      },
+      {
+        "id": "d",
+        "text": "Tools"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Proverbs 27:17: \"Iron sharpens iron, and one man sharpens another.\" Mutual edification among friends.",
+    "scriptureReference": "Proverbs 27:17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "proverbs",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "4d4b71ea-b3fa-483f-896c-17786390c8f2",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ecclesiastes",
+    "topic": "wisdom",
+    "difficulty": "medium",
+    "question": "Who is the \"Preacher\" (Qoheleth)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Solomon"
+      },
+      {
+        "id": "c",
+        "text": "Hezekiah"
+      },
+      {
+        "id": "d",
+        "text": "Unknown"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ecclesiastes 1:1: \"The words of the Preacher, the son of David, king in Jerusalem.\" Traditionally Solomon.",
+    "scriptureReference": "Ecclesiastes 1:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "ecclesiastes",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "1230530a-293c-4a38-af86-649400e73bb4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ecclesiastes",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "What is the key word/theme of Ecclesiastes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wisdom"
+      },
+      {
+        "id": "b",
+        "text": "Vanity (hevel)"
+      },
+      {
+        "id": "c",
+        "text": "Joy"
+      },
+      {
+        "id": "d",
+        "text": "Law"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ecclesiastes 1:2: \"Vanity of vanities, says the Preacher, vanity of vanities! All is vanity.\" (hevel = vapor/breath/futility).",
+    "scriptureReference": "Ecclesiastes 1:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "ecclesiastes",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "eea01a57-769b-45aa-adbd-89ea1c918165",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ecclesiastes",
+    "topic": "wisdom",
+    "difficulty": "easy",
+    "question": "Complete: \"There is a time for everything, and a season for ______\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "every activity under heaven"
+      },
+      {
+        "id": "b",
+        "text": "every purpose"
+      },
+      {
+        "id": "c",
+        "text": "every man"
+      },
+      {
+        "id": "d",
+        "text": "every work"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ecclesiastes 3:1: \"For everything there is a season, and a time for every matter under heaven.\"",
+    "scriptureReference": "Ecclesiastes 3:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "ecclesiastes",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "5e8452d0-3a27-46cc-9901-d3763fae7eeb",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ecclesiastes",
+    "topic": "wisdom",
+    "difficulty": "medium",
+    "question": "What is the conclusion of Ecclesiastes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eat, drink, be merry"
+      },
+      {
+        "id": "b",
+        "text": "Fear God and keep his commandments"
+      },
+      {
+        "id": "c",
+        "text": "All is meaningless"
+      },
+      {
+        "id": "d",
+        "text": "Wisdom is better than folly"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ecclesiastes 12:13-14: \"The end of the matter; all has been heard. Fear God and keep his commandments, for this is the whole duty of man.\"",
+    "scriptureReference": "Ecclesiastes 12:13-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "wisdom",
+      "ecclesiastes",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "0912411e-a8e4-4cb3-96af-706668fc4d54",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Song of Solomon",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "Who wrote Song of Solomon?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Solomon"
+      },
+      {
+        "id": "c",
+        "text": "Hezekiah"
+      },
+      {
+        "id": "d",
+        "text": "Unknown"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Song of Solomon 1:1: \"The Song of Songs, which is Solomon's.\"",
+    "scriptureReference": "Song of Solomon 1:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "song of solomon",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "c2402390-1a07-4591-bb82-e47c42e33d12",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Song of Solomon",
+    "topic": "love",
+    "difficulty": "medium",
+    "question": "What is the main theme?",
+    "options": [
+      {
+        "id": "a",
+        "text": "God's love for Israel"
+      },
+      {
+        "id": "b",
+        "text": "Marital love"
+      },
+      {
+        "id": "c",
+        "text": "Christ and the Church"
+      },
+      {
+        "id": "d",
+        "text": "All are valid interpretations"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Historically: marital love. Jewish interpretation: God and Israel. Christian interpretation: Christ and Church. All three are valid hermeneutical approaches.",
+    "scriptureReference": "Song of Solomon",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "song of solomon",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "c95681ca-df75-4fb0-84c6-666faa79f6b0",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What is the theme of Romans?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Justification by faith"
+      },
+      {
+        "id": "b",
+        "text": "The righteousness of God"
+      },
+      {
+        "id": "c",
+        "text": "Both A and B"
+      },
+      {
+        "id": "d",
+        "text": "Christian living"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Romans 1:16-17: \"The gospel... is the power of God for salvation... For in it the righteousness of God is revealed from faith for faith.\"",
+    "scriptureReference": "Romans 1:16-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "7169340d-7e45-4178-bf46-b769eabadce5",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What does Romans 3:23 say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All have sinned"
+      },
+      {
+        "id": "b",
+        "text": "All are justified"
+      },
+      {
+        "id": "c",
+        "text": "All will be saved"
+      },
+      {
+        "id": "d",
+        "text": "All are righteous"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Romans 3:23: \"For all have sinned and fall short of the glory of God.\"",
+    "scriptureReference": "Romans 3:23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "a9cc2583-382e-4183-be89-b8972d06ac4e",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "How are we justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By works"
+      },
+      {
+        "id": "b",
+        "text": "By faith"
+      },
+      {
+        "id": "c",
+        "text": "By baptism"
+      },
+      {
+        "id": "d",
+        "text": "By law"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Romans 3:28: \"We hold that one is justified by faith apart from works of the law.\" 5:1: \"Since we have been justified by faith, we have peace with God.\"",
+    "scriptureReference": "Romans 3:28; 5:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "af410459-f018-495f-9cef-ba79ba32e02d",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "medium",
+    "question": "Who is the example of justification by faith?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moses"
+      },
+      {
+        "id": "b",
+        "text": "Abraham"
+      },
+      {
+        "id": "c",
+        "text": "David"
+      },
+      {
+        "id": "d",
+        "text": "Noah"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Romans 4: Abraham believed God, and it was counted to him as righteousness (Gen 15:6). Before circumcision, before law.",
+    "scriptureReference": "Romans 4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "0c68fde8-ae3b-48b6-80e7-b7036294f887",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What does Romans 5:8 say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "God loves the righteous"
+      },
+      {
+        "id": "b",
+        "text": "Christ died for the ungodly"
+      },
+      {
+        "id": "c",
+        "text": "We must earn salvation"
+      },
+      {
+        "id": "d",
+        "text": "Sin is not serious"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Romans 5:8: \"But God shows his love for us in that while we were still sinners, Christ died for us.\"",
+    "scriptureReference": "Romans 5:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "42a34e98-e831-4cf8-9e23-c5c67db4c214",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "medium",
+    "question": "What are the two Adams in Romans 5?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adam and Noah"
+      },
+      {
+        "id": "b",
+        "text": "Adam and Abraham"
+      },
+      {
+        "id": "c",
+        "text": "Adam and Christ"
+      },
+      {
+        "id": "d",
+        "text": "Adam and Moses"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Romans 5:12-21: Adam = sin/death entered. Christ = grace/life. \"As in Adam all die, so in Christ shall all be made alive\" (1 Cor 15:22).",
+    "scriptureReference": "Romans 5:12-21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "4b5cd089-0a50-4987-804a-c7ba480a97d2",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What does Romans 6:23 say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The wages of sin is death"
+      },
+      {
+        "id": "b",
+        "text": "The gift of God is eternal life"
+      },
+      {
+        "id": "c",
+        "text": "Both"
+      },
+      {
+        "id": "d",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Romans 6:23: \"For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.\"",
+    "scriptureReference": "Romans 6:23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "c4d29b52-00c6-42c8-8c0c-6c1619202621",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "medium",
+    "question": "What is the struggle in Romans 7?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wanting to do good but doing evil"
+      },
+      {
+        "id": "b",
+        "text": "Faith vs works"
+      },
+      {
+        "id": "c",
+        "text": "Jew vs Gentile"
+      },
+      {
+        "id": "d",
+        "text": "Law vs grace"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Romans 7:15: \"For I do not understand my own actions. For I do not do what I want, but I do the very thing I hate.\"",
+    "scriptureReference": "Romans 7:15-25",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "74e0b8a3-54fe-4684-8394-fe419ec06401",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What is the key verse of Romans 8?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No condemnation"
+      },
+      {
+        "id": "b",
+        "text": "All things work together for good"
+      },
+      {
+        "id": "c",
+        "text": "More than conquerors"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Romans 8:1: \"There is therefore now no condemnation for those who are in Christ Jesus.\" 8:28: \"All things work together for good.\" 8:37: \"More than conquerors.\"",
+    "scriptureReference": "Romans 8:1,28,37",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "0e608f34-2740-45b7-92d8-087901d8e758",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Romans",
+    "topic": "salvation",
+    "difficulty": "easy",
+    "question": "What can separate us from God's love?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Death"
+      },
+      {
+        "id": "b",
+        "text": "Life"
+      },
+      {
+        "id": "c",
+        "text": "Angels"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Romans 8:38-39: \"Neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers... shall be able to separate us from the love of God in Christ Jesus our Lord.\"",
+    "scriptureReference": "Romans 8:38-39",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "salvation",
+      "romans",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "0bd89e1c-8f3f-486a-80fa-bde28bbc3892",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "easy",
+    "question": "What is the main issue in Galatians?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Judaizers requiring circumcision"
+      },
+      {
+        "id": "b",
+        "text": "Immorality"
+      },
+      {
+        "id": "c",
+        "text": "False teachers denying resurrection"
+      },
+      {
+        "id": "d",
+        "text": "Division over leaders"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 1:6-7: \"You are deserting him who called you in the grace of Christ and are turning to a different gospel... There are some who trouble you and want to distort the gospel of Christ.\"",
+    "scriptureReference": "Galatians 1:6-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "6180c23b-2f86-485d-b802-d3729b1efe8f",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "How did Paul receive the gospel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "From the apostles"
+      },
+      {
+        "id": "b",
+        "text": "By revelation of Jesus Christ"
+      },
+      {
+        "id": "c",
+        "text": "From Scripture"
+      },
+      {
+        "id": "d",
+        "text": "From Gamaliel"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Galatians 1:11-12: \"The gospel that was preached by me is not man's gospel... I received it through a revelation of Jesus Christ.\"",
+    "scriptureReference": "Galatians 1:11-12",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "23bbabbe-df37-4623-858f-bac59584a95b",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "easy",
+    "question": "What does Paul say about justification?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By faith in Christ, not works of law"
+      },
+      {
+        "id": "b",
+        "text": "By faith + works"
+      },
+      {
+        "id": "c",
+        "text": "By circumcision"
+      },
+      {
+        "id": "d",
+        "text": "By keeping feast days"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 2:16: \"We know that a person is not justified by works of the law but through faith in Jesus Christ... by works of the law no one will be justified.\"",
+    "scriptureReference": "Galatians 2:16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "b0c6fa51-b411-4a28-8d18-029618f5f8b4",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "easy",
+    "question": "What does \"I have been crucified with Christ\" mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "I died physically"
+      },
+      {
+        "id": "b",
+        "text": "My old self died; Christ lives in me"
+      },
+      {
+        "id": "c",
+        "text": "I am a martyr"
+      },
+      {
+        "id": "d",
+        "text": "I follow the cross"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Galatians 2:20: \"I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God.\"",
+    "scriptureReference": "Galatians 2:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "53a76cda-193f-473b-bc49-de0f2760de3e",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "What is the law's purpose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To save"
+      },
+      {
+        "id": "b",
+        "text": "To show sin, guardian until Christ"
+      },
+      {
+        "id": "c",
+        "text": "To give life"
+      },
+      {
+        "id": "d",
+        "text": "To replace faith"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Galatians 3:24: \"The law was our guardian until Christ came, in order that we might be justified by faith.\"",
+    "scriptureReference": "Galatians 3:19-25",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "0911ee0e-b207-4446-8e26-8bead2887170",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "What are the works of the flesh?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sexual immorality, idolatry, sorcery, enmity, strife, jealousy, anger, rivalries, dissensions, divisions, envy, drunkenness, orgies"
+      },
+      {
+        "id": "b",
+        "text": "Faith, hope, love"
+      },
+      {
+        "id": "c",
+        "text": "Prayer, fasting, giving"
+      },
+      {
+        "id": "d",
+        "text": "Baptism, communion, church attendance"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 5:19-21 lists the works of the flesh. Contrasted with fruit of the Spirit (5:22-23).",
+    "scriptureReference": "Galatians 5:19-21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "b81352f2-35ad-4e48-870f-364bbaac0b5b",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "easy",
+    "question": "What is the fruit of the Spirit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control"
+      },
+      {
+        "id": "b",
+        "text": "Gifts, talents, abilities"
+      },
+      {
+        "id": "c",
+        "text": "Signs and wonders"
+      },
+      {
+        "id": "d",
+        "text": "Knowledge, wisdom, understanding"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 5:22-23: \"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\"",
+    "scriptureReference": "Galatians 5:22-23",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "67575db2-e7ef-4ea6-b51b-f4fb74cb9751",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Galatians",
+    "topic": "grace",
+    "difficulty": "medium",
+    "question": "What does Paul say about sowing and reaping?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sow to flesh → corruption; sow to Spirit → eternal life"
+      },
+      {
+        "id": "b",
+        "text": "Sow money → get rich"
+      },
+      {
+        "id": "c",
+        "text": "Sow good works → earn salvation"
+      },
+      {
+        "id": "d",
+        "text": "Sow seed → get harvest"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Galatians 6:7-8: \"Do not be deceived: God is not mocked. For whatever one sows, that will he also reap. For the one who sows to his own flesh will from the flesh reap corruption, but the one who sows to the Spirit will from the Spirit reap eternal life.\"",
+    "scriptureReference": "Galatians 6:7-8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "grace",
+      "galatians",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "f6be72ba-bc79-4c43-bad0-8d15b03aae68",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "What is the test of knowing God?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep his commandments"
+      },
+      {
+        "id": "b",
+        "text": "Have spiritual experiences"
+      },
+      {
+        "id": "c",
+        "text": "Speak in tongues"
+      },
+      {
+        "id": "d",
+        "text": "Give money"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 2:3: \"By this we know that we have come to know him, if we keep his commandments.\"",
+    "scriptureReference": "1 John 2:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "723e9f62-56c4-44a0-98e1-94d81cc8d9c5",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "What is the message from the beginning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Love one another"
+      },
+      {
+        "id": "b",
+        "text": "Believe in Jesus"
+      },
+      {
+        "id": "c",
+        "text": "Repent"
+      },
+      {
+        "id": "d",
+        "text": "Be baptized"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 3:11: \"For this is the message that you have heard from the beginning, that we should love one another.\"",
+    "scriptureReference": "1 John 3:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "f7aaeb23-ebb3-436e-a0f0-34368dba9a7c",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "What is God?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light"
+      },
+      {
+        "id": "b",
+        "text": "Love"
+      },
+      {
+        "id": "c",
+        "text": "Both"
+      },
+      {
+        "id": "d",
+        "text": "Spirit"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "1 John 1:5: \"God is light, and in him is no darkness at all.\" 4:8: \"Anyone who does not love does not know God, because God is love.\" 4:16 repeats.",
+    "scriptureReference": "1 John 1:5; 4:8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "c20e2fec-e69f-4864-8bec-a0cb33002d68",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "medium",
+    "question": "How do we know we love God's children?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By loving God and obeying his commandments"
+      },
+      {
+        "id": "b",
+        "text": "By feelings"
+      },
+      {
+        "id": "c",
+        "text": "By church attendance"
+      },
+      {
+        "id": "d",
+        "text": "By giving"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 5:2: \"By this we know that we love the children of God, when we love God and obey his commandments.\"",
+    "scriptureReference": "1 John 5:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "ca0078ec-3518-4632-9f3c-e5762131673f",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "easy",
+    "question": "What is the victory that overcomes the world?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Our faith"
+      },
+      {
+        "id": "b",
+        "text": "Our works"
+      },
+      {
+        "id": "c",
+        "text": "Our knowledge"
+      },
+      {
+        "id": "d",
+        "text": "Our love"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 5:4: \"For everyone who has been born of God overcomes the world. And this is the victory that has overcome the world—our faith.\"",
+    "scriptureReference": "1 John 5:4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "166228eb-0567-4cb1-8a00-56bb72f58220",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "1 John",
+    "topic": "love",
+    "difficulty": "hard",
+    "question": "What are the three that testify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spirit, water, blood"
+      },
+      {
+        "id": "b",
+        "text": "Father, Son, Spirit"
+      },
+      {
+        "id": "c",
+        "text": "Faith, hope, love"
+      },
+      {
+        "id": "d",
+        "text": "Law, prophets, writings"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 John 5:7-8: \"There are three that testify: the Spirit and the water and the blood; and these three agree.\" (Johannine Comma in KJV not in earliest manuscripts).",
+    "scriptureReference": "1 John 5:7-8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "love",
+      "1 john",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  }
+]

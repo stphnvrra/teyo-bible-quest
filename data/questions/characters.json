@@ -1,0 +1,7477 @@
+[
+  {
+    "id": "7bc0e50b-09b8-41be-9610-498474f60a80",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "Who was the first man created by God?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adam"
+      },
+      {
+        "id": "b",
+        "text": "Noah"
+      },
+      {
+        "id": "c",
+        "text": "Abraham"
+      },
+      {
+        "id": "d",
+        "text": "Moses"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Adam was the first human created by God from the dust of the ground (Genesis 2:7). His name means 'man' or 'mankind' in Hebrew.",
+    "scriptureReference": "Genesis 2:7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "adam",
+      "creation",
+      "first-man"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "bcc503ee-ae48-436c-8af5-64f664e9f1c4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "Who was the mother of Isaac?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rebekah"
+      },
+      {
+        "id": "b",
+        "text": "Sarah"
+      },
+      {
+        "id": "c",
+        "text": "Hagar"
+      },
+      {
+        "id": "d",
+        "text": "Rachel"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Sarah (originally Sarai) was Abraham's wife and the mother of Isaac, born when she was 90 years old (Genesis 21:1-3).",
+    "scriptureReference": "Genesis 21:1-3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "sarah",
+      "isaac",
+      "abraham",
+      "patriarchs"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "9d201852-d570-438e-892b-2b5d48fe83d6",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Which son of Jacob was sold into slavery by his brothers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reuben"
+      },
+      {
+        "id": "b",
+        "text": "Joseph"
+      },
+      {
+        "id": "c",
+        "text": "Judah"
+      },
+      {
+        "id": "d",
+        "text": "Benjamin"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Joseph, Jacob's favorite son, was sold by his jealous brothers to Midianite traders who took him to Egypt (Genesis 37:28).",
+    "scriptureReference": "Genesis 37:28",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "joseph",
+      "jacob",
+      "slavery",
+      "egypt"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "148d9702-0909-4366-b6e2-cc386efb6a95",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "Who found baby Moses in the Nile River?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pharaoh's daughter"
+      },
+      {
+        "id": "b",
+        "text": "Miriam"
+      },
+      {
+        "id": "c",
+        "text": "Jochebed"
+      },
+      {
+        "id": "d",
+        "text": "Zipporah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Pharaoh's daughter discovered the basket with baby Moses among the reeds of the Nile and adopted him (Exodus 2:5-10).",
+    "scriptureReference": "Exodus 2:5-10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "pharaohs-daughter",
+      "nile"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "28d38a7f-44c5-4c10-9860-747bc9af0752",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Who anointed David as king?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Samuel"
+      },
+      {
+        "id": "b",
+        "text": "Saul"
+      },
+      {
+        "id": "c",
+        "text": "Nathan"
+      },
+      {
+        "id": "d",
+        "text": "Eli"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The prophet Samuel anointed David as king while he was still a shepherd boy, after God rejected Saul (1 Samuel 16:13).",
+    "scriptureReference": "1 Samuel 16:13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "samuel",
+      "anointing",
+      "king"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "fc988749-b309-40d9-b774-14d928a1ac45",
+    "type": "match_pairs",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Match each judge with their notable feat:",
+    "matchPairs": [
+      {
+        "left": "Samson",
+        "right": "Defeated Philistines with jawbone"
+      },
+      {
+        "left": "Gideon",
+        "right": "Defeated Midianites with 300 men"
+      },
+      {
+        "left": "Deborah",
+        "right": "Led Israel with Barak"
+      },
+      {
+        "left": "Ehud",
+        "right": "Assassinated Eglon with dagger"
+      }
+    ],
+    "explanation": "Samson killed 1,000 Philistines with a jawbone (Judges 15:15). Gideon defeated the Midianites with 300 men (Judges 7). Deborah was a prophetess who led with Barak (Judges 4). Ehud assassinated King Eglon (Judges 3:15-26).",
+    "scriptureReference": "Judges 3:15-26; 4:4-16; 7:1-25; 15:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "samson",
+      "gideon",
+      "deborah",
+      "ehud"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "50be6ac0-a697-43a2-a5e9-a505b176a873",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Who was Ruth's mother-in-law?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Naomi"
+      },
+      {
+        "id": "b",
+        "text": "Orpah"
+      },
+      {
+        "id": "c",
+        "text": "Hannah"
+      },
+      {
+        "id": "d",
+        "text": "Rachel"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Naomi was Ruth's mother-in-law. After their husbands died, Ruth famously declared, 'Where you go I will go' and stayed with Naomi (Ruth 1:16-17).",
+    "scriptureReference": "Ruth 1:16-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "ruth",
+      "naomi",
+      "women",
+      "loyalty"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "4336e847-6b57-4c3e-88fd-af80fb311331",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Luke",
+    "topic": "mary",
+    "difficulty": "easy",
+    "question": "Who was the mother of Jesus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mary"
+      },
+      {
+        "id": "b",
+        "text": "Martha"
+      },
+      {
+        "id": "c",
+        "text": "Elizabeth"
+      },
+      {
+        "id": "d",
+        "text": "Anna"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Mary, a virgin from Nazareth, was chosen by God to be the mother of Jesus through the Holy Spirit (Luke 1:26-38).",
+    "scriptureReference": "Luke 1:26-38",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "mary",
+      "jesus",
+      "virgin-birth",
+      "annunciation"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "b55c5714-dcbb-4697-a409-72eb2cb665d7",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "John",
+    "topic": "disciples",
+    "difficulty": "medium",
+    "question": "Which disciple was known as 'the disciple whom Jesus loved'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peter"
+      },
+      {
+        "id": "b",
+        "text": "John"
+      },
+      {
+        "id": "c",
+        "text": "James"
+      },
+      {
+        "id": "d",
+        "text": "Andrew"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "John refers to himself as 'the disciple whom Jesus loved' several times in his Gospel (John 13:23; 19:26; 20:2; 21:7,20).",
+    "scriptureReference": "John 13:23; 19:26; 20:2; 21:7,20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "john",
+      "disciple",
+      "beloved-disciple"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "3d132c12-ebf0-4b48-9bd4-c05a04619635",
+    "type": "true_false",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "Paul (Saul) was present at the stoning of Stephen.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 7:58 says 'the witnesses laid their coats at the feet of a young man named Saul.' Acts 8:1 adds 'And Saul approved of their killing him.'",
+    "scriptureReference": "Acts 7:58; 8:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "stephen",
+      "martyrdom",
+      "conversion"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "0aec8477-069b-409b-bb95-19e179a6a070",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "On which road did Paul encounter Jesus in a blinding light?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Road to Emmaus"
+      },
+      {
+        "id": "b",
+        "text": "Road to Damascus"
+      },
+      {
+        "id": "c",
+        "text": "Road to Jericho"
+      },
+      {
+        "id": "d",
+        "text": "Road to Gaza"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Saul (Paul) encountered the risen Jesus on the road to Damascus, where he was traveling to persecute Christians (Acts 9:1-9).",
+    "scriptureReference": "Acts 9:1-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "conversion",
+      "damascus-road"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "5d3113d6-684b-4be2-a472-2adc6bec8a78",
+    "type": "fill_blank",
+    "testament": "new",
+    "book": "John",
+    "topic": "peter",
+    "difficulty": "easy",
+    "question": "Jesus told Peter, 'Feed my ______.'",
+    "fillBlankOptions": [
+      "sheep",
+      "lambs",
+      "flock",
+      "people"
+    ],
+    "correctFillBlankIndex": 0,
+    "explanation": "After the resurrection, Jesus asked Peter three times 'Do you love me?' and each time commanded him to 'Feed my sheep' (John 21:15-17).",
+    "scriptureReference": "John 21:15-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "peter",
+      "restoration",
+      "feed-my-sheep"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "3e9df842-450f-4eec-a0ee-b654b418e262",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What was Abraham's original name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abram"
+      },
+      {
+        "id": "b",
+        "text": "Abraham"
+      },
+      {
+        "id": "c",
+        "text": "Abimelech"
+      },
+      {
+        "id": "d",
+        "text": "Amram"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 17:5: \"No longer shall your name be called Abram, but your name shall be Abraham.\"",
+    "scriptureReference": "Genesis 17:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "fc34dff2-ee95-4353-9104-7088b377764f",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Where was Abraham originally from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Haran"
+      },
+      {
+        "id": "b",
+        "text": "Ur of the Chaldeans"
+      },
+      {
+        "id": "c",
+        "text": "Canaan"
+      },
+      {
+        "id": "d",
+        "text": "Egypt"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 11:31: Terah took Abram from Ur of the Chaldeans to go to Canaan.",
+    "scriptureReference": "Genesis 11:31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "60117c14-2663-4c4f-b3fd-5854de28f8c5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "Who was Abraham's nephew?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lot"
+      },
+      {
+        "id": "b",
+        "text": "Isaac"
+      },
+      {
+        "id": "c",
+        "text": "Ishmael"
+      },
+      {
+        "id": "d",
+        "text": "Jacob"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 12:5: Abram took Sarai his wife and Lot his brother's son.",
+    "scriptureReference": "Genesis 12:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "79cfab1b-8176-480a-9735-19b27128d4e5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "How old was Abraham when Isaac was born?",
+    "options": [
+      {
+        "id": "a",
+        "text": "90"
+      },
+      {
+        "id": "b",
+        "text": "100"
+      },
+      {
+        "id": "c",
+        "text": "75"
+      },
+      {
+        "id": "d",
+        "text": "86"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 21:5: \"Abraham was a hundred years old when his son Isaac was born to him.\"",
+    "scriptureReference": "Genesis 21:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "fa592fa0-cb2f-48fd-8a62-421c9be59b82",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "Who was Hagar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abraham's wife"
+      },
+      {
+        "id": "b",
+        "text": "Sarah's servant"
+      },
+      {
+        "id": "c",
+        "text": "Lot's wife"
+      },
+      {
+        "id": "d",
+        "text": "Pharaoh's daughter"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 16:1: \"Now Sarai, Abram's wife, had borne him no children. She had a female Egyptian servant whose name was Hagar.\"",
+    "scriptureReference": "Genesis 16:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "6a47a1c8-0080-4e8e-b3e1-fa41c3b342e5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What was the name of Abraham and Hagar's son?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Isaac"
+      },
+      {
+        "id": "b",
+        "text": "Ishmael"
+      },
+      {
+        "id": "c",
+        "text": "Jacob"
+      },
+      {
+        "id": "d",
+        "text": "Esau"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 16:15: \"And Hagar bore Abram a son, and Abram called the name of his son, whom Hagar bore, Ishmael.\"",
+    "scriptureReference": "Genesis 16:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "9aab6787-9ddd-4221-b6d1-720dddbbdc31",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "On which mountain did Abraham offer Isaac?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mount Sinai"
+      },
+      {
+        "id": "b",
+        "text": "Mount Moriah"
+      },
+      {
+        "id": "c",
+        "text": "Mount Carmel"
+      },
+      {
+        "id": "d",
+        "text": "Mount Zion"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 22:2: God told Abraham to go to the land of Moriah and offer Isaac on one of the mountains there.",
+    "scriptureReference": "Genesis 22:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "277b0616-a63a-463e-99b1-04ba92a495a4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "Who did Isaac marry?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rebekah"
+      },
+      {
+        "id": "b",
+        "text": "Rachel"
+      },
+      {
+        "id": "c",
+        "text": "Leah"
+      },
+      {
+        "id": "d",
+        "text": "Miriam"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 24:67: \"And Isaac brought her into his mother Sarah's tent, and took Rebekah, and she became his wife.\"",
+    "scriptureReference": "Genesis 24:67",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "6a405f84-8d09-43bb-8213-cfcbec75ca8e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "How old was Isaac when he married Rebekah?",
+    "options": [
+      {
+        "id": "a",
+        "text": "20"
+      },
+      {
+        "id": "b",
+        "text": "30"
+      },
+      {
+        "id": "c",
+        "text": "40"
+      },
+      {
+        "id": "d",
+        "text": "50"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Genesis 25:20: \"Isaac was forty years old when he took Rebekah... to be his wife.\"",
+    "scriptureReference": "Genesis 25:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "3191c44c-c42b-45e8-988e-e4341dde48bd",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What were the names of Isaac and Rebekah's twin sons?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jacob and Esau"
+      },
+      {
+        "id": "b",
+        "text": "Cain and Abel"
+      },
+      {
+        "id": "c",
+        "text": "Perez and Zerah"
+      },
+      {
+        "id": "d",
+        "text": "Manasseh and Ephraim"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 25:24-26: Rebekah gave birth to twins, Esau (first) and Jacob (second).",
+    "scriptureReference": "Genesis 25:24-26",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "267ff731-8176-4f03-b135-3fc57cec51f6",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What did Jacob buy from Esau for a bowl of stew?",
+    "options": [
+      {
+        "id": "a",
+        "text": "His birthright"
+      },
+      {
+        "id": "b",
+        "text": "His blessing"
+      },
+      {
+        "id": "c",
+        "text": "His land"
+      },
+      {
+        "id": "d",
+        "text": "His bow"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 25:31-33: Jacob said, \"Sell me your birthright now.\" Esau said, \"I am about to die; of what use is a birthright to me?\"",
+    "scriptureReference": "Genesis 25:29-34",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "9664ef52-a257-4544-9ea8-52a103f71dcb",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Who helped Jacob deceive Isaac to get the blessing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rebekah"
+      },
+      {
+        "id": "b",
+        "text": "Rachel"
+      },
+      {
+        "id": "c",
+        "text": "Leah"
+      },
+      {
+        "id": "d",
+        "text": "Deborah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 27:5-17: Rebekah overheard Isaac telling Esau to hunt game for a blessing meal, and she instructed Jacob to deceive his father.",
+    "scriptureReference": "Genesis 27:5-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "31e9e1ca-89ff-4571-b57d-1f438eade5ad",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Where did Jacob flee to escape Esau's anger?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Egypt"
+      },
+      {
+        "id": "b",
+        "text": "Haran"
+      },
+      {
+        "id": "c",
+        "text": "Moab"
+      },
+      {
+        "id": "d",
+        "text": "Midian"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 27:43: Rebekah told Jacob to flee to her brother Laban in Haran.",
+    "scriptureReference": "Genesis 27:43",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "028d0e3e-f711-467d-837a-7c95f6f8f8d6",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "How many years did Jacob work for Rachel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "7"
+      },
+      {
+        "id": "b",
+        "text": "14"
+      },
+      {
+        "id": "c",
+        "text": "21"
+      },
+      {
+        "id": "d",
+        "text": "10"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 29:20,30: Jacob served 7 years for Rachel, was given Leah instead, then served another 7 years for Rachel (total 14).",
+    "scriptureReference": "Genesis 29:18-30",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "4e6ce2c0-b94c-4ce1-a655-5313f366e24b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "What was the name of Jacob's firstborn son?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Joseph"
+      },
+      {
+        "id": "b",
+        "text": "Reuben"
+      },
+      {
+        "id": "c",
+        "text": "Judah"
+      },
+      {
+        "id": "d",
+        "text": "Benjamin"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 29:32: \"Leah conceived and bore a son, and she called his name Reuben.\"",
+    "scriptureReference": "Genesis 29:32",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "fb6d9d6a-7e00-42fe-8c90-e3bce04c2d5b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What did Joseph's brothers do to him?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Killed him"
+      },
+      {
+        "id": "b",
+        "text": "Sold him into slavery"
+      },
+      {
+        "id": "c",
+        "text": "Imprisoned him"
+      },
+      {
+        "id": "d",
+        "text": "Exiled him"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 37:28: \"Then Midianite traders passed by. And they drew Joseph up and lifted him out of the pit, and sold him to the Ishmaelites for twenty shekels of silver.\"",
+    "scriptureReference": "Genesis 37:28",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "5b6624d1-2a9e-475b-bbc9-72c9b40bba29",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Who falsely accused Joseph in Egypt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Potiphar"
+      },
+      {
+        "id": "b",
+        "text": "Potiphar's wife"
+      },
+      {
+        "id": "c",
+        "text": "The baker"
+      },
+      {
+        "id": "d",
+        "text": "The cupbearer"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 39:7-20: Potiphar's wife tried to seduce Joseph, and when he refused, she falsely accused him of assault.",
+    "scriptureReference": "Genesis 39:7-20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "6eb3c204-71be-4d39-8094-7ce2686bcaae",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "What position did Joseph hold in Egypt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Priest"
+      },
+      {
+        "id": "b",
+        "text": "Vizier (second in command)"
+      },
+      {
+        "id": "c",
+        "text": "General"
+      },
+      {
+        "id": "d",
+        "text": "Treasurer"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 41:40: Pharaoh said to Joseph, \"You shall be over my house, and all my people shall order themselves as you command. Only as regards the throne will I be greater than you.\"",
+    "scriptureReference": "Genesis 41:40-44",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.796Z",
+    "updatedAt": "2026-12-15T12:24:43.796Z"
+  },
+  {
+    "id": "0bf9dd29-999c-4ee2-81bd-fa3e2dc928e5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "How many years of plenty and famine did Joseph predict?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 and 3"
+      },
+      {
+        "id": "b",
+        "text": "7 and 7"
+      },
+      {
+        "id": "c",
+        "text": "5 and 5"
+      },
+      {
+        "id": "d",
+        "text": "10 and 10"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 41:29-30: \"Seven years of great plenty... after them seven years of famine.\"",
+    "scriptureReference": "Genesis 41:29-30",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "98b9fb6d-9d8f-4a06-aa3a-6eb3996754fa",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "hard",
+    "question": "Which brother offered to stay in Benjamin's place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reuben"
+      },
+      {
+        "id": "b",
+        "text": "Judah"
+      },
+      {
+        "id": "c",
+        "text": "Levi"
+      },
+      {
+        "id": "d",
+        "text": "Simeon"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 44:33: \"Now therefore, please let your servant remain instead of the boy as a servant to my lord.\" This was Judah.",
+    "scriptureReference": "Genesis 44:33",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "9959d10e-8056-4727-bd9e-a40fd2b08301",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "medium",
+    "question": "Who were Moses' parents?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amram and Jochebed"
+      },
+      {
+        "id": "b",
+        "text": "Aaron and Miriam"
+      },
+      {
+        "id": "c",
+        "text": "Levi and Kohath"
+      },
+      {
+        "id": "d",
+        "text": "Jacob and Leah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 6:20: \"Amram took as his wife Jochebed his father's sister, and she bore him Aaron and Moses.\"",
+    "scriptureReference": "Exodus 6:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "83fa13d0-b7e5-4f2e-8724-b882f582ca47",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "What was Moses' sister's name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Miriam"
+      },
+      {
+        "id": "b",
+        "text": "Rachel"
+      },
+      {
+        "id": "c",
+        "text": "Deborah"
+      },
+      {
+        "id": "d",
+        "text": "Hannah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 15:20: \"Then Miriam the prophetess, the sister of Aaron, took a tambourine in her hand.\"",
+    "scriptureReference": "Exodus 15:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "25e9be27-e3c1-4398-9305-80e579f25a35",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "What was Moses' brother's name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aaron"
+      },
+      {
+        "id": "b",
+        "text": "Joshua"
+      },
+      {
+        "id": "c",
+        "text": "Caleb"
+      },
+      {
+        "id": "d",
+        "text": "Nadab"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 4:14: \"Is there not Aaron, your brother, the Levite? I know that he can speak well.\"",
+    "scriptureReference": "Exodus 4:14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "6590a10e-19a7-4600-847e-45a3bd3a2129",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "Where did Moses flee after killing the Egyptian?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Midian"
+      },
+      {
+        "id": "b",
+        "text": "Canaan"
+      },
+      {
+        "id": "c",
+        "text": "Edom"
+      },
+      {
+        "id": "d",
+        "text": "Moab"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 2:15: \"Moses fled from Pharaoh and stayed in the land of Midian.\"",
+    "scriptureReference": "Exodus 2:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "8628fa69-9e56-4d8e-92c2-8c46a50eaaef",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "Who was Moses' wife?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zipporah"
+      },
+      {
+        "id": "b",
+        "text": "Ruth"
+      },
+      {
+        "id": "c",
+        "text": "Rahab"
+      },
+      {
+        "id": "d",
+        "text": "Deborah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 2:21: \"Moses was content to dwell with the man, and he gave Moses his daughter Zipporah.\"",
+    "scriptureReference": "Exodus 2:21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "58935094-6b5d-41f2-94fc-4cf4486449a9",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "What was the burning bush not consumed by?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fire"
+      },
+      {
+        "id": "b",
+        "text": "Wind"
+      },
+      {
+        "id": "c",
+        "text": "Water"
+      },
+      {
+        "id": "d",
+        "text": "Time"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 3:2: \"The angel of the Lord appeared to him in a flame of fire out of the midst of a bush. He looked, and behold, the bush was burning, yet it was not consumed.\"",
+    "scriptureReference": "Exodus 3:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "a7e1dcb0-7eba-49bb-b3ad-738745df3120",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "medium",
+    "question": "What name did God reveal to Moses at the burning bush?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elohim"
+      },
+      {
+        "id": "b",
+        "text": "YHWH (I AM WHO I AM)"
+      },
+      {
+        "id": "c",
+        "text": "Adonai"
+      },
+      {
+        "id": "d",
+        "text": "El Shaddai"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Exodus 3:14: \"God said to Moses, \"I AM WHO I AM.\" And he said, \"Say this to the people of Israel: 'I AM has sent me to you.'\"",
+    "scriptureReference": "Exodus 3:14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "4558ff7b-ee39-4f7a-b95c-43b82f91681a",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "medium",
+    "question": "What sign did God give Moses to prove he was sent by God?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staff turning into serpent"
+      },
+      {
+        "id": "b",
+        "text": "Water into blood"
+      },
+      {
+        "id": "c",
+        "text": "Both of these"
+      },
+      {
+        "id": "d",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Exodus 4:1-9: God gave Moses three signs: staff to serpent, hand leprous/healed, water to blood.",
+    "scriptureReference": "Exodus 4:1-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "56e6eaf1-1d6a-4186-bcd8-98c636401968",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "hard",
+    "question": "Who was the Pharaoh of the Exodus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ramses II"
+      },
+      {
+        "id": "b",
+        "text": "The Bible doesn't name him"
+      },
+      {
+        "id": "c",
+        "text": "Tutankhamun"
+      },
+      {
+        "id": "d",
+        "text": "Thutmose III"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The Bible never names the Pharaoh of the Exodus. Ramses II is a common scholarly proposal but not biblically stated.",
+    "scriptureReference": "Exodus 1-12",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "dbc31250-6dcb-43fa-9ab8-3167bafa502d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "What was the final plague on Egypt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Darkness"
+      },
+      {
+        "id": "b",
+        "text": "Locusts"
+      },
+      {
+        "id": "c",
+        "text": "Death of firstborn"
+      },
+      {
+        "id": "d",
+        "text": "Hail"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Exodus 11:5: \"Every firstborn in the land of Egypt shall die.\" Exodus 12:29-30 describes its fulfillment.",
+    "scriptureReference": "Exodus 11-12",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "24aed032-8b14-4805-bacb-a46477eab894",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "What was the cycle repeated in Judges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sin, oppression, repentance, deliverance"
+      },
+      {
+        "id": "b",
+        "text": "War, peace, war, peace"
+      },
+      {
+        "id": "c",
+        "text": "Kings, judges, kings, judges"
+      },
+      {
+        "id": "d",
+        "text": "Plenty, famine, plenty, famine"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Judges 2:11-19 describes the cycle: Israel sins → God gives them to enemies → They cry out → God raises a judge → Land has rest → Judge dies → Israel sins again.",
+    "scriptureReference": "Judges 2:11-19",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "b1cd5fe6-42d4-4bbf-b18b-060efcf61bdd",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Who was the first judge of Israel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ehud"
+      },
+      {
+        "id": "b",
+        "text": "Othniel"
+      },
+      {
+        "id": "c",
+        "text": "Deborah"
+      },
+      {
+        "id": "d",
+        "text": "Gideon"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Judges 3:9-10: \"The Lord raised up a deliverer for the people of Israel, who saved them, Othniel the son of Kenaz, Caleb's younger brother.\"",
+    "scriptureReference": "Judges 3:9-11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "ed9dfc6d-ede3-417f-bb26-d28e673bcb78",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Which judge was left-handed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ehud"
+      },
+      {
+        "id": "b",
+        "text": "Shamgar"
+      },
+      {
+        "id": "c",
+        "text": "Gideon"
+      },
+      {
+        "id": "d",
+        "text": "Samson"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Judges 3:15: \"Ehud... a left-handed man.\" He used this to assassinate King Eglon of Moab.",
+    "scriptureReference": "Judges 3:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "d6fc2bfc-3c89-4377-8045-0e3de1aca43d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "What did Gideon use to confirm God's call?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dream"
+      },
+      {
+        "id": "b",
+        "text": "A fleece"
+      },
+      {
+        "id": "c",
+        "text": "Urim and Thummim"
+      },
+      {
+        "id": "d",
+        "text": "A prophet"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Judges 6:36-40: Gideon asked for dew on the fleece only, then dew on ground only with fleece dry.",
+    "scriptureReference": "Judges 6:36-40",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "70453ddf-48c6-4b53-b2e0-3da0fb24b323",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "easy",
+    "question": "How many men did Gideon take to battle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "300"
+      },
+      {
+        "id": "b",
+        "text": "3000"
+      },
+      {
+        "id": "c",
+        "text": "30000"
+      },
+      {
+        "id": "d",
+        "text": "32000"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Judges 7:7: \"With the 300 men who lapped I will save you and give the Midianites into your hand.\" God reduced from 32,000 to 300.",
+    "scriptureReference": "Judges 7:7-8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "0dd4fa99-2de3-4185-b8c3-4110279a740c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "easy",
+    "question": "What was Samson's source of strength?",
+    "options": [
+      {
+        "id": "a",
+        "text": "His muscles"
+      },
+      {
+        "id": "b",
+        "text": "His uncut hair (Nazirite vow)"
+      },
+      {
+        "id": "c",
+        "text": "His weapons"
+      },
+      {
+        "id": "d",
+        "text": "His anger"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Judges 13:5: \"The boy shall be a Nazirite to God from the womb.\" Judges 16:17: \"A razor has never come upon my head, for I have been a Nazirite to God from my mother's womb.\"",
+    "scriptureReference": "Judges 13:5; 16:17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "f80bc80f-e876-476f-86cb-a7366d3c73ad",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Who cut Samson's hair?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delilah"
+      },
+      {
+        "id": "b",
+        "text": "A Philistine soldier"
+      },
+      {
+        "id": "c",
+        "text": "A barber"
+      },
+      {
+        "id": "d",
+        "text": "Delilah's servant"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Judges 16:19: \"She made him sleep on her knees. And she called a man and had him shave off the seven locks of his head.\"",
+    "scriptureReference": "Judges 16:19",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "24c81b38-ceb3-4a9d-b0d7-672efd9f80ce",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "easy",
+    "question": "What was Samson's final act?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Killed 1000 with jawbone"
+      },
+      {
+        "id": "b",
+        "text": "Caught foxes"
+      },
+      {
+        "id": "c",
+        "text": "Pushed apart temple pillars"
+      },
+      {
+        "id": "d",
+        "text": "Escaped from Gaza"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Judges 16:30: \"Samson said, \"Let me die with the Philistines.\" Then he bowed with all his strength, and the house fell upon the lords and upon all the people.\"",
+    "scriptureReference": "Judges 16:28-30",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "92ada384-a30f-46bb-b73c-2c9570c2b8ae",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "easy",
+    "question": "Which woman was a judge and prophetess?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ruth"
+      },
+      {
+        "id": "b",
+        "text": "Deborah"
+      },
+      {
+        "id": "c",
+        "text": "Jael"
+      },
+      {
+        "id": "d",
+        "text": "Hannah"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Judges 4:4: \"Now Deborah, a prophetess, the wife of Lappidoth, was judging Israel at that time.\"",
+    "scriptureReference": "Judges 4:4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "a44c5af0-5749-431c-982e-2d278ea73ef0",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Who killed Sisera, commander of Canaanite army?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Barak"
+      },
+      {
+        "id": "b",
+        "text": "Deborah"
+      },
+      {
+        "id": "c",
+        "text": "Jael"
+      },
+      {
+        "id": "d",
+        "text": "Ehud"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Judges 4:21: \"Jael... took a tent peg and took a hammer in her hand... drove the peg into his temple until it went down into the ground.\"",
+    "scriptureReference": "Judges 4:21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "f58cb46c-d5f3-4c70-ab16-3622d4907fe5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Where was Naomi's family from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bethlehem"
+      },
+      {
+        "id": "b",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "c",
+        "text": "Moab"
+      },
+      {
+        "id": "d",
+        "text": "Nazareth"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ruth 1:1-2: \"In the days when the judges ruled there was a famine in the land, and a man of Bethlehem in Judah went to sojourn in Moab.\"",
+    "scriptureReference": "Ruth 1:1-2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "f9e0cc12-1f4d-4df1-89be-15cc1e0f5f77",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Why did Naomi and her family go to Moab?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To visit relatives"
+      },
+      {
+        "id": "b",
+        "text": "Famine in Bethlehem"
+      },
+      {
+        "id": "c",
+        "text": "War"
+      },
+      {
+        "id": "d",
+        "text": "Trade"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ruth 1:1: \"There was a famine in the land\" of Judah.",
+    "scriptureReference": "Ruth 1:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "e724114e-6d02-4d61-9ae2-cf3c60a80a5c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "What did Ruth say to Naomi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Your God will be my God\""
+      },
+      {
+        "id": "b",
+        "text": "\"Where you go I will go\""
+      },
+      {
+        "id": "c",
+        "text": "\"Your people shall be my people\""
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Ruth 1:16-17: \"Where you go I will go, and where you lodge I will lodge. Your people shall be my people, and your God my God.\"",
+    "scriptureReference": "Ruth 1:16-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "234e9300-05e7-4c56-a5e5-2a6dc01a1d54",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Who was Boaz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Naomi's brother"
+      },
+      {
+        "id": "b",
+        "text": "A relative of Naomi's husband"
+      },
+      {
+        "id": "c",
+        "text": "Ruth's father"
+      },
+      {
+        "id": "d",
+        "text": "A Moabite king"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ruth 2:1: \"Naomi had a relative of her husband's, a worthy man of the clan of Elimelech, whose name was Boaz.\"",
+    "scriptureReference": "Ruth 2:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "cecc2e79-4ee7-4ffd-ae5c-68ae015dcdc6",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "medium",
+    "question": "What is a kinsman-redeemer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A king"
+      },
+      {
+        "id": "b",
+        "text": "A relative who buys back family property/marries widow"
+      },
+      {
+        "id": "c",
+        "text": "A priest"
+      },
+      {
+        "id": "d",
+        "text": "A judge"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ruth 3:9: \"I am Ruth, your servant. Spread your wings over your servant, for you are a redeemer.\" The kinsman-redeemer protected family line and property.",
+    "scriptureReference": "Ruth 3:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "35d3b7fc-3fde-4e9a-8efa-727dafb765bc",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Who was the son of Ruth and Boaz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obed"
+      },
+      {
+        "id": "b",
+        "text": "Jesse"
+      },
+      {
+        "id": "c",
+        "text": "David"
+      },
+      {
+        "id": "d",
+        "text": "Solomon"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ruth 4:17: \"The women of the neighborhood gave him a name, saying, \"A son has been born to Naomi.\" They named him Obed.\"",
+    "scriptureReference": "Ruth 4:17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "84c6e320-423b-4d3c-afff-4789c303230e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "medium",
+    "question": "What is Ruth's significance in Jesus' genealogy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "She was a Jew"
+      },
+      {
+        "id": "b",
+        "text": "She was a Moabite woman included in Messiah's line"
+      },
+      {
+        "id": "c",
+        "text": "She was a prophetess"
+      },
+      {
+        "id": "d",
+        "text": "She was David's mother"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 1:5: \"Boaz the father of Obed by Ruth.\" Ruth, a Moabite, is one of four women (Tamar, Rahab, Ruth, Bathsheba) in Jesus' genealogy.",
+    "scriptureReference": "Matthew 1:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "8897235b-2f9e-44d1-a184-f367c1d59a21",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "What was David's occupation before becoming king?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shepherd"
+      },
+      {
+        "id": "b",
+        "text": "Soldier"
+      },
+      {
+        "id": "c",
+        "text": "Priest"
+      },
+      {
+        "id": "d",
+        "text": "Farmer"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Samuel 16:11: \"Samuel said to Jesse, \"Are all your sons here?\" And he said, \"There remains yet the youngest, but behold, he is keeping the sheep.\"",
+    "scriptureReference": "1 Samuel 16:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "8034b3c6-6d66-4e54-9a2c-d20f4871fa43",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "Who was David's best friend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jonathan"
+      },
+      {
+        "id": "b",
+        "text": "Abner"
+      },
+      {
+        "id": "c",
+        "text": "Joab"
+      },
+      {
+        "id": "d",
+        "text": "Mephibosheth"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Samuel 18:1: \"The soul of Jonathan was knit to the soul of David, and Jonathan loved him as his own soul.\"",
+    "scriptureReference": "1 Samuel 18:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "e6fb9679-de09-4a9c-83fa-854dd78702c2",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "What did David use to defeat Goliath?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sword"
+      },
+      {
+        "id": "b",
+        "text": "Spear"
+      },
+      {
+        "id": "c",
+        "text": "Sling and stone"
+      },
+      {
+        "id": "d",
+        "text": "Bow and arrow"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "1 Samuel 17:40, 49: David took his staff, chose five smooth stones, put them in his shepherd's pouch, and used his sling.",
+    "scriptureReference": "1 Samuel 17:40, 49",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "e48aa820-91f8-49ec-80dc-961334fdbdc7",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Where did David spare Saul's life the first time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cave at En Gedi"
+      },
+      {
+        "id": "b",
+        "text": "Hill of Hachilah"
+      },
+      {
+        "id": "c",
+        "text": "Wilderness of Ziph"
+      },
+      {
+        "id": "d",
+        "text": "Nob"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Samuel 24:3-7: Saul entered a cave at En Gedi to relieve himself; David cut off a corner of his robe but spared his life.",
+    "scriptureReference": "1 Samuel 24:3-7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "02584f19-1c93-446b-a282-b1d23e88b14b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Where did David spare Saul's life the second time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cave at En Gedi"
+      },
+      {
+        "id": "b",
+        "text": "Hill of Hachilah"
+      },
+      {
+        "id": "c",
+        "text": "Wilderness of Ziph"
+      },
+      {
+        "id": "d",
+        "text": "Nob"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Samuel 26: David and Abishai went to Saul's camp at Hachilah at night; David took Saul's spear and water jar but spared him.",
+    "scriptureReference": "1 Samuel 26",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "c8b6e90e-d974-419f-82de-cdb6d7a8d572",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Who was Abigail?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David's wife"
+      },
+      {
+        "id": "b",
+        "text": "Nabal's wife who became David's wife"
+      },
+      {
+        "id": "c",
+        "text": "Saul's daughter"
+      },
+      {
+        "id": "d",
+        "text": "A prophetess"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Samuel 25: Abigail, wife of foolish Nabal, interceded for her household. After Nabal died, she became David's wife.",
+    "scriptureReference": "1 Samuel 25",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "5637cb9b-be0d-4922-a6f7-3fa218ab90ea",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "What city did David make his capital?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hebron"
+      },
+      {
+        "id": "b",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "c",
+        "text": "Bethlehem"
+      },
+      {
+        "id": "d",
+        "text": "Gibeah"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Samuel 5:6-10: David captured Jerusalem (Jebus) from the Jebusites and made it his capital, the City of David.",
+    "scriptureReference": "2 Samuel 5:6-10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "b34dcd1a-074b-45c4-81fe-52a28e34826e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "What was David's great sin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adultery with Bathsheba and murder of Uriah"
+      },
+      {
+        "id": "b",
+        "text": "Numbering the people"
+      },
+      {
+        "id": "c",
+        "text": "Both of these"
+      },
+      {
+        "id": "d",
+        "text": "Building the temple"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "2 Samuel 11: David committed adultery with Bathsheba and arranged Uriah's death. 2 Samuel 24: David took a census against God's will.",
+    "scriptureReference": "2 Samuel 11; 24",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "c2c64dea-d9c6-44b1-a84e-66227ab5c3d8",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "Which prophet confronted David about his sin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nathan"
+      },
+      {
+        "id": "b",
+        "text": "Gad"
+      },
+      {
+        "id": "c",
+        "text": "Samuel"
+      },
+      {
+        "id": "d",
+        "text": "Ahijah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "2 Samuel 12:1: \"The Lord sent Nathan to David. He came to him and said...\" Nathan told the parable of the rich man and poor man's lamb.",
+    "scriptureReference": "2 Samuel 12:1-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "a4ccbe9e-41b7-44e2-909e-fad0785c5c49",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "What was David's response to Nathan's rebuke?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anger"
+      },
+      {
+        "id": "b",
+        "text": "Denial"
+      },
+      {
+        "id": "c",
+        "text": "\"I have sinned against the Lord\""
+      },
+      {
+        "id": "d",
+        "text": "Fled"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "2 Samuel 12:13: \"David said to Nathan, \"I have sinned against the Lord.\" And Nathan said to David, \"The Lord also has put away your sin; you shall not die.\"",
+    "scriptureReference": "2 Samuel 12:13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "10d76575-44a9-4f60-9a40-81c160d5a8be",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "Who was David's son who tried to usurp the throne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Absalom"
+      },
+      {
+        "id": "b",
+        "text": "Amnon"
+      },
+      {
+        "id": "c",
+        "text": "Adonijah"
+      },
+      {
+        "id": "d",
+        "text": "Solomon"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "2 Samuel 15:10: \"Absalom sent secret messengers... saying, \"Absalom is king at Hebron.\"",
+    "scriptureReference": "2 Samuel 15-18",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "11ad533c-a96c-4938-b492-17be8f3d383f",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Who killed Absalom?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Joab"
+      },
+      {
+        "id": "c",
+        "text": "Absalom's mule"
+      },
+      {
+        "id": "d",
+        "text": "A soldier"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Samuel 18:14: \"Joab took three javelins in his hand and thrust them into the heart of Absalom while he was still alive in the oak.\"",
+    "scriptureReference": "2 Samuel 18:14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "b4ca4b1c-c361-4366-bf7d-637b29c1e334",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "easy",
+    "question": "Who succeeded David as king?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adonijah"
+      },
+      {
+        "id": "b",
+        "text": "Solomon"
+      },
+      {
+        "id": "c",
+        "text": "Absalom"
+      },
+      {
+        "id": "d",
+        "text": "Nathan"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 1:39-40: Zadok anointed Solomon; the people rejoiced. 1 Kings 2:12: \"Solomon sat on the throne of David his father, and his kingdom was firmly established.\"",
+    "scriptureReference": "1 Kings 1-2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "e8c7236f-4630-49d2-b227-72ebc10be49f",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "easy",
+    "question": "What did Solomon ask God for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Long life"
+      },
+      {
+        "id": "b",
+        "text": "Riches"
+      },
+      {
+        "id": "c",
+        "text": "Wisdom"
+      },
+      {
+        "id": "d",
+        "text": "Victory over enemies"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "1 Kings 3:9: \"Give your servant therefore an understanding mind to govern your people, that I may discern between good and evil.\"",
+    "scriptureReference": "1 Kings 3:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "ead28106-29fc-4a93-bd05-1056cf142e2b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "easy",
+    "question": "What famous judgment demonstrated Solomon's wisdom?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two women and a baby"
+      },
+      {
+        "id": "b",
+        "text": "Two men and a field"
+      },
+      {
+        "id": "c",
+        "text": "A dispute over water"
+      },
+      {
+        "id": "d",
+        "text": "A boundary dispute"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 3:16-28: Two women claimed the same living baby. Solomon said to cut the baby in half; the real mother said to give it to the other woman.",
+    "scriptureReference": "1 Kings 3:16-28",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "2ddb6dd4-8605-446e-8eae-ebe8a423b3ae",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "easy",
+    "question": "What did Solomon build?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Temple in Jerusalem"
+      },
+      {
+        "id": "b",
+        "text": "A palace in Egypt"
+      },
+      {
+        "id": "c",
+        "text": "A wall around Israel"
+      },
+      {
+        "id": "d",
+        "text": "A fleet of ships"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 6:1: \"In the four hundred and eightieth year after the people of Israel came out of Egypt... he began to build the house of the Lord.\"",
+    "scriptureReference": "1 Kings 6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "0396073e-397d-4c0a-883c-745cb3ed19b5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "medium",
+    "question": "How many wives and concubines did Solomon have?",
+    "options": [
+      {
+        "id": "a",
+        "text": "100"
+      },
+      {
+        "id": "b",
+        "text": "700 wives and 300 concubines"
+      },
+      {
+        "id": "c",
+        "text": "300"
+      },
+      {
+        "id": "d",
+        "text": "1000"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 11:3: \"He had 700 wives, who were princesses, and 300 concubines. And his wives turned away his heart.\"",
+    "scriptureReference": "1 Kings 11:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "f84c6b1d-9f9a-40da-96c3-96a1e07648f8",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "medium",
+    "question": "Who was the Queen of Sheba?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solomon's wife"
+      },
+      {
+        "id": "b",
+        "text": "A visitor who tested his wisdom"
+      },
+      {
+        "id": "c",
+        "text": "A prophetess"
+      },
+      {
+        "id": "d",
+        "text": "An enemy queen"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 10:1: \"The queen of Sheba heard of the fame of Solomon... she came to test him with hard questions.\"",
+    "scriptureReference": "1 Kings 10:1-13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "098c0f54-3db8-46f0-8aee-37997b88de8d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "medium",
+    "question": "Where was Elijah from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tishbe in Gilead"
+      },
+      {
+        "id": "b",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "c",
+        "text": "Samaria"
+      },
+      {
+        "id": "d",
+        "text": "Bethel"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 17:1: \"Elijah the Tishbite, of Tishbe in Gilead.\"",
+    "scriptureReference": "1 Kings 17:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "64ceb23d-9edc-4d2c-8155-384998d93781",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "easy",
+    "question": "What did Elijah predict to Ahab?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Victory in war"
+      },
+      {
+        "id": "b",
+        "text": "A severe drought"
+      },
+      {
+        "id": "c",
+        "text": "A great flood"
+      },
+      {
+        "id": "d",
+        "text": "A plague"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 17:1: \"As the Lord, the God of Israel, lives, before whom I stand, there shall be neither dew nor rain these years, except by my word.\"",
+    "scriptureReference": "1 Kings 17:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "19b33270-d4b7-4155-b91f-81be9fe1d39b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "medium",
+    "question": "How was Elijah fed during the drought?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By ravens"
+      },
+      {
+        "id": "b",
+        "text": "By a widow"
+      },
+      {
+        "id": "c",
+        "text": "By angels"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "1 Kings 17:4: Ravens brought bread and meat. 1 Kings 17:9-16: A widow at Zarephath fed him from her jar of flour and jug of oil that never ran out.",
+    "scriptureReference": "1 Kings 17:2-16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "198ffd34-e465-4ae8-aa54-29ffdf07e1fd",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "easy",
+    "question": "What happened on Mount Carmel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elijah called fire from heaven"
+      },
+      {
+        "id": "b",
+        "text": "Elijah ascended to heaven"
+      },
+      {
+        "id": "c",
+        "text": "Elijah met God in a cave"
+      },
+      {
+        "id": "d",
+        "text": "Elijah anointed Elisha"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 18:38: \"The fire of the Lord fell and consumed the burnt offering and the wood and the stones and the dust, and licked up the water in the trench.\"",
+    "scriptureReference": "1 Kings 18",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "6917d0c2-92fc-4a7d-8ccb-354251e8680d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "easy",
+    "question": "How did Elijah go to heaven?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Died of old age"
+      },
+      {
+        "id": "b",
+        "text": "In a chariot of fire"
+      },
+      {
+        "id": "c",
+        "text": "Was buried by Elisha"
+      },
+      {
+        "id": "d",
+        "text": "Disappeared"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 2:11: \"Behold, chariots of fire and horses of fire separated the two of them. And Elijah went up by a whirlwind into heaven.\"",
+    "scriptureReference": "2 Kings 2:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "fcde87ce-51ba-4a18-b47e-923c7900c9b9",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "easy",
+    "question": "Who was Elisha?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elijah's servant who became his successor"
+      },
+      {
+        "id": "b",
+        "text": "Elijah's brother"
+      },
+      {
+        "id": "c",
+        "text": "A king of Israel"
+      },
+      {
+        "id": "d",
+        "text": "A priest"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 19:19-21: Elijah found Elisha plowing, threw his cloak on him, and Elisha followed as his attendant and successor.",
+    "scriptureReference": "1 Kings 19:19-21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "5a55acb6-6170-4635-8cc4-4968e960e484",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "medium",
+    "question": "What did Elisha ask from Elijah?",
+    "options": [
+      {
+        "id": "a",
+        "text": "His cloak"
+      },
+      {
+        "id": "b",
+        "text": "A double portion of his spirit"
+      },
+      {
+        "id": "c",
+        "text": "His mantle"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 2:9: \"Please let there be a double portion of your spirit on me.\" Elijah said it was a hard thing but would happen if Elisha saw him taken.",
+    "scriptureReference": "2 Kings 2:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "54b28cd9-fff6-4765-8a88-46b61d87e493",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "medium",
+    "question": "What miracle did Elisha do with a widow's oil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turned water to oil"
+      },
+      {
+        "id": "b",
+        "text": "Multiplied oil to pay debts"
+      },
+      {
+        "id": "c",
+        "text": "Healed oil"
+      },
+      {
+        "id": "d",
+        "text": "Found oil"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 4:6: \"When the vessels were full, she said to her son, \"Bring me another vessel.\" And he said, \"There is not another.\" Then the oil stopped flowing.\"",
+    "scriptureReference": "2 Kings 4:1-7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "8e575cc7-a67d-4652-b33f-47236287216b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "medium",
+    "question": "Who did Elisha raise from the dead?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A widow's son"
+      },
+      {
+        "id": "b",
+        "text": "The Shunammite woman's son"
+      },
+      {
+        "id": "c",
+        "text": "A prophet"
+      },
+      {
+        "id": "d",
+        "text": "Naaman"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 4:34-35: Elisha lay on the child, \"and the child sneezed seven times, and the child opened his eyes.\"",
+    "scriptureReference": "2 Kings 4:18-37",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "a7c5af6b-2261-4703-a7eb-ece7d0e1fac5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "easy",
+    "question": "Who was Naaman?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A king of Israel"
+      },
+      {
+        "id": "b",
+        "text": "Commander of Syrian army with leprosy"
+      },
+      {
+        "id": "c",
+        "text": "A prophet"
+      },
+      {
+        "id": "d",
+        "text": "Elisha's servant"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 5:1: \"Naaman, commander of the army of the king of Syria... was a mighty man... but he was a leper.\"",
+    "scriptureReference": "2 Kings 5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "54bba65e-80bd-4653-9090-2aef34127e5d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "easy",
+    "question": "What did Elisha tell Naaman to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wash in the Jordan 7 times"
+      },
+      {
+        "id": "b",
+        "text": "Sacrifice a lamb"
+      },
+      {
+        "id": "c",
+        "text": "Pray for 40 days"
+      },
+      {
+        "id": "d",
+        "text": "Give money"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "2 Kings 5:10: \"Go and wash in the Jordan seven times, and your flesh shall be restored, and you shall be clean.\"",
+    "scriptureReference": "2 Kings 5:10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "2ceb2486-d2e3-4ace-ade3-2fb75e8d7658",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "medium",
+    "question": "What happened to the ax head that fell in the water?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lost forever"
+      },
+      {
+        "id": "b",
+        "text": "Elisha made it float"
+      },
+      {
+        "id": "c",
+        "text": "A fish swallowed it"
+      },
+      {
+        "id": "d",
+        "text": "Elisha bought a new one"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 6:6-7: \"He cut off a stick and threw it in there and made the iron float... He said, \"Take it up.\" So he reached out his hand and took it.\"",
+    "scriptureReference": "2 Kings 6:5-7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.797Z",
+    "updatedAt": "2026-12-15T12:24:43.797Z"
+  },
+  {
+    "id": "20d64389-f63e-48a6-98f0-db62d18e02eb",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "Where was Paul from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "b",
+        "text": "Tarsus in Cilicia"
+      },
+      {
+        "id": "c",
+        "text": "Damascus"
+      },
+      {
+        "id": "d",
+        "text": "Antioch"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 21:39: \"I am a Jew, from Tarsus in Cilicia, a citizen of no obscure city.\"",
+    "scriptureReference": "Acts 21:39; 22:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "2ae1dec8-2c68-4c9f-a1ee-02b3e469f10d",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "What was Paul's Roman name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paulus"
+      },
+      {
+        "id": "b",
+        "text": "Saul"
+      },
+      {
+        "id": "c",
+        "text": "Silas"
+      },
+      {
+        "id": "d",
+        "text": "Sergius"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 13:9: \"But Saul, who was also called Paul...\" Saul = Hebrew name, Paul = Roman name.",
+    "scriptureReference": "Acts 13:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "fc699b7f-99ca-438a-8f94-3dd52654b893",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "Who accompanied Paul on his first missionary journey?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Barnabas"
+      },
+      {
+        "id": "b",
+        "text": "Silas"
+      },
+      {
+        "id": "c",
+        "text": "Timothy"
+      },
+      {
+        "id": "d",
+        "text": "Luke"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 13:2: \"Set apart for me Barnabas and Saul for the work to which I have called them.\"",
+    "scriptureReference": "Acts 13:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "0abb7b9a-d958-46d6-bb0f-16136d7d92d0",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "Where were they first called Christians?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "b",
+        "text": "Antioch"
+      },
+      {
+        "id": "c",
+        "text": "Ephesus"
+      },
+      {
+        "id": "d",
+        "text": "Rome"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 11:26: \"In Antioch the disciples were first called Christians.\"",
+    "scriptureReference": "Acts 11:26",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "f42d2bf4-5a9e-4301-a30c-815877322a11",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "What happened at Lystra?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paul was stoned"
+      },
+      {
+        "id": "b",
+        "text": "Paul healed a lame man"
+      },
+      {
+        "id": "c",
+        "text": "Both A and B"
+      },
+      {
+        "id": "d",
+        "text": "They were worshipped as gods"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Acts 14:11: Crowd called them gods (Zeus/Hermes) after healing lame man. Acts 14:19: Jews from Antioch/Iconium stoned Paul.",
+    "scriptureReference": "Acts 14:8-20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "0650b440-5537-4266-b36e-9efdeccf17f9",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "What was the Jerusalem Council about?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Circumcision for Gentiles"
+      },
+      {
+        "id": "b",
+        "text": "Food laws"
+      },
+      {
+        "id": "c",
+        "text": "Sabbath"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 15:1: \"Some men came down from Judea... \"Unless you are circumcised according to the custom of Moses, you cannot be saved.\" Council decided Gentiles don't need circumcision.",
+    "scriptureReference": "Acts 15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "cab1c193-6d0d-4eff-aa1b-dc5e18e5b288",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "What happened at Philippi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lydia converted"
+      },
+      {
+        "id": "b",
+        "text": "Earthquake opened prison"
+      },
+      {
+        "id": "c",
+        "text": "Jailer converted"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Acts 16:14-15: Lydia converted. 16:25-34: Earthquake, jailer converted. First European church.",
+    "scriptureReference": "Acts 16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "7fc4053f-4878-44a0-96b0-1eb9a90bab24",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "Where did Paul preach to philosophers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Athens (Areopagus)"
+      },
+      {
+        "id": "b",
+        "text": "Corinth"
+      },
+      {
+        "id": "c",
+        "text": "Ephesus"
+      },
+      {
+        "id": "d",
+        "text": "Rome"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 17:22: \"Paul, standing in the midst of the Areopagus, said: \"Men of Athens, I perceive that in every way you are very religious.\"",
+    "scriptureReference": "Acts 17:16-34",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "c6af9f38-e8bd-4ce0-8086-0866b5de3432",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "How long did Paul stay in Ephesus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "6 months"
+      },
+      {
+        "id": "b",
+        "text": "1 year"
+      },
+      {
+        "id": "c",
+        "text": "2 years"
+      },
+      {
+        "id": "d",
+        "text": "3 years"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Acts 19:10: \"This continued for two years, so that all the residents of Asia heard the word of the Lord, both Jews and Greeks.\"",
+    "scriptureReference": "Acts 19:10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "baf198ff-cd21-4342-b01c-f74bc9df2fe0",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "What happened to Paul in Jerusalem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arrested"
+      },
+      {
+        "id": "b",
+        "text": "Welcomed"
+      },
+      {
+        "id": "c",
+        "text": "Preached freely"
+      },
+      {
+        "id": "d",
+        "text": "Left immediately"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 21:27-36: Jews from Asia stirred up crowd, seized Paul, tried to kill him. Roman commander rescued him.",
+    "scriptureReference": "Acts 21:27-36",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "94fd58f6-24c4-400c-a75a-8c377a2ea00c",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "Where did Paul appeal to Caesar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "b",
+        "text": "Caesarea"
+      },
+      {
+        "id": "c",
+        "text": "Rome"
+      },
+      {
+        "id": "d",
+        "text": "Ephesus"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 25:11: \"I appeal to Caesar.\" Festus said, \"To Caesar you have gone.\"",
+    "scriptureReference": "Acts 25:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "e412b125-d8b0-4c52-8270-a1cd9f90a386",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "What happened on the voyage to Rome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shipwreck"
+      },
+      {
+        "id": "b",
+        "text": "Smooth sailing"
+      },
+      {
+        "id": "c",
+        "text": "Mutiny"
+      },
+      {
+        "id": "d",
+        "text": "Pirates"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 27: Storm, shipwreck on Malta. All 276 aboard survived. Paul encouraged them, healed many on Malta.",
+    "scriptureReference": "Acts 27",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "0e7b4612-4ed8-4dbb-9772-bf06e340397d",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "How does Acts end?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paul dies"
+      },
+      {
+        "id": "b",
+        "text": "Paul released"
+      },
+      {
+        "id": "c",
+        "text": "Paul under house arrest in Rome, preaching freely"
+      },
+      {
+        "id": "d",
+        "text": "Paul goes to Spain"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Acts 28:30-31: \"He lived there two whole years at his own expense, and welcomed all who came to him, proclaiming the kingdom of God and teaching about the Lord Jesus Christ with all boldness and without hindrance.\"",
+    "scriptureReference": "Acts 28:30-31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:24:43.798Z",
+    "updatedAt": "2026-12-15T12:24:43.798Z"
+  },
+  {
+    "id": "41ba8eee-a157-415e-b99b-9d3c15d0fba3",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What was Abraham's original name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abram"
+      },
+      {
+        "id": "b",
+        "text": "Abraham"
+      },
+      {
+        "id": "c",
+        "text": "Abimelech"
+      },
+      {
+        "id": "d",
+        "text": "Amram"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 17:5: \"No longer shall your name be called Abram, but your name shall be Abraham.\"",
+    "scriptureReference": "Genesis 17:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "8ef588b4-0e9a-4d2a-822e-ac70eb9283e9",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Where was Abraham originally from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Haran"
+      },
+      {
+        "id": "b",
+        "text": "Ur of the Chaldeans"
+      },
+      {
+        "id": "c",
+        "text": "Canaan"
+      },
+      {
+        "id": "d",
+        "text": "Egypt"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 11:31: Terah took Abram from Ur of the Chaldeans to go to Canaan.",
+    "scriptureReference": "Genesis 11:31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "4b615738-b5c5-4cd5-a42f-7dd97556deca",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "Who was Abraham's nephew?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lot"
+      },
+      {
+        "id": "b",
+        "text": "Isaac"
+      },
+      {
+        "id": "c",
+        "text": "Ishmael"
+      },
+      {
+        "id": "d",
+        "text": "Jacob"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 12:5: Abram took Sarai his wife and Lot his brother's son.",
+    "scriptureReference": "Genesis 12:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "984f35b4-0644-4cd1-9338-10a8afb1d652",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "How old was Abraham when Isaac was born?",
+    "options": [
+      {
+        "id": "a",
+        "text": "90"
+      },
+      {
+        "id": "b",
+        "text": "100"
+      },
+      {
+        "id": "c",
+        "text": "75"
+      },
+      {
+        "id": "d",
+        "text": "86"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 21:5: \"Abraham was a hundred years old when his son Isaac was born to him.\"",
+    "scriptureReference": "Genesis 21:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d4246dd7-fddc-4645-978a-8f560986ab2a",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "Who was Hagar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abraham's wife"
+      },
+      {
+        "id": "b",
+        "text": "Sarah's servant"
+      },
+      {
+        "id": "c",
+        "text": "Lot's wife"
+      },
+      {
+        "id": "d",
+        "text": "Pharaoh's daughter"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 16:1: \"Now Sarai, Abram's wife, had borne him no children. She had a female Egyptian servant whose name was Hagar.\"",
+    "scriptureReference": "Genesis 16:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "0e9bfb36-b31a-445b-9488-eae8d07c91bb",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What was the name of Abraham and Hagar's son?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Isaac"
+      },
+      {
+        "id": "b",
+        "text": "Ishmael"
+      },
+      {
+        "id": "c",
+        "text": "Jacob"
+      },
+      {
+        "id": "d",
+        "text": "Esau"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 16:15: \"And Hagar bore Abram a son, and Abram called the name of his son, whom Hagar bore, Ishmael.\"",
+    "scriptureReference": "Genesis 16:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "045caaa6-8a76-4fe3-b225-cc583901ee58",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "On which mountain did Abraham offer Isaac?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mount Sinai"
+      },
+      {
+        "id": "b",
+        "text": "Mount Moriah"
+      },
+      {
+        "id": "c",
+        "text": "Mount Carmel"
+      },
+      {
+        "id": "d",
+        "text": "Mount Zion"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 22:2: God told Abraham to go to the land of Moriah and offer Isaac on one of the mountains there.",
+    "scriptureReference": "Genesis 22:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "53938054-b7da-4ac2-987f-30afce8a8d03",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "Who did Isaac marry?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rebekah"
+      },
+      {
+        "id": "b",
+        "text": "Rachel"
+      },
+      {
+        "id": "c",
+        "text": "Leah"
+      },
+      {
+        "id": "d",
+        "text": "Miriam"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 24:67: \"And Isaac brought her into his mother Sarah's tent, and took Rebekah, and she became his wife.\"",
+    "scriptureReference": "Genesis 24:67",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "13385752-94f2-47f5-8ea6-c5816021a75b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "How old was Isaac when he married Rebekah?",
+    "options": [
+      {
+        "id": "a",
+        "text": "20"
+      },
+      {
+        "id": "b",
+        "text": "30"
+      },
+      {
+        "id": "c",
+        "text": "40"
+      },
+      {
+        "id": "d",
+        "text": "50"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Genesis 25:20: \"Isaac was forty years old when he took Rebekah... to be his wife.\"",
+    "scriptureReference": "Genesis 25:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "5fefe61b-a971-4483-b105-f4cf066f6b9a",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What were the names of Isaac and Rebekah's twin sons?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jacob and Esau"
+      },
+      {
+        "id": "b",
+        "text": "Cain and Abel"
+      },
+      {
+        "id": "c",
+        "text": "Perez and Zerah"
+      },
+      {
+        "id": "d",
+        "text": "Manasseh and Ephraim"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 25:24-26: Rebekah gave birth to twins, Esau (first) and Jacob (second).",
+    "scriptureReference": "Genesis 25:24-26",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "28f4dc8c-6429-40d8-8d34-896e0a8def0d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What did Jacob buy from Esau for a bowl of stew?",
+    "options": [
+      {
+        "id": "a",
+        "text": "His birthright"
+      },
+      {
+        "id": "b",
+        "text": "His blessing"
+      },
+      {
+        "id": "c",
+        "text": "His land"
+      },
+      {
+        "id": "d",
+        "text": "His bow"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 25:31-33: Jacob said, \"Sell me your birthright now.\" Esau said, \"I am about to die; of what use is a birthright to me?\"",
+    "scriptureReference": "Genesis 25:29-34",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "cd6ff603-1cf1-468f-8ed1-57e66f7818b1",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Who helped Jacob deceive Isaac to get the blessing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rebekah"
+      },
+      {
+        "id": "b",
+        "text": "Rachel"
+      },
+      {
+        "id": "c",
+        "text": "Leah"
+      },
+      {
+        "id": "d",
+        "text": "Deborah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Genesis 27:5-17: Rebekah overheard Isaac telling Esau to hunt game for a blessing meal, and she instructed Jacob to deceive his father.",
+    "scriptureReference": "Genesis 27:5-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "f2f6ecae-eac4-47c2-a16e-0f2b3a24ca8d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Where did Jacob flee to escape Esau's anger?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Egypt"
+      },
+      {
+        "id": "b",
+        "text": "Haran"
+      },
+      {
+        "id": "c",
+        "text": "Moab"
+      },
+      {
+        "id": "d",
+        "text": "Midian"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 27:43: Rebekah told Jacob to flee to her brother Laban in Haran.",
+    "scriptureReference": "Genesis 27:43",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "7154331e-7471-4403-9f3d-9f8dde7a9022",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "How many years did Jacob work for Rachel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "7"
+      },
+      {
+        "id": "b",
+        "text": "14"
+      },
+      {
+        "id": "c",
+        "text": "21"
+      },
+      {
+        "id": "d",
+        "text": "10"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 29:20,30: Jacob served 7 years for Rachel, was given Leah instead, then served another 7 years for Rachel (total 14).",
+    "scriptureReference": "Genesis 29:18-30",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d0613b85-788e-4950-bed8-7aa0f34a241b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "What was the name of Jacob's firstborn son?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Joseph"
+      },
+      {
+        "id": "b",
+        "text": "Reuben"
+      },
+      {
+        "id": "c",
+        "text": "Judah"
+      },
+      {
+        "id": "d",
+        "text": "Benjamin"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 29:32: \"Leah conceived and bore a son, and she called his name Reuben.\"",
+    "scriptureReference": "Genesis 29:32",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "0b12f0c6-d05d-406f-a3c5-0aa481ee0a02",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "easy",
+    "question": "What did Joseph's brothers do to him?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Killed him"
+      },
+      {
+        "id": "b",
+        "text": "Sold him into slavery"
+      },
+      {
+        "id": "c",
+        "text": "Imprisoned him"
+      },
+      {
+        "id": "d",
+        "text": "Exiled him"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 37:28: \"Then Midianite traders passed by. And they drew Joseph up and lifted him out of the pit, and sold him to the Ishmaelites for twenty shekels of silver.\"",
+    "scriptureReference": "Genesis 37:28",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "99a5e1be-1be1-48e8-bd4c-d899703cd578",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "Who falsely accused Joseph in Egypt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Potiphar"
+      },
+      {
+        "id": "b",
+        "text": "Potiphar's wife"
+      },
+      {
+        "id": "c",
+        "text": "The baker"
+      },
+      {
+        "id": "d",
+        "text": "The cupbearer"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 39:7-20: Potiphar's wife tried to seduce Joseph, and when he refused, she falsely accused him of assault.",
+    "scriptureReference": "Genesis 39:7-20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "fa2f1f1b-a062-4848-bde5-6b1da708c78b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "What position did Joseph hold in Egypt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Priest"
+      },
+      {
+        "id": "b",
+        "text": "Vizier (second in command)"
+      },
+      {
+        "id": "c",
+        "text": "General"
+      },
+      {
+        "id": "d",
+        "text": "Treasurer"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 41:40: Pharaoh said to Joseph, \"You shall be over my house, and all my people shall order themselves as you command. Only as regards the throne will I be greater than you.\"",
+    "scriptureReference": "Genesis 41:40-44",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "c10b7f09-b9bb-4ce9-889b-d92c68d38c9c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "medium",
+    "question": "How many years of plenty and famine did Joseph predict?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 and 3"
+      },
+      {
+        "id": "b",
+        "text": "7 and 7"
+      },
+      {
+        "id": "c",
+        "text": "5 and 5"
+      },
+      {
+        "id": "d",
+        "text": "10 and 10"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 41:29-30: \"Seven years of great plenty... after them seven years of famine.\"",
+    "scriptureReference": "Genesis 41:29-30",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d9e78f12-433b-41d3-9ce3-849d9528938b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Genesis",
+    "topic": "patriarchs",
+    "difficulty": "hard",
+    "question": "Which brother offered to stay in Benjamin's place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reuben"
+      },
+      {
+        "id": "b",
+        "text": "Judah"
+      },
+      {
+        "id": "c",
+        "text": "Levi"
+      },
+      {
+        "id": "d",
+        "text": "Simeon"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Genesis 44:33: \"Now therefore, please let your servant remain instead of the boy as a servant to my lord.\" This was Judah.",
+    "scriptureReference": "Genesis 44:33",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "patriarchs",
+      "genesis",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "6084cfc7-4a82-4111-bfcc-497abbafb883",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "medium",
+    "question": "Who were Moses' parents?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amram and Jochebed"
+      },
+      {
+        "id": "b",
+        "text": "Aaron and Miriam"
+      },
+      {
+        "id": "c",
+        "text": "Levi and Kohath"
+      },
+      {
+        "id": "d",
+        "text": "Jacob and Leah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 6:20: \"Amram took as his wife Jochebed his father's sister, and she bore him Aaron and Moses.\"",
+    "scriptureReference": "Exodus 6:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "37a1b3fd-5673-41cb-b29c-44fb264f1277",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "What was Moses' sister's name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Miriam"
+      },
+      {
+        "id": "b",
+        "text": "Rachel"
+      },
+      {
+        "id": "c",
+        "text": "Deborah"
+      },
+      {
+        "id": "d",
+        "text": "Hannah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 15:20: \"Then Miriam the prophetess, the sister of Aaron, took a tambourine in her hand.\"",
+    "scriptureReference": "Exodus 15:20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "83c0e667-a083-4447-b8ae-efa6c55bec7e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "What was Moses' brother's name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aaron"
+      },
+      {
+        "id": "b",
+        "text": "Joshua"
+      },
+      {
+        "id": "c",
+        "text": "Caleb"
+      },
+      {
+        "id": "d",
+        "text": "Nadab"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 4:14: \"Is there not Aaron, your brother, the Levite? I know that he can speak well.\"",
+    "scriptureReference": "Exodus 4:14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "f786a962-ebb9-4487-80c0-3a0f349f55d5",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "Where did Moses flee after killing the Egyptian?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Midian"
+      },
+      {
+        "id": "b",
+        "text": "Canaan"
+      },
+      {
+        "id": "c",
+        "text": "Edom"
+      },
+      {
+        "id": "d",
+        "text": "Moab"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 2:15: \"Moses fled from Pharaoh and stayed in the land of Midian.\"",
+    "scriptureReference": "Exodus 2:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "cdba9735-2ba1-4588-915d-0854720a4096",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "Who was Moses' wife?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zipporah"
+      },
+      {
+        "id": "b",
+        "text": "Ruth"
+      },
+      {
+        "id": "c",
+        "text": "Rahab"
+      },
+      {
+        "id": "d",
+        "text": "Deborah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 2:21: \"Moses was content to dwell with the man, and he gave Moses his daughter Zipporah.\"",
+    "scriptureReference": "Exodus 2:21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "488438fb-6918-4119-a56a-34126a08449e",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "What was the burning bush not consumed by?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fire"
+      },
+      {
+        "id": "b",
+        "text": "Wind"
+      },
+      {
+        "id": "c",
+        "text": "Water"
+      },
+      {
+        "id": "d",
+        "text": "Time"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exodus 3:2: \"The angel of the Lord appeared to him in a flame of fire out of the midst of a bush. He looked, and behold, the bush was burning, yet it was not consumed.\"",
+    "scriptureReference": "Exodus 3:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "77d9642d-ba87-4bf1-aa66-43e1072b81fa",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "medium",
+    "question": "What name did God reveal to Moses at the burning bush?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elohim"
+      },
+      {
+        "id": "b",
+        "text": "YHWH (I AM WHO I AM)"
+      },
+      {
+        "id": "c",
+        "text": "Adonai"
+      },
+      {
+        "id": "d",
+        "text": "El Shaddai"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Exodus 3:14: \"God said to Moses, \"I AM WHO I AM.\" And he said, \"Say this to the people of Israel: 'I AM has sent me to you.'\"",
+    "scriptureReference": "Exodus 3:14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "103cde01-8396-4093-925f-5fabeceb4f16",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "medium",
+    "question": "What sign did God give Moses to prove he was sent by God?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staff turning into serpent"
+      },
+      {
+        "id": "b",
+        "text": "Water into blood"
+      },
+      {
+        "id": "c",
+        "text": "Both of these"
+      },
+      {
+        "id": "d",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Exodus 4:1-9: God gave Moses three signs: staff to serpent, hand leprous/healed, water to blood.",
+    "scriptureReference": "Exodus 4:1-9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "c4a022e9-161c-4d58-a5d6-41251c4dd1ac",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "hard",
+    "question": "Who was the Pharaoh of the Exodus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ramses II"
+      },
+      {
+        "id": "b",
+        "text": "The Bible doesn't name him"
+      },
+      {
+        "id": "c",
+        "text": "Tutankhamun"
+      },
+      {
+        "id": "d",
+        "text": "Thutmose III"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The Bible never names the Pharaoh of the Exodus. Ramses II is a common scholarly proposal but not biblically stated.",
+    "scriptureReference": "Exodus 1-12",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "hard"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "f5787682-0b9a-4187-9e4e-5c9f60eacd3f",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Exodus",
+    "topic": "moses",
+    "difficulty": "easy",
+    "question": "What was the final plague on Egypt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Darkness"
+      },
+      {
+        "id": "b",
+        "text": "Locusts"
+      },
+      {
+        "id": "c",
+        "text": "Death of firstborn"
+      },
+      {
+        "id": "d",
+        "text": "Hail"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Exodus 11:5: \"Every firstborn in the land of Egypt shall die.\" Exodus 12:29-30 describes its fulfillment.",
+    "scriptureReference": "Exodus 11-12",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "moses",
+      "exodus",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "97a43374-7f6e-42d7-9937-528269eddb07",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "What was the cycle repeated in Judges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sin, oppression, repentance, deliverance"
+      },
+      {
+        "id": "b",
+        "text": "War, peace, war, peace"
+      },
+      {
+        "id": "c",
+        "text": "Kings, judges, kings, judges"
+      },
+      {
+        "id": "d",
+        "text": "Plenty, famine, plenty, famine"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Judges 2:11-19 describes the cycle: Israel sins → God gives them to enemies → They cry out → God raises a judge → Land has rest → Judge dies → Israel sins again.",
+    "scriptureReference": "Judges 2:11-19",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "1f42d611-d124-4fbc-9ef5-355fce057bdf",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Who was the first judge of Israel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ehud"
+      },
+      {
+        "id": "b",
+        "text": "Othniel"
+      },
+      {
+        "id": "c",
+        "text": "Deborah"
+      },
+      {
+        "id": "d",
+        "text": "Gideon"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Judges 3:9-10: \"The Lord raised up a deliverer for the people of Israel, who saved them, Othniel the son of Kenaz, Caleb's younger brother.\"",
+    "scriptureReference": "Judges 3:9-11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "24cc237b-05c7-44e4-9fea-12b421f6c1d0",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Which judge was left-handed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ehud"
+      },
+      {
+        "id": "b",
+        "text": "Shamgar"
+      },
+      {
+        "id": "c",
+        "text": "Gideon"
+      },
+      {
+        "id": "d",
+        "text": "Samson"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Judges 3:15: \"Ehud... a left-handed man.\" He used this to assassinate King Eglon of Moab.",
+    "scriptureReference": "Judges 3:15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "71bbfd66-3821-4b60-841f-4b31fcbb2fc0",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "What did Gideon use to confirm God's call?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dream"
+      },
+      {
+        "id": "b",
+        "text": "A fleece"
+      },
+      {
+        "id": "c",
+        "text": "Urim and Thummim"
+      },
+      {
+        "id": "d",
+        "text": "A prophet"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Judges 6:36-40: Gideon asked for dew on the fleece only, then dew on ground only with fleece dry.",
+    "scriptureReference": "Judges 6:36-40",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "0e2b0996-cc80-44c1-ad18-2eab9ce5f2b3",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "easy",
+    "question": "How many men did Gideon take to battle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "300"
+      },
+      {
+        "id": "b",
+        "text": "3000"
+      },
+      {
+        "id": "c",
+        "text": "30000"
+      },
+      {
+        "id": "d",
+        "text": "32000"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Judges 7:7: \"With the 300 men who lapped I will save you and give the Midianites into your hand.\" God reduced from 32,000 to 300.",
+    "scriptureReference": "Judges 7:7-8",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d07c674a-e712-4ece-b103-de2184c0f1a0",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "easy",
+    "question": "What was Samson's source of strength?",
+    "options": [
+      {
+        "id": "a",
+        "text": "His muscles"
+      },
+      {
+        "id": "b",
+        "text": "His uncut hair (Nazirite vow)"
+      },
+      {
+        "id": "c",
+        "text": "His weapons"
+      },
+      {
+        "id": "d",
+        "text": "His anger"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Judges 13:5: \"The boy shall be a Nazirite to God from the womb.\" Judges 16:17: \"A razor has never come upon my head, for I have been a Nazirite to God from my mother's womb.\"",
+    "scriptureReference": "Judges 13:5; 16:17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "8888a177-f953-4393-8231-a72e8ea59eee",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Who cut Samson's hair?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delilah"
+      },
+      {
+        "id": "b",
+        "text": "A Philistine soldier"
+      },
+      {
+        "id": "c",
+        "text": "A barber"
+      },
+      {
+        "id": "d",
+        "text": "Delilah's servant"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Judges 16:19: \"She made him sleep on her knees. And she called a man and had him shave off the seven locks of his head.\"",
+    "scriptureReference": "Judges 16:19",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "24396f16-8cd5-4b75-8732-305b3cbecd70",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "easy",
+    "question": "What was Samson's final act?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Killed 1000 with jawbone"
+      },
+      {
+        "id": "b",
+        "text": "Caught foxes"
+      },
+      {
+        "id": "c",
+        "text": "Pushed apart temple pillars"
+      },
+      {
+        "id": "d",
+        "text": "Escaped from Gaza"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Judges 16:30: \"Samson said, \"Let me die with the Philistines.\" Then he bowed with all his strength, and the house fell upon the lords and upon all the people.\"",
+    "scriptureReference": "Judges 16:28-30",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "813903fe-32a4-43b4-8b51-928afd4baed2",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "easy",
+    "question": "Which woman was a judge and prophetess?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ruth"
+      },
+      {
+        "id": "b",
+        "text": "Deborah"
+      },
+      {
+        "id": "c",
+        "text": "Jael"
+      },
+      {
+        "id": "d",
+        "text": "Hannah"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Judges 4:4: \"Now Deborah, a prophetess, the wife of Lappidoth, was judging Israel at that time.\"",
+    "scriptureReference": "Judges 4:4",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "45609188-6a12-4bcf-89bb-b712b2b4d4ad",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Judges",
+    "topic": "judges",
+    "difficulty": "medium",
+    "question": "Who killed Sisera, commander of Canaanite army?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Barak"
+      },
+      {
+        "id": "b",
+        "text": "Deborah"
+      },
+      {
+        "id": "c",
+        "text": "Jael"
+      },
+      {
+        "id": "d",
+        "text": "Ehud"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Judges 4:21: \"Jael... took a tent peg and took a hammer in her hand... drove the peg into his temple until it went down into the ground.\"",
+    "scriptureReference": "Judges 4:21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "judges",
+      "judges",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "72e5e301-b161-4801-a06d-b97dd26c91bc",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Where was Naomi's family from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bethlehem"
+      },
+      {
+        "id": "b",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "c",
+        "text": "Moab"
+      },
+      {
+        "id": "d",
+        "text": "Nazareth"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ruth 1:1-2: \"In the days when the judges ruled there was a famine in the land, and a man of Bethlehem in Judah went to sojourn in Moab.\"",
+    "scriptureReference": "Ruth 1:1-2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "29d13daf-3758-43b4-9a85-326d5f2fc775",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Why did Naomi and her family go to Moab?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To visit relatives"
+      },
+      {
+        "id": "b",
+        "text": "Famine in Bethlehem"
+      },
+      {
+        "id": "c",
+        "text": "War"
+      },
+      {
+        "id": "d",
+        "text": "Trade"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ruth 1:1: \"There was a famine in the land\" of Judah.",
+    "scriptureReference": "Ruth 1:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "9a98a4ab-7b3e-427b-9aca-9a1384275bcd",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "What did Ruth say to Naomi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Your God will be my God\""
+      },
+      {
+        "id": "b",
+        "text": "\"Where you go I will go\""
+      },
+      {
+        "id": "c",
+        "text": "\"Your people shall be my people\""
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Ruth 1:16-17: \"Where you go I will go, and where you lodge I will lodge. Your people shall be my people, and your God my God.\"",
+    "scriptureReference": "Ruth 1:16-17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "894e60cc-64a3-4908-893f-210c6773adc7",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Who was Boaz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Naomi's brother"
+      },
+      {
+        "id": "b",
+        "text": "A relative of Naomi's husband"
+      },
+      {
+        "id": "c",
+        "text": "Ruth's father"
+      },
+      {
+        "id": "d",
+        "text": "A Moabite king"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ruth 2:1: \"Naomi had a relative of her husband's, a worthy man of the clan of Elimelech, whose name was Boaz.\"",
+    "scriptureReference": "Ruth 2:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "61597368-ff99-4fe9-a6ba-aa4431e3c1bf",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "medium",
+    "question": "What is a kinsman-redeemer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A king"
+      },
+      {
+        "id": "b",
+        "text": "A relative who buys back family property/marries widow"
+      },
+      {
+        "id": "c",
+        "text": "A priest"
+      },
+      {
+        "id": "d",
+        "text": "A judge"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ruth 3:9: \"I am Ruth, your servant. Spread your wings over your servant, for you are a redeemer.\" The kinsman-redeemer protected family line and property.",
+    "scriptureReference": "Ruth 3:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "02d5073b-ab44-4b4f-9be4-b0dd0b97b637",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "easy",
+    "question": "Who was the son of Ruth and Boaz?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obed"
+      },
+      {
+        "id": "b",
+        "text": "Jesse"
+      },
+      {
+        "id": "c",
+        "text": "David"
+      },
+      {
+        "id": "d",
+        "text": "Solomon"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ruth 4:17: \"The women of the neighborhood gave him a name, saying, \"A son has been born to Naomi.\" They named him Obed.\"",
+    "scriptureReference": "Ruth 4:17",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "9c80b717-8684-4c64-a1a4-d671964889c4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "Ruth",
+    "topic": "women",
+    "difficulty": "medium",
+    "question": "What is Ruth's significance in Jesus' genealogy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "She was a Jew"
+      },
+      {
+        "id": "b",
+        "text": "She was a Moabite woman included in Messiah's line"
+      },
+      {
+        "id": "c",
+        "text": "She was a prophetess"
+      },
+      {
+        "id": "d",
+        "text": "She was David's mother"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Matthew 1:5: \"Boaz the father of Obed by Ruth.\" Ruth, a Moabite, is one of four women (Tamar, Rahab, Ruth, Bathsheba) in Jesus' genealogy.",
+    "scriptureReference": "Matthew 1:5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "women",
+      "ruth",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "5f186741-8d2e-418f-8f64-f90a30aa6bbc",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "What was David's occupation before becoming king?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shepherd"
+      },
+      {
+        "id": "b",
+        "text": "Soldier"
+      },
+      {
+        "id": "c",
+        "text": "Priest"
+      },
+      {
+        "id": "d",
+        "text": "Farmer"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Samuel 16:11: \"Samuel said to Jesse, \"Are all your sons here?\" And he said, \"There remains yet the youngest, but behold, he is keeping the sheep.\"",
+    "scriptureReference": "1 Samuel 16:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "5e992035-3e47-448c-a2f0-c0964fdb149d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "Who was David's best friend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jonathan"
+      },
+      {
+        "id": "b",
+        "text": "Abner"
+      },
+      {
+        "id": "c",
+        "text": "Joab"
+      },
+      {
+        "id": "d",
+        "text": "Mephibosheth"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Samuel 18:1: \"The soul of Jonathan was knit to the soul of David, and Jonathan loved him as his own soul.\"",
+    "scriptureReference": "1 Samuel 18:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "7d2cc384-ab95-4dc2-98bb-5e1cf62c555b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "What did David use to defeat Goliath?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sword"
+      },
+      {
+        "id": "b",
+        "text": "Spear"
+      },
+      {
+        "id": "c",
+        "text": "Sling and stone"
+      },
+      {
+        "id": "d",
+        "text": "Bow and arrow"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "1 Samuel 17:40, 49: David took his staff, chose five smooth stones, put them in his shepherd's pouch, and used his sling.",
+    "scriptureReference": "1 Samuel 17:40, 49",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "cb6e73d9-5a15-4f43-8967-125612577ca3",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Where did David spare Saul's life the first time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cave at En Gedi"
+      },
+      {
+        "id": "b",
+        "text": "Hill of Hachilah"
+      },
+      {
+        "id": "c",
+        "text": "Wilderness of Ziph"
+      },
+      {
+        "id": "d",
+        "text": "Nob"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Samuel 24:3-7: Saul entered a cave at En Gedi to relieve himself; David cut off a corner of his robe but spared his life.",
+    "scriptureReference": "1 Samuel 24:3-7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "31c5d613-6b7b-4e6d-888a-dc48f583ede0",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Where did David spare Saul's life the second time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cave at En Gedi"
+      },
+      {
+        "id": "b",
+        "text": "Hill of Hachilah"
+      },
+      {
+        "id": "c",
+        "text": "Wilderness of Ziph"
+      },
+      {
+        "id": "d",
+        "text": "Nob"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Samuel 26: David and Abishai went to Saul's camp at Hachilah at night; David took Saul's spear and water jar but spared him.",
+    "scriptureReference": "1 Samuel 26",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "1a46515b-500c-49dc-8254-d43049328ab0",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Who was Abigail?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David's wife"
+      },
+      {
+        "id": "b",
+        "text": "Nabal's wife who became David's wife"
+      },
+      {
+        "id": "c",
+        "text": "Saul's daughter"
+      },
+      {
+        "id": "d",
+        "text": "A prophetess"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Samuel 25: Abigail, wife of foolish Nabal, interceded for her household. After Nabal died, she became David's wife.",
+    "scriptureReference": "1 Samuel 25",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "1 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "4072c495-73b6-410c-a788-ca0af96b6c0a",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "What city did David make his capital?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hebron"
+      },
+      {
+        "id": "b",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "c",
+        "text": "Bethlehem"
+      },
+      {
+        "id": "d",
+        "text": "Gibeah"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Samuel 5:6-10: David captured Jerusalem (Jebus) from the Jebusites and made it his capital, the City of David.",
+    "scriptureReference": "2 Samuel 5:6-10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "41ad276b-f159-4ba8-82cb-52cda627c6a4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "What was David's great sin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adultery with Bathsheba and murder of Uriah"
+      },
+      {
+        "id": "b",
+        "text": "Numbering the people"
+      },
+      {
+        "id": "c",
+        "text": "Both of these"
+      },
+      {
+        "id": "d",
+        "text": "Building the temple"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "2 Samuel 11: David committed adultery with Bathsheba and arranged Uriah's death. 2 Samuel 24: David took a census against God's will.",
+    "scriptureReference": "2 Samuel 11; 24",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "00aa4328-2727-4a22-a5b3-14d88c348738",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "Which prophet confronted David about his sin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nathan"
+      },
+      {
+        "id": "b",
+        "text": "Gad"
+      },
+      {
+        "id": "c",
+        "text": "Samuel"
+      },
+      {
+        "id": "d",
+        "text": "Ahijah"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "2 Samuel 12:1: \"The Lord sent Nathan to David. He came to him and said...\" Nathan told the parable of the rich man and poor man's lamb.",
+    "scriptureReference": "2 Samuel 12:1-14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d638a800-5441-4309-867c-dfc97a9117d1",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "What was David's response to Nathan's rebuke?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anger"
+      },
+      {
+        "id": "b",
+        "text": "Denial"
+      },
+      {
+        "id": "c",
+        "text": "\"I have sinned against the Lord\""
+      },
+      {
+        "id": "d",
+        "text": "Fled"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "2 Samuel 12:13: \"David said to Nathan, \"I have sinned against the Lord.\" And Nathan said to David, \"The Lord also has put away your sin; you shall not die.\"",
+    "scriptureReference": "2 Samuel 12:13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "72e7f0ac-d404-4097-86a2-6123ec517228",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "easy",
+    "question": "Who was David's son who tried to usurp the throne?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Absalom"
+      },
+      {
+        "id": "b",
+        "text": "Amnon"
+      },
+      {
+        "id": "c",
+        "text": "Adonijah"
+      },
+      {
+        "id": "d",
+        "text": "Solomon"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "2 Samuel 15:10: \"Absalom sent secret messengers... saying, \"Absalom is king at Hebron.\"",
+    "scriptureReference": "2 Samuel 15-18",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "0530a3ee-0f86-416b-9117-520e9ae6ab71",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Samuel",
+    "topic": "david",
+    "difficulty": "medium",
+    "question": "Who killed Absalom?",
+    "options": [
+      {
+        "id": "a",
+        "text": "David"
+      },
+      {
+        "id": "b",
+        "text": "Joab"
+      },
+      {
+        "id": "c",
+        "text": "Absalom's mule"
+      },
+      {
+        "id": "d",
+        "text": "A soldier"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Samuel 18:14: \"Joab took three javelins in his hand and thrust them into the heart of Absalom while he was still alive in the oak.\"",
+    "scriptureReference": "2 Samuel 18:14",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "david",
+      "2 samuel",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "28231643-2f28-411c-859c-bc431871774d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "easy",
+    "question": "Who succeeded David as king?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adonijah"
+      },
+      {
+        "id": "b",
+        "text": "Solomon"
+      },
+      {
+        "id": "c",
+        "text": "Absalom"
+      },
+      {
+        "id": "d",
+        "text": "Nathan"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 1:39-40: Zadok anointed Solomon; the people rejoiced. 1 Kings 2:12: \"Solomon sat on the throne of David his father, and his kingdom was firmly established.\"",
+    "scriptureReference": "1 Kings 1-2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "103dec90-cb1d-4e10-95d4-880492331e0c",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "easy",
+    "question": "What did Solomon ask God for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Long life"
+      },
+      {
+        "id": "b",
+        "text": "Riches"
+      },
+      {
+        "id": "c",
+        "text": "Wisdom"
+      },
+      {
+        "id": "d",
+        "text": "Victory over enemies"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "1 Kings 3:9: \"Give your servant therefore an understanding mind to govern your people, that I may discern between good and evil.\"",
+    "scriptureReference": "1 Kings 3:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "62d28230-2167-41fb-879b-6e613178ddbb",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "easy",
+    "question": "What famous judgment demonstrated Solomon's wisdom?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two women and a baby"
+      },
+      {
+        "id": "b",
+        "text": "Two men and a field"
+      },
+      {
+        "id": "c",
+        "text": "A dispute over water"
+      },
+      {
+        "id": "d",
+        "text": "A boundary dispute"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 3:16-28: Two women claimed the same living baby. Solomon said to cut the baby in half; the real mother said to give it to the other woman.",
+    "scriptureReference": "1 Kings 3:16-28",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "605555fd-0e29-4db5-8a37-1a07ef184ecf",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "easy",
+    "question": "What did Solomon build?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Temple in Jerusalem"
+      },
+      {
+        "id": "b",
+        "text": "A palace in Egypt"
+      },
+      {
+        "id": "c",
+        "text": "A wall around Israel"
+      },
+      {
+        "id": "d",
+        "text": "A fleet of ships"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 6:1: \"In the four hundred and eightieth year after the people of Israel came out of Egypt... he began to build the house of the Lord.\"",
+    "scriptureReference": "1 Kings 6",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "c394ac57-5283-4f14-9214-df2af71a1217",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "medium",
+    "question": "How many wives and concubines did Solomon have?",
+    "options": [
+      {
+        "id": "a",
+        "text": "100"
+      },
+      {
+        "id": "b",
+        "text": "700 wives and 300 concubines"
+      },
+      {
+        "id": "c",
+        "text": "300"
+      },
+      {
+        "id": "d",
+        "text": "1000"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 11:3: \"He had 700 wives, who were princesses, and 300 concubines. And his wives turned away his heart.\"",
+    "scriptureReference": "1 Kings 11:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "562bbf8a-6b1b-4323-be67-04f8302c497f",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "solomon",
+    "difficulty": "medium",
+    "question": "Who was the Queen of Sheba?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solomon's wife"
+      },
+      {
+        "id": "b",
+        "text": "A visitor who tested his wisdom"
+      },
+      {
+        "id": "c",
+        "text": "A prophetess"
+      },
+      {
+        "id": "d",
+        "text": "An enemy queen"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 10:1: \"The queen of Sheba heard of the fame of Solomon... she came to test him with hard questions.\"",
+    "scriptureReference": "1 Kings 10:1-13",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "solomon",
+      "1 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "e31d7d12-ed75-4e65-9c3b-4cab8e829118",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "medium",
+    "question": "Where was Elijah from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tishbe in Gilead"
+      },
+      {
+        "id": "b",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "c",
+        "text": "Samaria"
+      },
+      {
+        "id": "d",
+        "text": "Bethel"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 17:1: \"Elijah the Tishbite, of Tishbe in Gilead.\"",
+    "scriptureReference": "1 Kings 17:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "8126cf1a-cda1-4ae3-9407-f32e5141b632",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "easy",
+    "question": "What did Elijah predict to Ahab?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Victory in war"
+      },
+      {
+        "id": "b",
+        "text": "A severe drought"
+      },
+      {
+        "id": "c",
+        "text": "A great flood"
+      },
+      {
+        "id": "d",
+        "text": "A plague"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "1 Kings 17:1: \"As the Lord, the God of Israel, lives, before whom I stand, there shall be neither dew nor rain these years, except by my word.\"",
+    "scriptureReference": "1 Kings 17:1",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "d1ca309a-c73f-4c33-9aa3-ae033191b564",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "medium",
+    "question": "How was Elijah fed during the drought?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By ravens"
+      },
+      {
+        "id": "b",
+        "text": "By a widow"
+      },
+      {
+        "id": "c",
+        "text": "By angels"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "1 Kings 17:4: Ravens brought bread and meat. 1 Kings 17:9-16: A widow at Zarephath fed him from her jar of flour and jug of oil that never ran out.",
+    "scriptureReference": "1 Kings 17:2-16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "c9ec124f-c89f-45c7-893b-cbf9d7b0a602",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "easy",
+    "question": "What happened on Mount Carmel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elijah called fire from heaven"
+      },
+      {
+        "id": "b",
+        "text": "Elijah ascended to heaven"
+      },
+      {
+        "id": "c",
+        "text": "Elijah met God in a cave"
+      },
+      {
+        "id": "d",
+        "text": "Elijah anointed Elisha"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 18:38: \"The fire of the Lord fell and consumed the burnt offering and the wood and the stones and the dust, and licked up the water in the trench.\"",
+    "scriptureReference": "1 Kings 18",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "b40266d1-552a-4ff9-8a7a-a41e76a5fda1",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "easy",
+    "question": "How did Elijah go to heaven?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Died of old age"
+      },
+      {
+        "id": "b",
+        "text": "In a chariot of fire"
+      },
+      {
+        "id": "c",
+        "text": "Was buried by Elisha"
+      },
+      {
+        "id": "d",
+        "text": "Disappeared"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 2:11: \"Behold, chariots of fire and horses of fire separated the two of them. And Elijah went up by a whirlwind into heaven.\"",
+    "scriptureReference": "2 Kings 2:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "ffac4ceb-d7f4-4245-b508-1c3f69f9b731",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "1 Kings",
+    "topic": "elijah",
+    "difficulty": "easy",
+    "question": "Who was Elisha?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elijah's servant who became his successor"
+      },
+      {
+        "id": "b",
+        "text": "Elijah's brother"
+      },
+      {
+        "id": "c",
+        "text": "A king of Israel"
+      },
+      {
+        "id": "d",
+        "text": "A priest"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "1 Kings 19:19-21: Elijah found Elisha plowing, threw his cloak on him, and Elisha followed as his attendant and successor.",
+    "scriptureReference": "1 Kings 19:19-21",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elijah",
+      "1 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "fada7338-785d-47e2-92c3-05a1584f4fa4",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "medium",
+    "question": "What did Elisha ask from Elijah?",
+    "options": [
+      {
+        "id": "a",
+        "text": "His cloak"
+      },
+      {
+        "id": "b",
+        "text": "A double portion of his spirit"
+      },
+      {
+        "id": "c",
+        "text": "His mantle"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 2:9: \"Please let there be a double portion of your spirit on me.\" Elijah said it was a hard thing but would happen if Elisha saw him taken.",
+    "scriptureReference": "2 Kings 2:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "4bb39afe-4eb2-4a27-9ffa-c7fe8ec1ae57",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "medium",
+    "question": "What miracle did Elisha do with a widow's oil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turned water to oil"
+      },
+      {
+        "id": "b",
+        "text": "Multiplied oil to pay debts"
+      },
+      {
+        "id": "c",
+        "text": "Healed oil"
+      },
+      {
+        "id": "d",
+        "text": "Found oil"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 4:6: \"When the vessels were full, she said to her son, \"Bring me another vessel.\" And he said, \"There is not another.\" Then the oil stopped flowing.\"",
+    "scriptureReference": "2 Kings 4:1-7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "9601cfbe-7ef3-4d43-a378-74263e4a3b4d",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "medium",
+    "question": "Who did Elisha raise from the dead?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A widow's son"
+      },
+      {
+        "id": "b",
+        "text": "The Shunammite woman's son"
+      },
+      {
+        "id": "c",
+        "text": "A prophet"
+      },
+      {
+        "id": "d",
+        "text": "Naaman"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 4:34-35: Elisha lay on the child, \"and the child sneezed seven times, and the child opened his eyes.\"",
+    "scriptureReference": "2 Kings 4:18-37",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "4395057a-b28d-4f15-b9cd-70904b29e43b",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "easy",
+    "question": "Who was Naaman?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A king of Israel"
+      },
+      {
+        "id": "b",
+        "text": "Commander of Syrian army with leprosy"
+      },
+      {
+        "id": "c",
+        "text": "A prophet"
+      },
+      {
+        "id": "d",
+        "text": "Elisha's servant"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 5:1: \"Naaman, commander of the army of the king of Syria... was a mighty man... but he was a leper.\"",
+    "scriptureReference": "2 Kings 5",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "04ae12e7-bada-4648-bcfb-c532f4777d78",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "easy",
+    "question": "What did Elisha tell Naaman to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wash in the Jordan 7 times"
+      },
+      {
+        "id": "b",
+        "text": "Sacrifice a lamb"
+      },
+      {
+        "id": "c",
+        "text": "Pray for 40 days"
+      },
+      {
+        "id": "d",
+        "text": "Give money"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "2 Kings 5:10: \"Go and wash in the Jordan seven times, and your flesh shall be restored, and you shall be clean.\"",
+    "scriptureReference": "2 Kings 5:10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "e6c144ab-db4f-476c-beb2-fe3f8ab39778",
+    "type": "multiple_choice",
+    "testament": "old",
+    "book": "2 Kings",
+    "topic": "elisha",
+    "difficulty": "medium",
+    "question": "What happened to the ax head that fell in the water?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lost forever"
+      },
+      {
+        "id": "b",
+        "text": "Elisha made it float"
+      },
+      {
+        "id": "c",
+        "text": "A fish swallowed it"
+      },
+      {
+        "id": "d",
+        "text": "Elisha bought a new one"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "2 Kings 6:6-7: \"He cut off a stick and threw it in there and made the iron float... He said, \"Take it up.\" So he reached out his hand and took it.\"",
+    "scriptureReference": "2 Kings 6:5-7",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "elisha",
+      "2 kings",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.954Z",
+    "updatedAt": "2026-12-15T12:27:49.954Z"
+  },
+  {
+    "id": "71165eb0-6b3d-4d03-9e83-e3a9e3c57a55",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "Where was Paul from?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "b",
+        "text": "Tarsus in Cilicia"
+      },
+      {
+        "id": "c",
+        "text": "Damascus"
+      },
+      {
+        "id": "d",
+        "text": "Antioch"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 21:39: \"I am a Jew, from Tarsus in Cilicia, a citizen of no obscure city.\"",
+    "scriptureReference": "Acts 21:39; 22:3",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "5dfd4f23-d07c-46f5-ae1f-14d6bc337101",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "What was Paul's Roman name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paulus"
+      },
+      {
+        "id": "b",
+        "text": "Saul"
+      },
+      {
+        "id": "c",
+        "text": "Silas"
+      },
+      {
+        "id": "d",
+        "text": "Sergius"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 13:9: \"But Saul, who was also called Paul...\" Saul = Hebrew name, Paul = Roman name.",
+    "scriptureReference": "Acts 13:9",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "05dbaf43-eee3-4f85-80c9-6663057ebe6e",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "Who accompanied Paul on his first missionary journey?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Barnabas"
+      },
+      {
+        "id": "b",
+        "text": "Silas"
+      },
+      {
+        "id": "c",
+        "text": "Timothy"
+      },
+      {
+        "id": "d",
+        "text": "Luke"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 13:2: \"Set apart for me Barnabas and Saul for the work to which I have called them.\"",
+    "scriptureReference": "Acts 13:2",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "04fadbc4-d2d7-4812-950e-0cd6bb3fc819",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "Where were they first called Christians?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "b",
+        "text": "Antioch"
+      },
+      {
+        "id": "c",
+        "text": "Ephesus"
+      },
+      {
+        "id": "d",
+        "text": "Rome"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 11:26: \"In Antioch the disciples were first called Christians.\"",
+    "scriptureReference": "Acts 11:26",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "bace9ab7-ac17-4473-bcef-233ded46d12c",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "What happened at Lystra?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paul was stoned"
+      },
+      {
+        "id": "b",
+        "text": "Paul healed a lame man"
+      },
+      {
+        "id": "c",
+        "text": "Both A and B"
+      },
+      {
+        "id": "d",
+        "text": "They were worshipped as gods"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Acts 14:11: Crowd called them gods (Zeus/Hermes) after healing lame man. Acts 14:19: Jews from Antioch/Iconium stoned Paul.",
+    "scriptureReference": "Acts 14:8-20",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "5ee94436-2c13-4bae-9741-de2035f654fb",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "What was the Jerusalem Council about?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Circumcision for Gentiles"
+      },
+      {
+        "id": "b",
+        "text": "Food laws"
+      },
+      {
+        "id": "c",
+        "text": "Sabbath"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 15:1: \"Some men came down from Judea... \"Unless you are circumcised according to the custom of Moses, you cannot be saved.\" Council decided Gentiles don't need circumcision.",
+    "scriptureReference": "Acts 15",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "4105a96d-fe87-430c-b95e-93a153291a33",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "What happened at Philippi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lydia converted"
+      },
+      {
+        "id": "b",
+        "text": "Earthquake opened prison"
+      },
+      {
+        "id": "c",
+        "text": "Jailer converted"
+      },
+      {
+        "id": "d",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Acts 16:14-15: Lydia converted. 16:25-34: Earthquake, jailer converted. First European church.",
+    "scriptureReference": "Acts 16",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "52175ed0-683d-4731-ad5c-902578c3687b",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "Where did Paul preach to philosophers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Athens (Areopagus)"
+      },
+      {
+        "id": "b",
+        "text": "Corinth"
+      },
+      {
+        "id": "c",
+        "text": "Ephesus"
+      },
+      {
+        "id": "d",
+        "text": "Rome"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 17:22: \"Paul, standing in the midst of the Areopagus, said: \"Men of Athens, I perceive that in every way you are very religious.\"",
+    "scriptureReference": "Acts 17:16-34",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "46890de6-b1d5-4299-91f1-4fabdefe75cc",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "How long did Paul stay in Ephesus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "6 months"
+      },
+      {
+        "id": "b",
+        "text": "1 year"
+      },
+      {
+        "id": "c",
+        "text": "2 years"
+      },
+      {
+        "id": "d",
+        "text": "3 years"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Acts 19:10: \"This continued for two years, so that all the residents of Asia heard the word of the Lord, both Jews and Greeks.\"",
+    "scriptureReference": "Acts 19:10",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "6d5c9e41-b142-492f-85b5-dcbca8d3659a",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "What happened to Paul in Jerusalem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arrested"
+      },
+      {
+        "id": "b",
+        "text": "Welcomed"
+      },
+      {
+        "id": "c",
+        "text": "Preached freely"
+      },
+      {
+        "id": "d",
+        "text": "Left immediately"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 21:27-36: Jews from Asia stirred up crowd, seized Paul, tried to kill him. Roman commander rescued him.",
+    "scriptureReference": "Acts 21:27-36",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "717bd6f7-f341-4463-a487-729596865818",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "medium",
+    "question": "Where did Paul appeal to Caesar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jerusalem"
+      },
+      {
+        "id": "b",
+        "text": "Caesarea"
+      },
+      {
+        "id": "c",
+        "text": "Rome"
+      },
+      {
+        "id": "d",
+        "text": "Ephesus"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Acts 25:11: \"I appeal to Caesar.\" Festus said, \"To Caesar you have gone.\"",
+    "scriptureReference": "Acts 25:11",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "medium"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "38cc6268-432b-4c25-87c8-b269a52764c1",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "What happened on the voyage to Rome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shipwreck"
+      },
+      {
+        "id": "b",
+        "text": "Smooth sailing"
+      },
+      {
+        "id": "c",
+        "text": "Mutiny"
+      },
+      {
+        "id": "d",
+        "text": "Pirates"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Acts 27: Storm, shipwreck on Malta. All 276 aboard survived. Paul encouraged them, healed many on Malta.",
+    "scriptureReference": "Acts 27",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  },
+  {
+    "id": "b15b78c5-1f20-4884-a1af-aa0a7154ffd1",
+    "type": "multiple_choice",
+    "testament": "new",
+    "book": "Acts",
+    "topic": "paul",
+    "difficulty": "easy",
+    "question": "How does Acts end?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paul dies"
+      },
+      {
+        "id": "b",
+        "text": "Paul released"
+      },
+      {
+        "id": "c",
+        "text": "Paul under house arrest in Rome, preaching freely"
+      },
+      {
+        "id": "d",
+        "text": "Paul goes to Spain"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Acts 28:30-31: \"He lived there two whole years at his own expense, and welcomed all who came to him, proclaiming the kingdom of God and teaching about the Lord Jesus Christ with all boldness and without hindrance.\"",
+    "scriptureReference": "Acts 28:30-31",
+    "translation": "NIV",
+    "reviewStatus": "approved",
+    "tags": [
+      "paul",
+      "acts",
+      "easy"
+    ],
+    "createdAt": "2026-12-15T12:27:49.955Z",
+    "updatedAt": "2026-12-15T12:27:49.955Z"
+  }
+]
