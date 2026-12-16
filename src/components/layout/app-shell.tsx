@@ -10,6 +10,7 @@ import {
   Award,
   Trophy,
   User,
+  LogOut,
   type LucideIcon,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -81,8 +82,21 @@ export function AppShell({ children }: { children: ReactNode }) {
             );
           })}
         </nav>
-        <div className="p-4 text-xs text-text-muted">
-          Grow in the Word. Play. Learn. Be Inspired.
+        <div className="p-4 border-t border-[#F0E4B8] space-y-2">
+          <button
+            type="button"
+            onClick={async () => {
+              await fetch('/api/auth/logout', { method: 'POST' });
+              window.location.assign('/login');
+            }}
+            className="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-display font-bold text-[#F04455] hover:bg-[#F04455]/10 transition-colors"
+          >
+            <LogOut className="w-4 h-4 shrink-0" aria-hidden="true" />
+            Log Out
+          </button>
+          <p className="px-2 text-xs text-text-muted">
+            Grow in the Word. Play. Learn. Be Inspired.
+          </p>
         </div>
       </aside>
 

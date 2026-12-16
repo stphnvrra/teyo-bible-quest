@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createServerSupabaseClient } from '@/lib/supabase/server';
+import { createServerSupabaseClient, createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
 
 const loginSchema = z.object({
@@ -27,9 +27,10 @@ export async function POST(request: NextRequest) {
 
     const { username, password } = validation.data;
     const supabase = await createServerSupabaseClient();
+    const adminSupabase = createAdminSupabaseClient();
 
-    // Look up user by username to get their email
-    const { data: profile, error: profileError } = await supabase
+    // Look up user by username using admin client (bypasses RLS before sign-in)
+    const { data: profile, error: profileError } = await adminSupabase
       .from('profiles')
       .select('id, email')
       .eq('username', username.toLowerCase())
