@@ -156,17 +156,18 @@ function LeaderboardRow({ entry }: { entry: LeaderboardEntry }) {
 export default function LeaderboardPage() {
   const [entries, setEntries] = useState<LeaderboardEntry[]>([]);
   const [meta, setMeta] = useState<LeaderboardMeta | null>(null);
+  const [period, setPeriod] = useState<'all_time' | 'weekly' | 'monthly'>('all_time');
   const [offset, setOffset] = useState(0);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [updatingConsent, setUpdatingConsent] = useState(false);
 
-  const fetchLeaderboard = useCallback(async (pageOffset: number) => {
+  const fetchLeaderboard = useCallback(async (pageOffset: number, activePeriod: 'all_time' | 'weekly' | 'monthly') => {
     setLoading(true);
     setError(null);
     try {
       const res = await fetch(
-        `/api/leaderboard?limit=${PAGE_SIZE}&offset=${pageOffset}`,
+        `/api/leaderboard?limit=${PAGE_SIZE}&offset=${pageOffset}&period=${activePeriod}`,
         { cache: 'no-store' }
       );
       const json = await res.json();
@@ -183,8 +184,8 @@ export default function LeaderboardPage() {
   }, []);
 
   useEffect(() => {
-    fetchLeaderboard(offset);
-  }, [fetchLeaderboard, offset]);
+    fetchLeaderboard(offset, period);
+  }, [fetchLeaderboard, offset, period]);
 
   const handleJoinLeaderboard = async () => {
     setUpdatingConsent(true);
@@ -198,7 +199,7 @@ export default function LeaderboardPage() {
       if (!res.ok || !json.success) {
         throw new Error(json.error?.message || 'Could not update preference.');
       }
-      await fetchLeaderboard(offset);
+      await fetchLeaderboard(offset, period);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not update preference.');
     } finally {
@@ -276,6 +277,39 @@ export default function LeaderboardPage() {
           </section>
         )}
 
+        {/* Period Tabs: All Time / Weekly / Monthly */}
+        <div className="mb-4 flex items-center gap-2" role="tablist" aria-label="Leaderboard timeframe">
+          {(
+            [
+              { id: 'all_time', label: 'All Time' },
+              { id: 'weekly', label: 'Weekly' },
+              { id: 'monthly', label: 'Monthly' },
+            ] as const
+          ).map((tab) => {
+            const active = period === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => {
+                  setOffset(0);
+                  setPeriod(tab.id);
+                }}
+                className={cn(
+                  'px-4 py-2 rounded-xl font-display font-bold text-xs sm:text-sm border-2 border-[#17264A] transition-all',
+                  active
+                    ? 'bg-[#2879D8] text-white shadow-[0_3px_0_#17264A]'
+                    : 'bg-white text-[#17264A] hover:bg-[#FFF9E8]'
+                )}
+              >
+                {tab.label}
+              </button>
+            );
+          })}
+        </div>
+
         {/* Main White Leaderboard Panel */}
         <section className="rounded-2xl bg-white border-2 border-[#E4C34C] p-4 sm:p-6 shadow-sm">
           {/* Loading State */}
@@ -298,7 +332,7 @@ export default function LeaderboardPage() {
               </h2>
               <p className="text-sm text-[#43516B] mt-1 max-w-md">{error}</p>
               <Button
-                onClick={() => fetchLeaderboard(offset)}
+                onClick={() => fetchLeaderboard(offset, period)}
                 className="mt-4"
                 size="sm"
               >
