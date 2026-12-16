@@ -424,7 +424,7 @@ function QuizPage() {
                     const isIncorrect =
                       showFeedback &&
                       option.id === answers[currentQuestion.id]?.selected &&
-                      option.id !== currentQuestion.correctOptionId;
+                      !isCorrect;
                     return (
                       <button
                         key={option.id}
@@ -432,10 +432,10 @@ function QuizPage() {
                         disabled={showFeedback}
                         className={`w-full text-left rounded-2xl border-2 border-[#17264A] shadow-[0_4px_0_#17264A] p-4 sm:p-5 transition-all active:translate-y-[2px] active:shadow-[0_2px_0_#17264A] ${
                           isCorrect
-                            ? 'bg-emerald-500/20 border-emerald-400 text-white'
+                            ? 'bg-[#8AD927]/25 border-[#6CB514] text-[#17264A]'
                             : isIncorrect
-                            ? 'bg-rose-500/20 border-rose-400 text-white'
-                            : 'bg-slate-900/70 hover:bg-slate-800/90 text-text-primary'
+                            ? 'bg-[#F04455]/15 border-[#F04455] text-[#17264A]'
+                            : 'bg-[#FFF9E8] hover:bg-[#FFE782] text-[#17264A]'
                         }`}
                       >
                         <div className="flex items-center gap-4">

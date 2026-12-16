@@ -297,7 +297,30 @@ export async function PATCH(request: NextRequest) {
     });
 
     if (xpError) {
-      console.error('XP award error:', xpError);
+      // Fallback: update user_stats directly via admin client if RPC is not yet installed
+      const adminSupabase = createAdminSupabaseClient();
+      const { data: currentStats } = await adminSupabase
+        .from('user_stats')
+        .select('total_xp, total_correct, total_questions')
+        .eq('user_id', user.id)
+        .single();
+
+      const newTotalXp = (currentStats?.total_xp ?? 0) + xpEarned;
+      const newLevel = calculateLevel(newTotalXp, LEVEL_THRESHOLDS);
+
+      await adminSupabase
+        .from('user_stats')
+        .upsert(
+          {
+            user_id: user.id,
+            total_xp: newTotalXp,
+            level: newLevel,
+            total_correct: (currentStats?.total_correct ?? 0) + (isCorrect ? 1 : 0),
+            total_questions: (currentStats?.total_questions ?? 0) + 1,
+            updated_at: new Date().toISOString(),
+          },
+          { onConflict: 'user_id' }
+        );
     }
 
     // Update session
