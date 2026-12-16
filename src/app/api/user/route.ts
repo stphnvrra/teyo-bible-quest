@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createServerSupabaseClient } from '@/lib/supabase/server';
-import { requireAuth } from '@/lib/supabase/server';
+import { createServerSupabaseClient, createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { calculateLevel, xpForNextLevel } from '@/lib/utils';
 
 export async function GET(request: NextRequest) {
@@ -8,14 +7,41 @@ export async function GET(request: NextRequest) {
     const user = await requireAuth();
     const supabase = await createServerSupabaseClient();
 
-    // Get profile
-    const { data: profile, error: profileError } = await supabase
+    // Get profile (auto-create if missing for an authenticated user)
+    let { data: profile, error: profileError } = await supabase
       .from('profiles')
       .select('id, username, display_name, email, avatar_url, created_at')
       .eq('id', user.id)
       .single();
 
-    if (profileError) {
+    if (profileError || !profile) {
+      const adminSupabase = createAdminSupabaseClient();
+      const fallbackUsername =
+        (user.user_metadata?.username as string | undefined) ||
+        `player_${user.id.slice(0, 8)}`;
+
+      await adminSupabase.from('profiles').upsert(
+        {
+          id: user.id,
+          username: fallbackUsername.toLowerCase(),
+          display_name: fallbackUsername,
+          email: user.email || null,
+          is_admin: false,
+        },
+        { onConflict: 'id' }
+      );
+
+      const retry = await adminSupabase
+        .from('profiles')
+        .select('id, username, display_name, email, avatar_url, created_at')
+        .eq('id', user.id)
+        .single();
+
+      profile = retry.data;
+      profileError = retry.error;
+    }
+
+    if (profileError || !profile) {
       return NextResponse.json(
         { success: false, error: { code: 'PROFILE_NOT_FOUND', message: 'Profile not found' } },
         { status: 404 }

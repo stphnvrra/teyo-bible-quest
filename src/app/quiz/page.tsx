@@ -272,10 +272,17 @@ function QuizPage() {
       {/* Header */}
       <header className="border-b border-border bg-background/80 backdrop-blur-sm sticky top-0 z-40">
         <div className="page-container flex items-center justify-between h-16">
-          <div className="flex items-center gap-4">
-            <Button variant="ghost" size="sm" onClick={() => router.back()}>
-              <ArrowLeft className="w-4 h-4" />
-            </Button>
+          <div className="flex items-center gap-3">
+            <Link href="/dashboard">
+              <Button
+                variant="outline"
+                size="sm"
+                className="gap-1.5 border-2 border-[#17264A] shadow-[0_3px_0_#17264A] active:translate-y-[2px] active:shadow-[0_1px_0_#17264A] font-bold"
+              >
+                <ArrowLeft className="w-4 h-4" />
+                <span>Back</span>
+              </Button>
+            </Link>
             <BrandWordmark size="compact" />
           </div>
           
@@ -313,7 +320,7 @@ function QuizPage() {
 
       {/* Question Area */}
       <div className="page-container py-6 pb-20">
-        <Card className="game-card">
+        <Card className="game-card border-2 border-[#17264A] shadow-[0_6px_0_#17264A] rounded-2xl">
           <CardContent className="p-6 sm:p-8">
             {/* Question */}
             <div className="mb-8 animate-slide-up">
@@ -328,7 +335,22 @@ function QuizPage() {
                 )}
               </div>
               <h2 className="text-xl sm:text-2xl font-bold leading-relaxed">
-                {currentQuestion.question}
+                {currentQuestion.type === 'fill_blank' ? (
+                  currentQuestion.question.split(/(_{2,})/).map((part, idx) =>
+                    /^_{2,}$/.test(part) ? (
+                      <span
+                        key={idx}
+                        className="inline-block min-w-[5rem] text-center bg-amber-400/20 border-2 border-dashed border-amber-400 text-amber-300 px-3 py-0.5 rounded-lg font-extrabold mx-1.5 align-baseline"
+                      >
+                        {showFeedback && feedback ? feedback.correctAnswer : '_____'}
+                      </span>
+                    ) : (
+                      <span key={idx}>{part}</span>
+                    )
+                  )
+                ) : (
+                  currentQuestion.question
+                )}
               </h2>
             </div>
 
@@ -336,60 +358,112 @@ function QuizPage() {
             <div className="space-y-3 animate-slide-up delay-1">
               {currentQuestion.type === 'fill_blank' ? (
                 <div className="space-y-3">
-                  {currentQuestion.fillBlankOptions?.map((option, index) => (
-                    <button
-                      key={index}
-                      onClick={() => handleAnswerSelect(index)}
-                      disabled={showFeedback}
-                      className={`answer-card w-full ${
-                        showFeedback && index === currentQuestion.correctFillBlankIndex ? 'correct' :
-                        showFeedback && answers[currentQuestion.id]?.selected === index && index !== currentQuestion.correctFillBlankIndex ? 'incorrect' :
-                        ''
-                      }`}
-                    >
-                      <div className="flex items-center gap-4">
-                        <div className="flex-shrink-0 w-8 h-8 rounded-full border-2 border-slate-600 flex items-center justify-center text-slate-400 font-medium">
-                          {index + 1}
+                  {currentQuestion.fillBlankOptions?.map((option, index) => {
+                    const isCorrect = showFeedback && index === currentQuestion.correctFillBlankIndex;
+                    const isIncorrect =
+                      showFeedback &&
+                      answers[currentQuestion.id]?.selected === index &&
+                      index !== currentQuestion.correctFillBlankIndex;
+                    return (
+                      <button
+                        key={index}
+                        onClick={() => handleAnswerSelect(index)}
+                        disabled={showFeedback}
+                        className={`w-full text-left rounded-2xl border-2 border-[#17264A] shadow-[0_4px_0_#17264A] p-4 sm:p-5 transition-all active:translate-y-[2px] active:shadow-[0_2px_0_#17264A] ${
+                          isCorrect
+                            ? 'bg-emerald-500/20 border-emerald-400 text-white'
+                            : isIncorrect
+                            ? 'bg-rose-500/20 border-rose-400 text-white'
+                            : 'bg-slate-900/70 hover:bg-slate-800/90 text-text-primary'
+                        }`}
+                      >
+                        <div className="flex items-center gap-4">
+                          <div className="flex-shrink-0 w-9 h-9 rounded-xl border-2 border-[#17264A] bg-amber-400/20 text-amber-300 flex items-center justify-center font-extrabold">
+                            {index + 1}
+                          </div>
+                          <span className="text-base sm:text-lg font-bold">{option}</span>
+                          {isCorrect && (
+                            <CheckCircle className="w-5 h-5 text-emerald-400 ml-auto flex-shrink-0" />
+                          )}
+                          {isIncorrect && (
+                            <XCircle className="w-5 h-5 text-rose-400 ml-auto flex-shrink-0" />
+                          )}
                         </div>
-                        <span className="text-base font-medium">{option}</span>
-                        {showFeedback && index === currentQuestion.correctFillBlankIndex && (
-                          <CheckCircle className="w-5 h-5 text-green-500 ml-auto flex-shrink-0" />
-                        )}
-                        {showFeedback && answers[currentQuestion.id]?.selected === index && index !== currentQuestion.correctFillBlankIndex && (
-                          <XCircle className="w-5 h-5 text-red-500 ml-auto flex-shrink-0" />
-                        )}
-                      </div>
-                    </button>
-                  ))}
+                      </button>
+                    );
+                  })}
                 </div>
-              ) : currentQuestion.type === 'multiple_choice' || currentQuestion.type === 'true_false' ? (
-                <>
-                  {currentQuestion.options?.map((option, index) => (
-                    <button
-                      key={option.id}
-                      onClick={() => handleAnswerSelect(option.id)}
-                      disabled={showFeedback}
-                      className={`answer-card w-full ${
-                        showFeedback && option.id === currentQuestion.correctOptionId ? 'correct' :
-                        showFeedback && option.id === answers[currentQuestion.id]?.selected && option.id !== currentQuestion.correctOptionId ? 'incorrect' :
-                        ''
-                      }`}
-                    >
-                      <div className="flex items-center gap-4">
-                        <div className="flex-shrink-0 w-8 h-8 rounded-full border-2 border-slate-600 flex items-center justify-center text-slate-400 font-medium">
-                          {option.id}
+              ) : currentQuestion.type === 'true_false' ? (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {currentQuestion.options?.map((option) => {
+                    const isTrue =
+                      option.id.toLowerCase() === 'true' ||
+                      option.text.toLowerCase() === 'true';
+                    const isCorrect = showFeedback && option.id === currentQuestion.correctOptionId;
+                    const isIncorrect =
+                      showFeedback &&
+                      option.id === answers[currentQuestion.id]?.selected &&
+                      option.id !== currentQuestion.correctOptionId;
+
+                    return (
+                      <button
+                        key={option.id}
+                        onClick={() => handleAnswerSelect(option.id)}
+                        disabled={showFeedback}
+                        className={`rounded-2xl border-2 border-[#17264A] shadow-[0_5px_0_#17264A] p-6 sm:p-8 transition-all active:translate-y-[3px] active:shadow-[0_2px_0_#17264A] flex items-center justify-center gap-3 text-white font-extrabold text-xl sm:text-2xl tracking-wide ${
+                          isTrue
+                            ? 'bg-emerald-500 hover:bg-emerald-400'
+                            : 'bg-rose-500 hover:bg-rose-400'
+                        } ${
+                          showFeedback && !isCorrect && !isIncorrect ? 'opacity-50' : ''
+                        } ${isCorrect ? 'ring-4 ring-white/80' : ''} ${
+                          isIncorrect ? 'ring-4 ring-rose-200/80' : ''
+                        }`}
+                      >
+                        <span>{option.text.toUpperCase()}</span>
+                        {isCorrect && <CheckCircle className="w-6 h-6 text-white flex-shrink-0" />}
+                        {isIncorrect && <XCircle className="w-6 h-6 text-white flex-shrink-0" />}
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : currentQuestion.type === 'multiple_choice' ? (
+                <div className="space-y-3">
+                  {currentQuestion.options?.map((option) => {
+                    const isCorrect = showFeedback && option.id === currentQuestion.correctOptionId;
+                    const isIncorrect =
+                      showFeedback &&
+                      option.id === answers[currentQuestion.id]?.selected &&
+                      option.id !== currentQuestion.correctOptionId;
+                    return (
+                      <button
+                        key={option.id}
+                        onClick={() => handleAnswerSelect(option.id)}
+                        disabled={showFeedback}
+                        className={`w-full text-left rounded-2xl border-2 border-[#17264A] shadow-[0_4px_0_#17264A] p-4 sm:p-5 transition-all active:translate-y-[2px] active:shadow-[0_2px_0_#17264A] ${
+                          isCorrect
+                            ? 'bg-emerald-500/20 border-emerald-400 text-white'
+                            : isIncorrect
+                            ? 'bg-rose-500/20 border-rose-400 text-white'
+                            : 'bg-slate-900/70 hover:bg-slate-800/90 text-text-primary'
+                        }`}
+                      >
+                        <div className="flex items-center gap-4">
+                          <div className="flex-shrink-0 w-9 h-9 rounded-xl border-2 border-[#17264A] bg-blue-500/20 text-blue-300 flex items-center justify-center font-extrabold uppercase">
+                            {option.id}
+                          </div>
+                          <span className="text-base sm:text-lg font-bold">{option.text}</span>
+                          {isCorrect && (
+                            <CheckCircle className="w-5 h-5 text-emerald-400 ml-auto flex-shrink-0" />
+                          )}
+                          {isIncorrect && (
+                            <XCircle className="w-5 h-5 text-rose-400 ml-auto flex-shrink-0" />
+                          )}
                         </div>
-                        <span className="text-base font-medium">{option.text}</span>
-                        {showFeedback && option.id === currentQuestion.correctOptionId && (
-                          <CheckCircle className="w-5 h-5 text-green-500 ml-auto flex-shrink-0" />
-                        )}
-                        {showFeedback && option.id === answers[currentQuestion.id]?.selected && option.id !== currentQuestion.correctOptionId && (
-                          <XCircle className="w-5 h-5 text-red-500 ml-auto flex-shrink-0" />
-                        )}
-                      </div>
-                    </button>
-                  ))}
-                </>
+                      </button>
+                    );
+                  })}
+                </div>
               ) : null}
 
               {/* Feedback */}

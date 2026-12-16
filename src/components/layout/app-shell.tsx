@@ -54,13 +54,13 @@ export function AppShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
 
   return (
-    <div className="min-h-screen min-h-[100dvh] bg-background lg:flex">
+    <div className="min-h-screen min-h-[100dvh] lg:flex">
       {/* Desktop sidebar */}
-      <aside className="hidden lg:flex lg:flex-col lg:w-64 xl:w-72 shrink-0 border-r border-border bg-surface sticky top-0 h-screen">
+      <aside className="hidden lg:flex lg:flex-col lg:w-64 xl:w-72 shrink-0 border-r-2 border-[#17264A] bg-white/95 backdrop-blur sticky top-0 h-screen">
         <div className="p-6">
           <BrandWordmark size="default" />
         </div>
-        <nav className="flex-1 px-3 space-y-1" aria-label="Main navigation">
+        <nav className="flex-1 px-3 space-y-1.5" aria-label="Main navigation">
           {NAV_ITEMS.map((item) => {
             const active = isActive(pathname, item.href);
             return (
@@ -69,10 +69,10 @@ export function AppShell({ children }: { children: ReactNode }) {
                 href={item.href}
                 aria-current={active ? 'page' : undefined}
                 className={cn(
-                  'flex items-center gap-3 px-4 py-3 rounded-md text-[15px] font-semibold transition-colors',
+                  'flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] font-display font-bold transition-all',
                   active
-                    ? 'bg-primary text-white'
-                    : 'text-text-secondary hover:bg-background-tertiary hover:text-text-primary'
+                    ? 'bg-[#2879D8] text-white border-2 border-[#17264A] shadow-[0_3px_0_#17264A]'
+                    : 'text-[#43516B] hover:bg-[#FFF9E8] hover:text-[#17264A] border-2 border-transparent'
                 )}
               >
                 <item.icon className="w-5 h-5 shrink-0" aria-hidden="true" />

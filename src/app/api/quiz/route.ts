@@ -1,15 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createServerSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
-import { requireAuth } from '@/lib/supabase/server';
+import { createServerSupabaseClient, createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { calculateLevel, XP_VALUES } from '@/lib/utils';
 
 // Quiz config schema
 const quizConfigSchema = z.object({
-  mode: z.enum(['quiz', 'matching', 'daily_challenge', 'practice_mistakes']),
+  mode: z.enum(['quiz', 'matching', 'daily_challenge', 'practice_mistakes']).default('quiz'),
   topic: z.string().optional(),
   difficulty: z.enum(['easy', 'medium', 'hard']).optional(),
-  questionCount: z.number().int().min(1).max(50),
+  questionCount: z.number().int().min(1).max(50).default(10),
   questionIds: z.array(z.string().uuid()).optional(),
 });
 
@@ -47,7 +46,8 @@ function calculateNewLevel(currentXp: number, xpEarned: number): number {
 export async function POST(request: NextRequest) {
   try {
     const user = await requireAuth();
-    const body = await request.json();
+    const rawBody = await request.json().catch(() => ({}));
+    const body = rawBody && typeof rawBody === 'object' ? rawBody : {};
     const validation = quizConfigSchema.safeParse(body);
 
     if (!validation.success) {
@@ -66,9 +66,10 @@ export async function POST(request: NextRequest) {
 
     const { mode, topic, difficulty, questionCount, questionIds } = validation.data;
     const supabase = await createServerSupabaseClient();
+    const adminSupabase = createAdminSupabaseClient();
 
-    // Build question query
-    let query = supabase
+    // Build question query using admin client on server (correct answers are stripped before returning)
+    let query = adminSupabase
       .from('questions')
       .select('id, type, question_text, options, correct_option_id, match_pairs, fill_blank_options, correct_fill_blank_index')
       .eq('review_status', 'approved');
@@ -121,7 +122,7 @@ export async function POST(request: NextRequest) {
     }));
 
     // Create quiz session
-    const { data: session, error: sessionError } = await supabase
+    const { data: session, error: sessionError } = await adminSupabase
       .from('quiz_sessions')
       .insert({
         user_id: user.id,
@@ -170,7 +171,13 @@ export async function POST(request: NextRequest) {
       );
     }
     return NextResponse.json(
-      { success: false, error: { code: 'SERVER_ERROR', message: 'An unexpected error occurred' } },
+      {
+        success: false,
+        error: {
+          code: 'SERVER_ERROR',
+          message: error instanceof Error ? error.message : 'An unexpected error occurred',
+        },
+      },
       { status: 500 }
     );
   }
@@ -180,7 +187,8 @@ export async function POST(request: NextRequest) {
 export async function PATCH(request: NextRequest) {
   try {
     const user = await requireAuth();
-    const body = await request.json();
+    const rawBody = await request.json().catch(() => ({}));
+    const body = rawBody && typeof rawBody === 'object' ? rawBody : {};
     const validation = submitAnswerSchema.safeParse(body);
 
     if (!validation.success) {
@@ -333,7 +341,13 @@ export async function PATCH(request: NextRequest) {
       );
     }
     return NextResponse.json(
-      { success: false, error: { code: 'SERVER_ERROR', message: 'An unexpected error occurred' } },
+      {
+        success: false,
+        error: {
+          code: 'SERVER_ERROR',
+          message: error instanceof Error ? error.message : 'An unexpected error occurred',
+        },
+      },
       { status: 500 }
     );
   }
@@ -379,7 +393,13 @@ export async function GET(request: NextRequest) {
       );
     }
     return NextResponse.json(
-      { success: false, error: { code: 'SERVER_ERROR', message: 'An unexpected error occurred' } },
+      {
+        success: false,
+        error: {
+          code: 'SERVER_ERROR',
+          message: error instanceof Error ? error.message : 'An unexpected error occurred',
+        },
+      },
       { status: 500 }
     );
   }

@@ -30,14 +30,9 @@ CREATE POLICY "Users can update own profile" ON profiles
 CREATE POLICY "Users can insert own profile" ON profiles
     FOR INSERT WITH CHECK (auth.uid() = id);
 
--- Admins can read all profiles
+-- Admins can read all profiles (use is_admin() function to avoid recursion)
 CREATE POLICY "Admins can read all profiles" ON profiles
-    FOR SELECT USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR SELECT USING (is_admin());
 
 -- ============================================
 -- QUESTIONS POLICIES
@@ -49,45 +44,20 @@ CREATE POLICY "Anyone can read approved questions" ON questions
 
 -- Admins can read all questions
 CREATE POLICY "Admins can read all questions" ON questions
-    FOR SELECT USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR SELECT USING (is_admin());
 
 -- Admins can insert questions
 CREATE POLICY "Admins can insert questions" ON questions
-    FOR INSERT WITH CHECK (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR INSERT WITH CHECK (is_admin());
 
 -- Admins can update questions
 CREATE POLICY "Admins can update questions" ON questions
-    FOR UPDATE USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    )
-    WITH CHECK (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR UPDATE USING (is_admin())
+    WITH CHECK (is_admin());
 
 -- Admins can delete questions
 CREATE POLICY "Admins can delete questions" ON questions
-    FOR DELETE USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR DELETE USING (is_admin());
 
 -- ============================================
 -- QUIZ SESSIONS POLICIES
@@ -108,12 +78,7 @@ CREATE POLICY "Users can update own quiz sessions" ON quiz_sessions
 
 -- Admins can read all quiz sessions
 CREATE POLICY "Admins can read all quiz sessions" ON quiz_sessions
-    FOR SELECT USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR SELECT USING (is_admin());
 
 -- ============================================
 -- USER ANSWERS POLICIES
@@ -129,12 +94,7 @@ CREATE POLICY "Users can insert own answers" ON user_answers
 
 -- Admins can read all answers
 CREATE POLICY "Admins can read all answers" ON user_answers
-    FOR SELECT USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR SELECT USING (is_admin());
 
 -- ============================================
 -- USER STATS POLICIES
@@ -155,12 +115,7 @@ CREATE POLICY "Users can insert own stats" ON user_stats
 
 -- Admins can read all stats
 CREATE POLICY "Admins can read all stats" ON user_stats
-    FOR SELECT USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR SELECT USING (is_admin());
 
 -- ============================================
 -- ACHIEVEMENTS POLICIES
@@ -172,34 +127,14 @@ CREATE POLICY "Anyone can read achievements" ON achievements
 
 -- Admins can manage achievements
 CREATE POLICY "Admins can insert achievements" ON achievements
-    FOR INSERT WITH CHECK (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR INSERT WITH CHECK (is_admin());
 
 CREATE POLICY "Admins can update achievements" ON achievements
-    FOR UPDATE USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    )
-    WITH CHECK (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR UPDATE USING (is_admin())
+    WITH CHECK (is_admin());
 
 CREATE POLICY "Admins can delete achievements" ON achievements
-    FOR DELETE USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR DELETE USING (is_admin());
 
 -- ============================================
 -- USER ACHIEVEMENTS POLICIES
@@ -215,12 +150,7 @@ CREATE POLICY "Users can insert own achievements" ON user_achievements
 
 -- Admins can read all user achievements
 CREATE POLICY "Admins can read all user achievements" ON user_achievements
-    FOR SELECT USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR SELECT USING (is_admin());
 
 -- ============================================
 -- DAILY CHALLENGES POLICIES
@@ -232,26 +162,11 @@ CREATE POLICY "Anyone can read daily challenges" ON daily_challenges
 
 -- Admins can manage daily challenges
 CREATE POLICY "Admins can insert daily challenges" ON daily_challenges
-    FOR INSERT WITH CHECK (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR INSERT WITH CHECK (is_admin());
 
 CREATE POLICY "Admins can update daily challenges" ON daily_challenges
-    FOR UPDATE USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    )
-    WITH CHECK (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR UPDATE USING (is_admin())
+    WITH CHECK (is_admin());
 
 -- ============================================
 -- DAILY CHALLENGE COMPLETIONS POLICIES
@@ -267,12 +182,7 @@ CREATE POLICY "Users can insert own challenge completions" ON daily_challenge_co
 
 -- Admins can read all completions
 CREATE POLICY "Admins can read all challenge completions" ON daily_challenge_completions
-    FOR SELECT USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR SELECT USING (is_admin());
 
 -- ============================================
 -- MATCHING SESSIONS POLICIES
@@ -293,12 +203,7 @@ CREATE POLICY "Users can update own matching sessions" ON matching_sessions
 
 -- Admins can read all matching sessions
 CREATE POLICY "Admins can read all matching sessions" ON matching_sessions
-    FOR SELECT USING (
-        EXISTS (
-            SELECT 1 FROM profiles
-            WHERE id = auth.uid() AND is_admin = true
-        )
-    );
+    FOR SELECT USING (is_admin());
 
 -- ============================================
 -- FUNCTION FOR ADMIN CHECK

@@ -1,218 +1,389 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
+import {
+  Play,
+  Trophy,
+  Flame,
+  Sparkles,
+  BookOpen,
+  Gamepad2,
+  Award,
+  ArrowRight,
+  Zap,
+  ShieldCheck,
+  Star,
+} from 'lucide-react';
 import { Button } from '@/components/ui/Button';
-import { Card, CardContent } from '@/components/ui/Card';
-import { BookOpen, Target, Trophy, Flame, Users, Sparkles, ArrowRight, CheckCircle2 } from 'lucide-react';
 
-const features = [
+const GAME_MODES = [
   {
+    title: 'Multiple Choice',
+    subtitle: 'Test your Scripture knowledge',
+    badge: '+10 XP',
+    color: 'bg-[#2879D8]',
     icon: BookOpen,
-    title: '1,000+ Questions',
-    description: 'Curated Bible questions across Old & New Testaments, characters, events, verses, and parables.',
-    accent: 'text-cyan-500',
   },
   {
-    icon: Target,
-    title: 'Multiple Game Modes',
-    description: 'Multiple choice, true/false, match pairs, and fill-in-the-blank — one question at a time.',
-    accent: 'text-brand-purple',
-  },
-  {
-    icon: Trophy,
-    title: 'Earn XP & Levels',
-    description: 'Answer questions, earn XP, level up, and unlock achievements as you grow.',
-    accent: 'text-orange-600',
-  },
-  {
-    icon: Flame,
-    title: 'Keep Your Streak',
-    description: 'Build a consistent habit of reading Scripture with daily goals and streak tracking.',
-    accent: 'text-orange-600',
-  },
-  {
-    icon: Users,
-    title: 'Track Your Progress',
-    description: 'See your accuracy, completed quizzes, and history — all in one place.',
-    accent: 'text-green-600',
-  },
-  {
+    title: 'Connect Letters',
+    subtitle: 'Spell Bible books & heroes',
+    badge: 'Combo!',
+    color: 'bg-[#9B75E8]',
     icon: Sparkles,
-    title: 'Made for Youth',
-    description: 'Big buttons, clear feedback, and a friendly interface that works great on any phone.',
-    accent: 'text-primary-hover',
+  },
+  {
+    title: 'Match Pairs',
+    subtitle: 'Pair verses, people & events',
+    badge: 'Timed',
+    color: 'bg-[#FF922E]',
+    icon: Gamepad2,
+  },
+  {
+    title: 'Daily Challenge',
+    subtitle: 'Keep your streak alive',
+    badge: 'Bonus',
+    color: 'bg-[#8AD927]',
+    icon: Flame,
   },
 ];
 
-const stats = [
-  { value: '1,000+', label: 'Questions' },
-  { value: '4', label: 'Question Types' },
-  { value: '20+', label: 'Achievements' },
-  { value: '100%', label: 'Free to Play' },
+const STEPS = [
+  {
+    step: '1',
+    title: 'Create Your Player',
+    desc: 'Sign up in seconds and pick your public display name.',
+    color: 'bg-[#2879D8] text-white',
+  },
+  {
+    step: '2',
+    title: 'Play & Level Up',
+    desc: 'Answer Bible questions, use power-ups, and earn XP & coins.',
+    color: 'bg-[#FF922E] text-[#17264A]',
+  },
+  {
+    step: '3',
+    title: 'Climb the Ranks',
+    desc: 'Unlock badges and compete on the live TEYO Leaderboard.',
+    color: 'bg-[#8AD927] text-[#17264A]',
+  },
 ];
 
 export default function LandingPage() {
   return (
-    <main className="min-h-screen bg-background">
-      {/* Hero */}
-      <section className="relative overflow-hidden">
-        {/* Subtle brand-tinted background (static, no animated effects) */}
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              'radial-gradient(ellipse 80% 60% at 50% -10%, rgba(255, 255, 255, 0.45), transparent), radial-gradient(ellipse 60% 50% at 90% 20%, rgba(69, 199, 232, 0.18), transparent)',
-          }}
-          aria-hidden="true"
-        />
-
-        <div className="relative page-container text-center pt-16 pb-20 sm:pt-24 sm:pb-28">
-          {/* Brand wordmark */}
-          <div className="animate-in mb-8">
-            <span className="inline-flex items-center justify-center w-20 h-20 rounded-xl bg-brand-blue shadow-lg mb-6">
-              <span className="teyo-wordmark text-brand-yellow text-3xl leading-none">TQ</span>
+    <main className="min-h-screen bg-[#FFD43B] text-[#17264A] overflow-x-hidden">
+      {/* Arcade Top Bar */}
+      <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b-2 border-[#E4C34C]">
+        <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+          <Link href="/" className="flex items-center gap-2.5 shrink-0 group">
+            <Image
+              src="/teyo-logo.png"
+              alt="TEYO Bible Quest"
+              width={38}
+              height={38}
+              className="w-9 h-9 rounded-xl object-contain transition-transform group-hover:scale-105"
+            />
+            <span className="font-display font-bold text-lg text-[#17264A] tracking-tight hidden sm:inline">
+              TEYO BIBLE QUEST
             </span>
-            <h1 className="teyo-wordmark text-4xl sm:text-5xl lg:text-6xl">
-              <span className="teyo-wordmark-teyo">TEYO</span>{' '}
-              <span className="text-text-primary">Bible</span>{' '}
-              <span className="teyo-wordmark-quest">Quest</span>
-            </h1>
-          </div>
+          </Link>
 
-          <p className="animate-in delay-1 text-lg sm:text-xl text-text-secondary max-w-2xl mx-auto mb-10 leading-relaxed">
-            A fun way for church youth to learn the Bible. Play quizzes, match pairs,
-            earn XP, and grow in your understanding of God&apos;s Word.
-          </p>
-
-          {/* CTAs */}
-          <div className="animate-in delay-2 flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
-            <Link href="/register" className="w-full sm:w-auto">
-              <Button size="xl" fullWidth className="group">
-                Start Playing
-                <ArrowRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-              </Button>
+          <nav
+            className="hidden md:flex items-center gap-6 text-sm font-bold text-[#17264A]"
+            aria-label="Public navigation"
+          >
+            <a href="#modes" className="hover:text-[#2879D8] transition-colors">
+              Game Modes
+            </a>
+            <a href="#how-to-play" className="hover:text-[#2879D8] transition-colors">
+              How to Play
+            </a>
+            <Link href="/login" className="hover:text-[#2879D8] transition-colors">
+              Leaderboard
             </Link>
-            <Link href="/login" className="w-full sm:w-auto">
-              <Button size="xl" variant="secondary" fullWidth>
+          </nav>
+
+          <div className="flex items-center gap-2 shrink-0">
+            <Link href="/login">
+              <Button variant="outline" size="sm">
                 Log In
               </Button>
             </Link>
-          </div>
-
-          {/* Stats */}
-          <div className="animate-in delay-3 grid grid-cols-2 sm:grid-cols-4 gap-6 md:gap-8 max-w-3xl mx-auto">
-            {stats.map((stat) => (
-              <div key={stat.label} className="text-center">
-                <div className="font-display text-3xl sm:text-4xl font-bold text-brand-blue mb-1">
-                  {stat.value}
-                </div>
-                <div className="text-text-muted text-sm font-medium">{stat.label}</div>
-              </div>
-            ))}
+            <Link href="/register">
+              <Button size="sm" className="shadow-[0_3px_0_#1646A0] active:translate-y-0.5">
+                Sign Up
+              </Button>
+            </Link>
           </div>
         </div>
-      </section>
+      </header>
 
-      {/* Features */}
-      <section className="py-16 sm:py-24 bg-background-secondary border-y border-border">
-        <div className="page-container">
-          <div className="text-center mb-12">
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-text-primary mb-3">
-              Why TEYO Bible Quest?
-            </h2>
-            <p className="text-text-secondary text-lg max-w-2xl mx-auto">
-              Scripture learning that feels like play — made for youth ministry.
+      {/* Arcade Hero Section */}
+      <section className="relative max-w-6xl mx-auto px-4 pt-10 pb-16 sm:pt-14 sm:pb-20">
+        <div className="grid lg:grid-cols-12 gap-8 items-center">
+          {/* Left: Title & Arcade CTAs */}
+          <div className="lg:col-span-7 text-center lg:text-left space-y-6">
+            <div className="inline-flex items-center gap-2 rounded-full bg-white border-2 border-[#17264A] px-3.5 py-1.5 shadow-[0_3px_0_#17264A]">
+              <Zap className="w-4 h-4 text-[#FF922E] animate-pulse" aria-hidden="true" />
+              <span className="font-display font-bold text-xs sm:text-sm text-[#17264A]">
+                TEYO / EGF NEW LIFE – TINIWISAN
+              </span>
+            </div>
+
+            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-[#17264A] leading-[1.08] tracking-tight">
+              PLAY. LEARN.{' '}
+              <span className="inline-block text-[#2879D8] drop-shadow-[0_2px_0_#FFFFFF]">
+                LEVEL UP
+              </span>{' '}
+              IN GOD&apos;S WORD!
+            </h1>
+
+            <p className="text-base sm:text-lg font-semibold text-[#43516B] max-w-xl mx-auto lg:mx-0">
+              A colorful, arcade-style Bible quiz game built for church youth.
+              Earn XP, collect coins, unlock badges, and climb the live TEYO Leaderboard!
             </p>
-          </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {features.map((feature) => (
-              <Card key={feature.title} variant="elevated" className="h-full">
-                <CardContent className="p-6">
-                  <div className={`inline-flex items-center justify-center w-12 h-12 rounded-lg bg-surface border border-border mb-4 ${feature.accent}`}>
-                    <feature.icon className="w-6 h-6" aria-hidden="true" />
-                  </div>
-                  <h3 className="font-display text-xl font-semibold text-text-primary mb-2">{feature.title}</h3>
-                  <p className="text-text-secondary leading-relaxed">{feature.description}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* How it works */}
-      <section className="py-16 sm:py-24">
-        <div className="page-container">
-          <div className="text-center mb-12">
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-text-primary mb-3">
-              How It Works
-            </h2>
-          </div>
-
-          <div className="grid sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
-            {[
-              { step: '1', title: 'Create an account', desc: 'Sign up with just a username — it only takes a minute.' },
-              { step: '2', title: 'Play & learn', desc: 'Answer Bible questions and match pairs at your own pace.' },
-              { step: '3', title: 'Grow every day', desc: 'Earn XP, keep your streak, and unlock achievements.' },
-            ].map((item) => (
-              <div key={item.step} className="text-center p-6">
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary text-white font-display text-xl font-bold mb-4">
-                  {item.step}
-                </div>
-                <h3 className="font-semibold text-text-primary text-lg mb-2">{item.title}</h3>
-                <p className="text-text-secondary">{item.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-16 sm:py-24 bg-background-secondary border-t border-border">
-        <div className="page-container text-center">
-          <div className="max-w-2xl mx-auto">
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-text-primary mb-4">
-              Ready to Begin Your Quest?
-            </h2>
-            <p className="text-text-secondary text-lg mb-8">
-              Join your friends and grow in the Word through play.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            {/* Primary Arcade Buttons */}
+            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
               <Link href="/register" className="w-full sm:w-auto">
-                <Button size="xl" fullWidth>
-                  Create Free Account
-                  <ArrowRight className="w-5 h-5 ml-2" aria-hidden="true" />
+                <Button
+                  size="xl"
+                  fullWidth
+                  className="bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] border-2 border-[#17264A] shadow-[0_5px_0_#17264A] active:translate-y-1 active:shadow-[0_2px_0_#17264A] transition-all font-display text-lg"
+                >
+                  <Play className="w-5 h-5 mr-2 fill-current" aria-hidden="true" />
+                  START PLAYING
                 </Button>
               </Link>
               <Link href="/login" className="w-full sm:w-auto">
-                <Button size="xl" variant="outline" fullWidth>
-                  Already have an account?
+                <Button
+                  size="xl"
+                  variant="secondary"
+                  fullWidth
+                  className="bg-white hover:bg-[#FFF9E8] text-[#17264A] border-2 border-[#17264A] shadow-[0_5px_0_#17264A] active:translate-y-1 active:shadow-[0_2px_0_#17264A] transition-all font-display text-lg"
+                >
+                  LOG IN
+                  <ArrowRight className="w-5 h-5 ml-2" aria-hidden="true" />
                 </Button>
               </Link>
             </div>
-            <p className="text-text-muted text-sm mt-6 flex items-center justify-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-success" aria-hidden="true" />
-              Free forever. No ads. Built for church youth.
+
+            {/* Quick Stats Pills */}
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+              <div className="flex items-center gap-1.5 rounded-xl bg-white/90 border border-[#E4C34C] px-3 py-1.5 text-xs font-bold">
+                <Star className="w-4 h-4 text-[#FF922E] fill-[#FF922E]" aria-hidden="true" />
+                <span>1,000+ Bible Questions</span>
+              </div>
+              <div className="flex items-center gap-1.5 rounded-xl bg-white/90 border border-[#E4C34C] px-3 py-1.5 text-xs font-bold">
+                <Trophy className="w-4 h-4 text-[#2879D8]" aria-hidden="true" />
+                <span>Live Global Leaderboard</span>
+              </div>
+              <div className="flex items-center gap-1.5 rounded-xl bg-white/90 border border-[#E4C34C] px-3 py-1.5 text-xs font-bold">
+                <ShieldCheck className="w-4 h-4 text-[#8AD927]" aria-hidden="true" />
+                <span>100% Free for Youth</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Right: Animated Arcade Showcase Card */}
+          <div className="lg:col-span-5">
+            <div className="relative rounded-3xl bg-white border-4 border-[#17264A] p-5 sm:p-6 shadow-[0_10px_0_#17264A]">
+              {/* Floating Reward Badges */}
+              <div className="absolute -top-5 -right-3 sm:-right-5 w-14 h-14 rounded-2xl bg-[#FFD43B] border-2 border-[#17264A] p-1.5 shadow-md animate-bounce">
+                <Image
+                  src="/assets/rewards/crown.jpg"
+                  alt="Crown reward"
+                  width={48}
+                  height={48}
+                  className="w-full h-full object-contain rounded-xl"
+                />
+              </div>
+
+              <div className="flex items-center justify-between gap-2 pb-4 border-b-2 border-[#F0E4B8]">
+                <div className="flex items-center gap-2.5">
+                  <div className="w-10 h-10 rounded-xl bg-[#2879D8] text-white font-display font-bold flex items-center justify-center border-2 border-[#17264A]">
+                    TQ
+                  </div>
+                  <div>
+                    <p className="font-display font-bold text-sm text-[#17264A]">
+                      Bible Quest Arcade
+                    </p>
+                    <p className="text-xs font-semibold text-[#43516B]">
+                      Level 1 • Genesis
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-1 bg-[#FFF9E8] border-2 border-[#E4C34C] rounded-full px-2.5 py-1">
+                  <Image
+                    src="/assets/rewards/coin.jpg"
+                    alt="Coins"
+                    width={18}
+                    height={18}
+                    className="w-4 h-4 rounded-full object-cover"
+                  />
+                  <span className="font-display font-bold text-xs text-[#17264A]">
+                    +50 XP
+                  </span>
+                </div>
+              </div>
+
+              {/* Mascot & Open Bible */}
+              <div className="my-5 flex items-center justify-center gap-4">
+                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-[#FFF9E8] border-2 border-[#E4C34C] p-2 overflow-hidden transition-transform hover:scale-105">
+                  <Image
+                    src="/assets/brand/game-mascot.jpg"
+                    alt="TEYO Mascot"
+                    width={128}
+                    height={128}
+                    className="w-full h-full object-contain rounded-xl"
+                    priority
+                  />
+                </div>
+                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-[#FFF9E8] border-2 border-[#E4C34C] p-2 overflow-hidden transition-transform hover:scale-105">
+                  <Image
+                    src="/assets/illustrations/open-bible.jpg"
+                    alt="Open Bible"
+                    width={128}
+                    height={128}
+                    className="w-full h-full object-contain rounded-xl"
+                    priority
+                  />
+                </div>
+              </div>
+
+              {/* Sample Arcade Question Preview */}
+              <div className="rounded-2xl bg-[#FFF9E8] border-2 border-[#E4C34C] p-3.5 space-y-2.5">
+                <p className="font-display font-bold text-sm text-[#17264A] text-center">
+                  &ldquo;In the beginning God created the heavens and the earth.&rdquo;
+                </p>
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="rounded-xl bg-[#8AD927] border-2 border-[#17264A] py-2 text-center font-display font-bold text-xs text-[#17264A]">
+                    GENESIS 1:1
+                  </div>
+                  <div className="rounded-xl bg-white border-2 border-[#E4C34C] py-2 text-center font-display font-bold text-xs text-[#43516B]">
+                    PSALM 23:1
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Game Modes Section */}
+      <section id="modes" className="bg-white border-y-2 border-[#E4C34C] py-14 sm:py-16">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="text-center mb-10">
+            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#17264A]">
+              ARCADE GAME MODES
+            </h2>
+            <p className="text-[#43516B] font-semibold mt-2">
+              Multiple ways to play, learn Scripture, and earn rewards.
             </p>
           </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {GAME_MODES.map((mode) => (
+              <div
+                key={mode.title}
+                className="rounded-2xl bg-[#FFF9E8] border-2 border-[#17264A] p-5 shadow-[0_4px_0_#17264A] hover:-translate-y-1 transition-transform"
+              >
+                <div className="flex items-center justify-between mb-4">
+                  <div
+                    className={`w-12 h-12 rounded-xl ${mode.color} border-2 border-[#17264A] flex items-center justify-center text-white`}
+                  >
+                    <mode.icon className="w-6 h-6" aria-hidden="true" />
+                  </div>
+                  <span className="rounded-full bg-[#FFD43B] border border-[#17264A] px-2.5 py-0.5 font-display font-bold text-xs text-[#17264A]">
+                    {mode.badge}
+                  </span>
+                </div>
+                <h3 className="font-display text-lg font-bold text-[#17264A]">
+                  {mode.title}
+                </h3>
+                <p className="text-sm text-[#43516B] mt-1">{mode.subtitle}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* How to Play */}
+      <section id="how-to-play" className="max-w-6xl mx-auto px-4 py-14 sm:py-16">
+        <div className="text-center mb-10">
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#17264A]">
+            HOW TO PLAY
+          </h2>
+          <p className="text-[#43516B] font-semibold mt-2">
+            Start your Bible quest in three easy steps.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          {STEPS.map((item) => (
+            <div
+              key={item.step}
+              className="rounded-2xl bg-white border-2 border-[#17264A] p-6 shadow-[0_5px_0_#17264A] text-center"
+            >
+              <div
+                className={`w-12 h-12 mx-auto rounded-full ${item.color} border-2 border-[#17264A] font-display font-bold text-xl flex items-center justify-center mb-4`}
+              >
+                {item.step}
+              </div>
+              <h3 className="font-display text-xl font-bold text-[#17264A]">
+                {item.title}
+              </h3>
+              <p className="text-sm text-[#43516B] mt-2">{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section className="max-w-4xl mx-auto px-4 pb-16">
+        <div className="rounded-3xl bg-white border-4 border-[#17264A] p-6 sm:p-10 shadow-[0_8px_0_#17264A] flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="flex items-center gap-4">
+            <Image
+              src="/assets/rewards/treasure-chest.jpg"
+              alt="Treasure Chest"
+              width={80}
+              height={80}
+              className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-contain border-2 border-[#E4C34C] shrink-0"
+            />
+            <div>
+              <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#17264A]">
+                READY TO START YOUR QUEST?
+              </h2>
+              <p className="text-sm sm:text-base text-[#43516B] mt-1">
+                Sign in or create a free account to unlock quizzes, achievements, and the live leaderboard.
+              </p>
+            </div>
+          </div>
+          <Link href="/register" className="w-full md:w-auto shrink-0">
+            <Button
+              size="lg"
+              fullWidth
+              className="bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+            >
+              <Award className="w-5 h-5 mr-2" aria-hidden="true" />
+              JOIN NOW
+            </Button>
+          </Link>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="py-10 border-t border-border">
-        <div className="page-container flex flex-col md:flex-row items-center justify-between gap-4">
-          <span className="teyo-wordmark text-lg">
-            <span className="teyo-wordmark-teyo">TEYO</span>{' '}
-            <span className="text-text-primary">Bible</span>{' '}
-            <span className="teyo-wordmark-quest">Quest</span>
-          </span>
-          <p className="text-text-muted text-sm text-center">
-            Learn Scripture through play. Grow in faith through engagement.
-          </p>
-          <p className="text-text-muted text-sm">
-            © 2026 TEYO Bible Quest
-          </p>
+      <footer className="bg-white border-t-2 border-[#E4C34C] py-6">
+        <div className="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-semibold text-[#43516B]">
+          <span>TEYO BIBLE QUEST • EGF NEW LIFE – TINIWISAN</span>
+          <div className="flex items-center gap-4">
+            <Link href="/login" className="hover:text-[#17264A]">
+              Log In
+            </Link>
+            <Link href="/register" className="hover:text-[#17264A]">
+              Sign Up
+            </Link>
+          </div>
         </div>
       </footer>
     </main>

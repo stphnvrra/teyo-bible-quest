@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { AppShell } from '@/components/layout/app-shell';
+import { GameHeader } from '@/components/game/game-header';
 import { Button } from '@/components/ui/Button';
 import { Card, CardContent } from '@/components/ui/Card';
 import { Progress, CircularProgress } from '@/components/ui/Progress';
@@ -19,6 +20,8 @@ import {
   ArrowRight,
   CalendarDays,
   RotateCcw,
+  Play,
+  Crown,
   type LucideIcon,
 } from 'lucide-react';
 import { xpForNextLevel, formatRelativeTime } from '@/lib/utils';
@@ -207,191 +210,236 @@ export default function DashboardPage() {
 
   return (
     <AppShell>
-      <main className="page-container">
-        {/* Welcome */}
-        <section className="mb-8">
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-            <div>
-              <h1 className="font-display text-3xl font-bold text-text-primary">
+      <main className="page-container max-w-5xl mx-auto px-4 py-4 sm:py-6 space-y-6">
+        {/* 1. Game HUD Header */}
+        <GameHeader
+          displayName={profile.displayName || profile.username}
+          avatarUrl={profile.avatarUrl}
+          level={currentLevel}
+          totalXp={stats?.totalXp ?? 0}
+          coins={stats?.totalXp ?? 0}
+        />
+
+        {/* 2. Hero Welcome & Primary Arcade CTAs */}
+        <section className="rounded-3xl bg-white border-2 border-[#17264A] shadow-[0_6px_0_#17264A] p-5 sm:p-6">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div className="min-w-0">
+              <h1 className="font-display text-2xl sm:text-3xl font-extrabold text-[#17264A] tracking-tight">
                 Welcome back, {profile.displayName || profile.username}!
               </h1>
-              <p className="text-text-secondary mt-1">Continue your Scripture journey where you left off.</p>
+              <p className="text-sm sm:text-base text-[#43516B] mt-1 font-medium">
+                Ready for your next Scripture quest?
+              </p>
             </div>
-            <div className="flex flex-wrap gap-3">
-              <Link href="/quiz">
-                <Button className="gap-2">
-                  <BookOpen className="w-5 h-5" aria-hidden="true" />
-                  New Quiz
-                </Button>
+            <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+              <Link href="/quiz" className="w-full sm:w-auto">
+                <button
+                  type="button"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#8AD927] hover:bg-[#77C21D] active:translate-y-0.5 text-[#17264A] font-display font-extrabold text-base tracking-wide border-2 border-[#17264A] shadow-[0_4px_0_#17264A] transition-all cursor-pointer"
+                >
+                  <Play className="w-5 h-5 fill-[#17264A]" aria-hidden="true" />
+                  PLAY NOW
+                </button>
               </Link>
-              <Link href="/daily">
-                <Button variant="secondary" className="gap-2">
-                  <Flame className="w-5 h-5" aria-hidden="true" />
+              <Link href="/daily" className="w-full sm:w-auto">
+                <button
+                  type="button"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-[#FFD43B] hover:bg-[#F5C518] active:translate-y-0.5 text-[#17264A] font-display font-bold text-base border-2 border-[#17264A] shadow-[0_4px_0_#17264A] transition-all cursor-pointer"
+                >
+                  <Flame className="w-5 h-5 text-[#FF6B2B]" aria-hidden="true" />
                   Daily Challenge
-                </Button>
+                </button>
               </Link>
             </div>
           </div>
+        </section>
 
-          {/* Level & XP */}
-          <Card className="game-card">
-            <CardContent className="p-6">
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 mb-6">
-                <div className="flex items-center gap-4">
-                  <div className="relative w-20 h-20 shrink-0">
-                    <CircularProgress
-                      value={xpProgress.progress * 100}
-                      size={80}
-                      strokeWidth={6}
-                      color="xp"
-                      showValue={false}
-                    >
-                      <span className="font-display text-2xl font-bold text-text-primary">{currentLevel}</span>
-                    </CircularProgress>
-                  </div>
+        {/* 3. Choose Your Game */}
+        <section>
+          <h2 className="font-display text-xl sm:text-2xl font-extrabold text-[#17264A] mb-4">
+            Choose Your Game
+          </h2>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
+            {gameModes.map((mode) => {
+              const cardColors: Record<string, string> = {
+                quiz: 'bg-[#E8F3FF]',
+                matching: 'bg-[#F3EBFF]',
+                daily: 'bg-[#FFF4E0]',
+                history: 'bg-[#EAF9E2]',
+              };
+              const iconBg: Record<string, string> = {
+                quiz: 'bg-[#2879D8] text-white',
+                matching: 'bg-[#7C3AED] text-white',
+                daily: 'bg-[#FF922E] text-white',
+                history: 'bg-[#58CC02] text-white',
+              };
+              return (
+                <Link
+                  key={mode.id}
+                  href={mode.href}
+                  className={`group rounded-2xl border-2 border-[#17264A] shadow-[0_5px_0_#17264A] hover:-translate-y-0.5 active:translate-y-0.5 transition-all p-4 sm:p-5 flex flex-col justify-between ${cardColors[mode.id] || 'bg-white'}`}
+                >
                   <div>
-                    <h2 className="font-display text-2xl font-bold text-text-primary">Level {currentLevel}</h2>
-                    <p className="text-text-secondary">
-                      {xpProgress.current.toLocaleString()} / {xpProgress.next.toLocaleString()} XP
+                    <div
+                      className={`inline-flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 rounded-xl border-2 border-[#17264A] mb-3 ${iconBg[mode.id] || 'bg-[#2879D8] text-white'}`}
+                    >
+                      <mode.icon className="w-6 h-6" aria-hidden="true" />
+                    </div>
+                    <h3 className="font-display text-base sm:text-lg font-extrabold text-[#17264A] leading-tight mb-1">
+                      {mode.label}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-[#43516B] line-clamp-2">
+                      {mode.description}
                     </p>
                   </div>
+                  <span className="mt-3 inline-flex items-center gap-1.5 text-xs sm:text-sm font-display font-bold text-[#17264A]">
+                    Play
+                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* 4. Compact Supporting Player Stats + Level Progress */}
+        <section className="space-y-3">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            {quickStats.map((stat) => (
+              <div
+                key={stat.label}
+                className="rounded-2xl bg-white border-2 border-[#E4C34C] p-3 sm:p-4 flex items-center gap-3 shadow-sm"
+              >
+                <div className={`inline-flex items-center justify-center w-10 h-10 rounded-xl border shrink-0 ${stat.accent}`}>
+                  <stat.icon className="w-5 h-5" aria-hidden="true" />
                 </div>
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="text-sm font-semibold text-text-secondary">XP to next level</span>
-                    <span className="text-sm text-text-muted">{Math.round(xpProgress.progress * 100)}%</span>
-                  </div>
-                  <Progress value={xpProgress.progress * 100} max={100} size="lg" color="xp" />
+                <div className="min-w-0">
+                  <p className="font-display text-lg sm:text-xl font-extrabold text-[#17264A] leading-tight truncate">
+                    {stat.value}
+                  </p>
+                  <p className="text-xs font-semibold text-[#43516B]">{stat.label}</p>
                 </div>
               </div>
+            ))}
+          </div>
 
-              <Separator className="my-6" />
+          <div className="rounded-2xl bg-white border-2 border-[#E4C34C] p-4 flex items-center gap-4 shadow-sm">
+            <div className="relative w-14 h-14 shrink-0">
+              <CircularProgress
+                value={xpProgress.progress * 100}
+                size={56}
+                strokeWidth={5}
+                color="xp"
+                showValue={false}
+              >
+                <span className="font-display text-base font-bold text-[#17264A]">{currentLevel}</span>
+              </CircularProgress>
+            </div>
+            <div className="flex-1 min-w-0">
+              <div className="flex items-center justify-between mb-1.5">
+                <span className="font-display text-sm font-bold text-[#17264A]">
+                  Level {currentLevel} Progress
+                </span>
+                <span className="text-xs font-semibold text-[#43516B]">
+                  {xpProgress.current.toLocaleString()} / {xpProgress.next.toLocaleString()} XP ({Math.round(xpProgress.progress * 100)}%)
+                </span>
+              </div>
+              <Progress value={xpProgress.progress * 100} max={100} size="md" color="xp" />
+            </div>
+          </div>
+        </section>
 
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                {quickStats.map((stat) => (
-                  <div key={stat.label} className="text-center p-4 rounded-lg bg-surface-elevated border border-border">
-                    <div className={`inline-flex items-center justify-center w-12 h-12 rounded-lg border mb-3 ${stat.accent}`}>
-                      <stat.icon className="w-6 h-6" aria-hidden="true" />
+        {/* 5. Leaderboard Card & Achievements Preview */}
+        <section className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <Link
+            href="/leaderboard"
+            className="group rounded-2xl bg-[#FFF9E8] border-2 border-[#17264A] shadow-[0_5px_0_#17264A] hover:-translate-y-0.5 active:translate-y-0.5 transition-all p-5 flex items-center justify-between gap-4"
+          >
+            <div className="flex items-center gap-3.5 min-w-0">
+              <div className="w-12 h-12 rounded-xl bg-[#FFD43B] border-2 border-[#17264A] flex items-center justify-center shrink-0">
+                <Crown className="w-6 h-6 text-[#17264A]" aria-hidden="true" />
+              </div>
+              <div className="min-w-0">
+                <h2 className="font-display text-lg font-extrabold text-[#17264A]">Leaderboard</h2>
+                <p className="text-xs sm:text-sm text-[#43516B] truncate">
+                  See top players &amp; your rank
+                </p>
+              </div>
+            </div>
+            <ArrowRight className="w-5 h-5 text-[#17264A] shrink-0 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+          </Link>
+
+          <div className="lg:col-span-2 rounded-2xl bg-white border-2 border-[#E4C34C] p-5 shadow-sm">
+            <div className="flex items-center justify-between mb-3">
+              <h2 className="font-display text-lg font-extrabold text-[#17264A]">
+                Achievements Preview
+              </h2>
+              <Link
+                href="/achievements"
+                className="text-xs sm:text-sm font-display font-bold text-[#2879D8] hover:underline"
+              >
+                View All
+              </Link>
+            </div>
+            {achievements && achievements.length > 0 ? (
+              <div className="grid sm:grid-cols-2 gap-3">
+                {achievements.slice(0, 4).map((achievement) => (
+                  <div
+                    key={achievement.id}
+                    className="rounded-xl bg-[#FFFDF5] border border-[#E4C34C] p-3 flex items-center gap-3"
+                  >
+                    <div className="w-10 h-10 rounded-lg bg-warning/15 border border-warning/40 flex items-center justify-center shrink-0">
+                      <Trophy className="w-5 h-5 text-warning" aria-hidden="true" />
                     </div>
-                    <p className="font-display text-2xl font-bold text-text-primary">{stat.value}</p>
-                    <p className="text-text-secondary text-sm">{stat.label}</p>
+                    <div className="flex-1 min-w-0">
+                      <p className="font-semibold text-sm text-[#17264A] truncate">{achievement.name}</p>
+                      <div className="flex items-center gap-2 mt-0.5">
+                        <Badge variant="success" size="sm">+{achievement.xpReward} XP</Badge>
+                        <span className="text-[11px] text-[#43516B]">{formatRelativeTime(achievement.earnedAt)}</span>
+                      </div>
+                    </div>
                   </div>
                 ))}
               </div>
-            </CardContent>
-          </Card>
+            ) : (
+              <p className="text-sm text-[#43516B]">
+                Complete quizzes and daily challenges to unlock achievements!
+              </p>
+            )}
+          </div>
+        </section>
 
-          {/* Game Modes */}
-          <section className="mt-8 mb-8">
-            <h2 className="font-display text-2xl font-bold text-text-primary mb-6">Choose Your Game</h2>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {gameModes.map((mode) => (
-                <Link key={mode.id} href={mode.href} className="group">
-                  <Card variant="elevated" className="h-full transition-colors group-hover:border-primary/50">
-                    <CardContent className="p-6 flex flex-col h-full">
-                      <div className={`inline-flex items-center justify-center w-12 h-12 rounded-lg border mb-4 ${mode.accent}`}>
-                        <mode.icon className="w-6 h-6" aria-hidden="true" />
-                      </div>
-                      <h3 className="font-display text-xl font-semibold text-text-primary mb-1">{mode.label}</h3>
-                      <p className="text-text-secondary text-sm mb-4 flex-1">{mode.description}</p>
-                      <span className="inline-flex items-center gap-2 text-sm font-semibold text-primary-hover">
-                        Play Now
-                        <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                      </span>
-                    </CardContent>
-                  </Card>
-                </Link>
+        {/* Recent Activity */}
+        {recentItems.length > 0 && (
+          <section>
+            <div className="flex items-center justify-between mb-3">
+              <h2 className="font-display text-lg font-extrabold text-[#17264A]">Recent Activity</h2>
+              <Link href="/history" className="text-xs sm:text-sm font-display font-bold text-[#2879D8] hover:underline">
+                View All
+              </Link>
+            </div>
+            <div className="space-y-2.5">
+              {recentItems.map((activity) => (
+                <Card key={activity.id} variant="elevated">
+                  <CardContent className="p-3.5 flex items-center gap-3.5">
+                    <div className={`inline-flex items-center justify-center w-10 h-10 rounded-lg border shrink-0 ${activity.accent}`}>
+                      <activity.icon className="w-5 h-5" aria-hidden="true" />
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <p className="font-semibold text-sm text-text-primary truncate">{activity.title}</p>
+                      <p className="text-text-secondary text-xs truncate">{activity.topic}</p>
+                    </div>
+                    <div className="text-right shrink-0">
+                      <p className="font-bold text-sm text-text-primary">{activity.score}</p>
+                      <p className="text-warning text-xs font-semibold">+{activity.xp} XP</p>
+                      <p className="text-text-muted text-[11px]">{formatRelativeTime(activity.date)}</p>
+                    </div>
+                  </CardContent>
+                </Card>
               ))}
             </div>
           </section>
-
-          {/* Recent Activity */}
-          {recentItems.length > 0 && (
-            <section className="mb-8">
-              <div className="flex items-center justify-between mb-6">
-                <h2 className="font-display text-2xl font-bold text-text-primary">Recent Activity</h2>
-                <Link href="/history" className="text-sm font-semibold text-primary-hover hover:text-blue-300">View All</Link>
-              </div>
-              <div className="space-y-3">
-                {recentItems.map((activity) => (
-                  <Card key={activity.id} variant="elevated">
-                    <CardContent className="p-4 flex items-center gap-4">
-                      <div className={`inline-flex items-center justify-center w-10 h-10 rounded-lg border shrink-0 ${activity.accent}`}>
-                        <activity.icon className="w-5 h-5" aria-hidden="true" />
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <p className="font-semibold text-text-primary truncate">{activity.title}</p>
-                        <p className="text-text-secondary text-sm truncate">{activity.topic}</p>
-                      </div>
-                      <div className="text-right shrink-0">
-                        <p className="font-bold text-text-primary">{activity.score}</p>
-                        <p className="text-warning text-xs font-semibold">+{activity.xp} XP</p>
-                        <p className="text-text-muted text-xs mt-1">{formatRelativeTime(activity.date)}</p>
-                      </div>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </section>
-          )}
-
-          {/* Achievements Preview */}
-          {achievements && achievements.length > 0 && (
-            <section className="mb-8">
-              <div className="flex items-center justify-between mb-6">
-                <h2 className="font-display text-2xl font-bold text-text-primary">Recent Achievements</h2>
-                <Link href="/achievements" className="text-sm font-semibold text-primary-hover hover:text-blue-300">View All</Link>
-              </div>
-              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                {achievements.slice(0, 4).map((achievement) => (
-                  <Card key={achievement.id} variant="elevated">
-                    <CardContent className="p-4">
-                      <div className="flex items-center gap-3">
-                        <div className="w-12 h-12 rounded-lg bg-warning/15 border border-warning/40 flex items-center justify-center shrink-0">
-                          <Trophy className="w-6 h-6 text-warning" aria-hidden="true" />
-                        </div>
-                        <div className="flex-1 min-w-0">
-                          <p className="font-semibold text-text-primary truncate">{achievement.name}</p>
-                          <p className="text-text-secondary text-sm truncate">{achievement.description}</p>
-                        </div>
-                      </div>
-                      <div className="mt-3 flex items-center justify-between">
-                        <Badge variant="success" size="sm">+{achievement.xpReward} XP</Badge>
-                        <span className="text-text-muted text-xs">{formatRelativeTime(achievement.earnedAt)}</span>
-                      </div>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </section>
-          )}
-
-          {/* Bottom CTA */}
-          <section className="mt-12">
-            <Card className="game-card text-center p-8 border-primary/30">
-              <CardContent>
-                <h2 className="font-display text-2xl font-bold text-text-primary mb-2">Ready for Your Next Challenge?</h2>
-                <p className="text-text-secondary mb-6 max-w-xl mx-auto">
-                  Pick a game mode above or check out the daily challenge to keep your streak alive!
-                </p>
-                <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                  <Link href="/quiz" className="w-full sm:w-auto">
-                    <Button size="lg" fullWidth>
-                      Start a Quiz
-                      <ArrowRight className="w-5 h-5 ml-2" aria-hidden="true" />
-                    </Button>
-                  </Link>
-                  <Link href="/daily" className="w-full sm:w-auto">
-                    <Button size="lg" variant="secondary" fullWidth>
-                      <Flame className="w-5 h-5 mr-2" aria-hidden="true" />
-                      Daily Challenge
-                    </Button>
-                  </Link>
-                </div>
-              </CardContent>
-            </Card>
-          </section>
-        </section>
+        )}
       </main>
     </AppShell>
   );

@@ -1,10 +1,12 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { Award, Trophy, Sparkles, Loader2 } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowLeft, Award, Trophy, Sparkles, Loader2 } from 'lucide-react';
 import { AppShell } from '@/components/layout/app-shell';
 import { Card, CardContent } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
 import { formatRelativeTime } from '@/lib/utils';
 
 interface Achievement {
@@ -47,6 +49,15 @@ export default function AchievementsPage() {
   return (
     <AppShell>
       <main className="page-container">
+        <div className="mb-4">
+          <Link href="/dashboard">
+            <Button variant="secondary" size="sm" className="gap-1.5">
+              <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+              Back to Dashboard
+            </Button>
+          </Link>
+        </div>
+
         <header className="mb-8">
           <h1 className="font-display text-3xl font-bold text-text-primary">Achievements</h1>
           <p className="text-text-secondary mt-1">Badges you&apos;ve earned on your journey</p>
@@ -57,7 +68,7 @@ export default function AchievementsPage() {
             <Loader2 className="w-8 h-8 text-primary animate-spin" aria-label="Loading achievements" />
           </div>
         ) : achievements.length === 0 ? (
-          <Card className="game-card">
+          <Card className="game-card rounded-2xl border-2 border-[#17264A] shadow-[0_5px_0_#17264A]">
             <CardContent className="p-8 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-xl bg-surface-elevated border border-border mb-6">
                 <Award className="w-8 h-8 text-brand-cyan" aria-hidden="true" />
@@ -71,7 +82,7 @@ export default function AchievementsPage() {
           </Card>
         ) : (
           <>
-            <div className="game-card mb-8">
+            <div className="game-card rounded-2xl border-2 border-[#17264A] shadow-[0_5px_0_#17264A] mb-8">
               <CardContent className="p-6 flex flex-col sm:flex-row items-center gap-6">
                 <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-warning/15 border border-warning/40">
                   <Trophy className="w-7 h-7 text-warning" aria-hidden="true" />
@@ -90,7 +101,7 @@ export default function AchievementsPage() {
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {achievements.map((achievement, index) => (
-                <Card key={achievement.id} className="game-card animate-in" style={{ animationDelay: `${Math.min(index * 0.05, 0.4)}s` }}>
+                <Card key={achievement.id} className="game-card rounded-2xl border-2 border-[#17264A] shadow-[0_5px_0_#17264A] animate-in" style={{ animationDelay: `${Math.min(index * 0.05, 0.4)}s` }}>
                   <CardContent className="p-5">
                     <div className="flex items-start gap-4">
                       <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-warning/15 border border-warning/40 shrink-0">
@@ -98,7 +109,7 @@ export default function AchievementsPage() {
                       </div>
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center justify-between gap-2">
-                          <h3 className="font-semibold text-text-primary truncate">{achievement.name}</h3>
+                          <h3 className="font-display font-semibold text-text-primary truncate">{achievement.name}</h3>
                           <Badge variant="success" size="sm">Unlocked</Badge>
                         </div>
                         <p className="text-text-secondary text-sm mt-1">{achievement.description}</p>

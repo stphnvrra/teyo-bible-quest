@@ -1,14 +1,19 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createServerSupabaseClient } from '@/lib/supabase/server';
+import { createServerSupabaseClient, createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
 import { validatePassword, isValidUsername, isValidEmail } from '@/lib/utils';
 
-// Registration schema
+// Registration schema (username + password + optional compressed avatar)
 const registerSchema = z.object({
   username: z.string().min(3).max(20).regex(/^[a-zA-Z0-9_]+$/),
   password: z.string().min(8),
   confirmPassword: z.string(),
-  email: z.string().email().optional().or(z.literal('')),
+  avatarUrl: z
+    .string()
+    .max(1_400_000, 'Profile photo must be under 1 MB')
+    .refine((val) => val.startsWith('data:image/'), 'Invalid image format')
+    .optional()
+    .nullable(),
 }).refine((data) => data.password === data.confirmPassword, {
   message: 'Passwords do not match',
   path: ['confirmPassword'],
@@ -33,7 +38,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { username, password, email } = validation.data;
+    const { username, password, avatarUrl } = validation.data;
 
     // Additional validation
     if (!isValidUsername(username)) {
@@ -64,20 +69,8 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    if (email && !isValidEmail(email)) {
-      return NextResponse.json(
-        {
-          success: false,
-          error: {
-            code: 'INVALID_EMAIL',
-            message: 'Invalid email format',
-          },
-        },
-        { status: 400 }
-      );
-    }
-
     const supabase = await createServerSupabaseClient();
+    const adminSupabase = createAdminSupabaseClient();
 
     // Check if username already exists (without revealing existence)
     const { data: existingProfile } = await supabase
@@ -100,13 +93,13 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Create auth user with email (or generate a placeholder)
-    const authEmail = email || `${username.toLowerCase()}@biblequest.local`;
+    // Create auth user with synthetic internal email (no email required from user)
+    const authEmail = `${username.toLowerCase()}@biblequest.local`;
 
-    const { data: authData, error: authError } = await supabase.auth.admin.createUser({
+    const { data: authData, error: authError } = await adminSupabase.auth.admin.createUser({
       email: authEmail,
       password: password,
-      email_confirm: !email, // Auto-confirm if no real email provided
+      email_confirm: true,
       user_metadata: {
         username: username.toLowerCase(),
       },
@@ -119,10 +112,10 @@ export async function POST(request: NextRequest) {
           success: false,
           error: {
             code: 'AUTH_ERROR',
-            message: 'Failed to create account',
+            message: authError.message || 'Failed to create account',
           },
         },
-        { status: 500 }
+        { status: 400 }
       );
     }
 
@@ -139,21 +132,22 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Create profile (trigger should handle user_stats creation)
-    const { error: profileError } = await supabase
+    // Update profile created by on_auth_user_created trigger (upsert to be safe)
+    const { error: profileError } = await adminSupabase
       .from('profiles')
-      .insert({
+      .upsert({
         id: authData.user.id,
         username: username.toLowerCase(),
         display_name: username,
-        email: email || null,
+        email: null,
+        avatar_url: avatarUrl || null,
         is_admin: false,
-      });
+      }, { onConflict: 'id' });
 
     if (profileError) {
       console.error('Profile creation error:', profileError);
       // Try to clean up auth user
-      await supabase.auth.admin.deleteUser(authData.user.id);
+      await adminSupabase.auth.admin.deleteUser(authData.user.id);
       return NextResponse.json(
         {
           success: false,
@@ -183,7 +177,7 @@ export async function POST(request: NextRequest) {
           id: authData.user.id,
           username: username.toLowerCase(),
           displayName: username,
-          email: email || null,
+          avatarUrl: avatarUrl || null,
         },
         session: sessionData.session,
       },

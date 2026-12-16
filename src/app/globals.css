@@ -172,7 +172,14 @@
   }
 
   body {
-    background-color: var(--color-background);
+    background-color: #FFD43B;
+    background-image:
+      radial-gradient(circle at 15% 15%, rgba(255, 255, 255, 0.45) 0%, transparent 40%),
+      radial-gradient(circle at 85% 20%, rgba(69, 199, 232, 0.18) 0%, transparent 35%),
+      radial-gradient(rgba(23, 38, 74, 0.06) 1.5px, transparent 1.5px),
+      linear-gradient(160deg, #FFE782 0%, #FFD43B 50%, #FFC414 100%);
+    background-size: 100% 100%, 100% 100%, 24px 24px, 100% 100%;
+    background-attachment: fixed;
     color: var(--color-text-primary);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;

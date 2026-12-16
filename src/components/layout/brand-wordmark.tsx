@@ -21,20 +21,20 @@ export function BrandWordmark({
   className?: string 
 }) {
   const sizes = {
-    compact: { w: 48, h: 48 },
-    default: { w: 64, h: 64 },
-    large: { w: 80, h: 80 },
+    compact: { w: 40, h: 40 },
+    default: { w: 44, h: 44 },
+    large: { w: 72, h: 72 },
   };
   const { w, h } = sizes[size];
 
   return (
-    <Link href="/" className={cn('inline-flex items-center gap-3', className)} aria-label="TEYO Bible Quest home">
+    <Link href="/" className={cn('inline-flex items-center gap-2.5 min-w-0 max-w-full', className)} aria-label="TEYO Bible Quest home">
       <Image
         src="/teyo-logo.png"
         alt="TEYO Bible Quest logo"
         width={w}
         height={h}
-        className={cn('shrink-0 rounded-lg shadow-sm', size === 'compact' && '')}
+        className="shrink-0 rounded-xl shadow-sm"
         priority
         style={{ display: 'block' }}
         onError={(e) => {
@@ -42,7 +42,7 @@ export function BrandWordmark({
         }}
       />
       {size !== 'compact' && (
-        <span className="teyo-wordmark text-xl sm:text-2xl whitespace-nowrap">
+        <span className="teyo-wordmark text-base xl:text-lg leading-tight min-w-0 break-words">
           <span className="teyo-wordmark-teyo">TEYO</span>{' '}
           <span className="text-text-primary">Bible</span>{' '}
           <span className="teyo-wordmark-quest">Quest</span>

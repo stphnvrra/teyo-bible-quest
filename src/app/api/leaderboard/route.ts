@@ -1,5 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createServerSupabaseClient, requireAuth } from '@/lib/supabase/server';
+import {
+  createServerSupabaseClient,
+  createAdminSupabaseClient,
+  requireAuth,
+} from '@/lib/supabase/server';
 import { z } from 'zod';
 
 const leaderboardQuerySchema = z.object({
@@ -17,13 +21,14 @@ export interface LeaderboardEntry {
 
 export async function GET(request: NextRequest) {
   try {
-    await requireAuth();
+    const user = await requireAuth();
 
     const { searchParams } = new URL(request.url);
     const query = leaderboardQuerySchema.parse(Object.fromEntries(searchParams));
 
     const supabase = await createServerSupabaseClient();
 
+    // Primary path: use get_leaderboard_page RPC if migration 004 is applied
     const { data, error } = await (supabase as unknown as {
       rpc: (fn: string, args: Record<string, unknown>) => Promise<{ data: unknown; error: unknown }>;
     }).rpc('get_leaderboard_page', {
@@ -31,35 +36,89 @@ export async function GET(request: NextRequest) {
       p_offset: query.offset,
     });
 
-    if (error) {
-      console.error('Leaderboard RPC error:', error);
+    if (!error && data) {
+      const payload = data as {
+        entries?: LeaderboardEntry[];
+        total?: number;
+        myEntry?: LeaderboardEntry | null;
+        optedIn?: boolean;
+        noticeSeen?: boolean;
+      };
+      const total = payload.total ?? 0;
+
+      return NextResponse.json({
+        success: true,
+        data: payload.entries ?? [],
+        meta: {
+          total,
+          limit: query.limit,
+          offset: query.offset,
+          hasMore: query.offset + query.limit < total,
+          myEntry: payload.myEntry ?? null,
+          optedIn: Boolean(payload.optedIn),
+          noticeSeen: Boolean(payload.noticeSeen),
+        },
+      });
+    }
+
+    // Fallback path: query via admin client without exposing user_id or private fields
+    const adminSupabase = createAdminSupabaseClient();
+    const { data: rows, error: fallbackError } = await adminSupabase
+      .from('user_stats')
+      .select('user_id, total_xp, profiles!inner(username, display_name, avatar_url)')
+      .order('total_xp', { ascending: false });
+
+    if (fallbackError) {
+      console.error('Leaderboard fallback error:', fallbackError);
       return NextResponse.json(
         { success: false, error: { code: 'DATABASE_ERROR', message: 'Failed to fetch leaderboard' } },
         { status: 500 }
       );
     }
 
-    const payload = (data ?? {}) as {
-      entries?: LeaderboardEntry[];
-      total?: number;
-      myEntry?: LeaderboardEntry | null;
-      optedIn?: boolean;
-      noticeSeen?: boolean;
-    };
+    const allRanked: LeaderboardEntry[] = [];
+    let currentRank = 0;
+    let prevXp: number | null = null;
+    let myEntry: LeaderboardEntry | null = null;
 
-    const total = payload.total ?? 0;
+    (rows ?? []).forEach((row, index) => {
+      const xp = row.total_xp ?? 0;
+      if (prevXp === null || xp !== prevXp) {
+        currentRank = index + 1;
+        prevXp = xp;
+      }
+      const profile = row.profiles as unknown as {
+        username: string;
+        display_name: string | null;
+        avatar_url: string | null;
+      };
+      const entry: LeaderboardEntry = {
+        rank: currentRank,
+        displayName: profile.display_name?.trim() || profile.username,
+        avatarUrl: profile.avatar_url,
+        totalXp: xp,
+        isCurrentUser: row.user_id === user.id,
+      };
+      if (entry.isCurrentUser) {
+        myEntry = entry;
+      }
+      allRanked.push(entry);
+    });
+
+    const total = allRanked.length;
+    const paged = allRanked.slice(query.offset, query.offset + query.limit);
 
     return NextResponse.json({
       success: true,
-      data: payload.entries ?? [],
+      data: paged,
       meta: {
         total,
         limit: query.limit,
         offset: query.offset,
         hasMore: query.offset + query.limit < total,
-        myEntry: payload.myEntry ?? null,
-        optedIn: Boolean(payload.optedIn),
-        noticeSeen: Boolean(payload.noticeSeen),
+        myEntry,
+        optedIn: true,
+        noticeSeen: true,
       },
     });
   } catch (error) {

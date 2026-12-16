@@ -38,7 +38,6 @@ export default function SettingsPage() {
 
   // Profile form
   const [displayName, setDisplayName] = useState('');
-  const [email, setEmail] = useState('');
 
   // Security form
   const [currentPassword, setCurrentPassword] = useState('');
@@ -55,7 +54,6 @@ export default function SettingsPage() {
       if (result.success) {
         setUserData(result.data);
         setDisplayName(result.data.profile.displayName || '');
-        setEmail(result.data.profile.email || '');
       }
     } catch (error) {
       console.error('Failed to fetch user data:', error);
@@ -78,7 +76,7 @@ export default function SettingsPage() {
       const response = await fetch('/api/user', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ displayName, email }),
+        body: JSON.stringify({ displayName }),
       });
 
       const result = await response.json();
@@ -236,7 +234,7 @@ export default function SettingsPage() {
               <Card className="game-card">
                 <CardHeader>
                   <CardTitle>Profile Information</CardTitle>
-                  <CardDescription>Update your display name and email address</CardDescription>
+                  <CardDescription>Update your public display name</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <form onSubmit={handleProfileUpdate} className="space-y-5">
@@ -255,17 +253,6 @@ export default function SettingsPage() {
                         value={displayName}
                         onChange={(e) => setDisplayName(e.target.value)}
                         placeholder="Enter your display name"
-                      />
-                    </div>
-
-                    <div>
-                      <Input
-                        label="Email Address"
-                        type="email"
-                        value={email}
-                        onChange={(e) => setEmail(e.target.value)}
-                        placeholder="your@email.com"
-                        helperText="Used for account recovery. Optional but recommended."
                       />
                     </div>
 

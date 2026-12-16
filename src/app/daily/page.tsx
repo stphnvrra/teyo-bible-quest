@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { CalendarDays } from 'lucide-react';
+import { ArrowLeft, CalendarDays } from 'lucide-react';
 import { AppShell } from '@/components/layout/app-shell';
 import { ComingSoon } from '@/components/layout/coming-soon';
 import { Button } from '@/components/ui/Button';
@@ -16,12 +16,21 @@ export default function DailyChallengePage() {
   return (
     <AppShell>
       <main className="page-container">
+        <div className="mb-4">
+          <Link href="/dashboard">
+            <Button variant="secondary" size="sm" className="gap-1.5">
+              <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+              Back to Dashboard
+            </Button>
+          </Link>
+        </div>
+
         <header className="mb-8">
           <h1 className="font-display text-3xl font-bold text-text-primary">Daily Challenge</h1>
           <p className="text-text-secondary mt-1">A fresh set of questions every day</p>
         </header>
 
-        <div className="game-card">
+        <div className="game-card rounded-2xl border-2 border-[#17264A] shadow-[0_5px_0_#17264A]">
           <ComingSoon
             icon={CalendarDays}
             title="Daily Challenge is on the way"

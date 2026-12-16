@@ -1,241 +1,444 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { useForm } from 'react-hook-form';
+import Image from 'next/image';
+import {
+  User,
+  Lock,
+  Camera,
+  Eye,
+  EyeOff,
+  ArrowRight,
+  ArrowLeft,
+  Check,
+  Sparkles,
+  AlertCircle,
+  Upload,
+  X,
+} from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/Card';
-import { Alert } from '@/components/ui/Alert';
-import { Eye, EyeOff, CheckCircle } from 'lucide-react';
-import { BrandWordmark } from '@/components/layout/brand-wordmark';
+import { cn, isValidUsername, validatePassword } from '@/lib/utils';
 
-interface RegisterForm {
-  username: string;
-  password: string;
-  confirmPassword: string;
-  email: string;
+const MAX_BYTES = 1024 * 1024; // 1 MB
+
+/**
+ * Compresses an image file using HTML5 Canvas to < 1 MB while keeping it sharp (max 512x512).
+ */
+async function compressProfileImage(file: File): Promise<{ dataUrl: string; sizeBytes: number }> {
+  const imageBitmap = await createImageBitmap(file);
+  const maxDim = 512;
+  const scale = Math.min(1, maxDim / Math.max(imageBitmap.width, imageBitmap.height));
+  const targetWidth = Math.max(1, Math.round(imageBitmap.width * scale));
+  const targetHeight = Math.max(1, Math.round(imageBitmap.height * scale));
+
+  const canvas = document.createElement('canvas');
+  canvas.width = targetWidth;
+  canvas.height = targetHeight;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) throw new Error('Canvas not supported');
+
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(imageBitmap, 0, 0, targetWidth, targetHeight);
+  imageBitmap.close();
+
+  let quality = 0.9;
+  let dataUrl = canvas.toDataURL('image/jpeg', quality);
+
+  // Reduce quality step-by-step only if still >= 1 MB
+  while (dataUrl.length * 0.75 >= MAX_BYTES && quality > 0.4) {
+    quality -= 0.1;
+    dataUrl = canvas.toDataURL('image/jpeg', quality);
+  }
+
+  return {
+    dataUrl,
+    sizeBytes: Math.round(dataUrl.length * 0.75),
+  };
 }
 
 export default function RegisterPage() {
   const router = useRouter();
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const [step, setStep] = useState<1 | 2 | 3>(1);
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
-  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
-  const [error, setError] = useState('');
+  const [showConfirm, setShowConfirm] = useState(false);
+
+  const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
+  const [avatarSizeKb, setAvatarSizeKb] = useState<number | null>(null);
+  const [compressing, setCompressing] = useState(false);
+
+  const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
-  const { register, handleSubmit, watch, formState: { errors } } = useForm<RegisterForm>();
-  const password = watch('password') || '';
+  const usernameValid = isValidUsername(username);
+  const passwordCheck = validatePassword(password);
+  const passwordsMatch = password.length > 0 && password === confirmPassword;
 
-  const passwordRequirements = [
-    { label: 'At least 8 characters', met: password.length >= 8 },
-    { label: 'One uppercase letter', met: /[A-Z]/.test(password) },
-    { label: 'One lowercase letter', met: /[a-z]/.test(password) },
-    { label: 'One number', met: /[0-9]/.test(password) },
-  ];
+  const handleNextStep1 = () => {
+    setError(null);
+    if (!usernameValid) {
+      setError('Username must be 3–20 characters (letters, numbers, and underscores only).');
+      return;
+    }
+    setStep(2);
+  };
 
-  const onSubmit = async (data: RegisterForm) => {
-    setError('');
-    setLoading(true);
+  const handleNextStep2 = () => {
+    setError(null);
+    if (!passwordCheck.valid) {
+      setError(passwordCheck.errors[0] || 'Please choose a stronger password.');
+      return;
+    }
+    if (!passwordsMatch) {
+      setError('Passwords do not match.');
+      return;
+    }
+    setStep(3);
+  };
 
+  const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setError(null);
+    setCompressing(true);
     try {
-      const response = await fetch('/api/auth/register', {
+      const { dataUrl, sizeBytes } = await compressProfileImage(file);
+      setAvatarUrl(dataUrl);
+      setAvatarSizeKb(Math.max(1, Math.round(sizeBytes / 1024)));
+    } catch {
+      setError('Could not process that image. Please try another photo.');
+    } finally {
+      setCompressing(false);
+    }
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError(null);
+    setLoading(true);
+    try {
+      const res = await fetch('/api/auth/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
+        body: JSON.stringify({
+          username: username.trim(),
+          password,
+          confirmPassword,
+          avatarUrl,
+        }),
       });
-
-      const result = await response.json();
-
-      if (!result.success) {
-        setError(result.error?.message || 'Registration failed');
-        return;
+      const json = await res.json();
+      if (!res.ok || !json.success) {
+        throw new Error(json.error?.message || 'Unable to create account.');
       }
-
-      router.push('/dashboard');
-      router.refresh();
-    } catch {
-      setError('An unexpected error occurred');
+      window.location.assign('/dashboard');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Unable to create account.');
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <main className="min-h-screen bg-slate-950 flex items-center justify-center p-4">
+    <main className="min-h-screen bg-[#FFD43B] flex flex-col items-center justify-center px-4 py-8">
       <div className="w-full max-w-md">
-        {/* Brand */}
-        <div className="text-center mb-8">
-          <BrandWordmark size="compact" />
-          <h1 className="teyo-wordmark text-3xl">
-            <span className="teyo-wordmark-teyo">TEYO</span>{' '}
-            <span className="text-text-primary">Bible</span>{' '}
-            <span className="teyo-wordmark-quest">Quest</span>
+        {/* Brand Header */}
+        <div className="text-center mb-6">
+          <Link href="/" className="inline-flex items-center gap-2.5 mb-3">
+            <Image
+              src="/teyo-logo.png"
+              alt="TEYO Bible Quest"
+              width={44}
+              height={44}
+              className="w-11 h-11 rounded-xl object-contain"
+            />
+            <span className="font-display font-bold text-2xl text-[#17264A]">
+              TEYO BIBLE QUEST
+            </span>
+          </Link>
+          <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#17264A]">
+            JOIN THE QUEST!
           </h1>
-          <p className="text-text-secondary mt-2">Grow in the Word. Play. Learn. Be Inspired.</p>
+          <p className="text-sm font-semibold text-[#43516B] mt-1">
+            Step {step} of 3 — {step === 1 ? 'Pick your username' : step === 2 ? 'Secure your account' : 'Add your profile photo'}
+          </p>
         </div>
 
-        <Card className="game-card">
-          <CardHeader className="text-center">
-            <CardTitle className="text-2xl">Create Account</CardTitle>
-            <CardDescription>Enter your details to begin your Scripture journey</CardDescription>
-          </CardHeader>
-          <CardContent className="space-y-5">
-            {error && (
-              <Alert variant="danger" className="animate-in">
-                {error}
-              </Alert>
-            )}
-
-            <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
-              <div>
-                <Input
-                  label="Username"
-                  placeholder="Choose a username"
-                  {...register('username', {
-                    required: 'Username is required',
-                    minLength: { value: 3, message: 'Username must be at least 3 characters' },
-                    maxLength: { value: 20, message: 'Username must be less than 20 characters' },
-                    pattern: { value: /^[a-zA-Z0-9_]+$/, message: 'Only letters, numbers, and underscores allowed' },
-                  })}
-                  error={errors.username?.message}
-                  disabled={loading}
-                  autoComplete="username"
-                  autoFocus
-                />
-              </div>
-
-              <div>
-                <Input
-                  label="Email (Optional)"
-                  type="email"
-                  placeholder="your@email.com"
-                  {...register('email', {
-                    pattern: { value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, message: 'Invalid email format' },
-                  })}
-                  error={errors.email?.message}
-                  disabled={loading}
-                  autoComplete="email"
-                  helperText="Used for account recovery. Optional but recommended."
-                />
-              </div>
-
-              <div>
-                <div className="flex items-center justify-between mb-1.5">
-                  <label className="form-label">Password</label>
-                </div>
-                <div className="relative">
-                  <Input
-                    label=""
-                    type={showPassword ? 'text' : 'password'}
-                    placeholder="Create a password"
-                    {...register('password', {
-                      required: 'Password is required',
-                      minLength: { value: 8, message: 'Password must be at least 8 characters' },
-                    })}
-                    error={errors.password?.message}
-                    disabled={loading}
-                    autoComplete="new-password"
-                    rightIcon={
-                      <button
-                        type="button"
-                        onClick={() => setShowPassword(!showPassword)}
-                        className="absolute right-3 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-primary transition-colors"
-                        aria-label={showPassword ? 'Hide password' : 'Show password'}
-                      >
-                        {showPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
-                      </button>
-                    }
-                  />
-                </div>
-              </div>
-
-              {password && (
-                <div className="bg-slate-800/50 rounded-xl p-4 space-y-2 animate-in">
-                  <p className="text-sm font-medium text-slate-300">Password strength:</p>
-                  <div className="h-1.5 bg-slate-800 rounded-full overflow-hidden">
-                    <div
-                      className="h-full transition-all duration-300 rounded-full"
-                      style={{
-                        width: `${(passwordRequirements.filter(r => r.met).length / passwordRequirements.length) * 100}%`,
-                        background: passwordRequirements.every(r => r.met) 
-                          ? 'linear-gradient(to right, #22c55e, #4ade80)' 
-                          : passwordRequirements.filter(r => r.met).length >= 2
-                          ? 'linear-gradient(to right, #facc15, #fbbf24)'
-                          : 'linear-gradient(to right, #ef4444, #f87171)'
-                      }}
-                    />
-                  </div>
-                  <ul className="space-y-1 text-xs">
-                    {passwordRequirements.map((req, i) => (
-                      <li key={i} className="flex items-center gap-2">
-                        <CheckCircle className={`w-4 h-4 ${req.met ? 'text-green-500' : 'text-slate-500'}`} />
-                        <span className={req.met ? 'text-green-400' : 'text-slate-500'}>
-                          {req.label}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+        {/* Wizard Progress Bar */}
+        <div className="flex items-center justify-center gap-2 mb-5" aria-label="Registration progress">
+          {[1, 2, 3].map((s) => (
+            <div
+              key={s}
+              className={cn(
+                'h-2.5 rounded-full transition-all duration-300 border border-[#17264A]',
+                s === step
+                  ? 'w-12 bg-[#2879D8]'
+                  : s < step
+                    ? 'w-8 bg-[#8AD927]'
+                    : 'w-8 bg-white'
               )}
+            />
+          ))}
+        </div>
 
-              <div>
-                <div className="flex items-center justify-between mb-1.5">
-                  <label className="form-label">Confirm Password</label>
+        {/* Wizard Card */}
+        <form
+          onSubmit={handleSubmit}
+          className="rounded-3xl bg-white border-4 border-[#17264A] p-6 sm:p-7 shadow-[0_8px_0_#17264A] space-y-5"
+        >
+          {error && (
+            <div
+              role="alert"
+              className="flex items-start gap-2.5 rounded-xl bg-[#F04455]/10 border-2 border-[#F04455] p-3 text-sm font-semibold text-[#17264A]"
+            >
+              <AlertCircle className="w-5 h-5 text-[#F04455] shrink-0 mt-0.5" aria-hidden="true" />
+              <span>{error}</span>
+            </div>
+          )}
+
+          {/* STEP 1: USERNAME */}
+          {step === 1 && (
+            <div className="space-y-4">
+              <div className="flex items-center gap-3">
+                <div className="w-11 h-11 rounded-2xl bg-[#2879D8]/10 text-[#2879D8] flex items-center justify-center shrink-0">
+                  <User className="w-6 h-6" aria-hidden="true" />
                 </div>
-                <div className="relative">
-                  <Input
-                    label=""
-                    type={showConfirmPassword ? 'text' : 'password'}
-                    placeholder="Confirm your password"
-                    {...register('confirmPassword', {
-                      required: 'Please confirm your password',
-                      validate: value => value === password || 'Passwords do not match',
-                    })}
-                    error={errors.confirmPassword?.message}
-                    disabled={loading}
-                    autoComplete="new-password"
-                    rightIcon={
-                      <button
-                        type="button"
-                        onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                        className="absolute right-3 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-primary transition-colors"
-                        aria-label={showConfirmPassword ? 'Hide password' : 'Show password'}
-                      >
-                        {showConfirmPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
-                      </button>
-                    }
-                  />
+                <div>
+                  <h2 className="font-display text-lg font-bold text-[#17264A]">
+                    Choose a Unique Username
+                  </h2>
+                  <p className="text-xs text-[#43516B]">
+                    3–20 characters: letters, numbers, and underscores only.
+                  </p>
                 </div>
               </div>
+
+              <Input
+                label="Username"
+                type="text"
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
+                placeholder="e.g. david_quest"
+                autoComplete="username"
+                autoFocus
+                required
+              />
 
               <Button
-                type="submit"
-                className="w-full"
+                type="button"
+                onClick={handleNextStep1}
+                fullWidth
                 size="lg"
-                loading={loading}
-                disabled={loading}
+                className="bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
               >
-                Create Account
+                Continue
+                <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
               </Button>
+            </div>
+          )}
 
-              <p className="text-center text-sm text-text-muted">
-                By creating an account, you agree to our{' '}
-                <Link href="/terms" className="text-primary-hover hover:text-blue-300">Terms of Service</Link>{' '}
-                and{' '}
-                <Link href="/privacy" className="text-primary-hover hover:text-blue-300">Privacy Policy</Link>
-              </p>
-            </form>
+          {/* STEP 2: PASSWORD */}
+          {step === 2 && (
+            <div className="space-y-4">
+              <div className="flex items-center gap-3">
+                <div className="w-11 h-11 rounded-2xl bg-[#FF922E]/15 text-[#FF922E] flex items-center justify-center shrink-0">
+                  <Lock className="w-6 h-6" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="font-display text-lg font-bold text-[#17264A]">
+                    Create Your Password
+                  </h2>
+                  <p className="text-xs text-[#43516B]">
+                    At least 8 characters with uppercase, lowercase, and a number.
+                  </p>
+                </div>
+              </div>
 
-            <p className="text-center text-text-secondary text-sm">
-              Already have an account?{' '}
-              <Link href="/login" className="text-primary-hover hover:text-blue-300 font-semibold">
-                Sign In
-              </Link>
-            </p>
-          </CardContent>
-        </Card>
+              <div className="relative">
+                <Input
+                  label="Password"
+                  type={showPassword ? 'text' : 'password'}
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  placeholder="Enter password"
+                  autoComplete="new-password"
+                  required
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowPassword((v) => !v)}
+                  className="absolute right-3 top-9 text-[#43516B] hover:text-[#17264A]"
+                  aria-label={showPassword ? 'Hide password' : 'Show password'}
+                >
+                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                </button>
+              </div>
+
+              <div className="relative">
+                <Input
+                  label="Confirm Password"
+                  type={showConfirm ? 'text' : 'password'}
+                  value={confirmPassword}
+                  onChange={(e) => setConfirmPassword(e.target.value)}
+                  placeholder="Re-enter password"
+                  autoComplete="new-password"
+                  required
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowConfirm((v) => !v)}
+                  className="absolute right-3 top-9 text-[#43516B] hover:text-[#17264A]"
+                  aria-label={showConfirm ? 'Hide password' : 'Show password'}
+                >
+                  {showConfirm ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                </button>
+              </div>
+
+              <div className="flex items-center gap-2.5 pt-1">
+                <Button
+                  type="button"
+                  variant="outline"
+                  onClick={() => {
+                    setError(null);
+                    setStep(1);
+                  }}
+                  className="shrink-0"
+                >
+                  <ArrowLeft className="w-4 h-4 mr-1" aria-hidden="true" />
+                  Back
+                </Button>
+                <Button
+                  type="button"
+                  onClick={handleNextStep2}
+                  fullWidth
+                  size="lg"
+                  className="bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+                >
+                  Continue
+                  <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
+                </Button>
+              </div>
+            </div>
+          )}
+
+          {/* STEP 3: PROFILE PHOTO & FINISH */}
+          {step === 3 && (
+            <div className="space-y-5">
+              <div className="flex items-center gap-3">
+                <div className="w-11 h-11 rounded-2xl bg-[#8AD927]/20 text-[#17264A] flex items-center justify-center shrink-0">
+                  <Camera className="w-6 h-6" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="font-display text-lg font-bold text-[#17264A]">
+                    Upload Profile Photo
+                  </h2>
+                  <p className="text-xs text-[#43516B]">
+                    Optional — automatically compressed under 1 MB while staying clear.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-col items-center gap-3">
+                <div className="relative w-28 h-28 rounded-full border-4 border-[#17264A] bg-[#FFF9E8] flex items-center justify-center overflow-hidden shadow-sm">
+                  {avatarUrl ? (
+                    <img
+                      src={avatarUrl}
+                      alt="Profile preview"
+                      className="w-full h-full object-cover"
+                    />
+                  ) : (
+                    <User className="w-12 h-12 text-[#69758B]" aria-hidden="true" />
+                  )}
+                </div>
+
+                <input
+                  ref={fileInputRef}
+                  type="file"
+                  accept="image/*"
+                  onChange={handleFileChange}
+                  className="hidden"
+                  aria-label="Upload profile photo"
+                />
+
+                <div className="flex items-center gap-2">
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    onClick={() => fileInputRef.current?.click()}
+                    disabled={compressing}
+                  >
+                    <Upload className="w-4 h-4 mr-1.5" aria-hidden="true" />
+                    {compressing ? 'Compressing...' : avatarUrl ? 'Change Photo' : 'Choose Photo'}
+                  </Button>
+                  {avatarUrl && (
+                    <Button
+                      type="button"
+                      variant="ghost"
+                      size="sm"
+                      onClick={() => {
+                        setAvatarUrl(null);
+                        setAvatarSizeKb(null);
+                      }}
+                    >
+                      <X className="w-4 h-4 mr-1" aria-hidden="true" />
+                      Remove
+                    </Button>
+                  )}
+                </div>
+
+                {avatarSizeKb !== null && (
+                  <p className="text-xs font-semibold text-[#43516B] flex items-center gap-1">
+                    <Check className="w-3.5 h-3.5 text-[#8AD927]" aria-hidden="true" />
+                    Ready ({avatarSizeKb} KB)
+                  </p>
+                )}
+              </div>
+
+              <div className="flex items-center gap-2.5 pt-1">
+                <Button
+                  type="button"
+                  variant="outline"
+                  onClick={() => {
+                    setError(null);
+                    setStep(2);
+                  }}
+                  disabled={loading}
+                  className="shrink-0"
+                >
+                  <ArrowLeft className="w-4 h-4 mr-1" aria-hidden="true" />
+                  Back
+                </Button>
+                <Button
+                  type="submit"
+                  fullWidth
+                  size="lg"
+                  disabled={loading || compressing}
+                  className="bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+                >
+                  <Sparkles className="w-4 h-4 mr-1.5" aria-hidden="true" />
+                  {loading ? 'Creating Account...' : 'Create Account'}
+                </Button>
+              </div>
+            </div>
+          )}
+
+          {/* Footer Link */}
+          <div className="pt-3 border-t border-[#F0E4B8] text-center text-sm text-[#43516B]">
+            Already have an account?{' '}
+            <Link href="/login" className="font-bold text-[#2879D8] hover:underline">
+              Log In
+            </Link>
+          </div>
+        </form>
       </div>
     </main>
   );
