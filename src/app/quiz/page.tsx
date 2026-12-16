@@ -237,26 +237,46 @@ function QuizPage() {
   }
 
   if (sessionComplete) {
+    const nextDifficulty =
+      session?.difficulty === 'easy'
+        ? 'medium'
+        : session?.difficulty === 'medium'
+          ? 'hard'
+          : 'easy';
+
     return (
-      <main className="min-h-screen bg-slate-950 flex items-center justify-center p-4">
-        <div className="w-full max-w-md text-center animate-slide-up">
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-br from-green-500 to-emerald-500 mb-6">
-            <CheckCircle className="w-10 h-10 text-white" />
+      <main className="min-h-screen flex items-center justify-center p-4">
+        <div className="w-full max-w-md rounded-3xl bg-white border-4 border-[#17264A] overflow-hidden shadow-[0_8px_0_#17264A] animate-slide-up">
+          <div className="bg-[#FFD43B] border-b-2 border-[#17264A] px-6 py-5 text-center">
+            <div className="w-16 h-16 mx-auto mb-2 rounded-2xl bg-white border-2 border-[#17264A] flex items-center justify-center shadow-sm">
+              <CheckCircle className="w-9 h-9 text-[#8AD927]" aria-hidden="true" />
+            </div>
+            <h1 className="font-display text-2xl font-bold text-[#17264A]">
+              QUIZ COMPLETE!
+            </h1>
+            <p className="text-sm font-bold text-[#43516B] mt-0.5">
+              You scored {correctCount}/{questions.length} ({Math.round((correctCount / questions.length) * 100)}%)
+            </p>
           </div>
-          <h1 className="text-3xl font-bold mb-2">Quiz Complete!</h1>
-          <p className="text-slate-400 mb-8">
-            You scored <span className="font-bold text-text-primary">{correctCount}/{questions.length}</span> 
-            ({Math.round((correctCount / questions.length) * 100)}%)
-          </p>
-          <div className="space-y-3">
-            <Link href="/dashboard">
-              <Button className="w-full" size="lg">
-                View Results
-              </Button>
-            </Link>
-            <Link href="/quiz">
-              <Button variant="outline" className="w-full" size="lg">
-                Play Again
+
+          <div className="p-6 space-y-3">
+            <Button
+              onClick={() => {
+                window.location.assign(`/quiz?mode=${encodeURIComponent(mode)}&difficulty=${nextDifficulty}`);
+              }}
+              size="lg"
+              className="w-full bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+            >
+              Next Level
+              <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
+            </Button>
+            <Link href="/dashboard" className="block">
+              <Button
+                variant="outline"
+                size="lg"
+                className="w-full border-2 border-[#17264A] font-display"
+              >
+                Go to Home
               </Button>
             </Link>
           </div>
