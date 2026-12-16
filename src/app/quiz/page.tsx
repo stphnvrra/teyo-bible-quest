@@ -124,12 +124,12 @@ function QuizPage() {
 
   // Submit answer to server and save XP immediately
   const handleAnswerSelect = useCallback(async (optionId: string | number) => {
-    if (showFeedback || answers[currentQuestion?.id || ''] || isSubmittingAnswer || !currentQuestion) return;
+    const question = questions[currentIndex];
+    if (showFeedback || answers[question?.id || ''] || isSubmittingAnswer || !question) return;
 
     setIsSubmittingAnswer(true);
     playClick();
 
-    const question = currentQuestion;
     const startTime = Date.now();
 
     try {
@@ -198,7 +198,7 @@ function QuizPage() {
     } finally {
       setIsSubmittingAnswer(false);
     }
-  }, [currentQuestion, answers, showFeedback, session?.sessionId]);
+  }, [questions, currentIndex, answers, showFeedback, session?.sessionId]);
 
   const handleNext = useCallback(() => {
     if (isLastQuestion) {
