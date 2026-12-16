@@ -260,6 +260,19 @@ export default function SettingsPage() {
                       {saving ? <Loader2 className="w-4 h-4 mr-2" /> : null}
                       Save Changes
                     </Button>
+
+                    <Button
+                      type="button"
+                      variant="outline"
+                      className="w-full border-2 border-[#F04455] text-[#F04455] hover:bg-[#F04455]/10 font-display font-bold"
+                      onClick={async () => {
+                        await fetch('/api/auth/logout', { method: 'POST' });
+                        window.location.assign('/login');
+                      }}
+                    >
+                      <LogOut className="w-4 h-4 mr-2" aria-hidden="true" />
+                      Log Out
+                    </Button>
                   </form>
                 </CardContent>
               </Card>
