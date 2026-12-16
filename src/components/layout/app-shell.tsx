@@ -102,22 +102,6 @@ export function AppShell({ children }: { children: ReactNode }) {
 
       {/* Main content */}
       <div className="flex-1 min-w-0 pb-20 lg:pb-0">
-        {/* Mobile top bar with brand + Log Out */}
-        <div className="lg:hidden sticky top-0 z-40 bg-white/95 backdrop-blur border-b-2 border-[#17264A] px-4 h-14 flex items-center justify-between gap-2">
-          <BrandWordmark size="compact" />
-          <button
-            type="button"
-            onClick={async () => {
-              await fetch('/api/auth/logout', { method: 'POST' });
-              window.location.assign('/login');
-            }}
-            className="inline-flex items-center gap-1.5 rounded-xl border-2 border-[#17264A] bg-[#F04455]/10 px-3 py-1.5 text-xs font-display font-bold text-[#F04455] active:scale-95"
-            aria-label="Log Out"
-          >
-            <LogOut className="w-3.5 h-3.5" aria-hidden="true" />
-            Log Out
-          </button>
-        </div>
         {children}
       </div>
 
