@@ -34,6 +34,8 @@ export function gameError(error: unknown) {
     INVALID_QUESTION: [400, 'Question does not belong to this game.'],
     INVALID_OPTION: [400, 'Invalid answer.'],
     INVALID_PAIR: [400, 'Invalid pair.'],
+    LEVEL_LOCKED: [403, 'Complete the previous level to unlock this level.'],
+    INVALID_LEVEL: [400, 'Invalid quest level.'],
   };
   const entry = known[message.split('\n')[0]];
   if (entry) return NextResponse.json({ success: false, error: { code: message.split('\n')[0], message: entry[1] } }, { status: entry[0] });

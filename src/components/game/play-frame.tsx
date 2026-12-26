@@ -1,10 +1,10 @@
 'use client';
 
 import Link from 'next/link';
-import Image from 'next/image';
 import { useId, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowLeft, BookOpen, Link2, type LucideIcon } from 'lucide-react';
+import { XpIndicator } from './XpIndicator';
 import styles from './play.module.css';
 
 export function PlayFrame({
@@ -12,16 +12,22 @@ export function PlayFrame({
   current = 0,
   total = 0,
   confirmExit = false,
+  level = 1, xp = null, reward = null, earned = 0, title: customTitle,
   children,
 }: {
   kind: 'quiz' | 'matching';
   current?: number;
   total?: number;
   confirmExit?: boolean;
+  level?: number;
+  xp?: number | null;
+  reward?: { id: string; amount: number } | null;
+  earned?: number;
+  title?: string;
   children: React.ReactNode;
 }) {
   const Icon: LucideIcon = kind === 'quiz' ? BookOpen : Link2;
-  const title = kind === 'quiz' ? 'Quiz challenge' : 'Match pairs';
+  const title = customTitle || (kind === 'quiz' ? 'Bible Trivia' : 'Match Pairs');
   const percentage = total > 0 ? Math.min(100, Math.max(0, current / total * 100)) : 0;
   const router = useRouter();
   const dialog = useRef<HTMLDialogElement>(null);
@@ -42,13 +48,12 @@ export function PlayFrame({
             <ArrowLeft size={19} aria-hidden="true" />
             <span>Dashboard</span>
           </Link>
-          <div className={styles.brand}>
-            <Image src="/teyo-logo.png" width={36} height={36} alt="" priority />
-            <span>TEYO Bible Quest</span>
+          <div className={styles.levelHeader}>
+            <strong>{title}</strong><span className={styles.levelBadge}>✦ Level {level}</span>
           </div>
-          <span className={styles.counter} aria-label={total ? `${current} of ${total}` : 'Preparing game'}>
+          <div className={styles.headerStats}><XpIndicator total={xp} reward={reward} /><span className={styles.counter} aria-label={total ? `${current} of ${total}` : 'Preparing game'}>
             {total ? `${current} / ${total}` : '—'}
-          </span>
+          </span></div>
         </div>
         <div className={styles.track} role="progressbar" aria-label={kind === 'quiz' ? 'Quiz progress' : 'Pairs matched'}
           aria-valuemin={0} aria-valuemax={total || 1} aria-valuenow={current}>

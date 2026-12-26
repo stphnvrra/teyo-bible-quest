@@ -1,0 +1,22 @@
+.intro { min-height: 100dvh; display: grid; place-items: center; padding: clamp(16px, 4vw, 56px); background: #f8f2e3; color: #17264a; }
+.card { width: min(1080px, 100%); display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 2px solid #17264a; border-radius: 28px; background: #fffdf7; box-shadow: 0 8px 0 #17264a; }
+.art { position: relative; min-height: 480px; overflow: hidden; background: #e8c788; }
+.image { object-fit: cover; }
+.artLabel { position: absolute; bottom: 20px; left: 20px; display: flex; align-items: center; gap: 8px; background: #fff5d9; border: 1px solid #17264a; border-radius: 24px; padding: 8px 14px; font-weight: 700; }
+.content { padding: clamp(22px, 4vw, 48px); display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.kicker, .sceneNav, .actions { display: flex; align-items: center; gap: 10px; }
+.kicker { font-size: .85rem; font-weight: 700; color: #785219; }
+.content h1, .welcome h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; line-height: 1.08; }
+.content p, .welcome p { line-height: 1.55; }
+.progress, .topics { display: flex; gap: 7px; flex-wrap: wrap; }
+.progress span { height: 6px; width: 32px; border-radius: 8px; background: #dfd9c8; }
+.progress .active { background: #b87821; }
+.topics button, .sceneNav button, .actions button, .actions a, .skip { min-height: 44px; border: 1px solid #a49a83; border-radius: 12px; padding: 8px 13px; font-weight: 650; }
+.topics button[aria-pressed=true], .primary { background: #17264a; color: white; }
+.detail { margin-top: 12px; background: #f4ecd7; padding: 14px; border-radius: 14px; }
+.sceneTitle { font-weight: 750; }
+.actions { flex-wrap: wrap; }
+.actions a, .actions button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.content a, .skip { text-decoration: underline; width: fit-content; }
+.welcome { max-width: 560px; display: grid; gap: 18px; padding: 36px; border: 2px solid #17264a; border-radius: 24px; background: #fffdf7; }
+@media (max-width: 760px) { .card { grid-template-columns: 1fr; } .art { min-height: 190px; } }

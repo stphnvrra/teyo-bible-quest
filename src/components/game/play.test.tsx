@@ -13,6 +13,7 @@ const mocks = vi.hoisted(() => ({
   },
 }));
 
+vi.mock('@/components/providers/MotionProvider', () => ({ useMotion: () => ({ disabled: true }) }));
 vi.mock('@tanstack/react-query', () => ({
   useQueryClient: () => ({ invalidateQueries: mocks.invalidate }),
 }));
@@ -53,7 +54,10 @@ describe('quiz player', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Retry saving answer' }));
     expect(await screen.findByRole('heading', { name: 'Correct!' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Moses/ })).toBeDisabled();
-    fireEvent.click(screen.getByRole('button', { name: 'Finish quiz' }));
+    const finish = screen.getByRole('button', { name: 'Finish quiz' });
+    expect(finish).toBeDisabled();
+    await waitFor(() => expect(finish).toBeEnabled(), { timeout: 4000 });
+    fireEvent.click(finish);
     expect(await screen.findByRole('heading', { name: 'Quiz complete!' })).toBeInTheDocument();
     expect(screen.getByText('+60 XP')).toBeInTheDocument();
     expect(mocks.invalidate).toHaveBeenCalledWith({ queryKey: ['history'] });

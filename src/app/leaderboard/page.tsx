@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { useQuery } from '@tanstack/react-query';
 import { useAuth } from '@/components/providers/AuthProvider';
 import Link from 'next/link';
 import { CollectionHero } from '@/components/ui/CollectionHero';
@@ -11,9 +11,7 @@ import {
   RefreshCw,
   ChevronLeft,
   ChevronRight,
-  EyeOff,
   ShieldCheck,
-  Sparkles,
   AlertCircle,
 } from 'lucide-react';
 import { AppShell } from '@/components/layout/app-shell';
@@ -25,6 +23,7 @@ interface LeaderboardEntry {
   displayName: string;
   avatarUrl: string | null;
   totalXp: number;
+  level: number;
   isCurrentUser: boolean;
 }
 
@@ -34,8 +33,6 @@ interface LeaderboardMeta {
   offset: number;
   hasMore: boolean;
   myEntry: LeaderboardEntry | null;
-  optedIn: boolean;
-  noticeSeen: boolean;
 }
 
 const PAGE_SIZE = 20;
@@ -61,6 +58,7 @@ function LeaderboardRow({ entry }: { entry: LeaderboardEntry }) {
       <PlayerAvatar key={entry.avatarUrl} entry={entry} />
       <div className={styles.recordBody}>
         <h3>{entry.displayName} {entry.isCurrentUser && <span className={styles.chip}>You</span>}</h3>
+        <p>Level {entry.level}</p>
       </div>
       <span className="font-display font-bold text-text-primary">{formatNumber(entry.totalXp)} XP</span>
     </li>
@@ -69,11 +67,9 @@ function LeaderboardRow({ entry }: { entry: LeaderboardEntry }) {
 
 export default function LeaderboardPage() {
   const { user } = useAuth();
-  const client = useQueryClient();
   const [period, setPeriod] = useState<'all_time' | 'weekly' | 'monthly'>('all_time');
   const [offset, setOffset] = useState(0);
   const [actionError, setError] = useState<string | null>(null);
-  const [updatingConsent, setUpdatingConsent] = useState(false);
   const leaderboard = useQuery<{ entries: LeaderboardEntry[]; meta: LeaderboardMeta | null }>({
     queryKey: ['leaderboard', user?.id, period, offset],
     enabled: !!user,
@@ -94,23 +90,6 @@ export default function LeaderboardPage() {
     await leaderboard.refetch();
   };
 
-  const updateConsent = async (optedIn: boolean) => {
-    setUpdatingConsent(true);
-    try {
-      const res = await fetch('/api/user/profile', {
-        method: 'PATCH', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ leaderboardOptedIn: optedIn }),
-      });
-      const json = await res.json();
-      if (!res.ok || !json.success) throw new Error(json.error?.message || 'Could not update preference.');
-      await client.invalidateQueries({ queryKey: ['leaderboard', user?.id] });
-      await client.invalidateQueries({ queryKey: ['user', user?.id] });
-      setError(null);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Could not update preference.');
-    } finally { setUpdatingConsent(false); }
-  };
-
   const currentPage = Math.floor(offset / PAGE_SIZE) + 1;
   const totalPages = meta ? Math.max(1, Math.ceil(meta.total / PAGE_SIZE)) : 1;
   const myEntryInCurrentPage = entries.some(e => e.isCurrentUser);
@@ -121,15 +100,10 @@ export default function LeaderboardPage() {
     <AppShell>
       <main className="page-container space-y-5">
         <CollectionHero eyebrow="Global rankings" title="Leaderboard" description="Celebrate the players leading the Bible Quest community." icon={Trophy} image="/images/leaderboard-trophy.jpg" />
-        {meta && <section className={styles.record + ' ' + styles.consent}>
-          <div className={styles.tile}><EyeOff size={22} aria-hidden="true" /></div>
-          <div className={styles.recordBody}>
-            <h2 className="font-display font-bold">{meta.optedIn ? 'Your ranking is public' : 'Your ranking is private'}</h2>
-            <p className="text-sm text-text-secondary">{meta.optedIn ? 'You can hide your display name and score at any time.' : 'Join to share your display name and XP on the leaderboard.'}</p>
-          </div>
-          <Button variant={meta.optedIn ? 'outline' : 'primary'} loading={updatingConsent} onClick={() => void updateConsent(!meta.optedIn)}>
-            <Sparkles size={16} aria-hidden="true" /> {meta.optedIn ? 'Hide my ranking' : 'Join leaderboard'}
-          </Button>
+        {meta?.myEntry && <section className={styles.record} aria-label="Your ranking">
+          <div className={styles.tile + ' ' + styles.gold}><Trophy size={22} /></div>
+          <div className={styles.recordBody}><h2 className="font-display font-bold">Your rank #{meta.myEntry.rank}</h2>
+            <p className="text-sm text-text-secondary">{formatNumber(meta.myEntry.totalXp)} XP</p></div>
         </section>}
         <div className={styles.tabs} aria-label="Leaderboard timeframe">
           {([{ id: 'all_time', label: 'All time' }, { id: 'weekly', label: 'Weekly' }, { id: 'monthly', label: 'Monthly' }] as const).map(tab => (
@@ -146,7 +120,7 @@ export default function LeaderboardPage() {
           </section> : entries.length === 0 ? <section className={styles.empty}>
             <div className={styles.emptyIcon + ' ' + styles.gold}><Trophy size={28} /></div>
             <h2 className="font-display text-xl font-bold">No ranked players yet</h2>
-            <p className="my-2 text-text-secondary">Opt in and complete a quest to join the rankings.</p>
+            <p className="my-2 text-text-secondary">Complete a quest to grow your ranking.</p>
             <Link href="/quiz" className={styles.link}>Play a quiz</Link>
           </section> : <section className={styles.panel + ' p-4 sm:p-6 space-y-5'}>
             <div className="flex items-center justify-between gap-3">
@@ -156,14 +130,15 @@ export default function LeaderboardPage() {
             {podium.length > 0 && <ol className={styles.podium} aria-label="Top ranked players">
               {podium.map((entry, i) => <li key={`${entry.rank}-${i}`} className={styles.podiumCard}>
                 <span className={styles.podiumRank}>{entry.rank === 1 ? <Trophy size={19} /> : entry.rank}</span>
+                <PlayerAvatar key={entry.avatarUrl} entry={entry} />
                 <strong>{entry.displayName} {entry.isCurrentUser && '(You)'}</strong>
-                <span className="text-sm text-text-secondary">{formatNumber(entry.totalXp)} XP</span>
+                <span className="text-sm text-text-secondary">Level {entry.level} · {formatNumber(entry.totalXp)} XP</span>
               </li>)}
             </ol>}
             <ol className="space-y-2" aria-label="Player rankings">
               {remaining.map((entry, i) => <LeaderboardRow key={`${entry.rank}-${i}`} entry={entry} />)}
             </ol>
-            {meta?.optedIn && meta.myEntry && !myEntryInCurrentPage && <div>
+            {meta?.myEntry && !myEntryInCurrentPage && <div>
               <h3 className="font-display font-bold mb-2">Your position</h3>
               <ul><LeaderboardRow entry={meta.myEntry} /></ul>
             </div>}

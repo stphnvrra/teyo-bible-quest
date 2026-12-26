@@ -17,6 +17,12 @@ export type Json =
 export type Database = {
   public: {
     Tables: {
+      quest_progress: {
+        Row: { user_id: string; mode: string; level: number; passed: boolean; best_score: number; attempts: number; completed_at: string | null };
+        Insert: { user_id: string; mode: string; level: number; passed?: boolean; best_score?: number; attempts?: number; completed_at?: string | null };
+        Update: { passed?: boolean; best_score?: number; attempts?: number; completed_at?: string | null };
+        Relationships: [];
+      };
       profiles: {
         Row: {
           id: string;
@@ -28,6 +34,9 @@ export type Database = {
           leaderboard_opted_in: boolean;
           leaderboard_consent_at: string | null;
           leaderboard_notice_seen: boolean;
+          preferred_difficulty: string;
+          favorite_topic: string | null;
+          onboarding_completed_at: string | null;
           created_at: string;
           updated_at: string;
         };
@@ -41,6 +50,9 @@ export type Database = {
           leaderboard_opted_in?: boolean;
           leaderboard_consent_at?: string | null;
           leaderboard_notice_seen?: boolean;
+          preferred_difficulty?: string;
+          favorite_topic?: string | null;
+          onboarding_completed_at?: string | null;
           created_at?: string;
           updated_at?: string;
         };
@@ -458,7 +470,11 @@ export type Database = {
       [_ in never]: never;
     };
     Functions: {
-      [_ in never]: never;
+      select_quest_questions: {
+        Args: { p_user_id: string; p_mode: string; p_topic: string; p_difficulty: string; p_count: number; p_day: string };
+        Returns: Database['public']['Tables']['questions']['Row'][];
+      };
+      get_quest_leaderboard: { Args: { p_limit: number; p_offset: number; p_period: string }; Returns: Json };
     };
     Enums: {
       [_ in never]: never;

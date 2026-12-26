@@ -6,6 +6,8 @@ import { validatePassword, isValidUsername, isValidEmail } from '@/lib/utils';
 
 // Registration schema (username + password + optional compressed avatar)
 const registerSchema = z.object({
+  preferredDifficulty: z.enum(['easy','medium','hard']).default('easy'),
+  favoriteTopic: z.enum(['Life of Jesus','Old Testament','Apostles','People and Events','Parables']).nullable().optional(),
   username: z.string().min(3).max(20).regex(/^[a-zA-Z0-9_]+$/),
   fullName: z.string().min(1, 'Full name is required').max(50),
   password: z.string().min(8),
@@ -147,6 +149,9 @@ export async function POST(request: NextRequest) {
         email: null,
         avatar_url: avatarUrl || null,
         is_admin: false,
+        preferred_difficulty: validation.data.preferredDifficulty,
+        favorite_topic: validation.data.favoriteTopic ?? null,
+        onboarding_completed_at: new Date().toISOString(),
       }, { onConflict: 'id' });
 
     if (profileError) {

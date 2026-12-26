@@ -258,3 +258,27 @@
 @media (prefers-reduced-motion: reduce) {
   .choice.correct, .reward { animation: none; }
 }
+
+.levelHeader, .headerStats { display: flex; align-items: center; gap: .5rem; }
+.levelHeader { flex-direction: column; gap: .15rem; font-size: .9rem; text-align: center; }
+.levelBadge, .xpBadge { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid #d7aa3b; background: #fff0b9; color: #654309; border-radius: 999px; padding: .3rem .6rem; font-size: .8rem; font-weight: 800; white-space: nowrap; }
+.xpBadge { min-height: 38px; }
+.flyingCoin { position: fixed; z-index: 100; pointer-events: none; width: 20px; height: 20px; display: grid; place-items: center; border-radius: 50%; color: #815200; background: radial-gradient(circle at 35% 30%, #fff6b0, #efb924 65%, #bd8011); border: 1px solid #b7780b; box-shadow: 0 0 12px #ffd43b99; }
+.readingTrack { height: 5px; width: min(100%, 15rem); overflow: hidden; border-radius: 99px; background: #eadfb9; margin-top: .65rem; }
+.readingTrack span { display: block; height: 100%; background: #c58b12; transition: width .1s linear; }
+.feedbackCorrect { background: #eaf7eb; border-color: #8dbd94; color: #214d2b; }
+.feedbackWrong { background: #fff0f1; border-color: #e2a3ac; color: #78202b; }
+.feedback { animation: appear .25s ease-out both; }
+@media (max-width: 420px) {
+  .nav { gap: .35rem; } .headerStats { gap: .25rem; } .counter { padding: .3rem; font-size: .75rem; }
+  .xpBadge { padding: .25rem .35rem; font-size: .75rem; } .xpBadge svg:last-child:not(:first-child) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .feedback, .readingTrack span { animation: none; transition: none; } }
+
+.unlock { display: grid; gap: .8rem; justify-items: center; margin: 1rem 0; }
+.unlockPath, .unlockPath span { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; justify-content: center; }
+.unlockPath span { border: 1px solid #dbb85c; border-radius: 1rem; padding: .65rem; background: #fff5d7; color: #533e13; font-weight: 700; }
+.unlockNext { animation: unlock-reveal .65s ease-out both; }
+@keyframes unlock-reveal { from { opacity: .35; transform: scale(.9); } 65% { transform: scale(1.06); } to { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .unlockNext { animation: none; } }
+:global([data-motion="off"]) .unlockNext { animation: none; }
