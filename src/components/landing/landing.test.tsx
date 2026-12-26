@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { LandingPlayerProvider } from './player-context';
 import { LandingActions, LandingNavigation, ModeLink } from './navigation';
-import { GameplayPreview } from './showcases';
+import { GameplayPreview, MatchingPreview } from './showcases';
 
 const auth = vi.hoisted(() => ({ user: null as { id: string } | null, loading: false }));
 vi.mock('@/components/providers/AuthProvider', () => ({ useAuth: () => auth }));
@@ -16,6 +16,10 @@ function reply(player: unknown) {
   return Promise.resolve({ ok: true, json: async () => ({ player }) });
 }
 function renderLanding() {
+  vi.stubGlobal('IntersectionObserver', class {
+    observe() {}
+    disconnect() {}
+  });
   return render(<LandingPlayerProvider><LandingNavigation /><LandingActions /><ModeLink mode="matching" /><GameplayPreview /></LandingPlayerProvider>);
 }
 describe('landing experience', () => {
@@ -40,7 +44,23 @@ describe('landing experience', () => {
     expect(await screen.findByRole('link', { name: 'Resume' })).toHaveAttribute('href', '/quiz?level=2&mode=quiz&attempt=saved');
     expect(screen.getByText('Bible Trivia · Level 2 · Question 6/10')).toBeInTheDocument();
     expect(screen.queryByText('Join Quest')).not.toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Explore Match Pairs' })).toHaveAttribute('href', '/matching?level=1');
+    expect(screen.getByRole('link', { name: 'Play Match Pairs' })).toHaveAttribute('href', '/matching?level=1');
+  });
+  it('uses the verified daily status and links to the existing daily page', async () => {
+    auth.user = { id: 'player' };
+    vi.stubGlobal('fetch', vi.fn(() => reply({ name: 'Player', dailyCompleted: true, overview: null })));
+    render(<LandingPlayerProvider><ModeLink mode="daily_challenge" /></LandingPlayerProvider>);
+    expect(await screen.findByText('Completed today')).toBeVisible();
+    expect(screen.getByRole('link')).toHaveAttribute('href', '/daily');
+  });
+  it('selects either matching tile first and resets the pair', () => {
+    render(<MatchingPreview />);
+    fireEvent.click(screen.getByRole('button', { name: 'Sea of Galilee' }));
+    expect(screen.getByRole('status')).toHaveTextContent('Pick the other tile');
+    fireEvent.click(screen.getByRole('button', { name: 'Fishing boat' }));
+    expect(screen.getByRole('status')).toHaveTextContent('Matched!');
+    fireEvent.click(screen.getByRole('button', { name: /Reset match, Fishing boat/ }));
+    expect(screen.getByRole('status')).toHaveTextContent('Try a match');
   });
   it('provides local demo feedback without writing XP or starting a game', async () => {
     const fetchMock = vi.fn(() => reply(null));
@@ -49,9 +69,14 @@ describe('landing experience', () => {
     await screen.findByRole('link', { name: 'Start Playing' });
     fireEvent.click(screen.getByRole('button', { name: /Cana/ }));
     expect(screen.getByText('Correct!')).toBeInTheDocument();
-    expect(screen.getByText(/Demo only, no XP awarded/)).toBeInTheDocument();
+    expect(screen.getByText(/Demo only, no account XP awarded/)).toBeInTheDocument();
+    expect(screen.getByText('10 demo XP')).toBeInTheDocument();
     expect(fetchMock).toHaveBeenCalledTimes(1);
     fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
+    expect(screen.getByText('0 demo XP')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Nazareth/ }));
+    expect(screen.getByText('0 demo XP')).toBeInTheDocument();
+    expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(screen.queryByText('Correct!')).not.toBeInTheDocument();
   });
   it('continues to the remaining mode after completing the last played mode', async () => {
