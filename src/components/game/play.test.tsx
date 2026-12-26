@@ -56,6 +56,7 @@ describe('quiz player', () => {
     expect(screen.getByRole('button', { name: /Moses/ })).toBeDisabled();
     const finish = screen.getByRole('button', { name: 'Finish quiz' });
     expect(finish).toBeDisabled();
+    expect(finish.parentElement?.children).toHaveLength(1);
     await waitFor(() => expect(finish).toBeEnabled(), { timeout: 4000 });
     fireEvent.click(finish);
     expect(await screen.findByRole('heading', { name: 'Quiz complete!' })).toBeInTheDocument();

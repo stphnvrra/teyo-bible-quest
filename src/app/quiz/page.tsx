@@ -8,7 +8,7 @@ import { ArrowRight, CheckCircle2, XCircle } from 'lucide-react';
 import { BibleEmblem as BookOpen, XpCoin } from '@/components/icons/game-icons';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
 import styles from '@/components/game/play.module.css';
-import { useReadingTimer, ReadingProgress } from '@/components/game/AnswerReadingTimer';
+import { useReadingTimer } from '@/components/game/AnswerReadingTimer';
 import { modeName, type QuestMode } from '@/lib/game/levels';
 import { QuizResults, displayQuestion } from '@/components/game/QuizResults';
 import { useGameAudio } from '@/hooks/use-game-audio';
@@ -247,7 +247,7 @@ function Quiz() {
         {answer && <div className="mt-4"><button data-testid="quiz-next" className={styles.action} onClick={next} disabled={busy || !reading.ready}>
           {busy ? 'Saving…' : index === session.questions.length - 1 ? 'Finish quiz' : 'Next question'}
           {!reading.ready ? <span aria-hidden="true"> · {reading.seconds}s</span> : <ArrowRight size={18} aria-hidden="true" />}
-        </button><ReadingProgress seconds={reading.seconds} /></div>}
+        </button></div>}
       </section>
     </PlayFrame>
   );
