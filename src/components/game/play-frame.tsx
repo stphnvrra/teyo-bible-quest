@@ -42,9 +42,9 @@ export function PlayFrame({
 
   return (
     <main className={styles.frame} data-play-frame data-results-frame={results || undefined}>
-      <header className={styles.header}>
+      {!results && <header className={styles.header}>
         <div className={styles.nav}>
-          <Link href="/dashboard" className={styles.back} aria-label="Back to dashboard" aria-disabled={confirmExit && saving || undefined} onClick={event => {
+          <Link href="/dashboard" className={styles.back} title="Back to dashboard" aria-label="Back to dashboard" aria-disabled={confirmExit && saving || undefined} onClick={event => {
             if (!confirmExit || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
             event.preventDefault();
             if (saving) return;
@@ -52,7 +52,6 @@ export function PlayFrame({
             cancel.current?.focus();
           }}>
             <ArrowLeft size={19} aria-hidden="true" />
-            <span>{confirmExit && saving ? 'Save pending' : 'Dashboard'}</span>
           </Link>
           <div className={styles.levelHeader}>
             <strong>{title}</strong><span className={styles.levelBadge}><LevelEmblem size={16} /> Level {level}</span>
@@ -65,7 +64,7 @@ export function PlayFrame({
           aria-valuemin={0} aria-valuemax={total || 1} aria-valuenow={current}>
           <span style={{ width: `${percentage}%` }} />
         </div>
-      </header>
+      </header>}
       <div className={styles.body}>
         {children}
       </div>

@@ -1,0 +1,31 @@
+import '@testing-library/jest-dom/vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { PlayFrame } from './play-frame';
+
+vi.mock('./XpIndicator', () => ({ XpIndicator: ({ total }: { total: number }) => <span aria-label={`${total} XP`} /> }));
+const push = vi.fn();
+vi.mock('next/navigation', () => ({ useRouter: () => ({ push }) }));
+afterEach(cleanup);
+
+describe('gameplay header', () => {
+  it('exposes an arrow-only dashboard link and preserves exit confirmation', () => {
+    render(<PlayFrame kind="quiz" level={2} current={3} total={10} xp={691} confirmExit><p>Question</p></PlayFrame>);
+    const back = screen.getByRole('link', { name: 'Back to dashboard' });
+    expect(back).toHaveAttribute('href', '/dashboard');
+    expect(back).toHaveTextContent('');
+    expect(screen.getByRole('progressbar', { name: 'Quiz progress' })).toHaveAttribute('aria-valuenow', '3');
+    expect(screen.getByLabelText('691 XP')).toBeInTheDocument();
+    const dialog = document.querySelector('dialog')!;
+    dialog.showModal = vi.fn();
+    fireEvent.click(back);
+    expect(dialog.showModal).toHaveBeenCalledOnce();
+  });
+
+  it.each(['quiz', 'matching'] as const)('removes the %s header from results', kind => {
+    render(<PlayFrame kind={kind} results><h1>Complete</h1></PlayFrame>);
+    expect(screen.queryByRole('link', { name: 'Back to dashboard' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('progressbar')).not.toBeInTheDocument();
+    expect(screen.queryByRole('banner')).not.toBeInTheDocument();
+  });
+});

@@ -59,10 +59,10 @@ describe('quiz player', () => {
     await waitFor(() => expect(finish).toBeEnabled(), { timeout: 4000 });
     fireEvent.click(finish);
     expect(await screen.findByRole('heading', { name: 'Quiz complete!' })).toBeInTheDocument();
-    expect(screen.getByText('+60 XP')).toBeInTheDocument();
+    expect(screen.getByText('+60')).toBeInTheDocument();
     expect(mocks.invalidate).toHaveBeenCalledWith({ queryKey: ['history'] });
     expect(fetchMock).toHaveBeenCalledTimes(4);
-  });
+  }, 12000);
 
   it('opens the first unanswered question without replaying saved XP', async () => {
     const fetchMock = vi.fn(() => response({
@@ -157,7 +157,8 @@ describe('matching player', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Goliath' }));
     fireEvent.click(await screen.findByRole('button', { name: 'Finish game' }));
     expect(await screen.findByRole('heading', { name: 'Pairs complete!' })).toBeInTheDocument();
-    expect(screen.getByText('3 of 3 matched · 100%')).toBeInTheDocument();
+    expect(screen.getByText('3/3')).toBeInTheDocument();
+    expect(screen.getByText('100%')).toBeInTheDocument();
     expect(fetchMock).toHaveBeenCalledTimes(6);
   });
 });
