@@ -263,7 +263,7 @@
 .levelHeader { flex-direction: column; gap: .15rem; font-size: .9rem; text-align: center; }
 .levelBadge, .xpBadge { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid #d7aa3b; background: #fff0b9; color: #654309; border-radius: 999px; padding: .3rem .6rem; font-size: .8rem; font-weight: 800; white-space: nowrap; }
 .xpBadge { min-height: 38px; }
-.flyingCoin { position: fixed; z-index: 100; pointer-events: none; width: 20px; height: 20px; display: grid; place-items: center; border-radius: 50%; color: #815200; background: radial-gradient(circle at 35% 30%, #fff6b0, #efb924 65%, #bd8011); border: 1px solid #b7780b; box-shadow: 0 0 12px #ffd43b99; }
+.flyingCoin { position: fixed; z-index: 100; pointer-events: none; width: 20px; height: 20px; display: grid; place-items: center; border-radius: 50%; }
 .readingTrack { height: 5px; width: min(100%, 15rem); overflow: hidden; border-radius: 99px; background: #eadfb9; margin-top: .65rem; }
 .readingTrack span { display: block; height: 100%; background: #c58b12; transition: width .1s linear; }
 .feedbackCorrect { background: #eaf7eb; border-color: #8dbd94; color: #214d2b; }
@@ -338,3 +338,6 @@
  .frame .feedback {animation:questFeedback .22s ease-out;}
  @keyframes questFeedback {from{opacity:.5;transform:translateY(5px)}}
 }
+
+.flyingCoin svg { width: 100%; height: 100%; }
+.levelBadge { gap: .2rem; }

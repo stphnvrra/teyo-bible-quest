@@ -5,9 +5,10 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
-import { CheckCircle2, Link2, XCircle, RotateCcw, Sparkles } from 'lucide-react';
+import { CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
 import styles from '@/components/game/play.module.css';
+import { MatchingEmblem, XpCoin } from '@/components/icons/game-icons';
 import { LevelUnlock } from '@/components/game/LevelUnlock';
 import { useGameAudio } from '@/hooks/use-game-audio';
 
@@ -128,7 +129,7 @@ function Matching() {
   if (!session) return (
     <PlayFrame kind="matching">
       <section className={`${styles.panel} ${styles.result}`}>
-        <Link2 className={styles.medal} aria-hidden="true" size={48} />
+        <MatchingEmblem className={styles.medal} aria-hidden="true" size={48} />
         <h1 className={styles.question}>Matching unavailable</h1>
         <p role="alert" className={styles.error}>{error || 'No pairs are available yet.'}</p>
         <button className={styles.action} onClick={() => setRound(n => n + 1)}>Try again</button>
@@ -143,7 +144,7 @@ function Matching() {
         <p className={styles.eyebrow}>Round complete</p>
         <h1 ref={resultHeading} tabIndex={-1} className={styles.question}>Pairs complete!</h1>
         <p>{result.pairsMatched} of {result.totalPairs} matched · {result.score}%</p>
-        <p data-xp-source className={styles.reward}><Sparkles size={18} aria-hidden="true" /> +{result.xpEarned + (result.achievementXp || 0)} XP</p>
+        <p data-xp-source className={styles.reward}><XpCoin size={18} aria-hidden="true" /> +{result.xpEarned + (result.achievementXp || 0)} XP</p>
         {result.nextLevel ? <LevelUnlock level={session.level} next={result.nextLevel} href={`/matching?level=${result.nextLevel}`} /> :
           <div className="mt-5"><Link className={styles.action} href="/dashboard">Return Home</Link></div>}
         {!result.nextLevel && <button className={styles.secondary} onClick={() => attemptId ? router.replace(`/matching?level=${session.level}`) : setRound(n => n + 1)}><RotateCcw size={18} aria-hidden="true" /> Play again</button>}

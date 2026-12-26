@@ -42,10 +42,13 @@ export function BrandWordmark({
         }}
       />
       {size !== 'compact' && (
-        <span className="teyo-wordmark text-base xl:text-lg leading-tight min-w-0 break-words">
-          <span className="teyo-wordmark-teyo">TEYO</span>{' '}
-          <span className="text-text-primary">Bible</span>{' '}
-          <span className="teyo-wordmark-quest">Quest</span>
+        <span className="teyo-wordmark teyo-wordmark-lockup">
+          <span className="teyo-wordmark-title">
+            <span className="teyo-wordmark-teyo">TEYO</span>{' '}
+            <span className="text-text-primary">Bible</span>{' '}
+            <span className="teyo-wordmark-quest">Quest</span>
+          </span>
+          <span className="teyo-wordmark-subtitle">Scripture Adventure</span>
         </span>
       )}
     </Link>

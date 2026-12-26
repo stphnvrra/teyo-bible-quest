@@ -7,7 +7,8 @@ import Link from 'next/link';
 import { AppShell } from '@/components/layout/app-shell';
 import { CollectionHero } from '@/components/ui/CollectionHero';
 import styles from '@/components/ui/collection-ui.module.css';
-import { BookOpen, Target, Clock3, Sparkles, History as HistoryIcon, CheckCircle2, CircleDashed } from 'lucide-react';
+import { Clock3, History as HistoryIcon, CheckCircle2, CircleDashed } from 'lucide-react';
+import { BibleEmblem as BookOpen, MatchingEmblem as Target, XpCoin } from '@/components/icons/game-icons';
 import { formatRelativeTime } from '@/lib/utils';
 
 interface QuizSession {
@@ -126,7 +127,7 @@ export default function HistoryPage() {
                   <h3>{'mode' in session ? (session.mode === 'quiz' ? 'Bible Trivia' : session.mode.replaceAll('_', ' ')) : 'Match pairs'}</h3>
                   <p>{'correctAnswers' in session ? `${session.correctAnswers}/${session.totalQuestions} correct` : `${session.pairsMatched}/${session.totalPairs} pairs`} · {session.score}%</p>
                   <div className={styles.recordMeta + ' mt-2'}>
-                    <span className={styles.chip}><Sparkles size={13} /> +{session.xpEarned} XP</span>
+                    <span className={styles.chip}><XpCoin size={13} /> +{session.xpEarned} XP</span>
                     <span className="text-xs text-text-secondary flex items-center gap-1"><Clock3 size={13} /> {formatRelativeTime(session.completedAt || session.startedAt)}</span>
                   </div>
                   <details className="mt-2">

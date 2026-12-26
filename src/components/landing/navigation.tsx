@@ -55,7 +55,10 @@ export function LandingNavigation() {
     <div className={styles.navInner}>
       <Link href="/" className={styles.brand} aria-label="TEYO Bible Quest home" onClick={close}>
         <Image src="/teyo-logo.png" alt="" width={42} height={42} />
-        <span>TEYO <strong>Bible Quest</strong></span>
+        <span className="teyo-wordmark teyo-wordmark-lockup">
+          <span className="teyo-wordmark-title">TEYO <strong>Bible Quest</strong></span>
+          <span className="teyo-wordmark-subtitle">Scripture Adventure</span>
+        </span>
       </Link>
       <nav className={styles.desktopNav} aria-label="Landing navigation">{links}</nav>
       <div className={styles.desktopActions}>{actions}</div>

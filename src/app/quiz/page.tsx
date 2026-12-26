@@ -4,7 +4,8 @@ import { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
-import { ArrowRight, BookOpen, CheckCircle2, Sparkles, XCircle } from 'lucide-react';
+import { ArrowRight, CheckCircle2, XCircle } from 'lucide-react';
+import { BibleEmblem as BookOpen, XpCoin } from '@/components/icons/game-icons';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
 import styles from '@/components/game/play.module.css';
 import { useReadingTimer, ReadingProgress } from '@/components/game/AnswerReadingTimer';
@@ -238,7 +239,7 @@ function Quiz() {
         </div>}
         {answer && <div className={styles.feedback + " " + (answer.feedback.isCorrect ? styles.feedbackCorrect : styles.feedbackWrong)} data-xp-source role="status" aria-live="polite">
           <h2>{answer.feedback.isCorrect ? 'Correct!' : 'Incorrect'}</h2>
-          {answer.feedback.isCorrect && answer.feedback.xpEarned > 0 && <p className={`${styles.reward} ${styles.appear}`}><Sparkles size={16} aria-hidden="true" /> +{answer.feedback.xpEarned} XP</p>}
+          {answer.feedback.isCorrect && answer.feedback.xpEarned > 0 && <p className={`${styles.reward} ${styles.appear}`}><XpCoin size={16} aria-hidden="true" /> +{answer.feedback.xpEarned} XP</p>}
           {!answer.feedback.isCorrect && <p>Correct answer: {options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId}</p>}
           <p className="mt-2">{answer.feedback.explanation}</p>
           <p className="mt-2 text-sm font-semibold">{answer.feedback.scriptureReference}{answer.feedback.translation && ` · ${answer.feedback.translation}`}</p>

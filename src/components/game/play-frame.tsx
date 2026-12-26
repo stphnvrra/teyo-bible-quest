@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useId, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
+import { LevelEmblem } from '@/components/icons/game-icons';
 import { XpIndicator } from './XpIndicator';
 import styles from './play.module.css';
 
@@ -54,7 +55,7 @@ export function PlayFrame({
             <span>{confirmExit && saving ? 'Save pending' : 'Dashboard'}</span>
           </Link>
           <div className={styles.levelHeader}>
-            <strong>{title}</strong><span className={styles.levelBadge}>✦ Level {level}</span>
+            <strong>{title}</strong><span className={styles.levelBadge}><LevelEmblem size={16} /> Level {level}</span>
           </div>
           <div className={styles.headerStats}><XpIndicator total={xp} reward={reward} /><span className={styles.counter} aria-label={total ? `${current} of ${total}` : 'Preparing game'}>
             {total ? `${current} / ${total}` : '—'}

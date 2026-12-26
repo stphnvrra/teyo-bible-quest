@@ -1,5 +1,6 @@
 import Image from 'next/image';
-import { Sparkles, Trophy, UserRound, Compass } from 'lucide-react';
+import { Sparkles, UserRound, Compass } from 'lucide-react';
+import { TrophyEmblem as Trophy } from '@/components/icons/game-icons';
 import { StepIllustration } from '@/components/landing/artwork';
 import { LandingPlayerProvider } from '@/components/landing/player-context';
 import { LandingActions, LandingFooter, LandingNavigation, LeaderboardLink, ModeLink } from '@/components/landing/navigation';

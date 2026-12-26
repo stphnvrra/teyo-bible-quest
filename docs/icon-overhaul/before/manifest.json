@@ -1,0 +1,167 @@
+[
+  {
+    "width": 390,
+    "route": "/",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/login",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/register",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/dashboard",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/quiz",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/matching",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/daily",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/achievements",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/leaderboard",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/history",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/settings",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/login",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/register",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/dashboard",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/quiz",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/matching",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/daily",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/achievements",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/leaderboard",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/history",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "route": "/settings",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/login",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/register",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/dashboard",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/quiz",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/matching",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/daily",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/achievements",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/leaderboard",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/history",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/settings",
+    "overflow": false
+  }
+]

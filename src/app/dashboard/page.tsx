@@ -14,18 +14,9 @@ import { AppShell } from '@/components/layout/app-shell';
 import { GameHeader } from '@/components/game/game-header';
 import { Progress } from '@/components/ui/Progress';
 import { Badge } from '@/components/ui/Badge';
-import {
-  BookOpen,
-  Flame,
-  Trophy,
-  Target,
-  ArrowRight,
-  CalendarDays,
-  RotateCcw,
-  Play,
-  Crown,
-  type LucideIcon,
-} from 'lucide-react';
+import { ArrowRight, Play, type LucideIcon } from 'lucide-react';
+import { achievementEmblem } from '@/components/icons/achievement-icon';
+import { BibleEmblem, MatchingEmblem, StreakEmblem, LevelEmblem, AccuracyEmblem, DailyEmblem, ReviewEmblem, TrophyEmblem } from '@/components/icons/game-icons';
 import { xpForNextLevel, formatRelativeTime } from '@/lib/utils';
 
 interface QuizActivity {
@@ -51,6 +42,7 @@ interface MatchingActivity {
 
 interface AchievementItem {
   id: string;
+  icon?: string | null;
   name: string;
   description: string;
   xpReward: number;
@@ -119,16 +111,16 @@ export default function DashboardPage() {
 
   const quickStats: { label: string; value: string; icon: LucideIcon; accent: string }[] = [
 
-    { label: 'Streak', value: `${stats?.currentStreak || 0} days`, icon: Flame, accent: 'text-accent bg-accent/15 border-accent/40' },
-    { label: 'Accuracy', value: `${stats?.accuracy || 0}%`, icon: Target, accent: 'text-success bg-success/15 border-success/40' },
+    { label: 'Streak', value: `${stats?.currentStreak || 0} days`, icon: StreakEmblem, accent: 'text-accent bg-accent/15 border-accent/40' },
+    { label: 'Accuracy', value: `${stats?.accuracy || 0}%`, icon: AccuracyEmblem, accent: 'text-success bg-success/15 border-success/40' },
   ];
 
   const heroAction = quests.data ? homeAction(quests.data) : null;
   const gameModes: { id: string; mode?: QuestMode; label: string; description: string; icon: LucideIcon; href?: string }[] = [
-    { id: 'quiz', mode: 'quiz', label: 'Bible Trivia', description: 'Choose the right answer.', icon: BookOpen },
-    { id: 'matching', mode: 'matching', label: 'Match Pairs', description: 'Pair Bible people, places and ideas.', icon: Target },
-    { id: 'daily', mode: 'daily_challenge', label: 'Daily Challenge', description: 'New questions every day.', icon: CalendarDays, href: '/daily' },
-    { id: 'practice', mode: 'practice_mistakes', label: 'Practice Mistakes', description: 'Retry missed questions.', icon: RotateCcw },
+    { id: 'quiz', mode: 'quiz', label: 'Bible Trivia', description: 'Choose the right answer.', icon: BibleEmblem },
+    { id: 'matching', mode: 'matching', label: 'Match Pairs', description: 'Pair Bible people, places and ideas.', icon: MatchingEmblem },
+    { id: 'daily', mode: 'daily_challenge', label: 'Daily Challenge', description: 'New questions every day.', icon: DailyEmblem, href: '/daily' },
+    { id: 'practice', mode: 'practice_mistakes', label: 'Practice Mistakes', description: 'Retry missed questions.', icon: ReviewEmblem },
   ];
 
   const recentItems = [
@@ -140,7 +132,7 @@ export default function DashboardPage() {
       xp: q.xp_earned ?? 0,
       date: q.completed_at || q.started_at || '',
       accent: 'text-[#805507] bg-primary/15 border-primary/40',
-      icon: BookOpen as LucideIcon,
+      icon: BibleEmblem as LucideIcon,
     })),
     ...(recentActivity?.matching || []).filter(m => !!m.completed_at).slice(0, 2).map(m => ({
       id: m.id,
@@ -150,7 +142,7 @@ export default function DashboardPage() {
       xp: m.xp_earned ?? 0,
       date: m.completed_at || m.started_at || '',
       accent: 'text-brand-purple bg-brand-purple/15 border-brand-purple/40',
-      icon: Target as LucideIcon,
+      icon: MatchingEmblem as LucideIcon,
     })),
   ].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).slice(0, 5);
 
@@ -171,7 +163,7 @@ export default function DashboardPage() {
 
             <div className={styles.actions}>
               {heroAction && <Link href={heroAction.href} prefetch={false} className={styles.primary}><Play size={18} fill="currentColor" aria-hidden="true" /> {heroAction.label}</Link>}
-              <Link href="/daily" className={styles.secondary}><CalendarDays size={18} aria-hidden="true" /> Daily Challenge</Link>
+              <Link href="/daily" className={styles.secondary}><DailyEmblem size={18} aria-hidden="true" /> Daily Challenge</Link>
             </div>
             {heroAction && <div className={styles.heroAttempt}>
               <p>{heroAction.detail}</p>
@@ -198,7 +190,7 @@ export default function DashboardPage() {
                   const action = status ? modeAction(status, quests.data?.attempts ?? []) : null;
                   const href = mode.href ?? action?.href;
                   const content = <>
-                    <span className={styles.icon}><mode.icon size={23} aria-hidden="true" /></span>
+                    <span className={styles.icon}><mode.icon size={36} aria-hidden="true" /></span>
                     <h3 className={styles.cardTitle}>{mode.label}</h3>
                     {status && mode.id !== 'daily' && <span className={styles.levelTag}>Level {status.level}</span>}
                     <p className={styles.muted}>{mode.description}</p>
@@ -237,7 +229,7 @@ export default function DashboardPage() {
           </div>
           <aside className={styles.stack}>
             <section className={styles.panel}>
-              <p className={styles.kicker}><Trophy size={16} aria-hidden="true" /> Player progress</p>
+              <p className={styles.kicker}><LevelEmblem size={16} aria-hidden="true" /> Player progress</p>
               <p className={`${styles.muted} mb-3`}>{xpProgress.current.toLocaleString()} / {xpProgress.next.toLocaleString()} XP to next level</p>
               <Progress value={xpProgress.progress * 100} max={100} size="md" color="xp" />
               <div className={`${styles.statGrid} mt-4`}>
@@ -248,7 +240,7 @@ export default function DashboardPage() {
               </div>
             </section>
             <Link href="/leaderboard" className={styles.card}>
-              <span className={styles.icon}><Crown size={23} aria-hidden="true" /></span>
+              <span className={styles.icon}><TrophyEmblem size={36} aria-hidden="true" /></span>
               <h2 className={styles.cardTitle}>Leaderboard</h2>
               <p className={styles.muted}>See the rankings and manage your visibility.</p>
               <span className={styles.cardLink}>View rankings <ArrowRight size={16} aria-hidden="true" /></span>
@@ -258,10 +250,12 @@ export default function DashboardPage() {
                 <h2 className={styles.cardTitle}>Achievements</h2>
                 <Link href="/achievements" className={styles.cardLink}>View all <ArrowRight size={16} aria-hidden="true" /></Link>
               </div>
-              {achievements?.length ? achievements.slice(0, 3).map(achievement => <div key={achievement.id} className={styles.activity}>
-                <span className={styles.icon}><Trophy size={20} aria-hidden="true" /></span>
+              {achievements?.length ? achievements.slice(0, 3).map(achievement => {
+                const AchievementIcon = achievementEmblem(achievement);
+                return <div key={achievement.id} className={styles.activity}>
+                <span className={styles.icon}><AchievementIcon size={20} aria-hidden="true" /></span>
                 <div><p className="font-bold">{achievement.name}</p><Badge variant="success" size="sm">+{achievement.xpReward} XP</Badge></div>
-              </div>) : <p className={`${styles.muted} mt-3`}>Play a game to start unlocking achievements.</p>}
+              </div>; }) : <p className={`${styles.muted} mt-3`}>Play a game to start unlocking achievements.</p>}
             </section>
           </aside>
         </div>

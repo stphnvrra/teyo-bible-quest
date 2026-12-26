@@ -3,7 +3,8 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, BookOpen, Compass, Sparkles } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Compass, Sparkles } from 'lucide-react';
+import { BibleEmblem } from '@/components/icons/game-icons';
 import styles from './introduction.module.css';
 
 export const BIBLE_TOPICS = ['Life of Jesus', 'Old Testament', 'Apostles', 'People and Events', 'Parables'] as const;
@@ -48,7 +49,7 @@ export function BibleIntroduction({ onStart, loginHref = '/login' }: { onStart: 
         {step === 2 && <div className={styles.detail}>
           <p className={styles.sceneTitle}>{scenes[scene][0]}</p>
           <p>{scenes[scene][1]}</p>
-          <p><BookOpen size={16} className="inline" /> {scenes[scene][2]}</p>
+          <p><BibleEmblem size={16} className="inline" /> {scenes[scene][2]}</p>
           <div className={styles.sceneNav}>
             <button type="button" disabled={scene === 0} onClick={() => setScene(s => s - 1)} aria-label="Previous scene"><ArrowLeft size={18} /></button>
             <span>{scene + 1} of {scenes.length}</span>
