@@ -38,3 +38,4 @@ Compare measured transfer, function CPU, invocations, database size, egress, aut
 - The authenticated 390 pixel browser check visited dashboard, daily, achievements, history, leaderboard and settings, clicked history and settings tabs, and found no horizontal overflow or page errors.
 - Real Supabase Auth and hosted network behavior still need staging verification. No load was sent to the production project.
 - Production migrations, question import and deployment were not performed.
+- A disposable local account also completed registration, password-confirmed deletion and logout in Chromium against the auth stub. Sound preview buttons were exercised. This does not replace a real Supabase Auth staging check.
