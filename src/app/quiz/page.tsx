@@ -8,6 +8,9 @@ import { useQueryClient } from '@tanstack/react-query';
 import { ArrowRight, BookOpen, CheckCircle2, RotateCcw, Sparkles, XCircle } from 'lucide-react';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
 import styles from '@/components/game/play.module.css';
+import { useReadingTimer, ReadingProgress } from '@/components/game/AnswerReadingTimer';
+import { modeName, type QuestMode } from '@/lib/game/levels';
+import { LevelUnlock } from '@/components/game/LevelUnlock';
 import { useGameAudio } from '@/hooks/use-game-audio';
 
 type Question = {
@@ -25,9 +28,10 @@ type Feedback = {
   scriptureReference: string;
   translation?: string;
   xpEarned: number;
+  totalXp: number;
 };
-type Session = { sessionId: string; questions: Question[]; totalQuestions: number; difficulty?: string };
-type Result = { correctAnswers: number; totalQuestions: number; xpEarned: number };
+type Session = { sessionId: string; questions: Question[]; totalQuestions: number; difficulty?: string; level: number; totalXp: number };
+type Result = { correctAnswers: number; totalQuestions: number; xpEarned: number; passed?: boolean; nextLevel?: number; totalXp?: number; completionBonus?: number; achievementXp?: number };
 
 function elapsedQuestionTime(start: number) {
   return Math.min(3600000, Math.max(0, Date.now() - start));
@@ -49,6 +53,7 @@ function Quiz() {
   const mode = params.get('mode') || 'quiz';
   const topic = params.get('topic') || '';
   const difficulty = params.get('difficulty') || '';
+  const level = Math.max(1, Math.min(5, Number(params.get('level')) || 1));
   const rawCount = Number(params.get('count') || 10);
   const questionCount = Number.isInteger(rawCount) && rawCount >= 1 && rawCount <= 50 ? rawCount : 10;
   const queryClient = useQueryClient();
@@ -62,6 +67,9 @@ function Quiz() {
   const [busy, setBusy] = useState(false);
   const [retry, setRetry] = useState(0);
   const [pendingChoice, setPendingChoice] = useState<string | null>(null);
+  const [earned, setEarned] = useState(0);
+  const [xp, setXp] = useState<number | null>(null);
+  const [reward, setReward] = useState<{ id: string; amount: number } | null>(null);
   const busyRef = useRef(false);
   const questionStart = useRef(0);
   const startRequest = useRef<{ key: string; promise: Promise<Session> } | null>(null);
@@ -77,26 +85,29 @@ function Quiz() {
       setSession(null);
       setIndex(0);
       setAnswers({});
+      setEarned(0);
       setResult(null);
       setPendingChoice(null);
     });
     // Reuse the in-flight start during React's effect replay. Starting a round writes server state.
-    const key = JSON.stringify([mode, topic, difficulty, questionCount, retry]);
+    const key = JSON.stringify([mode, topic, difficulty, questionCount, level, retry]);
     if (startRequest.current?.key !== key) {
       startRequest.current = { key, promise: request('/api/quiz/preload', 'POST', {
-        mode, ...(topic && { topic }), ...(difficulty && { difficulty }), questionCount,
+        mode, ...(topic && { topic }), ...(difficulty && { difficulty }), questionCount, level,
       }) };
     }
     startRequest.current.promise.then((data: Session) => {
       if (!active) return;
       if (!data.questions?.length) throw new Error('No questions are available for this game yet.');
       setSession(data);
+      setXp(data.totalXp ?? null);
+      setReward(null);
       questionStart.current = Date.now();
     }).catch((err: Error) => {
       if (active) setError(err.message || 'Unable to start the quiz.');
     }).finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
-  }, [mode, topic, difficulty, questionCount, retry]);
+  }, [mode, topic, difficulty, questionCount, level, retry]);
 
   useEffect(() => {
     if (result) resultHeading.current?.focus();
@@ -105,6 +116,7 @@ function Quiz() {
 
   const question = session?.questions[index];
   const answer = question ? answers[question.id] : undefined;
+  const reading = useReadingTimer(answer ? question!.id : null);
   const options = question?.type === 'fill_blank'
     ? question.fillBlankOptions?.map((text, i) => ({ id: String(i), text })) || []
     : question?.options || [];
@@ -123,6 +135,9 @@ function Quiz() {
       });
       setAnswers(prev => ({ ...prev, [question.id]: { selected: choice, feedback } }));
       setPendingChoice(null);
+      setEarned(n => n + Math.max(0, feedback.xpEarned || 0));
+      if (typeof feedback.totalXp === 'number') setXp(feedback.totalXp);
+      setReward(feedback.isCorrect && feedback.xpEarned > 0 ? { id: question.id, amount: feedback.xpEarned } : null);
       if (feedback.isCorrect) { audio.playCorrect(); audio.playXP(); } else audio.playIncorrect();
       queryClient.invalidateQueries({ queryKey: ['user'] });
     } catch (err) {
@@ -131,8 +146,9 @@ function Quiz() {
   }
 
   async function next() {
-    if (!session || !answer || busyRef.current) return;
+    if (!session || !answer || busyRef.current || !reading.canAdvance()) return;
     if (index < session.questions.length - 1) {
+      setReward(null);
       setIndex(i => i + 1);
       setError('');
       questionStart.current = Date.now();
@@ -144,6 +160,9 @@ function Quiz() {
     try {
       const completed: Result = await request('/api/quiz', 'PATCH', { sessionId: session.sessionId, complete: true });
       setResult(completed);
+      if (typeof completed.totalXp === 'number') setXp(completed.totalXp);
+      const bonus = (completed.completionBonus || 0) + (completed.achievementXp || 0);
+      setReward(bonus ? { id: 'completion', amount: bonus } : null);
       audio.playCompletion();
       queryClient.invalidateQueries({ queryKey: ['user'] });
       queryClient.invalidateQueries({ queryKey: ['history'] });
@@ -166,21 +185,29 @@ function Quiz() {
   );
 
   if (result) return (
-    <PlayFrame kind="quiz" current={session.questions.length} total={session.questions.length}>
+    <PlayFrame kind="quiz" title={modeName[mode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} reward={reward} current={session.questions.length} total={session.questions.length}>
       <section className={`${styles.panel} ${styles.result} ${styles.appear}`} aria-live="polite">
         <Image className={styles.medal} src="/assets/illustrations/scripture-reward.webp" alt="" width={112} height={112} />
         <p className={styles.eyebrow}>Round complete</p>
-        <h1 ref={resultHeading} tabIndex={-1} className={styles.question}>Quiz complete!</h1>
-        <p>{result.correctAnswers} of {result.totalQuestions} correct</p>
-        <p className={styles.reward}><Sparkles size={18} aria-hidden="true" /> +{result.xpEarned} XP</p>
+        <h1 ref={resultHeading} tabIndex={-1} className={styles.question}>{result.passed === false ? 'Practice complete' : 'Quiz complete!'}</h1>
+        <p>{result.correctAnswers} of {result.totalQuestions} correct · {Math.round(100 * result.correctAnswers / Math.max(1, result.totalQuestions))}%</p>
+        <p data-xp-source className={styles.reward}><Sparkles size={18} aria-hidden="true" /> +{result.xpEarned + (result.achievementXp || 0)} XP</p>
+        {result.nextLevel && <LevelUnlock level={session.level ?? level} next={result.nextLevel} daily={mode === 'daily_challenge'}
+          href={`/quiz?mode=${encodeURIComponent(mode)}&level=${result.nextLevel}`} />}
+        {result.passed === false && <><p>Reach 80% correct to unlock the next level. Try again when you’re ready.</p>
+          <details className="mt-3 text-left"><summary className="cursor-pointer font-bold">Review explanations</summary>
+            {session.questions.map(q => <div key={q.id} className="mt-3"><strong>{q.question}</strong>
+              <p>{answers[q.id]?.feedback.explanation}</p><p>{answers[q.id]?.feedback.scriptureReference}</p></div>)}
+          </details></>}
         <div className="mt-5"><button className={styles.action} onClick={() => setRetry(n => n + 1)}><RotateCcw size={18} aria-hidden="true" /> Play again</button></div>
+        <Link className={styles.secondary} href="/levels">Back to levels</Link>
         <Link className={styles.secondary} href="/dashboard">Return to dashboard</Link>
       </section>
     </PlayFrame>
   );
 
   return (
-    <PlayFrame kind="quiz" current={index + 1} total={session.questions.length} confirmExit>
+    <PlayFrame kind="quiz" title={modeName[mode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} reward={reward} earned={earned} current={index + 1} total={session.questions.length} confirmExit>
       <section className={styles.panel}>
         <div className={styles.eyebrow}><BookOpen size={16} aria-hidden="true" className="inline-block mr-1" /> {question.type.replace('_', ' ')}</div>
         <h1 ref={questionHeading} tabIndex={-1} className={styles.question}>{question.question}</h1>
@@ -205,16 +232,17 @@ function Quiz() {
           <p>{error}</p>
           {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={() => submit(pendingChoice)}>Retry saving answer</button>}
         </div>}
-        {answer && <div className={styles.feedback} role="status" aria-live="polite">
+        {answer && <div className={styles.feedback + " " + (answer.feedback.isCorrect ? styles.feedbackCorrect : styles.feedbackWrong)} data-xp-source role="status" aria-live="polite">
           <h2>{answer.feedback.isCorrect ? 'Correct!' : 'Keep learning'}</h2>
-          {answer.feedback.isCorrect && <p className={`${styles.reward} ${styles.appear}`}><Sparkles size={16} aria-hidden="true" /> +{answer.feedback.xpEarned} XP</p>}
-          {!answer.feedback.isCorrect && <p>Correct answer: {options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId}</p>}
+          {answer.feedback.isCorrect && answer.feedback.xpEarned > 0 && <p className={`${styles.reward} ${styles.appear}`}><Sparkles size={16} aria-hidden="true" /> +{answer.feedback.xpEarned} XP</p>}
+          {<p>Correct answer: {options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId}</p>}
           <p className="mt-2">{answer.feedback.explanation}</p>
           <p className="mt-2 text-sm font-semibold">{answer.feedback.scriptureReference}{answer.feedback.translation && ` · ${answer.feedback.translation}`}</p>
         </div>}
-        {answer && <button data-testid="quiz-next" className={`${styles.action} mt-4`} onClick={next} disabled={busy}>
-          {busy ? 'Saving…' : index === session.questions.length - 1 ? 'Finish quiz' : 'Next question'} <ArrowRight size={18} aria-hidden="true" />
-        </button>}
+        {answer && <div className="mt-4"><button data-testid="quiz-next" className={styles.action} onClick={next} disabled={busy || !reading.ready}>
+          {busy ? 'Saving…' : index === session.questions.length - 1 ? 'Finish quiz' : 'Next question'}
+          {!reading.ready ? <span aria-hidden="true"> · {reading.seconds}s</span> : <ArrowRight size={18} aria-hidden="true" />}
+        </button><ReadingProgress seconds={reading.seconds} /></div>}
       </section>
     </PlayFrame>
   );

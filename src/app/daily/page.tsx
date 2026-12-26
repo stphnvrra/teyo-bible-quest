@@ -2,6 +2,8 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
+import { useQuery } from '@tanstack/react-query';
+import { useAuth } from '@/components/providers/AuthProvider';
 import { ArrowLeft, CalendarDays, CheckCircle2, Clock3, Sparkles, Trophy } from 'lucide-react';
 import { AppShell } from '@/components/layout/app-shell';
 import { usePlayerData } from '@/hooks/use-player-data';
@@ -10,6 +12,18 @@ import styles from '../entry.module.css';
 type DailyHistory = { date: string; score: number; xpEarned: number };
 
 export default function DailyChallengePage() {
+  const { user } = useAuth();
+  const progress = useQuery<{ mode: string; level: number; passed: boolean }[]>({
+    queryKey: ['quest-progress', user?.id], enabled: !!user,
+    queryFn: async () => {
+      const response = await fetch('/api/quests', { cache: 'no-store' });
+      const json = await response.json();
+      if (!response.ok || !json.success) throw new Error('Unable to load daily progress.');
+      return json.data;
+    },
+  });
+  const nextLevel = Math.min(5, 1 + Math.max(0, ...(progress.data ?? [])
+    .filter(p => p.mode === 'daily_challenge' && p.passed).map(p => p.level)));
   const { data } = usePlayerData<{ dailyChallengeHistory: DailyHistory[] }>();
   const today = new Date().toISOString().slice(0, 10);
   const completion = data?.dailyChallengeHistory?.find(item => item.date === today);
@@ -24,8 +38,10 @@ export default function DailyChallengePage() {
             <p className={styles.heroText}>A fresh set of ten Bible questions awaits. Learn from each answer and build your daily streak.</p>
             {completion ? (
               <Link href="/history" className={styles.primary}><CheckCircle2 size={18} aria-hidden="true" /> Completed · View history</Link>
-            ) : (
-              <Link href="/quiz?mode=daily_challenge&count=10" prefetch={false} className={styles.primary}>Start daily challenge</Link>
+            ) : progress.isError ? (
+              <button className={styles.primary} onClick={() => void progress.refetch()}>Retry loading progress</button>
+            ) : !progress.data ? <p role="status">Loading daily progress…</p> : (
+              <Link href={`/quiz?mode=daily_challenge&level=${nextLevel}`} prefetch={false} className={styles.primary}>Start daily challenge · Level {nextLevel}</Link>
             )}
           </div>
           <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />

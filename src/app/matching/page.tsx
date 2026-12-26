@@ -8,12 +8,13 @@ import { useQueryClient } from '@tanstack/react-query';
 import { CheckCircle2, Link2, RotateCcw, Sparkles } from 'lucide-react';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
 import styles from '@/components/game/play.module.css';
+import { LevelUnlock } from '@/components/game/LevelUnlock';
 import { useGameAudio } from '@/hooks/use-game-audio';
 
 type Item = { id: string; text: string };
-type Session = { sessionId: string; session: { totalPairs: number }; leftItems: Item[]; rightItems: Item[] };
-type Match = { matched: boolean; xpEarned?: number };
-type Result = { score: number; pairsMatched: number; totalPairs: number; xpEarned: number };
+type Session = { level: number; totalXp: number; sessionId: string; session: { totalPairs: number }; leftItems: Item[]; rightItems: Item[] };
+type Match = { matched: boolean; xpEarned?: number; totalXp?: number };
+type Result = { nextLevel?: number; passed?: boolean; totalXp?: number; score: number; pairsMatched: number; totalPairs: number; xpEarned: number; completionBonus?: number; achievementXp?: number };
 
 async function request(url: string, method: string, body: unknown) {
   const response = await fetch(url, { method, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
@@ -27,6 +28,7 @@ function Matching() {
   const rawCount = Number(params.get('count') || 6);
   const pairCount = Number.isInteger(rawCount) && rawCount >= 3 && rawCount <= 10 ? rawCount : 6;
   const topic = params.get('topic') || '';
+  const level = Math.max(1, Math.min(5, Number(params.get('level')) || 1));
   const audio = useGameAudio();
   const queryClient = useQueryClient();
   const [session, setSession] = useState<Session | null>(null);
@@ -39,6 +41,9 @@ function Matching() {
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [round, setRound] = useState(0);
+  const [earned, setEarned] = useState(0);
+  const [xp, setXp] = useState<number | null>(null);
+  const [reward, setReward] = useState<{ id: string; amount: number } | null>(null);
   const lock = useRef(false);
   const startRequest = useRef<{ key: string; promise: Promise<Session> } | null>(null);
   const resultHeading = useRef<HTMLHeadingElement>(null);
@@ -51,20 +56,20 @@ function Matching() {
     let active = true;
     queueMicrotask(() => {
       if (!active) return;
-      setLoading(true); setError(''); setStatus(''); setSession(null); setResult(null);
+      setEarned(0); setLoading(true); setError(''); setStatus(''); setSession(null); setResult(null);
       setLeft(null); setRight(null); setMatches({});
     });
     // A round start is a mutation, so share it across development effect replays.
-    const key = JSON.stringify([pairCount, topic, round]);
+    const key = JSON.stringify([pairCount, topic, level, round]);
     if (startRequest.current?.key !== key) {
-      startRequest.current = { key, promise: request('/api/matching/preload', 'POST', { pairCount, ...(topic && { topic }) }) };
+      startRequest.current = { key, promise: request('/api/matching/preload', 'POST', { pairCount, level, ...(topic && { topic }) }) };
     }
     startRequest.current.promise
-      .then((data: Session) => { if (active) setSession(data); })
+      .then((data: Session) => { if (active) { setSession(data); setXp(data.totalXp ?? null); setReward(null); } })
       .catch((err: Error) => { if (active) setError(err.message || 'Unable to start matching.'); })
       .finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
-  }, [pairCount, topic, round]);
+  }, [pairCount, topic, level, round]);
 
   async function attempt(leftId: string, rightId: string) {
     if (!session || lock.current) return;
@@ -73,7 +78,10 @@ function Matching() {
       const data: Match = await request('/api/matching', 'PATCH', {
         sessionId: session.sessionId, leftId, rightId, timeSpentMs: 0,
       });
+      if (typeof data.totalXp === 'number') setXp(data.totalXp);
+      setReward(data.matched && data.xpEarned ? { id: leftId, amount: data.xpEarned } : null);
       if (data.matched) {
+        setEarned(n => n + (data.xpEarned || 0));
         setMatches(prev => ({ ...prev, [leftId]: rightId }));
         setStatus(data.xpEarned ? `Matched! +${data.xpEarned} XP` : 'Matched!');
         audio.playMatch(); if (data.xpEarned) audio.playXP();
@@ -101,7 +109,10 @@ function Matching() {
     lock.current = true; setBusy(true); setError('');
     try {
       const data: Result = await request('/api/matching', 'PATCH', { sessionId: session.sessionId, complete: true });
-      setResult(data); audio.playCompletion();
+      setResult(data);
+      const bonus = (data.completionBonus || 0) + (data.achievementXp || 0);
+      if (typeof data.totalXp === 'number') setXp(data.totalXp);
+      setReward(bonus ? { id: 'completion', amount: bonus } : null); audio.playCompletion();
       queryClient.invalidateQueries({ queryKey: ['user'] });
       queryClient.invalidateQueries({ queryKey: ['history'] });
       queryClient.invalidateQueries({ queryKey: ['leaderboard'] });
@@ -121,14 +132,16 @@ function Matching() {
     </PlayFrame>
   );
   if (result) return (
-    <PlayFrame kind="matching" current={result.totalPairs} total={result.totalPairs}>
+    <PlayFrame kind="matching" level={level} xp={xp} reward={reward} current={result.totalPairs} total={result.totalPairs}>
       <section className={`${styles.panel} ${styles.result} ${styles.appear}`} aria-live="polite">
         <Image className={styles.medal} src="/assets/illustrations/scripture-reward.webp" alt="" width={112} height={112} />
         <p className={styles.eyebrow}>Round complete</p>
         <h1 ref={resultHeading} tabIndex={-1} className={styles.question}>Pairs complete!</h1>
         <p>{result.pairsMatched} of {result.totalPairs} matched · {result.score}%</p>
-        <p className={styles.reward}><Sparkles size={18} aria-hidden="true" /> +{result.xpEarned} XP</p>
+        <p data-xp-source className={styles.reward}><Sparkles size={18} aria-hidden="true" /> +{result.xpEarned + (result.achievementXp || 0)} XP</p>
         <div className="mt-5"><button className={styles.action} onClick={() => setRound(n => n + 1)}><RotateCcw size={18} aria-hidden="true" /> Play again</button></div>
+        {result.nextLevel && <LevelUnlock level={level} next={result.nextLevel} href={`/matching?level=${result.nextLevel}`} />}
+        <Link className={styles.secondary} href="/levels">Back to levels</Link>
         <Link className={styles.secondary} href="/dashboard">Return to dashboard</Link>
       </section>
     </PlayFrame>
@@ -136,12 +149,12 @@ function Matching() {
 
   const count = Object.keys(matches).length;
   return (
-    <PlayFrame kind="matching" current={count} total={session.session.totalPairs} confirmExit>
+    <PlayFrame kind="matching" level={level} xp={xp} reward={reward} earned={earned} current={count} total={session.session.totalPairs} confirmExit>
       <section className={styles.panel}>
         <div className={styles.eyebrow}><Link2 size={16} className="inline-block mr-1" aria-hidden="true" /> Match pairs</div>
         <h1 className={styles.question}>Connect the related items</h1>
         <p className="mb-4">Choose one item from each list. You can start on either side.</p>
-        <p role="status" aria-live="polite" className={styles.feedback}>
+        <p role="status" aria-live="polite" data-xp-source className={styles.feedback}>
           {status || 'Select two related items to match them.'}
         </p>
         <div className={`${styles.matchGrid} mt-4`}>

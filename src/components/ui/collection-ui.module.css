@@ -184,3 +184,7 @@
 .hero p { color: #fff3ce; }
 .panel, .record { border-color: #e8d49b; }
 .tabs { background: #f9e6a9; border-color: #e5cb7b; }
+.podiumCard:nth-child(2) { background: linear-gradient(145deg, #e8edf4, #fafcff); border-color: #aab9c9; }
+.podiumCard:nth-child(2) .podiumRank { background: #c5d1de; }
+.podiumCard:nth-child(3) { background: linear-gradient(145deg, #f8e4d2, #fff8ef); border-color: #ce9a70; }
+.podiumCard:nth-child(3) .podiumRank { background: #dba576; }

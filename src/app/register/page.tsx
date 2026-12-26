@@ -21,6 +21,7 @@ import {
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { cn, isValidUsername, validatePassword } from '@/lib/utils';
+import { BibleIntroduction, JourneyWelcome, BIBLE_TOPICS } from '@/components/game/BibleIntroduction';
 
 const MAX_BYTES = 1024 * 1024; // 1 MB
 
@@ -63,6 +64,10 @@ async function compressProfileImage(file: File): Promise<{ dataUrl: string; size
 export default function RegisterPage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
 
+  const [intro, setIntro] = useState(true);
+  const [welcome, setWelcome] = useState(false);
+  const [difficulty, setDifficulty] = useState<'easy' | 'medium' | 'hard'>('easy');
+  const [favoriteTopic, setFavoriteTopic] = useState('');
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [fullName, setFullName] = useState('');
   const [username, setUsername] = useState('');
@@ -140,19 +145,26 @@ export default function RegisterPage() {
           password,
           confirmPassword,
           avatarUrl,
+          preferredDifficulty: difficulty,
+          favoriteTopic: favoriteTopic || null,
         }),
       });
       const json = await res.json();
       if (!res.ok || !json.success) {
         throw new Error(json.error?.message || 'Unable to create account.');
       }
-      window.location.assign('/dashboard');
+      setPassword('');
+      setConfirmPassword('');
+      setWelcome(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to create account.');
     } finally {
       setLoading(false);
     }
   };
+
+  if (welcome) return <JourneyWelcome name={fullName.trim()} />;
+  if (intro) return <BibleIntroduction onStart={() => setIntro(false)} />;
 
   return (
     <main className={styles.auth}>
@@ -254,6 +266,17 @@ export default function RegisterPage() {
                 required
               />
 
+              <label className="block text-sm font-semibold">Preferred learning difficulty
+                <select className="block w-full rounded-xl border p-3 mt-1" value={difficulty} onChange={e => setDifficulty(e.target.value as typeof difficulty)}>
+                  <option value="easy">Foundational</option><option value="medium">Intermediate</option><option value="hard">Challenging</option>
+                </select>
+              </label>
+              <label className="block text-sm font-semibold">Favorite Bible topic (optional)
+                <select className="block w-full rounded-xl border p-3 mt-1" value={favoriteTopic} onChange={e => setFavoriteTopic(e.target.value)}>
+                  <option value="">No preference</option>{BIBLE_TOPICS.map(t => <option key={t}>{t}</option>)}
+                </select>
+              </label>
+              <Button type="button" variant="outline" onClick={() => setIntro(true)}>Back to introduction</Button>
               <Button
                 type="button"
                 onClick={handleNextStep1}
