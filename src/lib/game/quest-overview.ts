@@ -2,7 +2,7 @@ import { modeName, type QuestMode } from './levels';
 
 export type QuestStatus = { mode: QuestMode; level: number; allCompleted: boolean; lastFailed: boolean };
 export type AttemptSummary = { sessionId: string; mode: QuestMode; level: number; answered: number; total: number; updatedAt: string };
-export type QuestOverview = { modes: QuestStatus[]; attempts: AttemptSummary[]; lastCompletedMode: 'quiz' | 'matching' | null };
+export type QuestOverview = { modes: QuestStatus[]; attempts: AttemptSummary[]; lastCompletedMode: 'quiz' | 'matching' | null; lastCompletedAt?: string | null };
 
 export function attemptHref(mode: QuestMode, level: number, attempt?: AttemptSummary) {
   const path = mode === 'matching' ? '/matching' : '/quiz';
@@ -26,7 +26,11 @@ export function modeAction(status: QuestStatus, attempts: AttemptSummary[]) {
 
 export function homeAction(overview: QuestOverview) {
   // Daily challenges have their own UTC schedule and entry point.
-  const attempt = overview.attempts.find(a => a.mode !== 'daily_challenge');
+  // A completion should take the player to that mode's next step, even when
+  // another mode still has an older, valid saved game.
+  const completedAt = overview.lastCompletedAt ? Date.parse(overview.lastCompletedAt) : null;
+  const attempt = overview.attempts.find(a => a.mode !== 'daily_challenge'
+    && (completedAt === null || !Number.isFinite(completedAt) || Date.parse(a.updatedAt) > completedAt));
   if (attempt) return { label: 'Resume', href: attemptHref(attempt.mode, attempt.level, attempt),
     detail: `${modeName[attempt.mode]} · Level ${attempt.level} · ${attemptLabel(attempt)}`, attempt };
   const status = overview.modes.find(m => m.mode === (overview.lastCompletedMode ?? 'quiz'))

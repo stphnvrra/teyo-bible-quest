@@ -167,10 +167,6 @@ export default function DashboardPage() {
             </div>
             {heroAction && <div className={styles.heroAttempt}>
               <p>{heroAction.detail}</p>
-              {heroAction.attempt && <div className={styles.attemptTrack} role="progressbar" aria-label="Saved game progress"
-                aria-valuenow={heroAction.attempt.answered} aria-valuemin={0} aria-valuemax={heroAction.attempt.total}>
-                <span style={{ width: `${100 * heroAction.attempt.answered / heroAction.attempt.total}%` }} />
-              </div>}
             </div>}
             {quests.isPending && <p role="status">Loading saved games…</p>}
             {quests.isError && <p role="alert">Could not load saved games. <button className="underline" onClick={() => void quests.refetch()}>Try again</button></p>}
@@ -197,10 +193,6 @@ export default function DashboardPage() {
                     {status && (mode.id === 'quiz' || mode.id === 'matching') && <p className={styles.modeMeta}>Difficulty · {mode.id === 'matching' ? matchingDifficulty(status.level) : levelDifficulty(status.level)}</p>}
                     {attempt && <div className={styles.cardAttempt}>
                       <p>{attemptLabel(attempt)}</p>
-                      <div className={styles.attemptTrack} role="progressbar" aria-label={`${mode.label} saved progress`}
-                        aria-valuenow={attempt.answered} aria-valuemin={0} aria-valuemax={attempt.total}>
-                        <span style={{ width: `${100 * attempt.answered / attempt.total}%` }} />
-                      </div>
                     </div>}
                     <span className={styles.cardLink}>{mode.id === 'daily' ? (attempt ? 'Resume daily challenge' : 'View challenge') : action?.label ?? 'Loading…'} <ArrowRight size={16} aria-hidden="true" /></span>
                   </>;
