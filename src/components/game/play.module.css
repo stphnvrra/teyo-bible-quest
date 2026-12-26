@@ -342,7 +342,7 @@
 .flyingCoin svg { width: 100%; height: 100%; }
 .levelBadge { gap: .2rem; }
 
-/* Compact gameplay controls and header-free results. */
+/* Compact gameplay and results controls. */
 .frame .header { position: sticky; padding: .5rem max(.75rem, env(safe-area-inset-left)) .45rem; }
 .frame .nav { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: .65rem; }
 .frame .back { width: 44px; height: 44px; min-height: 44px; padding: 0; }
@@ -354,6 +354,10 @@
 .frame .track span { background: #d9a514; }
 .frame[data-results-frame] { background: #fff9e9; }
 .frame[data-results-frame] .body { width: min(100%, 58rem); max-width: 58rem; padding: clamp(1rem, 2.5vw, 2rem) 1rem max(3rem, env(safe-area-inset-bottom)); }
+.frame[data-results-frame] .nav { grid-template-columns: auto minmax(0, 1fr) auto; }
+.frame[data-results-frame] .back { width: auto; padding: .5rem .8rem; }
+.frame[data-results-frame] .back:focus-visible { outline-color: #86600e; }
+.dashboardLabel { white-space: nowrap; }
 @media (max-width: 440px) {
   .frame .nav { gap: .35rem; }
   .frame .levelHeader { flex-direction: column; gap: .15rem; font-size: .95rem; }
@@ -361,4 +365,9 @@
   .frame .headerStats { flex-direction: column; align-items: flex-end; gap: .15rem; }
   .frame .xpBadge { min-height: 30px; }
   .frame .counter { min-height: 22px; padding: .1rem .35rem; }
+}
+@media (max-width: 540px) {
+  .frame[data-results-frame] .dashboardLabel { display: none; }
+  .frame[data-results-frame] .nav { grid-template-columns: 44px minmax(0, 1fr) auto; }
+  .frame[data-results-frame] .back { width: 44px; padding: 0; }
 }

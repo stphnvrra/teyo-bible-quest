@@ -22,10 +22,11 @@ describe('gameplay header', () => {
     expect(dialog.showModal).toHaveBeenCalledOnce();
   });
 
-  it.each(['quiz', 'matching'] as const)('removes the %s header from results', kind => {
-    render(<PlayFrame kind={kind} results><h1>Complete</h1></PlayFrame>);
-    expect(screen.queryByRole('link', { name: 'Back to dashboard' })).not.toBeInTheDocument();
-    expect(screen.queryByRole('progressbar')).not.toBeInTheDocument();
-    expect(screen.queryByRole('banner')).not.toBeInTheDocument();
+  it.each(['quiz', 'matching'] as const)('shows the %s results header with final progress', kind => {
+    render(<PlayFrame kind={kind} results level={1} xp={691} current={10} total={10}><h1>Complete</h1></PlayFrame>);
+    expect(screen.getByRole('link', { name: 'Back to dashboard' })).toHaveAttribute('href', '/dashboard');
+    expect(screen.getByRole('banner')).toBeInTheDocument();
+    expect(screen.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '10');
+    expect(screen.getByLabelText('691 XP')).toBeInTheDocument();
   });
 });
