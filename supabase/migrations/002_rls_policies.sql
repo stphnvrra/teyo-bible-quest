@@ -1,3 +1,13 @@
+CREATE OR REPLACE FUNCTION is_admin()
+RETURNS BOOLEAN AS $$
+BEGIN
+    RETURN EXISTS (
+        SELECT 1 FROM profiles
+        WHERE id = auth.uid() AND is_admin = true
+    );
+END;
+$$ LANGUAGE plpgsql SECURITY DEFINER;
+
 -- Bible Quest - Row Level Security Policies
 -- Run after 001_initial_schema.sql
 
@@ -208,13 +218,3 @@ CREATE POLICY "Admins can read all matching sessions" ON matching_sessions
 -- ============================================
 -- FUNCTION FOR ADMIN CHECK
 -- ============================================
-
-CREATE OR REPLACE FUNCTION is_admin()
-RETURNS BOOLEAN AS $$
-BEGIN
-    RETURN EXISTS (
-        SELECT 1 FROM profiles
-        WHERE id = auth.uid() AND is_admin = true
-    );
-END;
-$$ LANGUAGE plpgsql SECURITY DEFINER;

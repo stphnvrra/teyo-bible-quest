@@ -1,7 +1,8 @@
-import { NextResponse } from 'next/server';
+import { connection, NextResponse } from 'next/server';
 import { createServerSupabaseClient } from '@/lib/supabase/server';
 
 export async function GET() {
+  await connection();
   try {
     const supabase = await createServerSupabaseClient();
 
@@ -54,7 +55,6 @@ export async function GET() {
           id: profile.id,
           username: profile.username,
           displayName: profile.display_name,
-          email: profile.email,
           avatarUrl: profile.avatar_url,
           isAdmin: profile.is_admin,
           createdAt: profile.created_at,

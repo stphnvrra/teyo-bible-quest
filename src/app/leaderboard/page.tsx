@@ -163,8 +163,6 @@ export default function LeaderboardPage() {
   const [updatingConsent, setUpdatingConsent] = useState(false);
 
   const fetchLeaderboard = useCallback(async (pageOffset: number, activePeriod: 'all_time' | 'weekly' | 'monthly') => {
-    setLoading(true);
-    setError(null);
     try {
       const res = await fetch(
         `/api/leaderboard?limit=${PAGE_SIZE}&offset=${pageOffset}&period=${activePeriod}`,
@@ -174,6 +172,7 @@ export default function LeaderboardPage() {
       if (!res.ok || !json.success) {
         throw new Error(json.error?.message || 'Unable to load leaderboard.');
       }
+      setError(null);
       setEntries(json.data || []);
       setMeta(json.meta || null);
     } catch (err) {
@@ -184,7 +183,14 @@ export default function LeaderboardPage() {
   }, []);
 
   useEffect(() => {
-    fetchLeaderboard(offset, period);
+    let active = true;
+    queueMicrotask(() => {
+      if (!active) return;
+      setLoading(true);
+      setError(null);
+      void fetchLeaderboard(offset, period);
+    });
+    return () => { active = false; };
   }, [fetchLeaderboard, offset, period]);
 
   const handleJoinLeaderboard = async () => {

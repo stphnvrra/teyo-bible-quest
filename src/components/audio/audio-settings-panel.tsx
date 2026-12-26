@@ -24,6 +24,11 @@ export function AudioSettingsPanel({ className = '', onClose }: AudioSettingsPan
     playIncorrect,
     playClick,
     playXP,
+    playLevelUp,
+    playAchievement,
+    playCompletion,
+    playStreak,
+    playMatch,
   } = useGameAudio();
 
   const handleVolumeChange = (value: number) => {
@@ -103,7 +108,7 @@ export function AudioSettingsPanel({ className = '', onClose }: AudioSettingsPan
           {/* Test Sound Buttons */}
           <div className="space-y-2">
             <p className="text-xs text-slate-500 mb-2">Test Sounds</p>
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <Button 
                 variant="outline"
                 className="w-full py-2 px-3 rounded-lg bg-slate-800/50 border border-slate-700 hover:bg-slate-700/50 text-sm font-medium transition-colors text-left justify-start"
@@ -144,19 +149,19 @@ export function AudioSettingsPanel({ className = '', onClose }: AudioSettingsPan
                   <span>XP Gain</span>
                 </span>
               </Button>
-              <Button variant="outline" disabled className="text-xs">
+              <Button variant="outline" onClick={playLevelUp} className="text-xs min-h-[44px]">
                 Level Up
               </Button>
-              <Button variant="outline" disabled className="text-xs">
+              <Button variant="outline" onClick={playAchievement} className="text-xs min-h-[44px]">
                 Achievement
               </Button>
-              <Button variant="outline" disabled className="text-xs">
+              <Button variant="outline" onClick={playCompletion} className="text-xs min-h-[44px]">
                 Complete
               </Button>
-              <Button variant="outline" disabled className="text-xs">
+              <Button variant="outline" onClick={playStreak} className="text-xs min-h-[44px]">
                 Streak
               </Button>
-              <Button variant="outline" disabled className="text-xs">
+              <Button variant="outline" onClick={playMatch} className="text-xs min-h-[44px]">
                 Match
               </Button>
             </div>

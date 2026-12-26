@@ -1,594 +1,220 @@
 'use client';
 
-import { useEffect, useState, useCallback, Suspense } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
-import { Button } from '@/components/ui/Button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
-import { Progress } from '@/components/ui/Progress';
-import { Badge } from '@/components/ui/Badge';
-import { Alert } from '@/components/ui/Alert';
-import { Separator } from '@/components/ui/Separator';
-import { BookOpen, CheckCircle, XCircle, Loader2, ArrowLeft, ArrowRight, Sparkles, Target } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, RotateCcw, Sparkles, XCircle } from 'lucide-react';
 import { BrandWordmark } from '@/components/layout/brand-wordmark';
 import { FaithLoader } from '@/components/ui/FaithLoader';
-import { formatRelativeTime } from '@/lib/utils';
 import { useGameAudio } from '@/hooks/use-game-audio';
-import { checkQuizAnswer } from '@/lib/game/client-utils';
 
-interface QuizQuestion {
+type Question = {
   id: string;
   type: 'multiple_choice' | 'true_false' | 'fill_blank';
   question: string;
   options?: { id: string; text: string }[];
-  correctOptionId?: string;
-  matchPairs?: { left: string; right: string }[];
   fillBlankOptions?: string[];
-  correctFillBlankIndex?: number;
-  explanation: string;
-  scriptureReference: string;
-  translation?: string;
-  tags: string[];
-}
-
-interface QuizSession {
-  sessionId: string;
-  questions: QuizQuestion[];
-  mode: string;
-  topic?: string;
-  difficulty?: string;
-  totalQuestions: number;
-}
-
-interface AnswerResult {
+  tags?: string[];
+};
+type Feedback = {
   isCorrect: boolean;
   correctAnswerId: string | number;
   explanation: string;
   scriptureReference: string;
   translation?: string;
   xpEarned: number;
+};
+type Session = { sessionId: string; questions: Question[]; totalQuestions: number; difficulty?: string };
+type Result = { correctAnswers: number; totalQuestions: number; xpEarned: number };
+
+function elapsedQuestionTime(start: number) {
+  return Math.min(3600000, Math.max(0, Date.now() - start));
 }
 
-function QuizPage() {
-  const router = useRouter();
-  const searchParams = useSearchParams();
+async function request(url: string, method: string, body: unknown) {
+  const response = await fetch(url, {
+    method,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  const result = await response.json();
+  if (!response.ok || !result.success) throw new Error(result.error?.message || 'Could not save your progress. Please try again.');
+  return result.data;
+}
+
+function Quiz() {
+  const params = useSearchParams();
+  const mode = params.get('mode') || 'quiz';
+  const topic = params.get('topic') || '';
+  const difficulty = params.get('difficulty') || '';
+  const rawCount = Number(params.get('count') || 10);
+  const questionCount = Number.isInteger(rawCount) && rawCount >= 1 && rawCount <= 50 ? rawCount : 10;
   const queryClient = useQueryClient();
-  const { playCorrect, playIncorrect, playClick, playXP, playCompletion, playStreak } = useGameAudio();
-
-  // Get config from URL params
-  const mode = searchParams.get('mode') || 'quiz';
-  const topic = searchParams.get('topic') || '';
-  const difficulty = searchParams.get('difficulty') || '';
-  const questionCount = parseInt(searchParams.get('count') || '10');
-
-  // State
-  const [session, setSession] = useState<{
-    sessionId: string;
-    questions: QuizQuestion[];
-    mode: string;
-    topic?: string;
-    difficulty?: string;
-    totalQuestions: number;
-  } | null>(null);
-  const [questions, setQuestions] = useState<QuizQuestion[]>([]);
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [answers, setAnswers] = useState<Record<string, { selected: string | number; correct: boolean; timeSpent: number }>>({});
-  const [showFeedback, setShowFeedback] = useState(false);
-  const [feedback, setFeedback] = useState<AnswerResult | null>(null);
-  const [sessionComplete, setSessionComplete] = useState(false);
-  const [loading, setLoading] = useState(true);
+  const audio = useGameAudio();
+  const [session, setSession] = useState<Session | null>(null);
+  const [index, setIndex] = useState(0);
+  const [answers, setAnswers] = useState<Record<string, { selected: string; feedback: Feedback }>>({});
+  const [result, setResult] = useState<Result | null>(null);
   const [error, setError] = useState('');
-  const [startTime, setStartTime] = useState<number>(Date.now());
-  const [isFinishing, setIsFinishing] = useState(false);
-  const [isSubmittingAnswer, setIsSubmittingAnswer] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const [busy, setBusy] = useState(false);
+  const [retry, setRetry] = useState(0);
+  const [pendingChoice, setPendingChoice] = useState<string | null>(null);
+  const busyRef = useRef(false);
+  const questionStart = useRef(0);
 
-  const currentQuestion = questions[currentIndex];
-  const isLastQuestion = currentIndex === questions.length - 1;
-  const answeredCount = Object.keys(answers).length;
-  const correctCount = Object.values(answers).filter(a => a.correct).length;
-
-  // Fetch questions and create session using PRELOAD endpoint
   useEffect(() => {
-    const startQuiz = async () => {
+    let active = true;
+    queueMicrotask(() => {
+      if (!active) return;
       setLoading(true);
-      try {
-        const params = new URLSearchParams({
-          mode,
-          questionCount: questionCount.toString(),
-        });
-        if (topic) params.append('topic', topic);
-        if (difficulty) params.append('difficulty', difficulty);
+      setError('');
+      setSession(null);
+      setIndex(0);
+      setAnswers({});
+      setResult(null);
+      setPendingChoice(null);
+    });
+    request('/api/quiz/preload', 'POST', {
+      mode, ...(topic && { topic }), ...(difficulty && { difficulty }), questionCount,
+    }).then((data: Session) => {
+      if (!active) return;
+      if (!data.questions?.length) throw new Error('No questions are available for this game yet.');
+      setSession(data);
+      questionStart.current = Date.now();
+    }).catch((err: Error) => {
+      if (active) setError(err.message || 'Unable to start the quiz.');
+    }).finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [mode, topic, difficulty, questionCount, retry]);
 
-        const response = await fetch(`/api/quiz/preload?${params.toString()}`, {
-          method: 'POST',
-        });
-        const result = await response.json();
+  const question = session?.questions[index];
+  const answer = question ? answers[question.id] : undefined;
+  const options = question?.type === 'fill_blank'
+    ? question.fillBlankOptions?.map((text, i) => ({ id: String(i), text })) || []
+    : question?.options || [];
 
-        if (!result.success) {
-          throw new Error(result.error?.message || 'Failed to start quiz');
-        }
-
-        setSession(result.data);
-        setQuestions(result.data.questions);
-        setStartTime(Date.now());
-      } catch (err) {
-        setError(err instanceof Error ? err.message : 'Failed to start quiz');
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    startQuiz();
-  }, [mode, topic, difficulty, questionCount]);
-
-  // Submit answer to server and save XP immediately
-  const handleAnswerSelect = useCallback(async (optionId: string | number) => {
-    const question = questions[currentIndex];
-    if (showFeedback || answers[question?.id || ''] || isSubmittingAnswer || !question) return;
-
-    setIsSubmittingAnswer(true);
-    playClick();
-
-    const startTime = Date.now();
-
+  async function submit(choice: string) {
+    if (!session || !question || answer || busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setError('');
+    setPendingChoice(choice);
+    audio.playClick();
     try {
-      // Local validation - INSTANT
-      const { isCorrect, correctAnswerId, explanation, scriptureReference, translation } = checkQuizAnswer(
-        question,
-        optionId
-      );
+      const feedback: Feedback = await request('/api/quiz', 'PATCH', {
+        sessionId: session.sessionId, questionId: question.id, selectedOptionId: choice,
+        timeSpentMs: elapsedQuestionTime(questionStart.current),
+      });
+      setAnswers(prev => ({ ...prev, [question.id]: { selected: choice, feedback } }));
+      setPendingChoice(null);
+      if (feedback.isCorrect) { audio.playCorrect(); audio.playXP(); } else audio.playIncorrect();
+      queryClient.invalidateQueries({ queryKey: ['user'] });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not save this answer.');
+    } finally { busyRef.current = false; setBusy(false); }
+  }
 
-      const xpEarned = isCorrect ? 10 : 2;
-
-      const result: AnswerResult = {
-        isCorrect,
-        correctAnswerId,
-        explanation,
-        scriptureReference,
-        translation,
-        xpEarned,
-      };
-
-      // Immediate feedback - NO SERVER WAIT
-      setFeedback(result);
-      setShowFeedback(true);
-
-      // Play sound
-      if (isCorrect) {
-        playCorrect();
-        playXP();
-      } else {
-        playIncorrect();
-      }
-
-      // Update local answer state immediately
-      setAnswers(prev => ({
-        ...prev,
-        [currentQuestion?.id || '']: {
-          selected: optionId,
-          correct: isCorrect,
-          timeSpent: Date.now() - startTime,
-        },
-      }));
-
-      // Submit to server to save XP immediately
-      const sessionId = session?.sessionId;
-      if (sessionId) {
-        try {
-          const response = await fetch('/api/quiz', {
-            method: 'PATCH',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ 
-              sessionId, 
-              questionId: question.id, 
-              selectedOptionId: String(optionId), 
-              timeSpentMs: Date.now() - startTime 
-            }),
-          });
-          const result = await response.json();
-          
-          if (!result.success) {
-            console.warn('Failed to save answer to server:', result.error?.message);
-          }
-        } catch (err) {
-          console.warn('Failed to save answer to server:', err);
-        }
-      }
-    } finally {
-      setIsSubmittingAnswer(false);
-    }
-  }, [questions, currentIndex, answers, showFeedback, session?.sessionId]);
-
-  const handleNext = useCallback(() => {
-    if (isLastQuestion) {
-      completeSession();
-    } else {
-      setShowFeedback(false);
-      setFeedback(null);
-      setCurrentIndex(prev => prev + 1);
-    }
-  }, [isLastQuestion]);
-
-  const [finishError, setFinishError] = useState<string | null>(null);
-
-  const completeSession = async () => {
-    if (isFinishing) return;
-    
-    const sessionId = session?.sessionId;
-    if (!sessionId) {
-      setError('No active session');
+  async function next() {
+    if (!session || !answer || busyRef.current) return;
+    if (index < session.questions.length - 1) {
+      setIndex(i => i + 1);
+      setError('');
+      questionStart.current = Date.now();
       return;
     }
-
-    setIsFinishing(true);
+    busyRef.current = true;
+    setBusy(true);
     setError('');
-
     try {
-      playCompletion();
-      playStreak();
-
-      const response = await fetch('/api/quiz', {
-        method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ sessionId, complete: true }),
-      });
-      const result = await response.json();
-
-      if (result.success) {
-        setSessionComplete(true);
-        queryClient.invalidateQueries({ queryKey: ['user'] });
-      } else {
-        setError(result.error?.message || 'Failed to complete quiz');
-        setIsFinishing(false);
-      }
-    } catch (err) {
-      console.error('Failed to complete session:', err);
-      setError(err instanceof Error ? err.message : 'Failed to complete quiz');
-      setIsFinishing(false);
-    }
-  };
-
-  if (loading) {
-    return (
-      <main className="game-screen flex items-center justify-center min-h-screen">
-        <FaithLoader fullScreen size="lg" />
-      </main>
-    );
+      const completed: Result = await request('/api/quiz', 'PATCH', { sessionId: session.sessionId, complete: true });
+      setResult(completed);
+      audio.playCompletion();
+      queryClient.invalidateQueries({ queryKey: ['user'] });
+    } catch (err) { setError(err instanceof Error ? err.message : 'Could not finish the quiz.'); }
+    finally { busyRef.current = false; setBusy(false); }
   }
 
-  if (error) {
-    return (
-      <main className="game-screen flex items-center justify-center p-4">
-        <div className="text-center max-w-md">
-          <Alert variant="danger" className="mb-6">
-            {error}
-          </Alert>
-          <Button onClick={() => router.back()} variant="outline">
-            <ArrowLeft className="w-4 h-4 mr-2" />
-            Go Back
-          </Button>
-        </div>
-      </main>
-    );
-  }
+  if (loading) return <FaithLoader fullScreen size="lg" />;
+  if (!session || !question) return (
+    <main className="game-screen game-centered">
+      <section className="quest-panel p-6 text-center">
+        <BookOpen className="mx-auto mb-3" aria-hidden="true" />
+        <h1 className="text-xl font-bold">Quiz unavailable</h1>
+        <p role="alert" className="my-3">{error || 'No questions are available yet.'}</p>
+        <button className="quest-action" onClick={() => setRetry(n => n + 1)}>Try again</button>
+        <Link className="quest-secondary mt-3" href="/dashboard">Back to home</Link>
+      </section>
+    </main>
+  );
 
-  if (!currentQuestion || questions.length === 0) {
-    return (
-      <main className="game-screen flex items-center justify-center p-4">
-        <div className="text-center">
-          <p className="text-text-secondary">No questions available for this configuration.</p>
-          <Button onClick={() => router.back()} className="mt-4">Go Back</Button>
-        </div>
-      </main>
-    );
-  }
-
-  {finishError && (
-    <Alert variant="danger" className="mb-6">
-      {finishError}
-    </Alert>
-  )}
-
-  if (sessionComplete) {
-    const nextDifficulty =
-      session?.difficulty === 'easy'
-        ? 'medium'
-        : session?.difficulty === 'medium'
-          ? 'hard'
-          : 'easy';
-
-    return (
-      <main className="min-h-screen flex items-center justify-center p-4">
-        <div className="w-full max-w-md rounded-3xl bg-white border-4 border-[#17264A] overflow-hidden shadow-[0_8px_0_#17264A] animate-slide-up">
-          <div className="bg-[#FFD43B] border-b-2 border-[#17264A] px-6 py-5 text-center">
-            <div className="w-16 h-16 mx-auto mb-2 rounded-2xl bg-white border-2 border-[#17264A] flex items-center justify-center shadow-sm">
-              <CheckCircle className="w-9 h-9 text-[#8AD927]" aria-hidden="true" />
-            </div>
-            <h1 className="font-display text-2xl font-bold text-[#17264A]">
-              QUIZ COMPLETE!
-            </h1>
-            <p className="text-sm font-bold text-[#43516B] mt-0.5">
-              You scored {correctCount}/{questions.length} ({Math.round((correctCount / questions.length) * 100)}%)
-            </p>
-          </div>
-
-          <div className="p-6 space-y-3">
-            <Button
-              onClick={() => {
-                window.location.assign(`/quiz?mode=${encodeURIComponent(mode)}&difficulty=${nextDifficulty}`);
-              }}
-              size="lg"
-              className="w-full bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
-            >
-              Next Level
-              <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
-            </Button>
-            <Link href="/dashboard" className="block">
-              <Button
-                variant="outline"
-                size="lg"
-                className="w-full border-2 border-[#17264A] font-display"
-              >
-                Go to Home
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </main>
-    );
-  }
-
-  const progress = ((currentIndex + 1) / questions.length) * 100;
+  if (result) return (
+    <main className="game-screen game-centered">
+      <section className="quest-panel quest-celebrate p-6 text-center" aria-live="polite">
+        <div className="quest-medal"><img src="/assets/illustrations/scripture-reward.webp" alt="" width="112" height="112" /></div>
+        <p className="quest-kicker">Round complete</p>
+        <h1 className="text-3xl font-black">Quiz complete!</h1>
+        <p className="my-3">{result.correctAnswers} of {result.totalQuestions} correct</p>
+        <p className="quest-reward"><Sparkles size={20} /> +{result.xpEarned} XP</p>
+        <button className="quest-action mt-5" onClick={() => setRetry(n => n + 1)}><RotateCcw size={18} /> Play again</button>
+        <Link className="quest-secondary mt-3" href="/dashboard">Return home</Link>
+      </section>
+    </main>
+  );
 
   return (
     <main className="game-screen">
-      {/* Header */}
-      <header className="border-b-2 border-[#17264A] bg-[#FFD43B]/95 backdrop-blur-sm sticky top-0 z-40 px-4 py-3">
-        <div className="max-w-3xl mx-auto flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5">
-            <Link href="/dashboard">
-              <Button
-                variant="outline"
-                size="sm"
-                className="gap-1.5 bg-white border-2 border-[#17264A] shadow-[0_3px_0_#17264A] active:translate-y-[2px] active:shadow-[0_1px_0_#17264A] font-bold"
-              >
-                <ArrowLeft className="w-4 h-4" />
-                <span>Back</span>
-              </Button>
-            </Link>
-            <BrandWordmark size="compact" />
-          </div>
-
-          <div className="flex items-center gap-2">
-            <span className="inline-flex items-center rounded-full bg-white border-2 border-[#17264A] px-3 py-1 font-display font-bold text-xs sm:text-sm text-[#17264A] shadow-[0_2px_0_#17264A] whitespace-nowrap">
-              Q {currentIndex + 1} / {questions.length}
-            </span>
-            {session?.difficulty && (
-              <Badge
-                variant={session.difficulty === 'hard' ? 'danger' : session.difficulty === 'medium' ? 'warning' : 'success'}
-                className="text-xs hidden sm:inline-flex"
-              >
-                {session.difficulty}
-              </Badge>
-            )}
-          </div>
+      <header className="quest-header">
+        <div className="quest-header-inner">
+          <Link href="/dashboard" className="quest-back"><ArrowLeft size={18} /> <span>Back</span></Link>
+          <BrandWordmark size="compact" />
+          <span className="quest-counter">{index + 1} / {session.questions.length}</span>
         </div>
-        <div className="max-w-3xl mx-auto mt-2.5">
-          <Progress value={progress} max={100} size="md" color="primary" className="w-full" />
+        <div className="quest-progress" role="progressbar" aria-label="Quiz progress" aria-valuenow={index + 1} aria-valuemax={session.questions.length}>
+          <span style={{ width: `${((index + 1) / session.questions.length) * 100}%` }} />
         </div>
       </header>
-
-      {/* Question Area */}
-      <div className="page-container py-6 pb-20">
-        <Card className="game-card border-2 border-[#17264A] shadow-[0_6px_0_#17264A] rounded-2xl">
-          <CardContent className="p-6 sm:p-8">
-            {/* Question */}
-            <div className="mb-8 animate-slide-up">
-              <div className="flex items-center gap-2 mb-3">
-                <Badge variant={currentQuestion.type === 'true_false' ? 'success' : currentQuestion.type === 'fill_blank' ? 'warning' : 'primary'}>
-                  {currentQuestion.type.replace('_', ' ').toUpperCase()}
-                </Badge>
-                {currentQuestion.tags && currentQuestion.tags.length > 0 && (
-                  <Badge variant="outline" className="text-xs">
-                    {currentQuestion.tags[0]}
-                  </Badge>
-                )}
-              </div>
-              <h2 className="text-xl sm:text-2xl font-bold leading-relaxed">
-                {currentQuestion.type === 'fill_blank' ? (
-                  currentQuestion.question.split(/(_{2,})/).map((part, idx) =>
-                    /^_{2,}$/.test(part) ? (
-                      <span
-                        key={idx}
-                        className="inline-block min-w-[5rem] text-center bg-amber-400/20 border-2 border-dashed border-amber-400 text-amber-300 px-3 py-0.5 rounded-lg font-extrabold mx-1.5 align-baseline"
-                      >
-                        {showFeedback && feedback ? feedback.correctAnswerId : '_____'}
-                      </span>
-                    ) : (
-                      <span key={idx}>{part}</span>
-                    )
-                  )
-                ) : (
-                  currentQuestion.question
-                )}
-              </h2>
-            </div>
-
-            {/* Answer Options */}
-            <div className="space-y-3 animate-slide-up delay-1">
-              {currentQuestion.type === 'fill_blank' ? (
-                <div className="space-y-3">
-                  {currentQuestion.fillBlankOptions?.map((option, index) => {
-                    const correctIdx = feedback?.correctAnswerId !== undefined ? Number(feedback.correctAnswerId) : currentQuestion.correctFillBlankIndex;
-                    const isCorrect = showFeedback && index === correctIdx;
-                    const isIncorrect =
-                      showFeedback &&
-                      answers[currentQuestion.id]?.selected === index &&
-                      index !== currentQuestion.correctFillBlankIndex;
-                    return (
-                      <button
-                        key={index}
-                        onClick={() => handleAnswerSelect(index)}
-                        disabled={showFeedback || isSubmittingAnswer}
-                        className={`w-full text-left rounded-2xl border-2 border-[#17264A] shadow-[0_4px_0_#17264A] p-4 sm:p-5 transition-all active:translate-y-[2px] active:shadow-[0_2px_0_#17264A] ${
-                          isCorrect
-                            ? 'bg-emerald-500/20 border-emerald-400 text-white'
-                            : isIncorrect
-                            ? 'bg-rose-500/20 border-rose-400 text-white'
-                            : 'bg-slate-900/70 hover:bg-slate-800/90 text-text-primary'
-                        }`}
-                      >
-                        <div className="flex items-center gap-4">
-                          <div className="flex-shrink-0 w-9 h-9 rounded-xl border-2 border-[#17264A] bg-amber-400/20 text-amber-300 flex items-center justify-center font-extrabold">
-                            {index + 1}
-                          </div>
-                          <span className="text-base sm:text-lg font-bold">{option}</span>
-                          {isCorrect && (
-                            <CheckCircle className="w-5 h-5 text-emerald-400 ml-auto flex-shrink-0" />
-                          )}
-                          {isIncorrect && (
-                            <XCircle className="w-5 h-5 text-rose-400 ml-auto flex-shrink-0" />
-                          )}
-                        </div>
-                      </button>
-                    );
-                  })}
-                </div>
-              ) : currentQuestion.type === 'true_false' ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {currentQuestion.options?.map((option) => {
-                    const isTrue =
-                      option.id.toLowerCase() === 'true' ||
-                      option.text.toLowerCase() === 'true';
-                    const correctId = feedback?.correctAnswerId ?? currentQuestion.correctOptionId;
-                    const isCorrect = showFeedback && String(option.id) === String(correctId);
-                    const isIncorrect =
-                      showFeedback &&
-                      String(option.id) === String(answers[currentQuestion.id]?.selected) &&
-                      String(option.id) !== String(currentQuestion.correctOptionId);
-
-                    return (
-                      <button
-                        key={option.id}
-                        onClick={() => handleAnswerSelect(option.id)}
-                        disabled={showFeedback || isSubmittingAnswer}
-                        className={`rounded-2xl border-2 border-[#17264A] shadow-[0_5px_0_#17264A] p-6 sm:p-8 transition-all active:translate-y-[3px] active:shadow-[0_2px_0_#17264A] flex items-center justify-center gap-3 text-white font-extrabold text-xl sm:text-2xl tracking-wide ${
-                          isTrue
-                            ? 'bg-emerald-500 hover:bg-emerald-400'
-                            : 'bg-rose-500 hover:bg-rose-400'
-                        } ${
-                          showFeedback && !isCorrect && !isIncorrect ? 'opacity-50' : ''
-                        } ${isCorrect ? 'ring-4 ring-white/80' : ''} ${
-                          isIncorrect ? 'ring-4 ring-rose-200/80' : ''
-                        }`}
-                      >
-                        <span>{option.text.toUpperCase()}</span>
-                        {isCorrect && <CheckCircle className="w-6 h-6 text-white flex-shrink-0" />}
-                        {isIncorrect && <XCircle className="w-6 h-6 text-white flex-shrink-0" />}
-                      </button>
-                    );
-                  })}
-                </div>
-              ) : currentQuestion.type === 'multiple_choice' ? (
-                <div className="space-y-3">
-                  {currentQuestion.options?.map((option) => {
-                    const correctId = feedback?.correctAnswerId ?? currentQuestion.correctOptionId;
-                    const isCorrect = showFeedback && String(option.id) === String(correctId);
-                    const isIncorrect =
-                      showFeedback &&
-                      String(option.id) === String(answers[currentQuestion.id]?.selected) &&
-                      !isCorrect;
-                    return (
-                      <button
-                        key={option.id}
-                        onClick={() => handleAnswerSelect(option.id)}
-                        disabled={showFeedback || isSubmittingAnswer}
-                        className={`w-full text-left rounded-2xl border-2 border-[#17264A] shadow-[0_4px_0_#17264A] p-4 sm:p-5 transition-all active:translate-y-[2px] active:shadow-[0_2px_0_#17264A] ${
-                          isCorrect
-                            ? 'bg-[#8AD927]/25 border-[#6CB514] text-[#17264A]'
-                            : isIncorrect
-                            ? 'bg-[#F04455]/15 border-[#F04455] text-[#17264A]'
-                            : 'bg-[#FFF9E8] hover:bg-[#FFE782] text-[#17264A]'
-                        }`}
-                      >
-                        <div className="flex items-center gap-4">
-                          <div className="flex-shrink-0 w-9 h-9 rounded-xl border-2 border-[#17264A] bg-blue-500/20 text-blue-300 flex items-center justify-center font-extrabold uppercase">
-                            {option.id}
-                          </div>
-                          <span className="text-base sm:text-lg font-bold">{option.text}</span>
-                          {isCorrect && (
-                            <CheckCircle className="w-5 h-5 text-emerald-400 ml-auto flex-shrink-0" />
-                          )}
-                          {isIncorrect && (
-                            <XCircle className="w-5 h-5 text-rose-400 ml-auto flex-shrink-0" />
-                          )}
-                        </div>
-                      </button>
-                    );
-                  })}
-                </div>
-              ) : null}
-            </div>
-
-            {/* Feedback */}
-            {showFeedback && feedback && (
-              <div className="mt-6 animate-slide-up">
-                <Separator className="my-4" />
-                <div className={`p-4 rounded-xl ${feedback.isCorrect ? 'bg-green-500/10 border-green-500/30' : 'bg-red-500/10 border-red-500/30'}`}>
-                  <div className="flex items-center gap-3 mb-3">
-                    {feedback.isCorrect ? (
-                      <CheckCircle className="w-6 h-6 text-green-500" />
-                    ) : (
-                      <XCircle className="w-6 h-6 text-red-500" />
-                    )}
-                    <div>
-                      <p className="font-bold text-text-primary">
-                        {feedback.isCorrect ? 'Correct!' : 'Not Quite'}
-                      </p>
-                      <p className="text-sm text-slate-400">
-                        {feedback.isCorrect
-                          ? `+${feedback.xpEarned} XP earned`
-                          : `The correct answer was: ${feedback.correctAnswerId}`}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="pt-3 border-t border-slate-700/50">
-                    <p className="text-sm text-slate-300 mb-2">{feedback.explanation}</p>
-                    <p className="text-xs text-slate-500">
-                      📖 {feedback.scriptureReference}
-                      {feedback.translation && ` (${feedback.translation})`}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            )}
-
-            {/* Navigation */}
-            {showFeedback && (
-              <div className="mt-6 flex justify-end animate-slide-up delay-2">
-                <Button
-                  onClick={handleNext}
-                  size="lg"
-                  disabled={isFinishing}
-                  className="gap-2 bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
-                >
-                  {isLastQuestion ? 'Finish Quiz' : 'Next Question'}
-                    <ArrowRight className="w-4 h-4" />
-                </Button>
-              </div>
-            )}
-          </CardContent>
-        </Card>
+      <div className="quest-content">
+        <section className="quest-panel">
+          <div className="quest-kicker"><BookOpen size={16} /> {question.type.replace('_', ' ')}</div>
+          <h1 className="quest-question">{question.question}</h1>
+          <div className="grid gap-3" aria-label="Answer choices">
+            {options.map((option, i) => {
+              const correct = !!answer && String(answer.feedback.correctAnswerId) === option.id;
+              const wrong = !!answer && answer.selected === option.id && !correct;
+              return (
+                <button key={option.id} type="button" className={`quest-option ${correct ? 'is-correct' : ''} ${wrong ? 'is-wrong' : ''}`}
+                  data-testid="quiz-answer" disabled={!!answer || busy || pendingChoice !== null} onClick={() => submit(option.id)}>
+                  <span className="quest-letter">{String.fromCharCode(65 + i)}</span>
+                  <span className="flex-1">{option.text}</span>
+                  {correct && <CheckCircle2 size={21} aria-label="Correct answer" />}
+                  {wrong && <XCircle size={21} aria-label="Incorrect answer" />}
+                </button>
+              );
+            })}
+          </div>
+          {busy && !answer && <p className="mt-3 text-sm" role="status">Checking your answer…</p>}
+          {error && <div className="quest-error mt-4" role="alert">
+            <p>{error}</p>
+            {pendingChoice !== null && <button className="quest-secondary mt-2" disabled={busy} onClick={() => submit(pendingChoice)}>Retry saving answer</button>}
+          </div>}
+          {answer && <div className="quest-feedback mt-4" role="status" aria-live="polite">
+            <h2 className="font-bold">{answer.feedback.isCorrect ? 'Correct!' : 'Keep learning'}</h2>
+            {answer.feedback.isCorrect && <p className="quest-reward quest-reward-pop mt-2"><Sparkles size={16} /> +{answer.feedback.xpEarned} XP</p>}
+            {!answer.feedback.isCorrect && <p className="mt-1">Correct answer: {options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId}</p>}
+            <p className="mt-2">{answer.feedback.explanation}</p>
+            <p className="mt-2 text-sm font-semibold">{answer.feedback.scriptureReference}{answer.feedback.translation && ` · ${answer.feedback.translation}`}</p>
+          </div>}
+          {answer && <button data-testid="quiz-next" className="quest-action mt-4" onClick={next} disabled={busy}>
+            {busy ? 'Saving…' : index === session.questions.length - 1 ? 'Finish quiz' : 'Next question'} <ArrowRight size={18} />
+          </button>}
+        </section>
       </div>
     </main>
   );
 }
 
-export default function QuizPageWrapper() {
-  return (
-    <Suspense fallback={<div className="game-screen flex items-center justify-center min-h-screen"><FaithLoader fullScreen size="lg" /></div>}>
-      <QuizPage />
-    </Suspense>
-  );
+export default function QuizPage() {
+  return <Suspense fallback={<FaithLoader fullScreen size="lg" />}><Quiz /></Suspense>;
 }

@@ -1,3 +1,4 @@
+import { allowAuthAttempt } from '@/lib/supabase/auth-limit';
 import { NextRequest, NextResponse } from 'next/server';
 import { createServerSupabaseClient, createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
@@ -22,6 +23,9 @@ const registerSchema = z.object({
 
 export async function POST(request: NextRequest) {
   try {
+    if (!await allowAuthAttempt(request, 'register')) {
+      return NextResponse.json({ success: false, error: { code: 'RATE_LIMITED', message: 'Too many attempts. Please try again later.' } }, { status: 429 });
+    }
     const body = await request.json();
     const validation = registerSchema.safeParse(body);
 
@@ -74,7 +78,7 @@ export async function POST(request: NextRequest) {
     const adminSupabase = createAdminSupabaseClient();
 
     // Check if username already exists (without revealing existence)
-    const { data: existingProfile } = await supabase
+    const { data: existingProfile } = await adminSupabase
       .from('profiles')
       .select('id')
       .eq('username', username.toLowerCase())
@@ -113,7 +117,7 @@ export async function POST(request: NextRequest) {
           success: false,
           error: {
             code: 'AUTH_ERROR',
-            message: authError.message || 'Failed to create account',
+            message: 'Unable to create account. Please try a different username.',
           },
         },
         { status: 400 }
@@ -167,8 +171,8 @@ export async function POST(request: NextRequest) {
       password: password,
     });
 
-    if (signInError) {
-      console.error('Sign in error:', signInError);
+    if (signInError || !sessionData.session) {
+      return NextResponse.json({ success: false, error: { code: 'SIGN_IN_REQUIRED', message: 'Account created. Please log in to continue.' } }, { status: 401 });
     }
 
     return NextResponse.json({
@@ -180,7 +184,6 @@ export async function POST(request: NextRequest) {
           displayName: username,
           avatarUrl: avatarUrl || null,
         },
-        session: sessionData.session,
       },
     });
   } catch (error) {

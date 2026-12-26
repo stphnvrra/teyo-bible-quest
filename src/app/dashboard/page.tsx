@@ -217,11 +217,10 @@ export default function DashboardPage() {
           avatarUrl={profile.avatarUrl}
           level={currentLevel}
           totalXp={stats?.totalXp ?? 0}
-          coins={stats?.totalXp ?? 0}
         />
 
         {/* 2. Hero Welcome & Primary Arcade CTAs */}
-        <section className="rounded-3xl bg-white border-2 border-[#17264A] shadow-[0_6px_0_#17264A] p-5 sm:p-6">
+        <section className="quest-lobby-hero rounded-3xl border-2 border-[#17264A] shadow-[0_6px_0_#17264A] p-5 sm:p-6">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div className="min-w-0">
               <h1 className="font-display text-2xl sm:text-3xl font-extrabold text-[#17264A] tracking-tight">
@@ -259,7 +258,7 @@ export default function DashboardPage() {
           <h2 className="font-display text-xl sm:text-2xl font-extrabold text-[#17264A] mb-4">
             Choose Your Game
           </h2>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
+          <div className="grid grid-cols-1 min-[400px]:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
             {gameModes.map((mode) => {
               const cardColors: Record<string, string> = {
                 quiz: 'bg-[#E8F3FF]',

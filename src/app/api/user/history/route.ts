@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { connection, NextRequest, NextResponse } from 'next/server';
 import { createServerSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
 import { requireAuth } from '@/lib/supabase/server';
@@ -10,6 +10,7 @@ const historyQuerySchema = z.object({
 });
 
 export async function GET(request: NextRequest) {
+  await connection();
   try {
     const user = await requireAuth();
     const { searchParams } = new URL(request.url);
