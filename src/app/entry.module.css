@@ -150,3 +150,6 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 @media (max-width: 359px) {
   .modeGrid:has(.modeCard) { grid-template-columns: 1fr; }
 }
+
+.guideHero { position: absolute; right: 7%; bottom: 0; height: 94%; width: auto; max-width: 30%; object-fit: contain; filter: drop-shadow(0 8px 14px rgb(12 22 40 / 25%)); }
+@media (max-width: 767px) { .guideHero { display: none; } }
