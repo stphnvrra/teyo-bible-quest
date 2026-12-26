@@ -1,9 +1,9 @@
 'use client';
 
 import { useState, useRef } from 'react';
-import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
+import styles from '../entry.module.css';
 import {
   User,
   Lock,
@@ -61,7 +61,6 @@ async function compressProfileImage(file: File): Promise<{ dataUrl: string; size
 }
 
 export default function RegisterPage() {
-  const router = useRouter();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [step, setStep] = useState<1 | 2 | 3>(1);
@@ -127,6 +126,8 @@ export default function RegisterPage() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (step === 1) { handleNextStep1(); return; }
+    if (step === 2) { handleNextStep2(); return; }
     setError(null);
     setLoading(true);
     try {
@@ -154,8 +155,14 @@ export default function RegisterPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#FFD43B] flex flex-col items-center justify-center px-4 py-8">
-      <div className="w-full max-w-md">
+    <main className={styles.auth}>
+      <div className={styles.authGrid}>
+        <aside className={styles.authArt} aria-label="Bible adventure">
+          <p className={styles.kicker}>TEYO Bible Quest</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-extrabold">Begin your Bible adventure</h2>
+          <p className="text-sm leading-relaxed">Create your player profile and discover new ways to learn.</p>
+        </aside>
+      <div className={styles.authForm}>
         {/* Brand Header */}
         <div className="text-center mb-6">
           <Link href="/" className="inline-flex items-center gap-2.5 mb-3">
@@ -179,7 +186,7 @@ export default function RegisterPage() {
         </div>
 
         {/* Wizard Progress Bar */}
-        <div className="flex items-center justify-center gap-2 mb-5" aria-label="Registration progress">
+        <div className="flex items-center justify-center gap-2 mb-5" role="progressbar" aria-label="Registration progress" aria-valuemin={1} aria-valuemax={3} aria-valuenow={step}>
           {[1, 2, 3].map((s) => (
             <div
               key={s}
@@ -234,7 +241,6 @@ export default function RegisterPage() {
                 onChange={(e) => setFullName(e.target.value)}
                 placeholder="e.g. David Cruz"
                 autoComplete="name"
-                autoFocus
                 required
               />
 
@@ -253,7 +259,7 @@ export default function RegisterPage() {
                 onClick={handleNextStep1}
                 fullWidth
                 size="lg"
-                className="bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+                className={styles.authSubmit}
               >
                 Continue
                 <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
@@ -336,7 +342,7 @@ export default function RegisterPage() {
                   onClick={handleNextStep2}
                   fullWidth
                   size="lg"
-                  className="bg-[#2879D8] hover:bg-[#1F66BB] text-white border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+                  className={styles.authSubmit}
                 >
                   Continue
                   <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
@@ -438,7 +444,7 @@ export default function RegisterPage() {
                   fullWidth
                   size="lg"
                   disabled={loading || compressing}
-                  className="bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] border-2 border-[#17264A] shadow-[0_4px_0_#17264A] font-display"
+                  className={styles.authSubmit}
                 >
                   <Sparkles className="w-4 h-4 mr-1.5" aria-hidden="true" />
                   {loading ? 'Creating Account...' : 'Create Account'}
@@ -455,6 +461,7 @@ export default function RegisterPage() {
             </Link>
           </div>
         </form>
+      </div>
       </div>
     </main>
   );

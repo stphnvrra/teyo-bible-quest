@@ -36,7 +36,7 @@ export function AudioSettingsPanel({ className = '', onClose }: AudioSettingsPan
   };
 
   return (
-    <div className={`game-card max-w-md p-5 ${className}`}>
+    <div className={`ui-panel max-w-2xl p-3 sm:p-5 ${className}`}>
       <div className="p-4 space-y-6">
         <div className="flex items-center justify-between mb-4">
           <h3 className="text-lg font-bold">Audio Settings</h3>
@@ -65,11 +65,12 @@ export function AudioSettingsPanel({ className = '', onClose }: AudioSettingsPan
             </div>
             <button
               onClick={toggleAudio}
-              className={`relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-slate-600 transition-all duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-slate-950 ${enabled ? 'translate-x-5 bg-blue-600' : 'translate-x-0 bg-slate-600'}`}
+              aria-label="Sound effects"
+              className={`relative inline-flex h-8 w-14 flex-shrink-0 cursor-pointer items-center rounded-full border-2 border-border transition-colors focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2 ${enabled ? 'bg-primary' : 'bg-background-tertiary'}`}
               role="switch"
               aria-checked={enabled}
             >
-              <span className="pointer-events-none inline-block h-4 w-4 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out" />
+              <span className={`pointer-events-none inline-block h-5 w-5 rounded-full bg-white shadow transition-transform motion-reduce:transition-none ${enabled ? 'translate-x-7' : 'translate-x-1'}`} />
             </button>
           </div>
 

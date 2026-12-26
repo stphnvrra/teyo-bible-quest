@@ -2,11 +2,12 @@
 
 import { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
-import { ArrowLeft, CheckCircle2, Link2, RotateCcw, Sparkles } from 'lucide-react';
-import { BrandWordmark } from '@/components/layout/brand-wordmark';
-import { FaithLoader } from '@/components/ui/FaithLoader';
+import { CheckCircle2, Link2, RotateCcw, Sparkles } from 'lucide-react';
+import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
+import styles from '@/components/game/play.module.css';
 import { useGameAudio } from '@/hooks/use-game-audio';
 
 type Item = { id: string; text: string };
@@ -39,6 +40,12 @@ function Matching() {
   const [busy, setBusy] = useState(false);
   const [round, setRound] = useState(0);
   const lock = useRef(false);
+  const startRequest = useRef<{ key: string; promise: Promise<Session> } | null>(null);
+  const resultHeading = useRef<HTMLHeadingElement>(null);
+
+  useEffect(() => {
+    if (result) resultHeading.current?.focus();
+  }, [result]);
 
   useEffect(() => {
     let active = true;
@@ -47,7 +54,12 @@ function Matching() {
       setLoading(true); setError(''); setStatus(''); setSession(null); setResult(null);
       setLeft(null); setRight(null); setMatches({});
     });
-    request('/api/matching/preload', 'POST', { pairCount, ...(topic && { topic }) })
+    // A round start is a mutation, so share it across development effect replays.
+    const key = JSON.stringify([pairCount, topic, round]);
+    if (startRequest.current?.key !== key) {
+      startRequest.current = { key, promise: request('/api/matching/preload', 'POST', { pairCount, ...(topic && { topic }) }) };
+    }
+    startRequest.current.promise
       .then((data: Session) => { if (active) setSession(data); })
       .catch((err: Error) => { if (active) setError(err.message || 'Unable to start matching.'); })
       .finally(() => { if (active) setLoading(false); });
@@ -91,60 +103,75 @@ function Matching() {
       const data: Result = await request('/api/matching', 'PATCH', { sessionId: session.sessionId, complete: true });
       setResult(data); audio.playCompletion();
       queryClient.invalidateQueries({ queryKey: ['user'] });
+      queryClient.invalidateQueries({ queryKey: ['history'] });
+      queryClient.invalidateQueries({ queryKey: ['leaderboard'] });
     } catch (err) { setError(err instanceof Error ? err.message : 'Could not finish this game.'); }
     finally { lock.current = false; setBusy(false); }
   }
-  if (loading) return <FaithLoader fullScreen size="lg" />;
-  if (!session) return <main className="game-screen game-centered"><section className="quest-panel p-6 text-center">
-    <Link2 className="mx-auto mb-3" aria-hidden="true" /><h1 className="text-xl font-bold">Matching unavailable</h1>
-    <p role="alert" className="my-3">{error || 'No pairs are available yet.'}</p>
-    <button className="quest-action" onClick={() => setRound(n => n + 1)}>Try again</button>
-    <Link className="quest-secondary mt-3" href="/dashboard">Back to home</Link>
-  </section></main>;
-  if (result) return <main className="game-screen game-centered"><section className="quest-panel quest-celebrate p-6 text-center" aria-live="polite">
-    <div className="quest-medal"><img src="/assets/illustrations/scripture-reward.webp" alt="" width="112" height="112" /></div>
-    <p className="quest-kicker">Round complete</p><h1 className="text-3xl font-black">Pairs complete!</h1>
-    <p className="my-3">{result.pairsMatched} of {result.totalPairs} matched · {result.score}%</p>
-    <p className="quest-reward"><Sparkles size={20} /> +{result.xpEarned} XP</p>
-    <button className="quest-action mt-5" onClick={() => setRound(n => n + 1)}><RotateCcw size={18} /> Play again</button>
-    <Link className="quest-secondary mt-3" href="/dashboard">Return home</Link>
-  </section></main>;
+  if (loading) return <PlayLoading kind="matching" />;
+  if (!session) return (
+    <PlayFrame kind="matching">
+      <section className={`${styles.panel} ${styles.result}`}>
+        <Link2 className={styles.medal} aria-hidden="true" size={48} />
+        <h1 className={styles.question}>Matching unavailable</h1>
+        <p role="alert" className={styles.error}>{error || 'No pairs are available yet.'}</p>
+        <button className={styles.action} onClick={() => setRound(n => n + 1)}>Try again</button>
+        <div><Link className={styles.secondary} href="/dashboard">Back to dashboard</Link></div>
+      </section>
+    </PlayFrame>
+  );
+  if (result) return (
+    <PlayFrame kind="matching" current={result.totalPairs} total={result.totalPairs}>
+      <section className={`${styles.panel} ${styles.result} ${styles.appear}`} aria-live="polite">
+        <Image className={styles.medal} src="/assets/illustrations/scripture-reward.webp" alt="" width={112} height={112} />
+        <p className={styles.eyebrow}>Round complete</p>
+        <h1 ref={resultHeading} tabIndex={-1} className={styles.question}>Pairs complete!</h1>
+        <p>{result.pairsMatched} of {result.totalPairs} matched · {result.score}%</p>
+        <p className={styles.reward}><Sparkles size={18} aria-hidden="true" /> +{result.xpEarned} XP</p>
+        <div className="mt-5"><button className={styles.action} onClick={() => setRound(n => n + 1)}><RotateCcw size={18} aria-hidden="true" /> Play again</button></div>
+        <Link className={styles.secondary} href="/dashboard">Return to dashboard</Link>
+      </section>
+    </PlayFrame>
+  );
+
   const count = Object.keys(matches).length;
-  return <main className="game-screen">
-    <header className="quest-header"><div className="quest-header-inner">
-      <Link href="/dashboard" className="quest-back"><ArrowLeft size={18} /> Back</Link>
-      <BrandWordmark size="compact" /><span className="quest-counter">{count} / {session.session.totalPairs}</span>
-    </div><div className="quest-progress" role="progressbar" aria-label="Pairs matched" aria-valuenow={count} aria-valuemax={session.session.totalPairs}>
-      <span style={{ width: `${count / session.session.totalPairs * 100}%` }} />
-    </div></header>
-    <div className="quest-content"><section className="quest-panel">
-      <p className="quest-kicker"><Link2 size={16} /> Match pairs</p>
-      <h1 className="quest-question">Connect the related items</h1>
-      <p className="mb-4 text-sm">Choose one item from each column. You can select either side first.</p>
-      <div className="quest-match-grid">
-        {[{ items: session.leftItems, side: 'left' }, { items: session.rightItems, side: 'right' }].map(({ items, side }) =>
-          <div key={side} className="grid content-start gap-2" aria-label={side === 'left' ? 'First column' : 'Second column'}>
-            {items.map(item => {
-              const matched = side === 'left' ? !!matches[item.id] : Object.values(matches).includes(item.id);
-              const selected = side === 'left' ? left === item.id : right === item.id;
-              return <button key={item.id} className={`quest-option quest-match-option ${matched ? 'is-correct' : ''} ${selected ? 'is-selected' : ''}`}
-                data-testid={side === 'left' ? 'match-left' : 'match-right'} aria-pressed={selected || matched} disabled={matched || busy}
-                onClick={() => side === 'left' ? chooseLeft(item.id) : chooseRight(item.id)}>
-                {item.text}{matched && <CheckCircle2 size={16} aria-label="Matched" />}
-              </button>;
-            })}
-          </div>
-        )}
-      </div>
-      <p role="status" aria-live="polite" className={`quest-feedback mt-4 ${status.startsWith('Matched!') ? 'quest-reward-pop' : ''}`}>{status || 'Select two related items to match them.'}</p>
-      {error && <div role="alert" className="quest-error mt-3">{error}
-        {left && right && <button className="quest-secondary mt-2" onClick={() => attempt(left, right)}>Retry pair</button>}
-      </div>}
-      {count === session.session.totalPairs && <button className="quest-action mt-4" disabled={busy} onClick={finish}>{busy ? 'Saving…' : 'Finish game'}</button>}
-    </section></div>
-  </main>;
+  return (
+    <PlayFrame kind="matching" current={count} total={session.session.totalPairs} confirmExit>
+      <section className={styles.panel}>
+        <div className={styles.eyebrow}><Link2 size={16} className="inline-block mr-1" aria-hidden="true" /> Match pairs</div>
+        <h1 className={styles.question}>Connect the related items</h1>
+        <p className="mb-4">Choose one item from each list. You can start on either side.</p>
+        <p role="status" aria-live="polite" className={styles.feedback}>
+          {status || 'Select two related items to match them.'}
+        </p>
+        <div className={`${styles.matchGrid} mt-4`}>
+          {[{ items: session.leftItems, side: 'left' }, { items: session.rightItems, side: 'right' }].map(({ items, side }) =>
+            <div key={side} className={styles.matchColumn} role="group" aria-label={side === 'left' ? 'First list' : 'Second list'}>
+              <p className={styles.columnLabel}>{side === 'left' ? 'First list' : 'Second list'}</p>
+              {items.map(item => {
+                const matched = side === 'left' ? !!matches[item.id] : Object.values(matches).includes(item.id);
+                const selected = side === 'left' ? left === item.id : right === item.id;
+                return <button key={item.id}
+                  className={[styles.choice, styles.matchChoice, matched && styles.correct, selected && styles.selected].filter(Boolean).join(' ')}
+                  data-testid={side === 'left' ? 'match-left' : 'match-right'} aria-pressed={selected || matched} disabled={matched || busy}
+                  onClick={() => side === 'left' ? chooseLeft(item.id) : chooseRight(item.id)}>
+                  <span className={styles.choiceText}>{item.text}</span>
+                  {matched && <><CheckCircle2 size={16} aria-hidden="true" /><span className="sr-only"> Matched</span></>}
+                  {selected && !matched && <span className="sr-only"> Selected</span>}
+                </button>;
+              })}
+            </div>
+          )}
+        </div>
+        {error && <div role="alert" className={styles.error}>{error}
+          {left && right && <div><button className={styles.secondary} onClick={() => attempt(left, right)}>Retry pair</button></div>}
+        </div>}
+        {count === session.session.totalPairs && <button className={`${styles.action} mt-4`} disabled={busy} onClick={finish}>{busy ? 'Saving…' : 'Finish game'}</button>}
+      </section>
+    </PlayFrame>
+  );
 }
 
 export default function MatchingPage() {
-  return <Suspense fallback={<FaithLoader fullScreen size="lg" />}><Matching /></Suspense>;
+  return <Suspense fallback={<PlayLoading kind="matching" />}><Matching /></Suspense>;
 }

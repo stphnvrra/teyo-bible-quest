@@ -2,11 +2,12 @@
 
 import { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
-import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, RotateCcw, Sparkles, XCircle } from 'lucide-react';
-import { BrandWordmark } from '@/components/layout/brand-wordmark';
-import { FaithLoader } from '@/components/ui/FaithLoader';
+import { ArrowRight, BookOpen, CheckCircle2, RotateCcw, Sparkles, XCircle } from 'lucide-react';
+import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
+import styles from '@/components/game/play.module.css';
 import { useGameAudio } from '@/hooks/use-game-audio';
 
 type Question = {
@@ -63,6 +64,9 @@ function Quiz() {
   const [pendingChoice, setPendingChoice] = useState<string | null>(null);
   const busyRef = useRef(false);
   const questionStart = useRef(0);
+  const startRequest = useRef<{ key: string; promise: Promise<Session> } | null>(null);
+  const questionHeading = useRef<HTMLHeadingElement>(null);
+  const resultHeading = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
     let active = true;
@@ -76,9 +80,14 @@ function Quiz() {
       setResult(null);
       setPendingChoice(null);
     });
-    request('/api/quiz/preload', 'POST', {
-      mode, ...(topic && { topic }), ...(difficulty && { difficulty }), questionCount,
-    }).then((data: Session) => {
+    // Reuse the in-flight start during React's effect replay. Starting a round writes server state.
+    const key = JSON.stringify([mode, topic, difficulty, questionCount, retry]);
+    if (startRequest.current?.key !== key) {
+      startRequest.current = { key, promise: request('/api/quiz/preload', 'POST', {
+        mode, ...(topic && { topic }), ...(difficulty && { difficulty }), questionCount,
+      }) };
+    }
+    startRequest.current.promise.then((data: Session) => {
       if (!active) return;
       if (!data.questions?.length) throw new Error('No questions are available for this game yet.');
       setSession(data);
@@ -88,6 +97,11 @@ function Quiz() {
     }).finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
   }, [mode, topic, difficulty, questionCount, retry]);
+
+  useEffect(() => {
+    if (result) resultHeading.current?.focus();
+    else if (index > 0) questionHeading.current?.focus();
+  }, [index, result]);
 
   const question = session?.questions[index];
   const answer = question ? answers[question.id] : undefined;
@@ -132,89 +146,80 @@ function Quiz() {
       setResult(completed);
       audio.playCompletion();
       queryClient.invalidateQueries({ queryKey: ['user'] });
+      queryClient.invalidateQueries({ queryKey: ['history'] });
+      queryClient.invalidateQueries({ queryKey: ['leaderboard'] });
     } catch (err) { setError(err instanceof Error ? err.message : 'Could not finish the quiz.'); }
     finally { busyRef.current = false; setBusy(false); }
   }
 
-  if (loading) return <FaithLoader fullScreen size="lg" />;
+  if (loading) return <PlayLoading kind="quiz" />;
   if (!session || !question) return (
-    <main className="game-screen game-centered">
-      <section className="quest-panel p-6 text-center">
-        <BookOpen className="mx-auto mb-3" aria-hidden="true" />
-        <h1 className="text-xl font-bold">Quiz unavailable</h1>
-        <p role="alert" className="my-3">{error || 'No questions are available yet.'}</p>
-        <button className="quest-action" onClick={() => setRetry(n => n + 1)}>Try again</button>
-        <Link className="quest-secondary mt-3" href="/dashboard">Back to home</Link>
+    <PlayFrame kind="quiz">
+      <section className={`${styles.panel} ${styles.result}`}>
+        <BookOpen className={styles.medal} aria-hidden="true" size={48} />
+        <h1 className={styles.question}>Quiz unavailable</h1>
+        <p role="alert" className={styles.error}>{error || 'No questions are available yet.'}</p>
+        <button className={styles.action} onClick={() => setRetry(n => n + 1)}>Try again</button>
+        <div><Link className={styles.secondary} href="/dashboard">Back to dashboard</Link></div>
       </section>
-    </main>
+    </PlayFrame>
   );
 
   if (result) return (
-    <main className="game-screen game-centered">
-      <section className="quest-panel quest-celebrate p-6 text-center" aria-live="polite">
-        <div className="quest-medal"><img src="/assets/illustrations/scripture-reward.webp" alt="" width="112" height="112" /></div>
-        <p className="quest-kicker">Round complete</p>
-        <h1 className="text-3xl font-black">Quiz complete!</h1>
-        <p className="my-3">{result.correctAnswers} of {result.totalQuestions} correct</p>
-        <p className="quest-reward"><Sparkles size={20} /> +{result.xpEarned} XP</p>
-        <button className="quest-action mt-5" onClick={() => setRetry(n => n + 1)}><RotateCcw size={18} /> Play again</button>
-        <Link className="quest-secondary mt-3" href="/dashboard">Return home</Link>
+    <PlayFrame kind="quiz" current={session.questions.length} total={session.questions.length}>
+      <section className={`${styles.panel} ${styles.result} ${styles.appear}`} aria-live="polite">
+        <Image className={styles.medal} src="/assets/illustrations/scripture-reward.webp" alt="" width={112} height={112} />
+        <p className={styles.eyebrow}>Round complete</p>
+        <h1 ref={resultHeading} tabIndex={-1} className={styles.question}>Quiz complete!</h1>
+        <p>{result.correctAnswers} of {result.totalQuestions} correct</p>
+        <p className={styles.reward}><Sparkles size={18} aria-hidden="true" /> +{result.xpEarned} XP</p>
+        <div className="mt-5"><button className={styles.action} onClick={() => setRetry(n => n + 1)}><RotateCcw size={18} aria-hidden="true" /> Play again</button></div>
+        <Link className={styles.secondary} href="/dashboard">Return to dashboard</Link>
       </section>
-    </main>
+    </PlayFrame>
   );
 
   return (
-    <main className="game-screen">
-      <header className="quest-header">
-        <div className="quest-header-inner">
-          <Link href="/dashboard" className="quest-back"><ArrowLeft size={18} /> <span>Back</span></Link>
-          <BrandWordmark size="compact" />
-          <span className="quest-counter">{index + 1} / {session.questions.length}</span>
+    <PlayFrame kind="quiz" current={index + 1} total={session.questions.length} confirmExit>
+      <section className={styles.panel}>
+        <div className={styles.eyebrow}><BookOpen size={16} aria-hidden="true" className="inline-block mr-1" /> {question.type.replace('_', ' ')}</div>
+        <h1 ref={questionHeading} tabIndex={-1} className={styles.question}>{question.question}</h1>
+        <div className={`${styles.choices} ${styles.quizChoices}`} role="group" aria-label="Answer choices">
+          {options.map((option, i) => {
+            const correct = !!answer && String(answer.feedback.correctAnswerId) === option.id;
+            const wrong = !!answer && answer.selected === option.id && !correct;
+            return (
+              <button key={option.id} type="button"
+                className={[styles.choice, correct && styles.correct, wrong && styles.wrong].filter(Boolean).join(' ')}
+                data-testid="quiz-answer" disabled={!!answer || busy || pendingChoice !== null} onClick={() => submit(option.id)}>
+                <span className={styles.letter}>{String.fromCharCode(65 + i)}</span>
+                <span className={styles.choiceText}>{option.text}</span>
+                {correct && <CheckCircle2 size={21} aria-label="Correct answer" />}
+                {wrong && <XCircle size={21} aria-label="Incorrect answer" />}
+              </button>
+            );
+          })}
         </div>
-        <div className="quest-progress" role="progressbar" aria-label="Quiz progress" aria-valuenow={index + 1} aria-valuemax={session.questions.length}>
-          <span style={{ width: `${((index + 1) / session.questions.length) * 100}%` }} />
-        </div>
-      </header>
-      <div className="quest-content">
-        <section className="quest-panel">
-          <div className="quest-kicker"><BookOpen size={16} /> {question.type.replace('_', ' ')}</div>
-          <h1 className="quest-question">{question.question}</h1>
-          <div className="grid gap-3" aria-label="Answer choices">
-            {options.map((option, i) => {
-              const correct = !!answer && String(answer.feedback.correctAnswerId) === option.id;
-              const wrong = !!answer && answer.selected === option.id && !correct;
-              return (
-                <button key={option.id} type="button" className={`quest-option ${correct ? 'is-correct' : ''} ${wrong ? 'is-wrong' : ''}`}
-                  data-testid="quiz-answer" disabled={!!answer || busy || pendingChoice !== null} onClick={() => submit(option.id)}>
-                  <span className="quest-letter">{String.fromCharCode(65 + i)}</span>
-                  <span className="flex-1">{option.text}</span>
-                  {correct && <CheckCircle2 size={21} aria-label="Correct answer" />}
-                  {wrong && <XCircle size={21} aria-label="Incorrect answer" />}
-                </button>
-              );
-            })}
-          </div>
-          {busy && !answer && <p className="mt-3 text-sm" role="status">Checking your answer…</p>}
-          {error && <div className="quest-error mt-4" role="alert">
-            <p>{error}</p>
-            {pendingChoice !== null && <button className="quest-secondary mt-2" disabled={busy} onClick={() => submit(pendingChoice)}>Retry saving answer</button>}
-          </div>}
-          {answer && <div className="quest-feedback mt-4" role="status" aria-live="polite">
-            <h2 className="font-bold">{answer.feedback.isCorrect ? 'Correct!' : 'Keep learning'}</h2>
-            {answer.feedback.isCorrect && <p className="quest-reward quest-reward-pop mt-2"><Sparkles size={16} /> +{answer.feedback.xpEarned} XP</p>}
-            {!answer.feedback.isCorrect && <p className="mt-1">Correct answer: {options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId}</p>}
-            <p className="mt-2">{answer.feedback.explanation}</p>
-            <p className="mt-2 text-sm font-semibold">{answer.feedback.scriptureReference}{answer.feedback.translation && ` · ${answer.feedback.translation}`}</p>
-          </div>}
-          {answer && <button data-testid="quiz-next" className="quest-action mt-4" onClick={next} disabled={busy}>
-            {busy ? 'Saving…' : index === session.questions.length - 1 ? 'Finish quiz' : 'Next question'} <ArrowRight size={18} />
-          </button>}
-        </section>
-      </div>
-    </main>
+        {busy && !answer && <p className="mt-3 text-sm" role="status">Checking your answer…</p>}
+        {error && <div className={styles.error} role="alert">
+          <p>{error}</p>
+          {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={() => submit(pendingChoice)}>Retry saving answer</button>}
+        </div>}
+        {answer && <div className={styles.feedback} role="status" aria-live="polite">
+          <h2>{answer.feedback.isCorrect ? 'Correct!' : 'Keep learning'}</h2>
+          {answer.feedback.isCorrect && <p className={`${styles.reward} ${styles.appear}`}><Sparkles size={16} aria-hidden="true" /> +{answer.feedback.xpEarned} XP</p>}
+          {!answer.feedback.isCorrect && <p>Correct answer: {options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId}</p>}
+          <p className="mt-2">{answer.feedback.explanation}</p>
+          <p className="mt-2 text-sm font-semibold">{answer.feedback.scriptureReference}{answer.feedback.translation && ` · ${answer.feedback.translation}`}</p>
+        </div>}
+        {answer && <button data-testid="quiz-next" className={`${styles.action} mt-4`} onClick={next} disabled={busy}>
+          {busy ? 'Saving…' : index === session.questions.length - 1 ? 'Finish quiz' : 'Next question'} <ArrowRight size={18} aria-hidden="true" />
+        </button>}
+      </section>
+    </PlayFrame>
   );
 }
 
 export default function QuizPage() {
-  return <Suspense fallback={<FaithLoader fullScreen size="lg" />}><Quiz /></Suspense>;
+  return <Suspense fallback={<PlayLoading kind="quiz" />}><Quiz /></Suspense>;
 }

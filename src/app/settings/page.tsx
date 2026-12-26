@@ -1,8 +1,9 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
-import { useRouter } from 'next/navigation';
-import Link from 'next/link';
+import { useState, useEffect } from 'react';
+import { usePlayerData } from '@/hooks/use-player-data';
+import { CollectionHero } from '@/components/ui/CollectionHero';
+import styles from '@/components/ui/collection-ui.module.css';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { AppShell } from '@/components/layout/app-shell';
 import { AudioSettingsPanel } from '@/components/audio/audio-settings-panel';
@@ -10,7 +11,7 @@ import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/Card';
 import { Alert } from '@/components/ui/Alert';
-import { User, Lock, Shield, Trash2, Eye, EyeOff, Loader2, ArrowLeft, Volume2, LogOut } from 'lucide-react';
+import { User, Lock, Shield, Trash2, Eye, EyeOff, Loader2, Volume2, LogOut, Download } from 'lucide-react';
 
 interface ProfileData {
   username: string;
@@ -26,10 +27,8 @@ interface UserData {
 }
 
 export default function SettingsPage() {
-  const { refreshUser } = useAuth();
-  const router = useRouter();
-  const [userData, setUserData] = useState<UserData | null>(null);
-  const [loading, setLoading] = useState(true);
+  const { refreshUser, signOut } = useAuth();
+  const { data: userData, isPending: loading, error: loadError, refetch: fetchUserData } = usePlayerData<UserData>();
   const [activeTab, setActiveTab] = useState<'profile' | 'sound' | 'security' | 'account'>('profile');
   const [error, setError] = useState('');
   const [success, setSuccess] = useState('');
@@ -48,26 +47,12 @@ export default function SettingsPage() {
   const [showNewPassword, setShowNewPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
-  const fetchUserData = useCallback(async () => {
-    try {
-      const response = await fetch('/api/user');
-      const result = await response.json();
-      if (result.success) {
-        setUserData(result.data);
-        setDisplayName(result.data.profile.displayName || '');
-      }
-    } catch (error) {
-      console.error('Failed to fetch user data:', error);
-    } finally {
-      setLoading(false);
-    }
-  }, []);
-
+  const savedDisplayName = userData?.profile.displayName;
   useEffect(() => {
-    let active = true;
-    queueMicrotask(() => { if (active) void fetchUserData(); });
-    return () => { active = false; };
-  }, [fetchUserData]);
+    if (savedDisplayName !== undefined) {
+      queueMicrotask(() => setDisplayName(savedDisplayName || ''));
+    }
+  }, [savedDisplayName]);
 
   const handleProfileUpdate = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -152,7 +137,7 @@ export default function SettingsPage() {
         setError(result.error?.message || 'Failed to delete account');
         return;
       }
-      await fetch('/api/auth/logout', { method: 'POST' });
+      await signOut().catch(() => {});
       window.location.assign('/');
     } catch {
       setError('Could not delete your account. Please try again.');
@@ -193,34 +178,23 @@ export default function SettingsPage() {
     finally { setSaving(false); }
   };
 
-  if (loading) {
-    return (
-      <main className="min-h-screen bg-background flex items-center justify-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-4 border-primary border-t-transparent" role="status" aria-label="Loading settings" />
-      </main>
-    );
+  if (loading || (loadError && !userData)) {
+    return <AppShell><main className="page-container space-y-5">
+      <CollectionHero eyebrow="Player preferences" title="Settings" description="Manage your profile, sound and account." icon={Shield} />
+      {loading ? <div className="ui-skeleton h-40" role="status" aria-label="Loading settings" /> :
+        <section className={styles.empty} role="alert"><p>Settings could not be loaded.</p>
+          <button className={styles.link} onClick={() => void fetchUserData()}>Try again</button>
+        </section>}
+    </main></AppShell>;
   }
 
   return (
     <AppShell>
-      <main className="page-container">
-        {/* Header */}
-        <div className="mb-8">
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-            <div>
-              <h1 className="font-display text-3xl font-bold text-text-primary">Settings</h1>
-              <p className="text-text-secondary mt-1">Manage your account and preferences</p>
-            </div>
-            <Link href="/dashboard" className="hidden sm:block">
-              <Button variant="secondary">
-                <ArrowLeft className="w-4 h-4 mr-2" />
-                Back to Dashboard
-              </Button>
-            </Link>
-          </div>
-
+      <main className="page-container space-y-5">
+        <CollectionHero eyebrow="Player preferences" title="Settings" description="Manage your profile, sound and account." icon={Shield} />
+        <div className="space-y-5">
           {/* Tabs */}
-          <div className="flex flex-wrap gap-2 mb-6" role="tablist" aria-label="Settings sections">
+          <div className={styles.tabs + ' ' + styles.settingsTabs} aria-label="Settings sections">
             {[
               { id: 'profile', label: 'Profile', icon: User },
               { id: 'sound', label: 'Sound', icon: Volume2 },
@@ -229,14 +203,10 @@ export default function SettingsPage() {
             ].map((tab) => (
               <button
                 key={tab.id}
-                role="tab"
-                aria-selected={activeTab === tab.id}
-                onClick={() => setActiveTab(tab.id as 'profile' | 'sound' | 'security' | 'account')}
-                className={`px-4 py-2 rounded-md text-sm font-semibold transition-colors flex items-center gap-2 touch-target ${
-                  activeTab === tab.id
-                    ? 'bg-primary/20 text-blue-300 border border-primary/40'
-                    : 'text-text-secondary hover:text-text-primary hover:bg-surface border border-transparent'
-                }`}
+                type="button"
+                aria-pressed={activeTab === tab.id}
+                onClick={() => { setActiveTab(tab.id as 'profile' | 'sound' | 'security' | 'account'); setError(''); setSuccess(''); }}
+                className={styles.tab}
               >
                 <tab.icon className="w-4 h-4" aria-hidden="true" />
                 {tab.label}
@@ -257,7 +227,7 @@ export default function SettingsPage() {
               {error && <Alert variant="danger" className="mb-6">{error}</Alert>}
               {success && <Alert variant="success" className="mb-6">{success}</Alert>}
 
-              <Card className="game-card">
+              <Card padding="none" className={styles.panel + " p-5 sm:p-6 max-w-3xl"}>
                 <CardHeader>
                   <CardTitle>Profile Information</CardTitle>
                   <CardDescription>Update your public display name</CardDescription>
@@ -292,8 +262,12 @@ export default function SettingsPage() {
                       variant="outline"
                       className="w-full border-2 border-[#F04455] text-[#F04455] hover:bg-[#F04455]/10 font-display font-bold"
                       onClick={async () => {
-                        await fetch('/api/auth/logout', { method: 'POST' });
-                        window.location.assign('/login');
+                        try {
+                          await signOut();
+                          window.location.assign('/login');
+                        } catch {
+                          setError('Could not log out. Please try again.');
+                        }
                       }}
                     >
                       <LogOut className="w-4 h-4 mr-2" aria-hidden="true" />
@@ -311,7 +285,7 @@ export default function SettingsPage() {
               {error && <Alert variant="danger" className="mb-6">{error}</Alert>}
               {success && <Alert variant="success" className="mb-6">{success}</Alert>}
 
-              <Card className="game-card">
+              <Card padding="none" className={styles.panel + " p-5 sm:p-6 max-w-3xl"}>
                 <CardHeader>
                   <CardTitle>Change Password</CardTitle>
                   <CardDescription>Update your password to keep your account secure</CardDescription>
@@ -387,7 +361,7 @@ export default function SettingsPage() {
                       </div>
                     </div>
 
-                    <div className="bg-slate-800/50 rounded-xl p-4 space-y-2">
+                    <div className="bg-background rounded-xl p-4 space-y-2">
                       <p className="text-sm font-medium text-slate-300">Password requirements:</p>
                       <ul className="space-y-1 text-xs">
                         <li className="flex items-center gap-2"><span className="w-4 h-4 text-green-500">✓</span> At least 8 characters</li>
@@ -404,7 +378,7 @@ export default function SettingsPage() {
                 </CardContent>
               </Card>
 
-              <Card className="game-card mt-6">
+              <Card padding="none" className={styles.panel + " p-5 sm:p-6 max-w-3xl mt-5"}>
                 <CardHeader>
                   <CardTitle>Two-Factor Authentication</CardTitle>
                   <CardDescription>Add an extra layer of security to your account</CardDescription>
@@ -427,7 +401,7 @@ export default function SettingsPage() {
             <div className="animate-slide-up">
               {error && <Alert variant="danger" className="mb-4">{error}</Alert>}
               {success && <Alert variant="success" className="mb-4">{success}</Alert>}
-              <Card className="game-card border-red-500/30">
+              <Card padding="none" className={styles.panel + " p-5 sm:p-6 max-w-3xl"}>
                 <CardHeader>
                   <CardTitle className="text-red-400">Danger Zone</CardTitle>
                   <CardDescription>Irreversible actions that cannot be undone</CardDescription>
@@ -449,7 +423,7 @@ export default function SettingsPage() {
                         </div>
                       </div>
                       {deleteOpen && <form onSubmit={handleDeleteAccount} className="mt-4 space-y-3">
-                        <Input label="Confirm your password" type="password" autoComplete="current-password" required value={deletePassword} onChange={e => setDeletePassword(e.target.value)} />
+                        <Input label="Confirm your password" type="password" autoComplete="current-password" required autoFocus value={deletePassword} onChange={e => setDeletePassword(e.target.value)} />
                         <div className="flex gap-3">
                           <Button type="submit" variant="danger" loading={saving}>Confirm deletion</Button>
                           <Button type="button" variant="outline" onClick={() => { setDeleteOpen(false); setDeletePassword(''); }}>Cancel</Button>
@@ -467,13 +441,13 @@ export default function SettingsPage() {
                       </div>
                     </div>
 
-                    <div className="p-4 bg-slate-800/50 rounded-xl">
+                    <div className="p-4 bg-background rounded-xl">
                       <h4 className="font-medium mb-2">Data Export</h4>
                       <p className="text-slate-400 text-sm mb-4">
                         Download a copy of your data including quiz history, achievements, and progress.
                       </p>
                       <Button variant="outline" className="w-full" onClick={handleExport} loading={saving}>
-                        Export My Data
+                        <Download size={18} /> Export My Data
                       </Button>
                     </div>
                   </div>

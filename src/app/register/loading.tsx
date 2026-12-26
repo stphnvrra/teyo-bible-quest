@@ -1,5 +1,5 @@
-import { FaithLoader } from '@/components/ui/FaithLoader';
+import { RouteSkeleton } from '@/components/ui/RouteSkeleton';
 
 export default function Loading() {
-  return <FaithLoader fullScreen size="lg" message="Creating your account..." />;
+  return <RouteSkeleton shape="public" />;
 }

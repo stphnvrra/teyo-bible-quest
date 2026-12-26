@@ -1,0 +1,332 @@
+[
+  {
+    "size": "mobile",
+    "route": "/",
+    "url": "http://127.0.0.1:3100/",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "PLAY. LEARN. LEVEL UP IN GOD'S WORD!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/login",
+    "url": "http://127.0.0.1:3100/login",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "WELCOME BACK, PLAYER!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/register",
+    "url": "http://127.0.0.1:3100/register",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "JOIN THE QUEST!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/dashboard",
+    "url": "http://127.0.0.1:3100/dashboard",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Welcome back, Player 0!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/quiz",
+    "url": "http://127.0.0.1:3100/quiz",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "What did Solomon build?"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/matching",
+    "url": "http://127.0.0.1:3100/matching",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Connect the related items"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/daily",
+    "url": "http://127.0.0.1:3100/daily",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Today’s Scripture quest"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/achievements",
+    "url": "http://127.0.0.1:3100/achievements",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Achievements"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/leaderboard",
+    "url": "http://127.0.0.1:3100/leaderboard",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "TEYO LEADERBOARD"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/history",
+    "url": "http://127.0.0.1:3100/history",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "History"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "mobile",
+    "route": "/settings",
+    "url": "http://127.0.0.1:3100/settings",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Settings"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/",
+    "url": "http://127.0.0.1:3100/",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "PLAY. LEARN. LEVEL UP IN GOD'S WORD!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/login",
+    "url": "http://127.0.0.1:3100/login",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "WELCOME BACK, PLAYER!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/register",
+    "url": "http://127.0.0.1:3100/register",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "JOIN THE QUEST!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/dashboard",
+    "url": "http://127.0.0.1:3100/dashboard",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Welcome back, Player 0!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/quiz",
+    "url": "http://127.0.0.1:3100/quiz",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Who was the first king of Israel?"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/matching",
+    "url": "http://127.0.0.1:3100/matching",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Connect the related items"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/daily",
+    "url": "http://127.0.0.1:3100/daily",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Today’s Scripture quest"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/achievements",
+    "url": "http://127.0.0.1:3100/achievements",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Achievements"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/leaderboard",
+    "url": "http://127.0.0.1:3100/leaderboard",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "TEYO LEADERBOARD"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/history",
+    "url": "http://127.0.0.1:3100/history",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "History"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "tablet",
+    "route": "/settings",
+    "url": "http://127.0.0.1:3100/settings",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Settings"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/",
+    "url": "http://127.0.0.1:3100/",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "PLAY. LEARN. LEVEL UP IN GOD'S WORD!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/login",
+    "url": "http://127.0.0.1:3100/login",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "WELCOME BACK, PLAYER!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/register",
+    "url": "http://127.0.0.1:3100/register",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "JOIN THE QUEST!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/dashboard",
+    "url": "http://127.0.0.1:3100/dashboard",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Welcome back, Player 0!"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/quiz",
+    "url": "http://127.0.0.1:3100/quiz",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "What is the mystery of godliness?"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/matching",
+    "url": "http://127.0.0.1:3100/matching",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Connect the related items"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/daily",
+    "url": "http://127.0.0.1:3100/daily",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Today’s Scripture quest"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/achievements",
+    "url": "http://127.0.0.1:3100/achievements",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Achievements"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/leaderboard",
+    "url": "http://127.0.0.1:3100/leaderboard",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "TEYO LEADERBOARD"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/history",
+    "url": "http://127.0.0.1:3100/history",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "History"
+    ],
+    "overflow": false
+  },
+  {
+    "size": "desktop",
+    "route": "/settings",
+    "url": "http://127.0.0.1:3100/settings",
+    "title": "TEYO Bible Quest - Learn Scripture Through Play",
+    "heading": [
+      "Settings"
+    ],
+    "overflow": false
+  }
+]

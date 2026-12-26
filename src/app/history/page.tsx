@@ -1,12 +1,13 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
+import { useQuery } from '@tanstack/react-query';
+import { useAuth } from '@/components/providers/AuthProvider';
 import Link from 'next/link';
 import { AppShell } from '@/components/layout/app-shell';
-import { Button } from '@/components/ui/Button';
-import { Card, CardContent } from '@/components/ui/Card';
-import { Badge } from '@/components/ui/Badge';
-import { BookOpen, Target, ArrowLeft } from 'lucide-react';
+import { CollectionHero } from '@/components/ui/CollectionHero';
+import styles from '@/components/ui/collection-ui.module.css';
+import { BookOpen, Target, Clock3, Sparkles, History as HistoryIcon, CheckCircle2, CircleDashed } from 'lucide-react';
 import { formatRelativeTime } from '@/lib/utils';
 
 interface QuizSession {
@@ -34,299 +35,108 @@ interface MatchingSession {
 }
 
 export default function HistoryPage() {
-  const [quizSessions, setQuizSessions] = useState<QuizSession[]>([]);
-  const [matchingSessions, setMatchingSessions] = useState<MatchingSession[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [loadError, setLoadError] = useState('');
-  const [retry, setRetry] = useState(0);
+  const { user } = useAuth();
   const [activeTab, setActiveTab] = useState<'quizzes' | 'matching'>('quizzes');
   const [filterMode, setFilterMode] = useState<string>('all');
   const [filterDifficulty, setFilterDifficulty] = useState<string>('all');
-
-  useEffect(() => {
-    const fetchHistory = async () => {
-      setLoading(true);
-      setLoadError('');
-      try {
-        const [quizzesRes, matchingRes] = await Promise.all([
-          fetch('/api/user/history?type=quiz&limit=100'),
-          fetch('/api/user/history?type=matching&limit=100'),
-        ]);
-        
-        const quizzesData = await quizzesRes.json();
-        const matchingData = await matchingRes.json();
-        
-        if (!quizzesRes.ok || !matchingRes.ok || !quizzesData.success || !matchingData.success) throw new Error('History could not be loaded.');
-        if (quizzesData.success) setQuizSessions(quizzesData.data.map((q: Record<string, unknown>) => ({
-          id: q.id, mode: q.mode, topic: q.topic, difficulty: q.difficulty,
-          score: q.score ?? 0, totalQuestions: q.total_questions ?? q.totalQuestions ?? 0,
-          correctAnswers: q.correct_answers ?? q.correctAnswers ?? 0, xpEarned: q.xp_earned ?? q.xpEarned ?? 0,
-          startedAt: q.started_at ?? q.startedAt, completedAt: q.completed_at ?? q.completedAt ?? null,
-        } as unknown as QuizSession)));
-        if (matchingData.success) setMatchingSessions(matchingData.data.map((m: Record<string, unknown>) => ({
-          id: m.id, score: m.score ?? 0, pairsMatched: m.pairs_matched ?? m.pairsMatched ?? 0,
-          totalPairs: m.total_pairs ?? m.totalPairs ?? 0, timeSeconds: m.time_seconds ?? m.timeSeconds ?? 0,
-          xpEarned: m.xp_earned ?? m.xpEarned ?? 0, startedAt: m.started_at ?? m.startedAt,
-          completedAt: m.completed_at ?? m.completedAt ?? null,
-        } as unknown as MatchingSession)));
-      } catch (error) {
-        console.error('Failed to fetch history:', error);
-        setLoadError('History could not be loaded. Check your connection and try again.');
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchHistory();
-  }, [retry]);
-
-  const filteredQuizzes = quizSessions.filter(q => {
-    if (filterMode !== 'all' && q.mode !== filterMode) return false;
-    if (filterDifficulty !== 'all' && q.difficulty !== filterDifficulty) return false;
-    return true;
+  const history = useQuery({
+    queryKey: ['history', user?.id],
+    enabled: !!user,
+    queryFn: async ({ signal }) => {
+      const [quizzesRes, matchingRes] = await Promise.all([
+        fetch('/api/user/history?type=quiz&limit=100', { signal }),
+        fetch('/api/user/history?type=matching&limit=100', { signal }),
+      ]);
+      const quizzesData = await quizzesRes.json();
+      const matchingData = await matchingRes.json();
+      if (!quizzesRes.ok || !matchingRes.ok || !quizzesData.success || !matchingData.success) throw new Error('History could not be loaded. Check your connection and try again.');
+      const quizSessions: QuizSession[] = quizzesData.data.map((q: Record<string, unknown>) => ({
+        id: q.id, mode: q.mode, topic: q.topic, difficulty: q.difficulty,
+        score: q.score ?? 0, totalQuestions: q.total_questions ?? q.totalQuestions ?? 0,
+        correctAnswers: q.correct_answers ?? q.correctAnswers ?? 0, xpEarned: q.xp_earned ?? q.xpEarned ?? 0,
+        startedAt: q.started_at ?? q.startedAt, completedAt: q.completed_at ?? q.completedAt ?? null,
+      } as unknown as QuizSession));
+      const matchingSessions: MatchingSession[] = matchingData.data.map((m: Record<string, unknown>) => ({
+        id: m.id, score: m.score ?? 0, pairsMatched: m.pairs_matched ?? m.pairsMatched ?? 0,
+        totalPairs: m.total_pairs ?? m.totalPairs ?? 0, timeSeconds: m.time_seconds ?? m.timeSeconds ?? 0,
+        xpEarned: m.xp_earned ?? m.xpEarned ?? 0, startedAt: m.started_at ?? m.startedAt,
+        completedAt: m.completed_at ?? m.completedAt ?? null,
+      } as unknown as MatchingSession));
+      return { quizSessions, matchingSessions };
+    },
   });
+  const quizSessions = history.data?.quizSessions ?? [];
+  const matchingSessions = history.data?.matchingSessions ?? [];
+  const loading = history.isPending;
+  const loadError = history.error?.message || '';
 
-  const filteredMatching = filterMode === 'all' || filterMode === 'matching'
-    ? matchingSessions
-    : [];
-
-  if (loading) {
-    return (
-      <main className="min-h-screen bg-background flex items-center justify-center p-4">
-        <div className="animate-spin rounded-full h-12 w-12 border-4 border-primary border-t-transparent" role="status" aria-label="Loading history" />
-      </main>
-    );
-  }
-
-  if (loadError) return <AppShell><main className="page-container">
-    <div className="quest-panel">
-      <h1 className="text-xl font-bold">History unavailable</h1>
-      <p role="alert" className="my-3">{loadError}</p>
-      <button className="quest-action" onClick={() => setRetry(n => n + 1)}>Try again</button>
-    </div>
-  </main></AppShell>;
-
-  // Render quizzes tab
-  const renderQuizzes = () => {
-    if (filteredQuizzes.length === 0) {
-      return (
-        <div className="text-center py-12">
-          <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-slate-800/50 mb-4">
-            <svg className="w-8 h-8 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253v-13Z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0Z" /></svg>
-          </div>
-          <h3 className="text-xl font-medium mb-2">No quiz sessions yet</h3>
-          <p className="text-slate-400 mb-6">Start your first quiz to see your history here!</p>
-          <Link href="/quiz">
-            <Button>
-              <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253v-13Z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0Z" /></svg>
-              Start a Quiz
-            </Button>
-          </Link>
-        </div>
-      );
-    }
-
-    return (
-      <div className="space-y-3">
-        {filteredQuizzes.map((session) => (
-          <Card key={session.id} className="game-card">
-            <CardContent className="p-4">
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-                <div className="flex items-center gap-4 min-w-0">
-                  <div className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-blue-600 flex-shrink-0">
-                    <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253v-13Z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0Z" /></svg>
-                  </div>
-                  <div className="min-w-0">
-                    <div className="flex items-center gap-2 mb-1">
-                      <h4 className="font-medium truncate">{session.mode === 'quiz' ? 'Quiz' : session.mode}</h4>
-                      {session.topic && (
-                        <Badge variant="primary" className="text-xs">{session.topic}</Badge>
-                      )}
-                      {session.difficulty && (
-                        <Badge 
-                          variant={session.difficulty === 'hard' ? 'danger' : session.difficulty === 'medium' ? 'warning' : 'success'} 
-                          className="text-xs"
-                        >
-                          {session.difficulty}
-                        </Badge>
-                      )}
-                    </div>
-                    <p className="text-slate-400 text-sm truncate">
-                      {session.correctAnswers}/{session.totalQuestions} correct • {session.score}% • +{session.xpEarned} XP
-                    </p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-4 text-slate-500 text-sm">
-                  <span className="flex items-center gap-1">
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                    +{session.xpEarned} XP
-                  </span>
-                  <span className="flex items-center gap-1">
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                    {session.completedAt ? formatRelativeTime(session.completedAt) : formatRelativeTime(session.startedAt)}
-                  </span>
-                  {session.difficulty && (
-                    <Badge 
-                      variant={session.difficulty === 'hard' ? 'danger' : session.difficulty === 'medium' ? 'warning' : 'success'} 
-                      className="text-xs"
-                    >
-                      {session.difficulty}
-                    </Badge>
-                  )}
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
-    );
-  };
-
-  // Render matching tab
-  const renderMatching = () => {
-    if (filteredMatching.length === 0) {
-      return (
-        <div className="text-center py-12">
-          <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-slate-800/50 mb-4">
-            <svg className="w-8 h-8 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
-          </div>
-          <h3 className="text-xl font-medium mb-2">No matching games yet</h3>
-          <p className="text-slate-400 mb-6">Play your first matching game to see your history!</p>
-          <Link href="/matching">
-            <Button>
-              <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
-              Play Matching
-            </Button>
-          </Link>
-        </div>
-      );
-    }
-
-    return (
-      <div className="space-y-3">
-        {filteredMatching.map((session) => (
-          <Card key={session.id} className="game-card">
-            <CardContent className="p-4">
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-                <div className="flex items-center gap-4 min-w-0">
-                  <div className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-purple-500 to-purple-600 flex-shrink-0">
-                    <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
-                  </div>
-                  <div className="min-w-0">
-                    <h4 className="font-medium">Match Pairs</h4>
-                    <p className="text-slate-400 text-sm">
-                      {session.pairsMatched}/{session.totalPairs} pairs • {session.score}% • +{session.xpEarned} XP
-                    </p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-4 text-slate-500 text-sm">
-                  <span className="flex items-center gap-1">
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                    +{session.xpEarned} XP
-                  </span>
-                  <span className="flex items-center gap-1">
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                    {formatRelativeTime(session.completedAt || session.startedAt)}
-                  </span>
-                  <span className="flex items-center gap-1">
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                    {Math.floor(session.timeSeconds / 60)}:{String(session.timeSeconds % 60).padStart(2, '0')}
-                  </span>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
-    );
-  };
-
+  const filteredQuizzes = quizSessions.filter(q =>
+    (filterMode === 'all' || q.mode === filterMode) &&
+    (filterDifficulty === 'all' || q.difficulty === filterDifficulty)
+  );
+  const filteredMatching = matchingSessions;
+  const sessions = activeTab === 'quizzes' ? filteredQuizzes : filteredMatching;
   return (
     <AppShell>
-      <main className="page-container">
-        {/* Header */}
-        <div className="mb-8">
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-              <div>
-                <h1 className="font-display text-3xl font-bold text-text-primary">History</h1>
-                <p className="text-text-secondary mt-1">Track your progress and review past sessions</p>
-              </div>
-              <Link href="/dashboard" className="hidden sm:block">
-                <Button variant="secondary">
-                  <ArrowLeft className="w-4 h-4 mr-2" />
-                  Back to Dashboard
-                </Button>
-              </Link>
-            </div>
-
-          {/* Tabs */}
-          <div className="flex gap-2 mb-6" role="tablist" aria-label="Session types">
-            <button
-              role="tab"
-              aria-selected={activeTab === 'quizzes'}
-              onClick={() => setActiveTab('quizzes')}
-              className={`px-4 py-2 rounded-md text-sm font-semibold transition-colors touch-target flex items-center gap-2 ${
-                activeTab === 'quizzes'
-                  ? 'bg-primary/20 text-blue-300 border border-primary/40'
-                  : 'text-text-secondary hover:text-text-primary hover:bg-surface border border-transparent'
-              }`}
-            >
-              <BookOpen className="w-4 h-4" aria-hidden="true" />
-              Quizzes ({filteredQuizzes.length})
-            </button>
-            <button
-              role="tab"
-              aria-selected={activeTab === 'matching'}
-              onClick={() => setActiveTab('matching')}
-              className={`px-4 py-2 rounded-md text-sm font-semibold transition-colors touch-target flex items-center gap-2 ${
-                activeTab === 'matching'
-                  ? 'bg-brand-purple/20 text-purple-300 border border-brand-purple/40'
-                  : 'text-text-secondary hover:text-text-primary hover:bg-surface border border-transparent'
-              }`}
-            >
-              <Target className="w-4 h-4" aria-hidden="true" />
-              Matching ({filteredMatching.length})
-            </button>
+      <main className="page-container space-y-5">
+        <CollectionHero eyebrow="Player journal" title="History" description="Review your previous quests and see how your skills are growing." icon={HistoryIcon} />
+        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+          <div className={styles.tabs} aria-label="Session types">
+            {([
+              { id: 'quizzes', label: 'Quizzes', icon: BookOpen },
+              { id: 'matching', label: 'Matching', icon: Target },
+            ] as const).map(tab => (
+              <button key={tab.id} type="button" aria-pressed={activeTab === tab.id}
+                onClick={() => setActiveTab(tab.id)} className={styles.tab + ' ' + (activeTab === tab.id ? 'selected' : '')}
+>
+                <tab.icon size={18} aria-hidden="true" /> {tab.label}
+              </button>
+            ))}
           </div>
-
-          {/* Filters */}
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="flex items-center gap-2">
-              <label htmlFor="filter-mode" className="text-sm text-text-muted">Mode:</label>
-              <select
-                id="filter-mode"
-                value={filterMode}
-                onChange={(e) => setFilterMode(e.target.value)}
-                className="bg-surface border border-border rounded-md px-3 py-2 text-sm text-text-primary focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/30"
-              >
-                <option value="all">All Modes</option>
-                <option value="quiz">Quiz</option>
-                <option value="daily_challenge">Daily Challenge</option>
-                <option value="practice_mistakes">Practice Mistakes</option>
-                <option value="matching">Matching</option>
+          {activeTab === 'quizzes' && <div className="flex flex-wrap gap-3">
+            <label className="text-sm font-semibold text-text-secondary">Mode
+              <select value={filterMode} onChange={e => setFilterMode(e.target.value)} className="block mt-1 rounded-xl border border-border bg-surface px-3 py-2 min-h-11">
+                <option value="all">All modes</option><option value="quiz">Quiz</option>
+                <option value="daily_challenge">Daily challenge</option><option value="practice_mistakes">Practice mistakes</option>
               </select>
-            </div>
-            <div className="flex items-center gap-2">
-              <label htmlFor="filter-difficulty" className="text-sm text-text-muted">Difficulty:</label>
-              <select
-                id="filter-difficulty"
-                value={filterDifficulty}
-                onChange={(e) => setFilterDifficulty(e.target.value)}
-                className="bg-surface border border-border rounded-md px-3 py-2 text-sm text-text-primary focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/30"
-              >
-                <option value="all">All Difficulties</option>
-                <option value="easy">Easy</option>
-                <option value="medium">Medium</option>
-                <option value="hard">Hard</option>
+            </label>
+            <label className="text-sm font-semibold text-text-secondary">Difficulty
+              <select value={filterDifficulty} onChange={e => setFilterDifficulty(e.target.value)} className="block mt-1 rounded-xl border border-border bg-surface px-3 py-2 min-h-11">
+                <option value="all">All levels</option><option value="easy">Easy</option>
+                <option value="medium">Medium</option><option value="hard">Hard</option>
               </select>
-            </div>
-          </div>
+            </label>
+          </div>}
         </div>
-
-        {/* Sessions List */}
-        <div className="space-y-4">
-          {activeTab === 'quizzes' ? renderQuizzes() : renderMatching()}
-        </div>
+        {loading ? <div className="ui-skeleton h-24" role="status" aria-label="Loading history" /> :
+          loadError && !history.data ? <section className={styles.empty} role="alert">
+            <p>{loadError}</p><button className={styles.link} onClick={() => void history.refetch()}>Try again</button>
+          </section> : sessions.length === 0 ? <section className={styles.empty}>
+            <div className={styles.emptyIcon}><HistoryIcon size={26} /></div>
+            <h2 className="font-display text-xl font-bold">No sessions to show</h2>
+            <p className="text-text-secondary my-2">Try another filter or start a new game.</p>
+            <Link className={styles.link} href={activeTab === 'quizzes' ? '/quiz' : '/matching'}>
+              {activeTab === 'quizzes' ? <BookOpen size={18} /> : <Target size={18} />} Start playing
+            </Link>
+          </section> : <section className="grid gap-3 xl:grid-cols-2" aria-label="Game sessions">
+            {sessions.map(session => (
+              <article key={session.id} className={styles.record + ' ui-enter'}>
+                <div className={styles.tile}>{activeTab === 'quizzes' ? <BookOpen size={22} /> : <Target size={22} />}</div>
+                <div className={styles.recordBody}>
+                  <h3>{'mode' in session ? (session.mode === 'quiz' ? 'Bible quiz' : session.mode.replaceAll('_', ' ')) : 'Match pairs'}</h3>
+                  <p>{'correctAnswers' in session ? `${session.correctAnswers}/${session.totalQuestions} correct` : `${session.pairsMatched}/${session.totalPairs} pairs`} · {session.score}%</p>
+                  <div className={styles.recordMeta + ' mt-2'}>
+                    <span className={styles.chip}><Sparkles size={13} /> +{session.xpEarned} XP</span>
+                    <span className="text-xs text-text-secondary flex items-center gap-1"><Clock3 size={13} /> {formatRelativeTime(session.completedAt || session.startedAt)}</span>
+                  </div>
+                </div>
+                <span className="text-xs text-text-secondary flex items-center gap-1">
+                  {session.completedAt ? <CheckCircle2 size={16} /> : <CircleDashed size={16} />}
+                  {session.completedAt ? 'Complete' : 'In progress'}
+                </span>
+              </article>
+            ))}
+          </section>}
       </main>
     </AppShell>
   );

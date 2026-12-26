@@ -39,14 +39,12 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: '/favicon.ico',
-    shortcut: '/favicon-16x16.png',
-    apple: '/apple-touch-icon.png',
   },
   manifest: '/site.webmanifest',
 };
 
 export const viewport: Viewport = {
-  themeColor: '#FFD43B',
+  themeColor: '#EEF2F7',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
