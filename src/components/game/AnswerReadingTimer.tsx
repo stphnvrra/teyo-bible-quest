@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import styles from './play.module.css';
 
 export function useReadingTimer(questionId: string | null) {
   const deadline = useRef(0);
@@ -21,8 +20,4 @@ export function useReadingTimer(questionId: string | null) {
   }, [questionId]);
   const seconds = questionId ? (tick?.id === questionId ? tick.seconds : 3) : 3;
   return { seconds, ready: seconds === 0, canAdvance: () => !!questionId && Date.now() >= deadline.current && deadline.current > 0 };
-}
-
-export function ReadingProgress({ seconds }: { seconds: number }) {
-  return <div className={styles.readingTrack} aria-hidden="true"><span style={{ width: `${(3 - seconds) / 3 * 100}%` }} /></div>;
 }
