@@ -4,6 +4,7 @@ import { useGameAudio } from '@/hooks/use-game-audio';
 import { Button } from '@/components/ui/Button';
 import { Separator } from '@/components/ui/Separator';
 import { Volume2, X } from 'lucide-react';
+import { useAmbientMusic } from '@/components/providers/AmbientMusicProvider';
 
 interface AudioSettingsPanelProps {
   className?: string;
@@ -15,6 +16,7 @@ interface AudioSettingsPanelProps {
  * Provides controls for sound effects toggle, volume slider, and mute toggle
  */
 export function AudioSettingsPanel({ className = '', onClose }: AudioSettingsPanelProps) {
+  const music = useAmbientMusic();
   const { 
     volume, 
     enabled, 
@@ -72,6 +74,39 @@ export function AudioSettingsPanel({ className = '', onClose }: AudioSettingsPan
             >
               <span className={`pointer-events-none inline-block h-5 w-5 rounded-full bg-white shadow transition-transform motion-reduce:transition-none ${enabled ? 'translate-x-7' : 'translate-x-1'}`} />
             </button>
+          </div>
+
+          <Separator className="my-4" />
+
+          <div className="space-y-3">
+            <div className="flex items-center justify-between gap-4">
+              <div>
+                <p className="font-medium">Background Music</p>
+                <p className="text-sm text-text-secondary">Play the ambient soundtrack throughout the site and games.</p>
+              </div>
+              <button
+                type="button"
+                role="switch"
+                aria-label="Background music"
+                aria-checked={music.playing}
+                onClick={music.toggle}
+                className={`relative inline-flex h-8 w-14 flex-shrink-0 cursor-pointer items-center rounded-full border-2 border-border focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${music.playing ? 'bg-primary' : 'bg-background-tertiary'}`}
+              >
+                <span className={`pointer-events-none inline-block h-5 w-5 rounded-full bg-white shadow ${music.playing ? 'translate-x-7' : 'translate-x-1'}`} />
+              </button>
+            </div>
+            <label className="flex items-center justify-between text-sm" htmlFor="ambient-music-volume">
+              Music volume <span>{Math.round(music.volume * 100)}%</span>
+            </label>
+            <input
+              id="ambient-music-volume"
+              type="range"
+              min="0"
+              max="100"
+              value={Math.round(music.volume * 100)}
+              onChange={(event) => music.setVolume(Number(event.target.value) / 100)}
+              className="w-full cursor-pointer accent-primary"
+            />
           </div>
 
           <Separator className="my-4" />
