@@ -184,16 +184,11 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 }
 
 .heroAttempt { margin-top: .9rem; max-width: 25rem; font-size: .95rem; font-weight: 700; color: #ffe6a1; }
-.attemptTrack { height: .42rem; overflow: hidden; border-radius: 1rem; background: #e9dfc5; margin-top: .45rem; }
-.attemptTrack span { display: block; height: 100%; border-radius: inherit; background: #d9a514; transition: width .4s ease; }
-.heroAttempt .attemptTrack { background: rgb(255 255 255 / 25%); }
-.heroAttempt .attemptTrack span { background: #ffd447; }
 .modeCard[data-mode="quiz"], .modeCard[data-mode="matching"], .modeCard[data-mode="practice"] { border-top-color: #d9a514; }
 .modeCard .icon { color: #805507; background: #fff0b9; }
 .levelTag { font-size: .8rem; font-weight: 800; color: #805507; background: #fff0b9; padding: .2rem .6rem; border-radius: 1rem; }
 .modeMeta { color: #52627a; font-size: .85rem; text-transform: capitalize; }
 .cardAttempt { width: 100%; font-size: .86rem; font-weight: 700; color: #52627a; }
-@media (prefers-reduced-motion: reduce) { .attemptTrack span { transition: none; } }
 .auth .authGrid,.page .panel,.panel,.hero,.card,.stat {border:var(--game-stroke);border-radius:16px;box-shadow:var(--game-panel);}
 .auth .authForm,.panel,.card {background:#fffcf4;}
 .auth .authForm input:not([type=file]) {border:var(--game-stroke);border-radius:10px;background:white;font-size:1rem;color:var(--game-ink);}

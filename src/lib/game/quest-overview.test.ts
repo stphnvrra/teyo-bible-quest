@@ -27,4 +27,13 @@ describe('saved quest navigation', () => {
     expect(attemptLabel(matching)).toBe('3/6 pairs matched');
     expect(attemptHref('quiz', 1, quiz)).toContain('attempt=quiz-id');
   });
+
+  it('continues the last completed mode before older saved games in other modes', () => {
+    const matching = { sessionId: 'match-id', mode: 'matching' as const, level: 1, answered: 0, total: 6, updatedAt: '2026-01-01T10:00:00Z' };
+    const overview: QuestOverview = { ...base, modes: [{ ...base.modes[0], level: 2 }, base.modes[1]],
+      attempts: [matching], lastCompletedMode: 'quiz', lastCompletedAt: '2026-01-02T10:00:00Z' };
+    expect(homeAction(overview)).toMatchObject({ label: 'Continue to Level 2', href: '/quiz?level=2&mode=quiz' });
+    expect(modeAction(base.modes[1], overview.attempts).label).toBe('Resume');
+    expect(homeAction({ ...overview, attempts: [{ ...matching, updatedAt: '2026-01-03T10:00:00Z' }] })?.label).toBe('Resume');
+  });
 });
