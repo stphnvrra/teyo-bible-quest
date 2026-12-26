@@ -40,7 +40,7 @@ export default function LandingPage() {
               <Link href="/login" className={styles.secondary}>Log in <ArrowRight size={18} aria-hidden="true" /></Link>
             </div>
           </div>
-          <Image className={styles.heroArt} src="/assets/illustrations/scripture-reward.webp" alt="" width={380} height={250} priority />
+          <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} priority />
         </section>
         <section id="modes" className={styles.section}>
           <p className={styles.kicker}><Gamepad2 size={17} aria-hidden="true" /> Explore</p>

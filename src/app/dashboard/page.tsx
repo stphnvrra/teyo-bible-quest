@@ -199,7 +199,7 @@ export default function DashboardPage() {
               <Link href="/daily" className={styles.secondary}><CalendarDays size={18} aria-hidden="true" /> Daily challenge</Link>
             </div>
           </div>
-          <Image className={styles.heroArt} src="/assets/illustrations/scripture-reward.webp" alt="" width={380} height={250} />
+          <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />
         </section>
 
         <div className={styles.dashGrid}>

@@ -1,0 +1,13 @@
+.guide { position: fixed; z-index: 35; right: max(1rem, env(safe-area-inset-right)); bottom: 1rem; display: flex; align-items: flex-end; flex-direction: column; gap: .6rem; }
+.toggle { width: 54px; height: 54px; overflow: hidden; border-radius: 50%; background: #fff1ce; border: 2px solid #d9a534; box-shadow: 0 3px 12px #17264a30; cursor: pointer; }
+.portrait { width: 100%; height: auto; transform: translateY(-3%); }
+.message { position: relative; display: flex; align-items: center; gap: .75rem; max-width: min(310px, calc(100vw - 2rem)); padding: .8rem 2rem .8rem .8rem; background: #fff; color: #17264a; border: 1px solid #d3dde9; border-radius: 18px; box-shadow: 0 8px 24px #17264a26; }
+.message strong { font-weight: 800; }
+.message p { font-size: .875rem; line-height: 1.45; margin-top: .25rem; }
+.figure { width: 65px; height: 98px; object-fit: contain; flex-shrink: 0; }
+.close { position: absolute; top: .3rem; right: .3rem; padding: .35rem; border-radius: 50%; cursor: pointer; }
+.toggle:focus-visible, .close:focus-visible { outline: 3px solid #246bc2; outline-offset: 3px; }
+@media (max-width: 767px) { .guide { bottom: calc(5.5rem + env(safe-area-inset-bottom)); } }
+@media (prefers-reduced-motion: no-preference) { .message { animation: appear .18s ease-out; } }
+@keyframes appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.portrait { height: 100%; object-fit: cover; transform: none; }

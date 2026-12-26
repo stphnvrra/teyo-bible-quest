@@ -28,7 +28,7 @@ export default function DailyChallengePage() {
               <Link href="/quiz?mode=daily_challenge&count=10" prefetch={false} className={styles.primary}>Start daily challenge</Link>
             )}
           </div>
-          <Image className={styles.heroArt} src="/assets/illustrations/scripture-reward.webp" alt="" width={380} height={250} />
+          <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />
         </section>
         <section className={styles.panel}>
           <h2 className={styles.cardTitle}>Challenge details</h2>
