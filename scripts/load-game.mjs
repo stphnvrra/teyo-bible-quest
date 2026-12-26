@@ -18,6 +18,8 @@ try {
     const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
     const page = await context.newPage();
     const pending = new Map();
+    let phase = "login";
+    let closing = false;
     page.on('request', req => { if (new URL(req.url()).pathname.startsWith('/api/')) pending.set(req, performance.now()); });
     page.on('requestfinished', async req => {
       if (!pending.has(req)) return;
@@ -26,7 +28,10 @@ try {
       pending.delete(req);
     });
     page.on('requestfailed', req => {
-      if (pending.has(req)) { failures.push({ player: index + 1, kind: 'network' }); pending.delete(req); }
+      if (pending.has(req)) {
+        if (!closing && !/abort|cancel/i.test(req.failure()?.errorText || '')) failures.push({ player: index + 1, kind: 'network', path: new URL(req.url()).pathname });
+        pending.delete(req);
+      }
     });
     try {
       await page.goto(new URL('/login', base).href);
@@ -34,6 +39,7 @@ try {
       await page.locator('input[type=password]').first().fill(account.password);
       await page.getByRole('button', { name: /start playing|log in/i }).click();
       await page.waitForURL('**/dashboard', { timeout: 30000 });
+      phase = 'quiz';
       await page.goto(new URL('/quiz', base).href);
       let finished = false;
       for (let n = 0; n < 50; n++) {
@@ -47,6 +53,8 @@ try {
         if (final) { finished = true; break; }
       }
       if (!finished) throw new Error('Quiz did not finish');
+      await page.getByRole('heading', { name: 'Quiz complete!' }).waitFor({ timeout: 30000 });
+      phase = 'matching';
       await page.goto(new URL('/matching', base).href);
       const left = page.getByTestId('match-left');
       const right = page.getByTestId('match-right');
@@ -62,15 +70,18 @@ try {
           const body = await response.json();
           if (!body.success) throw new Error('Match request failed');
           await page.getByRole('status').filter({ hasText: body.data.matched ? 'Matched!' : 'Not quite' }).waitFor({ timeout: 20000 });
-          if (body.data.matched) break;
+          await page.waitForFunction(() => !document.querySelector('[data-testid="match-left"]:disabled:not(.is-correct)'), { timeout: 20000 });
+          if (body.data.matched) { await left.nth(i).waitFor({ state: 'visible' }); break; }
         }
       }
       await page.getByRole('button', { name: 'Finish game' }).click({ timeout: 20000 });
+      await page.getByRole('heading', { name: 'Pairs complete!' }).waitFor({ timeout: 30000 });
+      phase = 'navigation';
       await page.goto(new URL('/leaderboard', base).href);
       await page.goto(new URL('/history', base).href);
     } catch (error) {
-      failures.push({ player: index + 1, kind: error.name });
-    } finally { await context.close(); }
+      failures.push({ player: index + 1, phase, kind: error.name, detail: String(error.message).split('\n')[0].slice(0, 160) });
+    } finally { closing = true; await context.close(); }
   }));
 } finally { await browser.close(); }
 const times = samples.map(s => s.ms).sort((a,b) => a-b);

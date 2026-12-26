@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, Suspense } from 'react';
+import { useEffect, useState, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -11,13 +11,17 @@ import { Input } from '@/components/ui/Input';
 function LoginForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const redirectTo = searchParams.get('redirect') || '/dashboard';
+  const requestedRedirect = searchParams.get('redirect') || '';
+  const redirectTo = requestedRedirect.startsWith('/') && !requestedRedirect.startsWith('//') && !requestedRedirect.includes('\\')
+    ? requestedRedirect : '/dashboard';
 
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+  const [ready, setReady] = useState(false);
+  useEffect(() => { queueMicrotask(() => setReady(true)); }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -86,6 +90,7 @@ function LoginForm() {
           <div className="space-y-4">
             <div className="relative">
               <Input
+                disabled={!ready || loading}
                 label="Username"
                 type="text"
                 value={username}
@@ -99,6 +104,7 @@ function LoginForm() {
 
             <div className="relative">
               <Input
+                disabled={!ready || loading}
                 label="Password"
                 type={showPassword ? 'text' : 'password'}
                 value={password}
@@ -122,7 +128,7 @@ function LoginForm() {
             type="submit"
             fullWidth
             size="lg"
-            disabled={loading}
+            disabled={!ready || loading}
             className="bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] border-2 border-[#17264A] shadow-[0_4px_0_#17264A] active:translate-y-0.5 font-display text-base"
           >
             <Play className="w-4 h-4 mr-2 fill-current" aria-hidden="true" />
