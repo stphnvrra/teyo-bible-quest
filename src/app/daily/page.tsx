@@ -37,17 +37,17 @@ export default function DailyChallengePage() {
         <Link href="/dashboard" className={styles.cardLink}><ArrowLeft size={17} aria-hidden="true" /> Dashboard</Link>
         <section className={`${styles.hero} ${styles.dashboardHero}`}>
           <div className={styles.heroContent}>
-            <p className={styles.kicker}><CalendarDays size={16} aria-hidden="true" /> Daily challenge</p>
-            <h1 className={styles.heroTitle}>Today’s Scripture quest</h1>
-            <p className={styles.heroText}>A fresh set of ten Bible questions awaits. Learn from each answer and build your daily streak.</p>
+            <p className={styles.kicker}><CalendarDays size={16} aria-hidden="true" /> {new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'UTC'})} · UTC</p>
+            <h1 className={styles.heroTitle}>{completion ? 'Challenge Complete' : 'Daily Challenge'}</h1>
+            <p className={styles.heroText}>{completion ? `${completion.score}% · +${completion.xpEarned} XP` : '10 Bible questions'}</p>
             {completion ? (
-              <Link href="/history" className={styles.primary}><CheckCircle2 size={18} aria-hidden="true" /> Completed · View history</Link>
+              <Link href="/history" className={styles.primary}><CheckCircle2 size={18} aria-hidden="true" /> View History</Link>
             ) : dailyAttempt ? (
-              <Link href={attemptHref('daily_challenge', dailyAttempt.level, dailyAttempt)} prefetch={false} className={styles.primary}>Resume daily challenge · {dailyAttempt.answered}/{dailyAttempt.total}</Link>
+              <Link href={attemptHref('daily_challenge', dailyAttempt.level, dailyAttempt)} prefetch={false} className={styles.primary}>Resume Challenge · {dailyAttempt.answered}/{dailyAttempt.total}</Link>
             ) : progress.isError || quests.isError ? (
               <button className={styles.primary} onClick={() => { void progress.refetch(); void quests.refetch(); }}>Retry loading progress</button>
             ) : !progress.data || !quests.data ? <p role="status">Loading daily progress…</p> : (
-              <Link href={`/quiz?mode=daily_challenge&level=${nextLevel}`} prefetch={false} className={styles.primary}>Start daily challenge · Level {nextLevel}</Link>
+              <Link href={`/quiz?mode=daily_challenge&level=${nextLevel}`} prefetch={false} className={styles.primary}>Start Challenge · Level {nextLevel}</Link>
             )}
           </div>
           <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />

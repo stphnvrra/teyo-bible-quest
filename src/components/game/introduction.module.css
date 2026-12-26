@@ -20,3 +20,14 @@
 .content a, .skip { text-decoration: underline; width: fit-content; }
 .welcome { max-width: 560px; display: grid; gap: 18px; padding: 36px; border: 2px solid #17264a; border-radius: 24px; background: #fffdf7; }
 @media (max-width: 760px) { .card { grid-template-columns: 1fr; } .art { min-height: 190px; } }
+
+.actions .primary, .topics button[aria-pressed=true] {
+  background: #ffd43b;
+  color: var(--game-ink);
+  border: var(--game-stroke);
+  box-shadow: 0 4px var(--game-ink);
+}
+.actions .primary:active, .topics button:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px var(--game-ink);
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEYO Bible Quest • Frontend comparison</title>
+<style>
+body{margin:0 auto;padding:1rem;max-width:1320px;background:#fff8df;color:#17264a;font:16px/1.5 system-ui}
+nav{position:sticky;top:0;background:#fff8df;padding:.6rem 0;display:flex;flex-wrap:wrap;gap:.5rem}
+select,img{border:2px solid #17264a;border-radius:12px;box-shadow:0 4px #17264a}
+select{font:inherit;font-weight:700;padding:.6rem;background:#ffd43b;color:inherit}
+main{display:flex;gap:1rem}figure{margin:0;min-width:0;flex:1}figcaption{font-weight:700;margin:1rem 0}
+img{width:100%;max-width:var(--width);box-sizing:border-box}a{color:inherit}
+@media(max-width:650px){main{display:block}}
+</style>
+<h1>TEYO Bible Quest</h1>
+<p>Choose a screen and size. Open either image for full resolution. Public originals come from Vercel. Signed-in originals use the local baseline. Updated screens use local test accounts. Scores and progress can differ between captures.</p>
+<nav>
+<select aria-label="Screen" id="screenName">
+<option value="quiz">Bible Trivia</option><option value="matching">Match Pairs</option>
+<option value="dashboard">Dashboard</option><option value="home">Home</option>
+<option value="login">Login</option><option value="register">Sign up</option>
+<option value="daily">Daily Challenge</option><option value="leaderboard">Leaderboard</option>
+<option value="achievements">Achievements</option><option value="history">History</option>
+<option value="settings">Settings</option>
+<option value="correct">Correct feedback</option><option value="incorrect">Incorrect feedback</option>
+<option value="results">Results</option>
+</select>
+<select aria-label="Viewport" id="viewport"><option value="mobile">Mobile · 390</option><option value="tablet">Tablet · 768</option><option value="desktop">Desktop · 1440</option></select>
+</nav><main></main>
+<script>
+const page = document.querySelector('#screenName'), size = document.querySelector('#viewport');
+function draw(){
+ const versions=['correct','incorrect','results'].includes(page.value)?['After']:['Before','After'];
+ document.querySelector('main').innerHTML=versions.map(label=>{
+ const path=label.toLowerCase()+'/'+size.value+'-'+page.value+'.png';
+ return '<figure><figcaption>'+label+'</figcaption><a href="'+path+'"><img src="'+path+'" alt="'+label+' '+page.selectedOptions[0].text+'" style="--width:'+({mobile:390,tablet:768,desktop:1440})[size.value]+'px"></a></figure>';
+ }).join('');
+}
+page.onchange=size.onchange=draw;
+draw();
+</script></html>

@@ -212,15 +212,15 @@ function Quiz() {
   return (
     <PlayFrame kind="quiz" title={modeName[gameMode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} reward={reward} earned={earned} current={index + 1} total={session.questions.length} confirmExit saving={busy || pendingChoice !== null}>
       <section className={styles.panel}>
-        <div className={styles.eyebrow}><BookOpen size={16} aria-hidden="true" className="inline-block mr-1" /> {question.type.replace('_', ' ')}</div>
+
         <h1 ref={questionHeading} tabIndex={-1} className={styles.question}>{displayQuestion(question.question)}</h1>
-        <div className={`${styles.choices} ${styles.quizChoices}`} role="group" aria-label="Answer choices">
+        <div className={`${styles.choices} ${styles.quizChoices} ${options.some(o => o.text.length > 45) ? styles.single : ''}`} role="group" aria-label="Answer choices">
           {options.map((option, i) => {
             const correct = !!answer && String(answer.feedback.correctAnswerId) === option.id;
             const wrong = !!answer && answer.selected === option.id && !correct;
             return (
               <button key={option.id} type="button"
-                className={[styles.choice, correct && styles.correct, wrong && styles.wrong].filter(Boolean).join(' ')}
+                className={[styles.choice, pendingChoice === option.id && styles.selected, correct && styles.correct, wrong && styles.wrong].filter(Boolean).join(' ')}
                 data-testid="quiz-answer" disabled={!!answer || busy || pendingChoice !== null} onClick={() => submit(option.id)}>
                 <span className={styles.letter}>{String.fromCharCode(65 + i)}</span>
                 <span className={styles.choiceText}>{option.text}</span>
@@ -237,9 +237,9 @@ function Quiz() {
           {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={() => submit(pendingChoice)}>Retry saving answer</button>}
         </div>}
         {answer && <div className={styles.feedback + " " + (answer.feedback.isCorrect ? styles.feedbackCorrect : styles.feedbackWrong)} data-xp-source role="status" aria-live="polite">
-          <h2>{answer.feedback.isCorrect ? 'Correct!' : 'Keep learning'}</h2>
+          <h2>{answer.feedback.isCorrect ? 'Correct!' : 'Incorrect'}</h2>
           {answer.feedback.isCorrect && answer.feedback.xpEarned > 0 && <p className={`${styles.reward} ${styles.appear}`}><Sparkles size={16} aria-hidden="true" /> +{answer.feedback.xpEarned} XP</p>}
-          {<p>Correct answer: {options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId}</p>}
+          {!answer.feedback.isCorrect && <p>Correct answer: {options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId}</p>}
           <p className="mt-2">{answer.feedback.explanation}</p>
           <p className="mt-2 text-sm font-semibold">{answer.feedback.scriptureReference}{answer.feedback.translation && ` · ${answer.feedback.translation}`}</p>
         </div>}

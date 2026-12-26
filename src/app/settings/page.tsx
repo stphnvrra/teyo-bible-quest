@@ -24,7 +24,9 @@ interface ProfileData {
 
 interface UserData {
   profile: ProfileData;
-  stats: Record<string, unknown> | null;
+  stats: { totalXp:number; level:number; currentStreak:number; accuracy:number } | null;
+  achievements?: unknown[];
+  levelProgress?: { progressPercent:number };
 }
 
 export default function SettingsPage() {
@@ -195,6 +197,19 @@ export default function SettingsPage() {
       <main className="page-container space-y-5">
         <CollectionHero eyebrow="Player preferences" title="Settings" description="Manage your profile, sound and account." icon={Shield} />
         <div className="space-y-5">
+          {activeTab === 'profile' && userData?.stats && <section className={styles.record}>
+            <span className={styles.tile}><User aria-hidden="true" /></span>
+            <div className={styles.recordBody}>
+              <h2 className="font-display font-bold text-xl">{userData.profile.displayName || userData.profile.username}</h2>
+              <div className={styles.profileStats}>
+                <span>Level {userData.stats.level} · {userData.stats.totalXp} XP</span>
+                {userData.levelProgress && <progress aria-label="Level progress" max={100} value={userData.levelProgress.progressPercent} />}
+                <span>{userData.stats.currentStreak} day streak</span><span>{userData.stats.accuracy}% accuracy</span>
+                <span>{userData.achievements?.length ?? 0} badges</span>
+              </div>
+              <button className={styles.link} onClick={() => document.getElementById('edit-player-name')?.focus()}>Edit Profile</button>
+            </div>
+          </section>}
           {/* Tabs */}
           <div className={styles.tabs + ' ' + styles.settingsTabs} aria-label="Settings sections">
             {[
@@ -256,7 +271,7 @@ export default function SettingsPage() {
                     <div>
                       <Input
                         label="Display Name"
-                        value={displayName}
+                        id="edit-player-name" value={displayName}
                         onChange={(e) => setDisplayName(e.target.value)}
                         placeholder="Enter your display name"
                       />

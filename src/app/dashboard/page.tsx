@@ -19,7 +19,6 @@ import {
   Flame,
   Trophy,
   Target,
-  Sparkles,
   ArrowRight,
   CalendarDays,
   RotateCcw,
@@ -119,19 +118,17 @@ export default function DashboardPage() {
   const currentLevel = userData.stats?.level || 1;
 
   const quickStats: { label: string; value: string; icon: LucideIcon; accent: string }[] = [
-    { label: 'Total XP', value: stats?.totalXp?.toLocaleString() || '0', icon: Sparkles, accent: 'text-warning bg-warning/15 border-warning/40' },
-    { label: 'Level', value: currentLevel.toString(), icon: Trophy, accent: 'text-brand-purple bg-brand-purple/15 border-brand-purple/40' },
+
     { label: 'Streak', value: `${stats?.currentStreak || 0} days`, icon: Flame, accent: 'text-accent bg-accent/15 border-accent/40' },
     { label: 'Accuracy', value: `${stats?.accuracy || 0}%`, icon: Target, accent: 'text-success bg-success/15 border-success/40' },
   ];
 
   const heroAction = quests.data ? homeAction(quests.data) : null;
   const gameModes: { id: string; mode?: QuestMode; label: string; description: string; icon: LucideIcon; href?: string }[] = [
-    { id: 'quiz', mode: 'quiz', label: 'Bible Trivia', description: 'Multiple choice and true/false Bible questions.', icon: BookOpen },
-    { id: 'matching', mode: 'matching', label: 'Match Pairs', description: 'Connect related biblical people, places, and concepts.', icon: Target },
+    { id: 'quiz', mode: 'quiz', label: 'Bible Trivia', description: 'Choose the right answer.', icon: BookOpen },
+    { id: 'matching', mode: 'matching', label: 'Match Pairs', description: 'Pair Bible people, places and ideas.', icon: Target },
     { id: 'daily', mode: 'daily_challenge', label: 'Daily Challenge', description: 'New questions every day.', icon: CalendarDays, href: '/daily' },
-    { id: 'practice', mode: 'practice_mistakes', label: 'Practice Mistakes', description: 'Revisit questions you previously missed.', icon: RotateCcw },
-    { id: 'history', label: 'My History', description: 'Review past sessions and scores.', icon: RotateCcw, href: '/history' },
+    { id: 'practice', mode: 'practice_mistakes', label: 'Practice Mistakes', description: 'Retry missed questions.', icon: RotateCcw },
   ];
 
   const recentItems = [
@@ -164,13 +161,14 @@ export default function DashboardPage() {
           displayName={profile.displayName || profile.username}
           avatarUrl={profile.avatarUrl}
           level={currentLevel}
+          title={`${(stats?.totalXp ?? 0).toLocaleString()} XP`}
         />
 
         <section className={`${styles.hero} ${styles.dashboardHero}`}>
           <div className={styles.heroContent}>
-            <p className={styles.kicker}><Sparkles size={16} aria-hidden="true" /> Player dashboard</p>
+
             <h1 className={styles.heroTitle}>Welcome back, {profile.displayName || profile.username}!</h1>
-            <p className={styles.heroText}>Your next Scripture quest is ready. Play, learn, and keep building your progress.</p>
+
             <div className={styles.actions}>
               {heroAction && <Link href={heroAction.href} prefetch={false} className={styles.primary}><Play size={18} fill="currentColor" aria-hidden="true" /> {heroAction.label}</Link>}
               <Link href="/daily" className={styles.secondary}><CalendarDays size={18} aria-hidden="true" /> Daily Challenge</Link>
@@ -191,8 +189,8 @@ export default function DashboardPage() {
         <div className={styles.dashGrid}>
           <div className={styles.stack}>
             <section>
-              <p className={styles.kicker}>Game modes</p>
-              <h2 className={styles.sectionTitle}>Choose your next activity</h2>
+
+              <h2 className={styles.sectionTitle}>Game Modes</h2>
               <div className={`${styles.modeGrid} mt-4`}>
                 {gameModes.map(mode => {
                   const status = quests.data?.modes.find(s => s.mode === mode.mode);
@@ -212,7 +210,7 @@ export default function DashboardPage() {
                         <span style={{ width: `${100 * attempt.answered / attempt.total}%` }} />
                       </div>
                     </div>}
-                    <span className={styles.cardLink}>{mode.id === 'history' ? 'View history' : mode.id === 'daily' ? (attempt ? 'Resume daily challenge' : 'View challenge') : action?.label ?? 'Loading…'} <ArrowRight size={16} aria-hidden="true" /></span>
+                    <span className={styles.cardLink}>{mode.id === 'daily' ? (attempt ? 'Resume daily challenge' : 'View challenge') : action?.label ?? 'Loading…'} <ArrowRight size={16} aria-hidden="true" /></span>
                   </>;
                   return href ? <Link key={mode.id} href={href} prefetch={false} className={`${styles.card} ${styles.modeCard}`} data-mode={mode.id}>{content}</Link>
                     : <div key={mode.id} className={`${styles.card} ${styles.modeCard}`}>{content}</div>;
@@ -240,7 +238,6 @@ export default function DashboardPage() {
           <aside className={styles.stack}>
             <section className={styles.panel}>
               <p className={styles.kicker}><Trophy size={16} aria-hidden="true" /> Player progress</p>
-              <h2 className={`${styles.sectionTitle} mt-1`}>Level {currentLevel}</h2>
               <p className={`${styles.muted} mb-3`}>{xpProgress.current.toLocaleString()} / {xpProgress.next.toLocaleString()} XP to next level</p>
               <Progress value={xpProgress.progress * 100} max={100} size="md" color="xp" />
               <div className={`${styles.statGrid} mt-4`}>

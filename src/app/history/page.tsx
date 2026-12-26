@@ -123,12 +123,18 @@ export default function HistoryPage() {
               <article key={session.id} className={styles.record + ' ui-enter'}>
                 <div className={styles.tile}>{activeTab === 'quizzes' ? <BookOpen size={22} /> : <Target size={22} />}</div>
                 <div className={styles.recordBody}>
-                  <h3>{'mode' in session ? (session.mode === 'quiz' ? 'Bible quiz' : session.mode.replaceAll('_', ' ')) : 'Match pairs'}</h3>
+                  <h3>{'mode' in session ? (session.mode === 'quiz' ? 'Bible Trivia' : session.mode.replaceAll('_', ' ')) : 'Match pairs'}</h3>
                   <p>{'correctAnswers' in session ? `${session.correctAnswers}/${session.totalQuestions} correct` : `${session.pairsMatched}/${session.totalPairs} pairs`} · {session.score}%</p>
                   <div className={styles.recordMeta + ' mt-2'}>
                     <span className={styles.chip}><Sparkles size={13} /> +{session.xpEarned} XP</span>
                     <span className="text-xs text-text-secondary flex items-center gap-1"><Clock3 size={13} /> {formatRelativeTime(session.completedAt || session.startedAt)}</span>
                   </div>
+                  <details className="mt-2">
+                    <summary className="cursor-pointer font-bold py-2">Review round</summary>
+                    <p>{new Date(session.startedAt).toLocaleString()}</p>
+                    {'correctAnswers' in session ? <p>{session.difficulty} · {session.topic || 'Bible questions'}</p> : <p>{session.timeSeconds}s played</p>}
+                    <p>{session.completedAt ? 'Completed' : 'In progress'}</p>
+                  </details>
                 </div>
                 <span className="text-xs text-text-secondary flex items-center gap-1">
                   {session.completedAt ? <CheckCircle2 size={16} /> : <CircleDashed size={16} />}

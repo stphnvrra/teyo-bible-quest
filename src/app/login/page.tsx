@@ -52,8 +52,8 @@ function LoginForm() {
       <div className={styles.authGrid}>
         <aside className={styles.authArt} aria-label="Bible adventure">
           <p className={styles.kicker}>TEYO Bible Quest</p>
-          <h2 className="font-display text-2xl sm:text-3xl font-extrabold">Your next Scripture quest</h2>
-          <p className="text-sm leading-relaxed">Return to your progress, achievements, and daily challenges.</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-extrabold">Welcome Back</h2>
+
         </aside>
       <div className={styles.authForm}>
         {/* Brand Header */}
@@ -71,11 +71,9 @@ function LoginForm() {
             </span>
           </Link>
           <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#17264A]">
-            WELCOME BACK, PLAYER!
+            Log In
           </h1>
-          <p className="text-sm font-semibold text-[#43516B] mt-1">
-            Log in to continue your Bible quest
-          </p>
+
         </div>
 
         {/* Arcade Login Card */}
@@ -137,7 +135,7 @@ function LoginForm() {
             className={styles.authSubmit}
           >
             <Play className="w-4 h-4 mr-2 fill-current" aria-hidden="true" />
-            {loading ? 'Logging in...' : 'START PLAYING'}
+            {loading ? 'Logging in...' : 'Log In'}
           </Button>
 
           <div className="pt-3 border-t border-[#F0E4B8] text-center text-sm text-[#43516B]">
