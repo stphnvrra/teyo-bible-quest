@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
-import { CheckCircle2, Link2, RotateCcw, Sparkles } from 'lucide-react';
+import { CheckCircle2, Link2, XCircle, RotateCcw, Sparkles } from 'lucide-react';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
 import styles from '@/components/game/play.module.css';
 import { LevelUnlock } from '@/components/game/LevelUnlock';
@@ -39,6 +39,7 @@ function Matching() {
   const [matches, setMatches] = useState<Record<string, string>>({});
   const [result, setResult] = useState<Result | null>(null);
   const [error, setError] = useState('');
+  const [miss, setMiss] = useState<string[]>([]);
   const [status, setStatus] = useState('');
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
@@ -75,7 +76,7 @@ function Matching() {
 
   async function attempt(leftId: string, rightId: string) {
     if (!session || lock.current) return;
-    lock.current = true; setBusy(true); setError(''); setStatus('Checking pair…');
+    lock.current = true; setBusy(true); setError(''); setMiss([]); setStatus('Checking pair…');
     try {
       const data: Match = await request('/api/matching', 'PATCH', {
         sessionId: session.sessionId, leftId, rightId, timeSpentMs: 0,
@@ -89,7 +90,7 @@ function Matching() {
         audio.playMatch(); if (data.xpEarned) audio.playXP();
         queryClient.invalidateQueries({ queryKey: ['attempts'] });
         queryClient.invalidateQueries({ queryKey: ['user'] });
-      } else { setStatus('Not quite. Try another pair.'); audio.playMismatch(); }
+      } else { setMiss([leftId,rightId]); setStatus('Not quite. Try another pair.'); audio.playMismatch(); }
       setLeft(null); setRight(null);
     } catch (err) { setError(err instanceof Error ? err.message : 'Could not check this pair.'); setStatus(''); }
     finally { lock.current = false; setBusy(false); }
@@ -97,13 +98,13 @@ function Matching() {
 
   function chooseLeft(id: string) {
     if (lock.current || matches[id]) return;
-    audio.playClick();
+    setMiss([]); setStatus(''); audio.playClick();
     if (left === id) { setLeft(null); return; }
     setLeft(id); if (right) void attempt(id, right);
   }
   function chooseRight(id: string) {
     if (lock.current || Object.values(matches).includes(id)) return;
-    audio.playClick();
+    setMiss([]); setStatus(''); audio.playClick();
     if (right === id) { setRight(null); return; }
     setRight(id); if (left) void attempt(left, id);
   }
@@ -155,11 +156,10 @@ function Matching() {
   return (
     <PlayFrame kind="matching" level={session.level} xp={xp} reward={reward} earned={earned} current={count} total={session.session.totalPairs} confirmExit saving={busy || !!error}>
       <section className={styles.panel}>
-        <div className={styles.eyebrow}><Link2 size={16} className="inline-block mr-1" aria-hidden="true" /> Match pairs</div>
-        <h1 className={styles.question}>Connect the related items</h1>
-        <p className="mb-4">Choose one item from each list. You can start on either side.</p>
-        <p role="status" aria-live="polite" data-xp-source className={styles.feedback}>
-          {status || 'Select two related items to match them.'}
+        <h1 className="sr-only">Connect the related items</h1>
+        <p role="status" aria-live="polite" data-xp-source className={styles.matchStatus}>
+          {miss.length > 0 && <XCircle className="inline" size={18} aria-hidden="true" />}
+          {status || (left || right ? 'Selected · ' + (session.leftItems.find(item => item.id === left)?.text ?? session.rightItems.find(item => item.id === right)?.text) : 'Select one item from each column.')}
         </p>
         <div className={`${styles.matchGrid} mt-4`}>
           {[{ items: session.leftItems, side: 'left' }, { items: session.rightItems, side: 'right' }].map(({ items, side }) =>
@@ -169,10 +169,11 @@ function Matching() {
                 const matched = side === 'left' ? !!matches[item.id] : Object.values(matches).includes(item.id);
                 const selected = side === 'left' ? left === item.id : right === item.id;
                 return <button key={item.id}
-                  className={[styles.choice, styles.matchChoice, matched && styles.correct, selected && styles.selected].filter(Boolean).join(' ')}
+                  className={[styles.choice, styles.matchChoice, miss.includes(item.id) && styles.wrong, matched && styles.correct, selected && styles.selected].filter(Boolean).join(' ')}
                   data-testid={side === 'left' ? 'match-left' : 'match-right'} aria-pressed={selected || matched} disabled={matched || busy}
                   onClick={() => side === 'left' ? chooseLeft(item.id) : chooseRight(item.id)}>
                   <span className={styles.choiceText}>{item.text}</span>
+                  {miss.includes(item.id) && <XCircle size={16} aria-label="Try again" />}
                   {matched && <><CheckCircle2 size={16} aria-hidden="true" /><span className="sr-only"> Matched</span></>}
                   {selected && !matched && <span className="sr-only"> Selected</span>}
                 </button>;

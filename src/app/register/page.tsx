@@ -178,7 +178,7 @@ export default function RegisterPage() {
         <aside className={styles.authArt} aria-label="Bible adventure">
           <p className={styles.kicker}>TEYO Bible Quest</p>
           <h2 className="font-display text-2xl sm:text-3xl font-extrabold">Begin your Bible adventure</h2>
-          <p className="text-sm leading-relaxed">Create your player profile and discover new ways to learn.</p>
+
         </aside>
       <div className={styles.authForm}>
         {/* Brand Header */}
@@ -196,7 +196,7 @@ export default function RegisterPage() {
             </span>
           </Link>
           <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#17264A]">
-            JOIN THE QUEST!
+            Create Your Player
           </h1>
           <p className="text-sm font-semibold text-[#43516B] mt-1">
             Step {step} of 3 — {step === 1 ? 'Pick your username' : step === 2 ? 'Secure your account' : 'Add your profile photo'}

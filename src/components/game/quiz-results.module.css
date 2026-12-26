@@ -153,3 +153,8 @@
 .detailContent { border-top: 1px solid #e5dcc4; padding: 1rem; }
 .questionText { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .itemButton[aria-expanded=true] .questionText { display: block; }
+.results :is(.hero,.metrics,.progress,.item) {border:var(--game-stroke);border-radius:15px;box-shadow:0 3px var(--game-ink);}
+.results :is(.primary,.secondary,.filters button) {border:var(--game-stroke);border-radius:10px;box-shadow:var(--game-lift);color:var(--game-ink);min-height:44px;font-weight:850;}
+.results .primary,.results .filters button[aria-pressed=true] {background:var(--game-sun);}
+.results :is(.primary,.secondary,.filters button):active {transform:translateY(3px);box-shadow:none;}
+.results .itemButton {background:#fffaf0;}

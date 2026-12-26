@@ -28,3 +28,6 @@
 @media (max-width: 767px) {
   :global(body:has([data-dashboard])) .guide { margin-bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
 }
+.guide .toggle,.guide .message {border:var(--game-stroke);box-shadow:var(--game-lift);}
+.guide .close {min-width:44px;min-height:44px;}
+@media(max-width:1250px){.guide {position:relative;bottom:auto;right:auto;width:min(92%,68rem);margin:1rem auto calc(6rem + env(safe-area-inset-bottom));}}

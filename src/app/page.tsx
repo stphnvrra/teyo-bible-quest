@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Sparkles, Trophy, UserRound, Compass, CalendarDays, BookOpen, Layers } from 'lucide-react';
+import { Sparkles, Trophy, UserRound, Compass } from 'lucide-react';
 import { StepIllustration } from '@/components/landing/artwork';
 import { LandingPlayerProvider } from '@/components/landing/player-context';
 import { LandingActions, LandingFooter, LandingNavigation, LeaderboardLink, ModeLink } from '@/components/landing/navigation';
@@ -7,9 +7,9 @@ import { GameplayPreview, LandingMotion, MatchingPreview, ProgressionShowcase, S
 import styles from '@/components/landing/landing.module.css';
 
 const modes = [
-  { mode: 'quiz', title: 'Bible Trivia', image: 'trivia', number: '01', text: 'Answer Scripture questions, read explanations and unlock new levels.' },
-  { mode: 'matching', title: 'Match Pairs', image: 'matching', number: '02', text: 'Connect biblical people, places and objects.' },
-  { mode: 'daily_challenge', title: 'Daily Challenge', image: 'daily', number: '03', text: 'Return each day for a fresh Scripture challenge.' },
+  { mode: 'quiz', title: 'Bible Trivia', image: 'trivia', number: '01', text: 'Multiple choice and true or false.' },
+  { mode: 'matching', title: 'Match Pairs', image: 'matching', number: '02', text: 'Connect related Bible concepts.' },
+  { mode: 'daily_challenge', title: 'Daily Challenge', image: 'daily', number: '03', text: 'Ten questions from Scripture.' },
 ] as const;
 
 const steps = [
@@ -34,25 +34,25 @@ export default function LandingPage() {
           <div className={styles.heroShade} />
           <div className={styles.heroInner}>
             <p className={styles.heroEyebrow}><Compass size={22} aria-hidden="true" /> TEYO Bible Quest</p>
-            <h1>Begin Your<br /><span>Bible Adventure</span></h1>
-            <p className={styles.heroDescription}>Explore Scripture, complete challenges, earn gold XP, and unlock new levels.</p>
+            <h1>Begin Your<br /><span>Bible Quest</span></h1>
+            <p className={styles.heroDescription}>Play Bible challenges, earn XP and unlock levels.</p>
             <LandingActions />
           </div>
         </section>
 
         <div className={styles.content}>
           <section id="modes" className={styles.modesSection} data-reveal>
-            <div className={styles.sectionHeading}><p className={styles.eyebrow}>Game modes</p>
-              <h2>Choose Your Adventure</h2><p>Explore different ways to challenge your Bible knowledge.</p></div>
+            <div className={styles.sectionHeading}>
+              <h2>Choose Your Adventure</h2></div>
             <div className={styles.modeFeatures}>
               {modes.map(mode => <article key={mode.mode} className={styles.modeFeature}>
                 <div className={styles.modeImage}>
                   <Image src={'/assets/landing/' + mode.image + '.webp'} alt="" fill sizes="(max-width: 760px) 100vw, 40vw" />
                   {mode.mode === 'matching' && <MatchingPreview />}
                 </div>
-                <div className={styles.modeCopy}><span className={styles.modeNumber}>{mode.mode === 'quiz' ? <BookOpen /> : mode.mode === 'matching' ? <Layers /> : <CalendarDays />} Adventure {mode.number}</span>
+                <div className={styles.modeCopy}>
                   <h3>{mode.title}</h3><p>{mode.text}</p>
-                  {mode.mode === 'quiz' && <small>Multiple choice · True or false</small>}
+
                   <ModeLink mode={mode.mode} /></div>
               </article>)}
             </div>
@@ -66,7 +66,7 @@ export default function LandingPage() {
         <div className={styles.content}>
           <ProgressionShowcase />
           <section id="how-to-play" className={styles.stepsSection} data-reveal>
-            <div className={styles.sectionHeading}><p className={styles.eyebrow}>How to play</p><h2>Your Quest in 3 Steps</h2></div>
+            <div className={styles.sectionHeading}><h2>Your Quest in 3 Steps</h2></div>
             <ol className={styles.steps}>
               {steps.map(({ title, text }, i) => <li key={title}>
                 <div className={styles.stepMark}><StepIllustration step={i} /><span>{i + 1}</span></div>
@@ -78,7 +78,7 @@ export default function LandingPage() {
         <div className={styles.court}>
           <Image src="/assets/illustrations/quest-world.webp" alt="" fill sizes="100vw" />
           <section id="community" className={styles.community} data-reveal>
-            <div><p className={styles.eyebrow}>Community</p><h2>Community Leaderboard</h2>
+            <div><h2>Community Leaderboard</h2>
               <p>See how players progress through their Bible journeys. Rankings are available to signed-in players.</p>
               <LeaderboardLink />
             </div>

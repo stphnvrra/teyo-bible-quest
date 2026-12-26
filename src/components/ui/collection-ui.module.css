@@ -188,3 +188,31 @@
 .podiumCard:nth-child(2) .podiumRank { background: #c5d1de; }
 .podiumCard:nth-child(3) { background: linear-gradient(145deg, #f8e4d2, #fff8ef); border-color: #ce9a70; }
 .podiumCard:nth-child(3) .podiumRank { background: #dba576; }
+.hero,.panel,.record,.empty,.podiumCard {border:var(--game-stroke);border-radius:15px;box-shadow:0 4px var(--game-ink);}
+.panel,.record,.empty,.podiumCard {background:#fffdf5;}
+.hero h1 {font:600 clamp(1.75rem,3vw,2.35rem)/1.15 var(--font-fredoka),sans-serif;}
+.tabs .tab,.link {border:var(--game-stroke);box-shadow:0 3px var(--game-ink);border-radius:10px;min-height:44px;background:var(--game-paper);color:var(--game-ink);font-weight:850;}
+.tabs {padding:.4rem .25rem .6rem;gap:.6rem;flex-wrap:wrap;}
+.tabs .tab[aria-pressed=true],.link {background:var(--game-sun);color:var(--game-ink);}
+.record {padding:.8rem;gap:.7rem;}
+.recordBody {overflow-wrap:anywhere;}
+.podiumCard[data-rank="1"]{background:#ffe391;}
+.podiumCard[data-rank="2"]{background:#edf1f6;}
+.podiumCard[data-rank="3"]{background:#f8d3aa;}
+.record[data-you],.podiumCard[data-you] {outline:3px solid #ae7900;outline-offset:2px;background:#fff1ae;}
+.podiumCard strong {overflow-wrap:anywhere;}
+.profileStats {display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;font-weight:800;}
+.profileStats progress{accent-color:#c58a08;width:min(100%,14rem);}
+@media(max-width:480px){.record{flex-wrap:wrap}.recordBody{min-width:8rem;flex:1}.tabs .tab{padding:.5rem;flex:1;font-size:.9rem}.podium{grid-template-columns:1fr}.podiumCard{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}}
+
+@media (max-width: 480px) {
+  .podiumCard {
+    display: grid;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    text-align: left;
+    padding: .65rem;
+    gap: .1rem .6rem;
+  }
+  .podiumCard > :nth-child(-n+2) { grid-row: span 2; }
+  .podiumCard > :last-child { grid-column: 3; }
+}

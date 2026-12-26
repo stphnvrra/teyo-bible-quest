@@ -53,7 +53,7 @@ function PlayerAvatar({ entry }: { entry: LeaderboardEntry }) {
 
 function LeaderboardRow({ entry }: { entry: LeaderboardEntry }) {
   return (
-    <li className={styles.record + (entry.isCurrentUser ? ' ring-2 ring-primary' : '')}>
+    <li data-you={entry.isCurrentUser || undefined} className={styles.record + (entry.isCurrentUser ? ' ring-2 ring-primary' : '')}>
       <span className={styles.podiumRank} aria-label={`Rank ${entry.rank}`}>{entry.rank}</span>
       <PlayerAvatar key={entry.avatarUrl} entry={entry} />
       <div className={styles.recordBody}>
@@ -128,7 +128,7 @@ export default function LeaderboardPage() {
               <span className={styles.chip}><ShieldCheck size={14} /> {formatNumber(meta?.total ?? entries.length)} players</span>
             </div>
             {podium.length > 0 && <ol className={styles.podium} aria-label="Top ranked players">
-              {podium.map((entry, i) => <li key={`${entry.rank}-${i}`} className={styles.podiumCard}>
+              {podium.map((entry, i) => <li key={`${entry.rank}-${i}`} data-rank={entry.rank} data-you={entry.isCurrentUser || undefined} className={styles.podiumCard}>
                 <span className={styles.podiumRank}>{entry.rank === 1 ? <Trophy size={19} /> : entry.rank}</span>
                 <PlayerAvatar key={entry.avatarUrl} entry={entry} />
                 <strong>{entry.displayName} {entry.isCurrentUser && '(You)'}</strong>

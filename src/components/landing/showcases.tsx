@@ -50,7 +50,7 @@ export function GameplayPreview() {
     <div className={styles.previewCopy}>
       <p className={styles.eyebrow}>Interactive Demo</p>
       <h2>Try a Bible Challenge</h2>
-      <p>Get a taste of Bible Trivia. Choose an answer and explore the Scripture behind it.</p>
+
       <span className={styles.previewNote}><BookOpen size={19} aria-hidden="true" /> Bible Trivia · No account needed</span>
     </div>
     <div className={styles.demo}>
@@ -108,7 +108,7 @@ export function ScriptureGallery() {
 
   return <section className={styles.storySection} id="scripture" data-reveal>
     <div className={styles.sectionHeading}><p className={styles.eyebrow}>Bible atlas</p>
-      <h2>Explore the World of Scripture</h2><p>Travel through biblical stories, people, and places in this illustrated gallery.</p></div>
+      <h2>Explore the World of Scripture</h2></div>
     <div className={styles.storyGallery}>
       <div className={styles.storyImage}>
         {scenes.map((item, i) => (i === displayed || i === index || i === previous) &&

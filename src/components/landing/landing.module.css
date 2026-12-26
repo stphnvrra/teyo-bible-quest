@@ -539,3 +539,17 @@ a:hover .arrow { transform: translateX(3px); }
   .staticAction { display:inline-flex; background:var(--yellow); color:var(--ink); padding:.8rem 1rem; border-radius:.6rem; font-weight:800; }
   .actionPlaceholder,.menuToggle,.galleryControls,.tiles,.demoChoices,.textButton { display:none; }
 }
+.page .header {background:#ffedaa;border-bottom:var(--game-stroke);}
+.page :is(.primary,.secondary,.navDashboard,.modeCopy .featureLink,.community .featureLink,.demoChoices button,.galleryControls > button,.menuToggle){
+ border:var(--game-stroke);box-shadow:var(--game-lift);border-radius:10px;background:var(--game-paper);color:var(--game-ink);padding:.6rem .85rem;min-height:44px;font-weight:850;
+}
+.page :is(.primary,.modeCopy .featureLink,.community .featureLink){background:var(--game-sun);box-shadow:var(--game-edge);}
+.page :is(.primary,.secondary,.featureLink,.navDashboard,.demoChoices button):active {transform:translateY(3px);box-shadow:none;}
+.page :is(.modeFeature,.demo,.storyGallery,.progressDemo,.questHud){border:var(--game-stroke);box-shadow:var(--game-panel);border-radius:15px;}
+.page .hero h1{font-size:clamp(2.1rem,4.2vw,3.85rem);}
+.page .demoChoices .correct {background:#dff2cc;border-color:#48752e;}
+.page .demoChoices .incorrect {background:#fbe0e5;border-color:#b13d55;}
+.page .modeCopy {gap:.4rem;}
+.page .modeCopy .featureLink{margin-bottom:.45rem;}
+@media(max-width:1000px){.page .modeFeatures{grid-template-columns:1fr 1fr;grid-template-rows:auto}.page .modeFeature:first-child{grid-column:1/-1;grid-row:auto;display:grid;grid-template-columns:1fr 1fr}.page .modeFeature:not(:first-child){display:flex;padding:0}.page .modeFeature:not(:first-child) .modeImage{height:auto;aspect-ratio:2}.page .modeCopy{padding:1rem}}
+@media(max-width:600px){.page .modeFeatures,.page .modeFeature:first-child{display:flex;flex-direction:column}.page .demoChoices button{padding:.6rem .4rem}.page .hero h1{font-size:clamp(1.95rem,9vw,2.75rem)}}

@@ -194,3 +194,15 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 .modeMeta { color: #52627a; font-size: .85rem; text-transform: capitalize; }
 .cardAttempt { width: 100%; font-size: .86rem; font-weight: 700; color: #52627a; }
 @media (prefers-reduced-motion: reduce) { .attemptTrack span { transition: none; } }
+.auth .authGrid,.page .panel,.panel,.hero,.card,.stat {border:var(--game-stroke);border-radius:16px;box-shadow:var(--game-panel);}
+.auth .authForm,.panel,.card {background:#fffcf4;}
+.auth .authForm input:not([type=file]) {border:var(--game-stroke);border-radius:10px;background:white;font-size:1rem;color:var(--game-ink);}
+.auth .authForm input:focus {outline:3px solid #dcaa14;}
+.auth .authSubmit,.hero .primary,.hero .secondary,.panel .primary {min-height:48px;border:var(--game-stroke);box-shadow:var(--game-edge);background:var(--game-sun);color:var(--game-ink);border-radius:11px;font-weight:850;}
+.hero .secondary {background:var(--game-paper);box-shadow:var(--game-lift);}
+.auth .authSubmit:active,.hero :is(.primary,.secondary):active {transform:translateY(3px);box-shadow:none;}
+.hero .heroTitle {font-size:clamp(1.65rem,3vw,2.35rem);}
+.modeGrid .modeCard {gap:.5rem;padding:1rem;min-height:0;}
+.modeCard .cardLink {background:var(--game-sun);border:var(--game-stroke);box-shadow:0 3px var(--game-ink);color:var(--game-ink);padding:.45rem .7rem;border-radius:9px;min-height:44px;}
+.modeCard:hover {background:#fff4cb;}
+@media(max-width:640px){.auth .authArt{min-height:84px;padding:.75rem}.auth .authArt h2{font-size:1.2rem}.hero .actions{display:grid;grid-template-columns:1fr;gap:.8rem}.auth .authForm{padding:1rem}}

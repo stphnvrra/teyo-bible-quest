@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useId, useRef } from 'react';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, BookOpen, Link2, type LucideIcon } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { XpIndicator } from './XpIndicator';
 import styles from './play.module.css';
 
@@ -30,7 +30,7 @@ export function PlayFrame({
   title?: string;
   children: React.ReactNode;
 }) {
-  const Icon: LucideIcon = kind === 'quiz' ? BookOpen : Link2;
+
   const title = customTitle || (kind === 'quiz' ? 'Bible Trivia' : 'Match Pairs');
   const percentage = total > 0 ? Math.min(100, Math.max(0, current / total * 100)) : 0;
   const router = useRouter();
@@ -66,13 +66,6 @@ export function PlayFrame({
         </div>
       </header>
       <div className={styles.body}>
-        {!results && <div className={styles.intro}>
-          <span className={styles.iconTile}><Icon size={23} aria-hidden="true" /></span>
-          <div>
-            <p className={styles.eyebrow}>Bible Quest</p>
-            <p className={styles.title}>{title}</p>
-          </div>
-        </div>}
         {children}
       </div>
       {confirmExit && (
