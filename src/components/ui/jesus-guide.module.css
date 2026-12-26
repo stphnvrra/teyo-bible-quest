@@ -11,3 +11,20 @@
 @media (prefers-reduced-motion: no-preference) { .message { animation: appear .18s ease-out; } }
 @keyframes appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 .portrait { height: 100%; object-fit: cover; transform: none; }
+
+/* Keep the guide available without covering results or review controls. */
+:global(body:has([data-quiz-results])) .guide {
+  position: relative; right: auto; bottom: auto; margin: 0 auto 1.5rem;
+  width: min(100% - 2rem, 72rem);
+}
+:global(body:has([data-quiz-results])) .toggle { width: 44px; height: 44px; }
+
+/* Keep the guide in the page flow on the dashboard and during play. */
+:global(body:has([data-dashboard])) .guide,
+:global(body:has([data-play-frame])) .guide {
+  position: relative; right: auto; bottom: auto; margin: 1rem auto 1.5rem;
+  width: min(100% - 2rem, 72rem);
+}
+@media (max-width: 767px) {
+  :global(body:has([data-dashboard])) .guide { margin-bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
+}

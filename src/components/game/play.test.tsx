@@ -64,6 +64,23 @@ describe('quiz player', () => {
     expect(fetchMock).toHaveBeenCalledTimes(4);
   });
 
+  it('opens the first unanswered question without replaying saved XP', async () => {
+    const fetchMock = vi.fn(() => response({
+      kind: 'quiz', sessionId: 'saved', level: 2, totalXp: 120, totalQuestions: 2,
+      questions: [
+        { id: 'q1', type: 'true_false', question: 'First?', options: [{ id: 'a', text: 'True' }] },
+        { id: 'q2', type: 'true_false', question: 'Second?', options: [{ id: 'b', text: 'False' }] },
+      ],
+      savedAnswers: { q1: { selected: 'a', feedback: { isCorrect: true, correctAnswerId: 'a', xpEarned: 0, totalXp: 120 } } },
+    }));
+    vi.stubGlobal('fetch', fetchMock);
+    render(<QuizPage />);
+    expect(await screen.findByRole('heading', { name: 'Second?' })).toBeInTheDocument();
+    expect(screen.getByLabelText('120 XP')).toBeInTheDocument();
+    expect(mocks.audio.playXP).not.toHaveBeenCalled();
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
   it('asks before leaving an active round and lets the player keep playing', async () => {
     const show = Object.getOwnPropertyDescriptor(HTMLDialogElement.prototype, 'showModal');
     const close = Object.getOwnPropertyDescriptor(HTMLDialogElement.prototype, 'close');
@@ -81,7 +98,7 @@ describe('quiz player', () => {
       render(<QuizPage />);
       await screen.findByRole('heading', { name: 'Is this true?' });
       fireEvent.click(screen.getByRole('link', { name: 'Back to dashboard' }));
-      expect(screen.getByRole('dialog', { name: 'Return to dashboard?' })).toBeInTheDocument();
+      expect(screen.getByRole('dialog', { name: 'Save and exit?' })).toBeInTheDocument();
       expect(screen.getByRole('button', { name: 'Keep playing' })).toHaveFocus();
       fireEvent.click(screen.getByRole('button', { name: 'Keep playing' }));
       expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
@@ -96,6 +113,21 @@ describe('quiz player', () => {
 });
 
 describe('matching player', () => {
+  it('restores matched pairs in the saved board order', async () => {
+    vi.stubGlobal('fetch', vi.fn(() => response({
+      kind: 'matching', sessionId: 'saved', level: 2, totalXp: 30, session: { totalPairs: 3 },
+      leftItems: [{ id: 'l1', text: 'Noah' }, { id: 'l2', text: 'Moses' }, { id: 'l3', text: 'David' }],
+      rightItems: [{ id: 'r2', text: 'Exodus' }, { id: 'r1', text: 'Ark' }, { id: 'r3', text: 'Goliath' }],
+      matches: { l1: 'r1' },
+    })));
+    render(<MatchingPage />);
+    expect(await screen.findByRole('heading', { name: 'Connect the related items' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Noah/ })).toBeDisabled();
+    expect(screen.getByRole('button', { name: /Ark/ })).toBeDisabled();
+    expect(screen.getAllByTestId('match-right')[0]).toHaveTextContent('Exodus');
+    expect(mocks.audio.playXP).not.toHaveBeenCalled();
+  });
+
   it('supports selecting either column first, mismatches and completion', async () => {
     const fetchMock = vi.fn()
       .mockImplementationOnce(() => response({

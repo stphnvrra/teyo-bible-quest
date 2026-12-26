@@ -1,6 +1,9 @@
 'use client';
 
 import { useEffect } from 'react';
+import { useQuestOverview } from '@/hooks/use-quest-overview';
+import { homeAction, modeAction, attemptLabel } from '@/lib/game/quest-overview';
+import { levelDifficulty, matchingDifficulty, type QuestMode } from '@/lib/game/levels';
 import { usePlayerData } from '@/hooks/use-player-data';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
@@ -91,6 +94,7 @@ interface UserData {
 export default function DashboardPage() {
   const { user, loading: authLoading } = useAuth();
   const router = useRouter();
+  const quests = useQuestOverview();
   const { data: userData, isPending: loading, refetch } = usePlayerData<UserData>();
 
   useEffect(() => {
@@ -121,43 +125,17 @@ export default function DashboardPage() {
     { label: 'Accuracy', value: `${stats?.accuracy || 0}%`, icon: Target, accent: 'text-success bg-success/15 border-success/40' },
   ];
 
-  const gameModes: { id: string; label: string; description: string; icon: LucideIcon; accent: string; href: string }[] = [
-    {
-      id: 'quiz',
-      label: 'Quiz',
-      description: 'Multiple choice & true/false questions',
-      icon: BookOpen,
-      accent: 'text-[#805507] bg-primary/15 border-primary/40',
-      href: '/quiz',
-    },
-    {
-      id: 'matching',
-      label: 'Match Pairs',
-      description: 'Connect related Bible concepts',
-      icon: Target,
-      accent: 'text-brand-purple bg-brand-purple/15 border-brand-purple/40',
-      href: '/matching',
-    },
-    {
-      id: 'daily',
-      label: 'Daily Challenge',
-      description: 'New questions every day',
-      icon: CalendarDays,
-      accent: 'text-accent bg-accent/15 border-accent/40',
-      href: '/daily',
-    },
-    {
-      id: 'history',
-      label: 'My History',
-      description: 'Review past sessions and scores',
-      icon: RotateCcw,
-      accent: 'text-success bg-success/15 border-success/40',
-      href: '/history',
-    },
+  const heroAction = quests.data ? homeAction(quests.data) : null;
+  const gameModes: { id: string; mode?: QuestMode; label: string; description: string; icon: LucideIcon; href?: string }[] = [
+    { id: 'quiz', mode: 'quiz', label: 'Bible Trivia', description: 'Multiple choice and true/false Bible questions.', icon: BookOpen },
+    { id: 'matching', mode: 'matching', label: 'Match Pairs', description: 'Connect related biblical people, places, and concepts.', icon: Target },
+    { id: 'daily', mode: 'daily_challenge', label: 'Daily Challenge', description: 'New questions every day.', icon: CalendarDays, href: '/daily' },
+    { id: 'practice', mode: 'practice_mistakes', label: 'Practice Mistakes', description: 'Revisit questions you previously missed.', icon: RotateCcw },
+    { id: 'history', label: 'My History', description: 'Review past sessions and scores.', icon: RotateCcw, href: '/history' },
   ];
 
   const recentItems = [
-    ...(recentActivity?.quizzes || []).slice(0, 3).map(q => ({
+    ...(recentActivity?.quizzes || []).filter(q => !!q.completed_at).slice(0, 3).map(q => ({
       id: q.id,
       title: q.mode === 'quiz' ? 'Quiz' : String(q.mode || 'Quiz'),
       topic: q.topic || 'Mixed',
@@ -167,7 +145,7 @@ export default function DashboardPage() {
       accent: 'text-[#805507] bg-primary/15 border-primary/40',
       icon: BookOpen as LucideIcon,
     })),
-    ...(recentActivity?.matching || []).slice(0, 2).map(m => ({
+    ...(recentActivity?.matching || []).filter(m => !!m.completed_at).slice(0, 2).map(m => ({
       id: m.id,
       title: 'Match Pairs',
       topic: `${m.pairs_matched ?? 0}/${m.total_pairs ?? 0} pairs`,
@@ -181,12 +159,11 @@ export default function DashboardPage() {
 
   return (
     <AppShell>
-      <main className="page-container space-y-6">
+      <main className="page-container space-y-6" data-dashboard>
         <GameHeader
           displayName={profile.displayName || profile.username}
           avatarUrl={profile.avatarUrl}
           level={currentLevel}
-          totalXp={stats?.totalXp ?? 0}
         />
 
         <section className={`${styles.hero} ${styles.dashboardHero}`}>
@@ -195,9 +172,18 @@ export default function DashboardPage() {
             <h1 className={styles.heroTitle}>Welcome back, {profile.displayName || profile.username}!</h1>
             <p className={styles.heroText}>Your next Scripture quest is ready. Play, learn, and keep building your progress.</p>
             <div className={styles.actions}>
-              <Link href="/quiz" className={styles.primary}><Play size={18} fill="currentColor" aria-hidden="true" /> Play a quiz</Link>
-              <Link href="/daily" className={styles.secondary}><CalendarDays size={18} aria-hidden="true" /> Daily challenge</Link>
+              {heroAction && <Link href={heroAction.href} prefetch={false} className={styles.primary}><Play size={18} fill="currentColor" aria-hidden="true" /> {heroAction.label}</Link>}
+              <Link href="/daily" className={styles.secondary}><CalendarDays size={18} aria-hidden="true" /> Daily Challenge</Link>
             </div>
+            {heroAction && <div className={styles.heroAttempt}>
+              <p>{heroAction.detail}</p>
+              {heroAction.attempt && <div className={styles.attemptTrack} role="progressbar" aria-label="Saved game progress"
+                aria-valuenow={heroAction.attempt.answered} aria-valuemin={0} aria-valuemax={heroAction.attempt.total}>
+                <span style={{ width: `${100 * heroAction.attempt.answered / heroAction.attempt.total}%` }} />
+              </div>}
+            </div>}
+            {quests.isPending && <p role="status">Loading saved games…</p>}
+            {quests.isError && <p role="alert">Could not load saved games. <button className="underline" onClick={() => void quests.refetch()}>Try again</button></p>}
           </div>
           <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />
         </section>
@@ -208,12 +194,29 @@ export default function DashboardPage() {
               <p className={styles.kicker}>Game modes</p>
               <h2 className={styles.sectionTitle}>Choose your next activity</h2>
               <div className={`${styles.modeGrid} mt-4`}>
-                {gameModes.map(mode => <Link key={mode.id} href={mode.href} className={`${styles.card} ${styles.modeCard}`} data-mode={mode.id}>
-                  <span className={`${styles.icon} ${styles.modeIcon}`}><mode.icon size={23} aria-hidden="true" /></span>
-                  <h3 className={styles.cardTitle}>{mode.label}</h3>
-                  <p className={styles.muted}>{mode.description}</p>
-                  <span className={styles.cardLink}>{mode.id === 'history' ? 'View history' : 'Explore'} <ArrowRight size={16} aria-hidden="true" /></span>
-                </Link>)}
+                {gameModes.map(mode => {
+                  const status = quests.data?.modes.find(s => s.mode === mode.mode);
+                  const attempt = quests.data?.attempts.find(a => a.mode === mode.mode && a.level === status?.level);
+                  const action = status ? modeAction(status, quests.data?.attempts ?? []) : null;
+                  const href = mode.href ?? action?.href;
+                  const content = <>
+                    <span className={styles.icon}><mode.icon size={23} aria-hidden="true" /></span>
+                    <h3 className={styles.cardTitle}>{mode.label}</h3>
+                    {status && mode.id !== 'daily' && <span className={styles.levelTag}>Level {status.level}</span>}
+                    <p className={styles.muted}>{mode.description}</p>
+                    {status && (mode.id === 'quiz' || mode.id === 'matching') && <p className={styles.modeMeta}>Difficulty · {mode.id === 'matching' ? matchingDifficulty(status.level) : levelDifficulty(status.level)}</p>}
+                    {attempt && <div className={styles.cardAttempt}>
+                      <p>{attemptLabel(attempt)}</p>
+                      <div className={styles.attemptTrack} role="progressbar" aria-label={`${mode.label} saved progress`}
+                        aria-valuenow={attempt.answered} aria-valuemin={0} aria-valuemax={attempt.total}>
+                        <span style={{ width: `${100 * attempt.answered / attempt.total}%` }} />
+                      </div>
+                    </div>}
+                    <span className={styles.cardLink}>{mode.id === 'history' ? 'View history' : mode.id === 'daily' ? (attempt ? 'Resume daily challenge' : 'View challenge') : action?.label ?? 'Loading…'} <ArrowRight size={16} aria-hidden="true" /></span>
+                  </>;
+                  return href ? <Link key={mode.id} href={href} prefetch={false} className={`${styles.card} ${styles.modeCard}`} data-mode={mode.id}>{content}</Link>
+                    : <div key={mode.id} className={`${styles.card} ${styles.modeCard}`}>{content}</div>;
+                })}
               </div>
             </section>
             <section className={styles.panel}>

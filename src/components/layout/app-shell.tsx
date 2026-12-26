@@ -5,18 +5,15 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
   Home, Gamepad2, CalendarDays, Award, Trophy, User, LogOut, History,
-  Link2, Ellipsis, X, Map, type LucideIcon,
+  Link2, Ellipsis, X, type LucideIcon,
 } from 'lucide-react';
 import { useAuth } from '@/components/providers/AuthProvider';
-import { usePlayerData } from '@/hooks/use-player-data';
-import { XpIndicator } from '@/components/game/XpIndicator';
 import { BrandWordmark } from './brand-wordmark';
 
 interface NavItem { label: string; href: string; icon: LucideIcon }
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'Home', href: '/dashboard', icon: Home },
-  { label: 'Quest levels', href: '/levels', icon: Map },
   { label: 'Quiz', href: '/quiz', icon: Gamepad2 },
   { label: 'Match Pairs', href: '/matching', icon: Link2 },
   { label: 'Daily Challenge', href: '/daily', icon: CalendarDays },
@@ -27,7 +24,7 @@ const NAV_ITEMS: NavItem[] = [
 ];
 
 const MOBILE_ITEMS: NavItem[] = [
-  { label: 'Home', href: '/dashboard', icon: Home }, { label: 'Play', href: '/levels', icon: Gamepad2 },
+  { label: 'Home', href: '/dashboard', icon: Home }, { label: 'Quiz', href: '/quiz', icon: Gamepad2 },
   { label: 'Daily', href: '/daily', icon: CalendarDays }, { label: 'Ranks', href: '/leaderboard', icon: Trophy },
 ];
 
@@ -38,7 +35,6 @@ function active(pathname: string, href: string) {
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const { signOut } = useAuth();
-  const { data } = usePlayerData<{ stats: { totalXp: number } | null }>();
   const moreDialog = useRef<HTMLDialogElement>(null);
   const [logoutError, setLogoutError] = useState('');
   const moreActive = ['/matching', '/achievements', '/history', '/settings'].some(href => active(pathname, href));
@@ -76,9 +72,6 @@ export function AppShell({ children }: { children: ReactNode }) {
         </div>
       </aside>
       <div className="ui-shell-content">
-        <header className="ui-player-header">
-          <XpIndicator total={data?.stats?.totalXp ?? null} />
-        </header>
         {children}
       </div>
       <nav className="ui-bottom-nav" aria-label="Mobile navigation">

@@ -12,6 +12,8 @@ export function PlayFrame({
   current = 0,
   total = 0,
   confirmExit = false,
+  saving = false,
+  results = false,
   level = 1, xp = null, reward = null, earned = 0, title: customTitle,
   children,
 }: {
@@ -19,6 +21,8 @@ export function PlayFrame({
   current?: number;
   total?: number;
   confirmExit?: boolean;
+  saving?: boolean;
+  results?: boolean;
   level?: number;
   xp?: number | null;
   reward?: { id: string; amount: number } | null;
@@ -36,17 +40,18 @@ export function PlayFrame({
   const dialogDescription = useId();
 
   return (
-    <main className={styles.frame}>
+    <main className={styles.frame} data-play-frame data-results-frame={results || undefined}>
       <header className={styles.header}>
         <div className={styles.nav}>
-          <Link href="/dashboard" className={styles.back} aria-label="Back to dashboard" onClick={event => {
+          <Link href="/dashboard" className={styles.back} aria-label="Back to dashboard" aria-disabled={confirmExit && saving || undefined} onClick={event => {
             if (!confirmExit || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
             event.preventDefault();
+            if (saving) return;
             dialog.current?.showModal();
             cancel.current?.focus();
           }}>
             <ArrowLeft size={19} aria-hidden="true" />
-            <span>Dashboard</span>
+            <span>{confirmExit && saving ? 'Save pending' : 'Dashboard'}</span>
           </Link>
           <div className={styles.levelHeader}>
             <strong>{title}</strong><span className={styles.levelBadge}>✦ Level {level}</span>
@@ -61,26 +66,26 @@ export function PlayFrame({
         </div>
       </header>
       <div className={styles.body}>
-        <div className={styles.intro}>
+        {!results && <div className={styles.intro}>
           <span className={styles.iconTile}><Icon size={23} aria-hidden="true" /></span>
           <div>
             <p className={styles.eyebrow}>Bible Quest</p>
             <p className={styles.title}>{title}</p>
           </div>
-        </div>
+        </div>}
         {children}
       </div>
       {confirmExit && (
         <dialog ref={dialog} className={styles.dialog} aria-labelledby={dialogTitle} aria-describedby={dialogDescription}>
           <p className={styles.eyebrow}>Leave game</p>
-          <h2 id={dialogTitle} className={styles.dialogTitle}>Return to dashboard?</h2>
-          <p id={dialogDescription}>This round cannot be resumed after you leave.</p>
+          <h2 id={dialogTitle} className={styles.dialogTitle}>Save and exit?</h2>
+          <p id={dialogDescription}>{title} · Level {level}{total > 0 && (kind === 'quiz' ? ` · Question ${current}/${total}` : ` · ${current}/${total} pairs`)}. Confirmed progress is saved and can be resumed anytime.</p>
           <div className={styles.dialogActions}>
             <button ref={cancel} className={styles.secondary} onClick={() => dialog.current?.close()}>Keep playing</button>
             <button className={styles.action} onClick={() => {
               dialog.current?.close();
               router.push('/dashboard');
-            }}>Leave game</button>
+            }}>Save &amp; exit</button>
           </div>
         </dialog>
       )}

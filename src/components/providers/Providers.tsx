@@ -4,9 +4,8 @@ import { type ReactNode } from 'react';
 import { QueryProvider } from './QueryProvider';
 import { AuthProvider } from './AuthProvider';
 import { AudioProvider } from './AudioProvider';
-import { JesusGuide } from '@/components/ui/JesusGuide';
 import { MotionProvider } from './MotionProvider';
-import { QuestAtmosphere } from '@/components/ui/QuestAtmosphere';
+import { SiteDecor } from './SiteDecor';
 
 export function Providers({ children }: { children: ReactNode }) {
   return (
@@ -14,9 +13,9 @@ export function Providers({ children }: { children: ReactNode }) {
       <AuthProvider>
         <AudioProvider>
           <MotionProvider>
-            <QuestAtmosphere />
+
             {children}
-            <JesusGuide />
+            <SiteDecor />
           </MotionProvider>
         </AudioProvider>
       </AuthProvider>

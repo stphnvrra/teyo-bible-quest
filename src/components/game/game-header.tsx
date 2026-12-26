@@ -2,28 +2,26 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Settings, Sparkles } from 'lucide-react';
-import { cn, formatNumber, getInitials } from '@/lib/utils';
+import { Settings } from 'lucide-react';
+import { cn, getInitials } from '@/lib/utils';
 
 export interface GameHeaderProps {
   displayName: string;
   avatarUrl?: string | null;
   level: number;
-  totalXp?: number;
   title?: string;
   className?: string;
 }
 
 /**
  * Reusable Game HUD / Player Header inspired by mobile quiz game UI.
- * Displays real player profile, level, coin balance, and settings link
+ * Displays player profile, level, and settings link
  * using the shared TEYO BIBLE QUEST design system.
  */
 export function GameHeader({
   displayName,
   avatarUrl,
   level,
-  totalXp,
   title,
   className,
 }: GameHeaderProps) {
@@ -65,23 +63,12 @@ export function GameHeader({
             <p className="text-[11px] sm:text-xs font-semibold text-[#43516B] truncate">
               {title}
             </p>
-          ) : totalXp !== undefined ? (
-            <p className="text-[11px] sm:text-xs font-semibold text-[#43516B] flex items-center gap-1">
-              <Sparkles className="w-3 h-3 text-[#FF922E]" aria-hidden="true" />
-              {formatNumber(totalXp)} XP
-            </p>
           ) : null}
         </div>
       </Link>
 
-      {/* Right: Coin Balance + Settings */}
+      {/* Right: Settings */}
       <div className="flex items-center gap-2 shrink-0">
-        <div className="flex items-center gap-1.5 bg-[#fff6d5] border border-[#ecd799] rounded-full px-3 py-1.5" aria-label={`${formatNumber(totalXp ?? 0)} experience points`}>
-          <Sparkles className="w-4 h-4 text-[#A65300]" aria-hidden="true" />
-          <span className="font-display font-bold text-xs sm:text-sm text-[#17264A] tabular-nums">
-            {formatNumber(totalXp ?? 0)} XP
-          </span>
-        </div>
 
         <Link
           href="/settings"

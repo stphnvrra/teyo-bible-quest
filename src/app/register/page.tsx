@@ -1,6 +1,7 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
+import { authHref, safeReturnPath } from '@/lib/auth/return-path';
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from '../entry.module.css';
@@ -62,6 +63,11 @@ async function compressProfileImage(file: File): Promise<{ dataUrl: string; size
 }
 
 export default function RegisterPage() {
+  const [destination, setDestination] = useState<string | null>(null);
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get('redirect');
+    if (requested) queueMicrotask(() => setDestination(safeReturnPath(requested)));
+  }, []);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [intro, setIntro] = useState(true);
@@ -163,8 +169,8 @@ export default function RegisterPage() {
     }
   };
 
-  if (welcome) return <JourneyWelcome name={fullName.trim()} />;
-  if (intro) return <BibleIntroduction onStart={() => setIntro(false)} />;
+  if (welcome) return <JourneyWelcome name={fullName.trim()} destination={destination ?? undefined} />;
+  if (intro) return <BibleIntroduction onStart={() => setIntro(false)} loginHref={destination ? authHref('/login', destination) : '/login'} />;
 
   return (
     <main className={styles.auth}>
@@ -479,7 +485,7 @@ export default function RegisterPage() {
           {/* Footer Link */}
           <div className="pt-3 border-t border-[#F0E4B8] text-center text-sm text-[#43516B]">
             Already have an account?{' '}
-            <Link href="/login" className="font-bold text-[#2879D8] hover:underline">
+            <Link href={destination ? authHref('/login', destination) : '/login'} className="font-bold text-[#2879D8] hover:underline">
               Log In
             </Link>
           </div>
