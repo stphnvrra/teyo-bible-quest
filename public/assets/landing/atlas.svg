@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 650" fill="none" stroke="#ab742c" stroke-opacity=".14">
+<defs>
+<path id="coast" d="M-30 600Q140 530 56 420T96 225Q255 210 215 125T470 -10"/>
+<g id="shore">
+<use href="#coast"/><use href="#coast" x="12" y="8"/><use href="#coast" x="28" y="18"/><use href="#coast" x="50" y="32"/><use href="#coast" x="80" y="56"/>
+</g>
+</defs>
+<use href="#shore"/><use href="#shore" transform="translate(1400 650) rotate(180)"/>
+<path d="M-5 60Q420 30 255 360T1050 420Q1100 215 1410 212" stroke-dasharray="6 9" stroke-width="2"/>
+<g transform="translate(1220 104)"><circle r="66"/><circle r="60"/><path d="M0 -84L9 -9L84 0L9 9L0 84L-9 9L-84 0L-9 -9Z"/><path d="M-45 -45L45 45M-45 45L45 -45"/></g></svg>

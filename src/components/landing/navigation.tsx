@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Menu, X, Play, RotateCcw, UserRound } from 'lucide-react';
+import { LevelEmblem } from './artwork';
 import { authHref } from '@/lib/auth/return-path';
 import { homeAction, modeAction } from '@/lib/game/quest-overview';
 import type { QuestMode } from '@/lib/game/levels';
@@ -19,6 +20,15 @@ const anchors = [
 export function LandingNavigation() {
   const { status, player, retry } = useLandingPlayer();
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState('');
+  useEffect(() => {
+    if (!('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) if (entry.isIntersecting) setActive(entry.target.id);
+    }, { rootMargin: '-15% 0px -55% 0px' });
+    document.querySelectorAll('main section').forEach(el => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
   const toggle = useRef<HTMLButtonElement>(null);
   function close() { setOpen(false); }
   useEffect(() => {
@@ -29,13 +39,13 @@ export function LandingNavigation() {
     document.addEventListener('keydown', onKeyDown);
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [open]);
-  const links = anchors.map(item => <Link key={item.href} href={item.href === '/leaderboard' && status === 'ready' && !player
+  const links = anchors.map(item => <Link key={item.href} aria-current={item.href === '#' + active || (active === 'community' && item.href === '/leaderboard') ? 'location' : undefined} href={item.href === '/leaderboard' && status === 'ready' && !player
     ? authHref('/login', item.href) : item.href} onClick={close} prefetch={false}>{item.label}</Link>);
   const actions = status === 'loading' ? <span className={styles.placeholder} aria-label="Checking account" />
     : status === 'error' ? <button className={styles.navRetry} onClick={retry}>Retry account check</button>
     : player ? <>
       <Link className={styles.navDashboard} href="/dashboard" onClick={close}>Dashboard</Link>
-      <Link className={styles.profile} href="/settings" onClick={close}><UserRound size={17} aria-hidden="true" />
+      <Link className={styles.profile} href="/settings" aria-label={`Player profile, ${player.name}`} onClick={close}><UserRound size={17} aria-hidden="true" />
         <span>{player.name}</span></Link>
     </> : <>
       <Link className={styles.navDashboard} href={authHref('/login', '/quiz')} onClick={close}>Log In</Link>
@@ -49,6 +59,7 @@ export function LandingNavigation() {
       </Link>
       <nav className={styles.desktopNav} aria-label="Landing navigation">{links}</nav>
       <div className={styles.desktopActions}>{actions}</div>
+      {status === 'ready' && <Link href={player ? '/dashboard' : authHref('/login', '/quiz')} className={styles.mobileAccount} onClick={close}>{player ? 'Dashboard' : 'Log In'}</Link>}
       <button ref={toggle} type="button" className={styles.menuToggle} aria-label={open ? 'Close menu' : 'Open menu'}
         aria-expanded={open} aria-controls="landing-menu" onClick={() => setOpen(!open)}>
         {open ? <X size={23} /> : <Menu size={23} />}
@@ -62,9 +73,12 @@ export function LandingNavigation() {
 
 export function LandingActions({ variant = 'hero' }: { variant?: 'hero' | 'closing' }) {
   const { status, player, retry } = useLandingPlayer();
-  if (status === 'loading') return <div className={styles.actionPlaceholder} role="status" aria-label="Checking account" />;
+  if (status === 'loading') return <>
+    <div className={styles.actionPlaceholder} role="status" aria-label="Checking account" />
+    <a className={styles.staticAction} href="/dashboard">Open Bible Quest</a>
+  </>;
   if (status === 'error') return <div className={styles.actionRow}><button className={styles.secondary} onClick={retry}>Retry account check</button>
-    <a className={styles.secondary} href="#preview">Explore the Game</a></div>;
+    <a className={styles.secondary} href="#modes">Explore Game Modes</a></div>;
   let action = player?.overview ? homeAction(player.overview) : null;
   const allComplete = !action?.attempt && !!player?.overview && ['quiz', 'matching'].every(mode =>
     player.overview?.modes.find(item => item.mode === mode)?.allCompleted);
@@ -82,17 +96,23 @@ export function LandingActions({ variant = 'hero' }: { variant?: 'hero' | 'closi
   }
   const href = player ? allComplete ? '/dashboard' : action?.href ?? '/dashboard' : authHref('/register', '/quiz');
   const label = player ? allComplete ? 'Dashboard' : action?.attempt ? (variant === 'closing' ? 'Resume Your Journey' : 'Resume')
-    : (variant === 'closing' ? 'Resume Your Journey' : 'Continue Playing') : variant === 'closing' ? 'Join the Quest' : 'Start Playing';
+    : 'Continue Playing' : 'Start Playing';
   return <div>
     <div className={styles.actionRow}>
       <Link className={styles.primary} href={href} prefetch={false}>
         {player && action?.attempt ? <RotateCcw size={18} aria-hidden="true" /> : <Play size={17} fill="currentColor" aria-hidden="true" />}
         {label}<ArrowRight className={styles.arrow} size={18} aria-hidden="true" />
       </Link>
-      {variant === 'hero' ? <a className={styles.secondary} href="#preview">Explore the Game</a> :
+      {variant === 'hero' ? <a className={styles.secondary} href="#modes">Explore Game Modes</a> :
         <Link className={styles.secondary} href={player ? '/dashboard' : authHref('/login', '/quiz')}>{player ? 'Go to Dashboard' : 'Log In'}</Link>}
     </div>
-    {player && !allComplete && action && <p className={styles.playerDetail}>{action.detail}</p>}
+    {variant === 'hero' && (!player || action) && <div className={styles.questHud}>
+      <LevelEmblem level={action?.attempt?.level ?? player?.overview?.modes.find(m => m.mode === (href.startsWith('/matching') ? 'matching' : 'quiz'))?.level ?? 1} unlocked />
+      <div><strong>{player ? 'Your journey' : 'Quest preview'}</strong>
+        <p>{player ? allComplete ? 'All levels completed' : action?.detail : 'Bible Trivia · Level 1 · 10 questions'}</p>
+        {action?.attempt && <progress aria-label="Saved progress" value={action.attempt.answered} max={action.attempt.total} />}
+      </div>
+    </div>}
     {player && !player.overview && <p className={styles.playerDetail}>Open your dashboard to check saved progress.</p>}
   </div>;
 }
@@ -104,12 +124,19 @@ export function ModeLink({ mode }: { mode: 'quiz' | 'matching' | 'daily_challeng
   const quest = overview?.modes.find(item => item.mode === mode as QuestMode);
   const href = !player ? authHref('/register', destination) : mode === 'daily_challenge' ? '/daily'
     : quest ? modeAction(quest, overview?.attempts ?? []).href : '/dashboard';
-  const label = mode === 'quiz' ? 'Explore Trivia' : mode === 'matching' ? 'Explore Match Pairs' : 'Explore Daily Challenge';
+  const continuing = quest && mode !== 'daily_challenge' && modeAction(quest, overview?.attempts ?? []).attempt;
+  const label = mode === 'daily_challenge' ? 'Open Daily Challenge' :
+    (continuing ? 'Resume ' : 'Play ') + (mode === 'quiz' ? 'Trivia' : 'Match Pairs');
+  const detail = mode !== 'daily_challenge' ? quest ? (quest.allCompleted ? 'All levels completed' : 'Level ' + quest.level) :
+    (!player && mode === 'quiz' ? '5 levels' : null) :
+    !player ? 'New each day' : player.dailyCompleted ? 'Completed today' :
+    overview?.attempts.some(a => a.mode === mode) ? 'In progress' : player.dailyCompleted === false ? 'Available today' : null;
   return status === 'loading' ? <span className={styles.placeholder} aria-label="Checking account" /> :
     status === 'error' ? <button className={styles.featureLink} onClick={retry}>Retry account check</button> :
+    <>{detail && <span className={styles.modeStatus}>{detail}</span>}
     <Link className={styles.featureLink} href={href} prefetch={false}>
       {label}<ArrowRight size={18} className={styles.arrow} aria-hidden="true" />
-    </Link>;
+    </Link></>;
 }
 
 export function LandingFooter() {
