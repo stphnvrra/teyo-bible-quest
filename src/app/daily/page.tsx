@@ -6,6 +6,8 @@ import { useQuery } from '@tanstack/react-query';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { ArrowLeft, CalendarDays, CheckCircle2, Clock3, Sparkles, Trophy } from 'lucide-react';
 import { AppShell } from '@/components/layout/app-shell';
+import { useQuestOverview } from '@/hooks/use-quest-overview';
+import { attemptHref } from '@/lib/game/quest-overview';
 import { usePlayerData } from '@/hooks/use-player-data';
 import styles from '../entry.module.css';
 
@@ -13,6 +15,8 @@ type DailyHistory = { date: string; score: number; xpEarned: number };
 
 export default function DailyChallengePage() {
   const { user } = useAuth();
+  const quests = useQuestOverview();
+  const dailyAttempt = quests.data?.attempts.find(a => a.mode === 'daily_challenge');
   const progress = useQuery<{ mode: string; level: number; passed: boolean }[]>({
     queryKey: ['quest-progress', user?.id], enabled: !!user,
     queryFn: async () => {
@@ -38,9 +42,11 @@ export default function DailyChallengePage() {
             <p className={styles.heroText}>A fresh set of ten Bible questions awaits. Learn from each answer and build your daily streak.</p>
             {completion ? (
               <Link href="/history" className={styles.primary}><CheckCircle2 size={18} aria-hidden="true" /> Completed · View history</Link>
-            ) : progress.isError ? (
-              <button className={styles.primary} onClick={() => void progress.refetch()}>Retry loading progress</button>
-            ) : !progress.data ? <p role="status">Loading daily progress…</p> : (
+            ) : dailyAttempt ? (
+              <Link href={attemptHref('daily_challenge', dailyAttempt.level, dailyAttempt)} prefetch={false} className={styles.primary}>Resume daily challenge · {dailyAttempt.answered}/{dailyAttempt.total}</Link>
+            ) : progress.isError || quests.isError ? (
+              <button className={styles.primary} onClick={() => { void progress.refetch(); void quests.refetch(); }}>Retry loading progress</button>
+            ) : !progress.data || !quests.data ? <p role="status">Loading daily progress…</p> : (
               <Link href={`/quiz?mode=daily_challenge&level=${nextLevel}`} prefetch={false} className={styles.primary}>Start daily challenge · Level {nextLevel}</Link>
             )}
           </div>

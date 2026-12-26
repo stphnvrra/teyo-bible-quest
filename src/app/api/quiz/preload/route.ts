@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
 import { createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
-import { gameAction, gameError } from '@/lib/game/server';
+import { findAttempt, resumeAttempt, startAttempt, gameError } from '@/lib/game/server';
 import { levelDifficulty } from '@/lib/game/levels';
 
 const schema = z.object({
@@ -24,6 +24,8 @@ export async function POST(request: NextRequest) {
     const { mode } = parsed.data;
     const topic = mode === 'daily_challenge' ? undefined : parsed.data.topic;
     const level = parsed.data.level;
+    const existing = await findAttempt(user.id, mode, level);
+    if (existing) return NextResponse.json({ success: true, data: await resumeAttempt(user.id, existing) });
     const difficulty = mode === 'daily_challenge' || mode === 'practice_mistakes' ? undefined : levelDifficulty(level);
     const questionCount = mode === 'practice_mistakes' ? parsed.data.questionCount : 10;
     const admin = createAdminSupabaseClient();
@@ -36,11 +38,7 @@ export async function POST(request: NextRequest) {
     const selected = data ?? [];
     if (mode !== 'practice_mistakes' && selected.length < 10) return NextResponse.json({ success: false, error: { code: 'INSUFFICIENT_QUESTIONS', message: 'Not enough questions are available for this level yet.' } }, { status: 404 });
     if (!selected.length) return NextResponse.json({ success: false, error: { code: 'NO_QUESTIONS', message: 'No questions available for this selection.' } }, { status: 404 });
-    const started = await gameAction(user.id, 'start', { kind: 'quiz', mode, level, topic, difficulty, payload: selected }) as { sessionId: string; payload?: typeof selected; level: number; totalXp: number };
-    const actual = started.payload ?? selected;
-    const clientQuestions = actual.map(q => ({
-      id: q.id, type: q.type, question: q.question_text, options: q.options, fillBlankOptions: q.fill_blank_options
-    }));
-    return NextResponse.json({ success: true, data: { sessionId: started.sessionId, questions: clientQuestions, mode, level: started.level, totalXp: started.totalXp, topic, difficulty, totalQuestions: actual.length } });
+    const started = await startAttempt(user.id, { kind: 'quiz', mode, level, topic, difficulty, payload: selected });
+    return NextResponse.json({ success: true, data: started });
   } catch (error) { return gameError(error); }
 }

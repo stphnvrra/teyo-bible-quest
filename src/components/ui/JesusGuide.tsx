@@ -33,7 +33,7 @@ export function JesusGuide() {
           <div><strong>Jesus guide</strong><p>{message}</p></div>
         </div>
       )}
-      <button className={styles.toggle} aria-label={open ? 'Hide Jesus guide' : 'Open Jesus guide'}
+      <button className={styles.toggle} title={open ? "Hide Jesus guide" : "Open Jesus guide"} aria-label={open ? 'Hide Jesus guide' : 'Open Jesus guide'}
         aria-expanded={open} aria-controls={open ? 'jesus-guide-message' : undefined} onClick={() => setOpen(!open)}>
         <Image src="/assets/illustrations/jesus-portrait.webp" width={160} height={160} alt="" className={styles.portrait} />
       </button>

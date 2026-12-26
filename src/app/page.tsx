@@ -1,87 +1,96 @@
-import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, BookOpen, CalendarDays, Compass, Gamepad2, Layers3, Play, Sparkles, Trophy } from 'lucide-react';
-import styles from './entry.module.css';
+import { Sparkles, Trophy } from 'lucide-react';
+import { StepIllustration } from '@/components/landing/artwork';
+import { LandingPlayerProvider } from '@/components/landing/player-context';
+import { LandingActions, LandingFooter, LandingNavigation, LeaderboardLink, ModeLink } from '@/components/landing/navigation';
+import { GameplayPreview, LandingMotion, ProgressionShowcase, ScriptureGallery } from '@/components/landing/showcases';
+import styles from '@/components/landing/landing.module.css';
 
 const modes = [
-  { title: 'Scripture Quiz', text: 'Test your Bible knowledge with questions and instant feedback.', icon: BookOpen, route: '/quiz' },
-  { title: 'Match Pairs', text: 'Connect related people, passages, and Bible concepts.', icon: Layers3, route: '/matching' },
-  { title: 'Daily Challenge', text: 'Return each day for a fresh Scripture challenge.', icon: CalendarDays, route: '/daily' },
+  { mode: 'quiz', title: 'Bible Trivia', image: 'trivia', number: '01', text: 'Test your biblical knowledge through questions, explanations, and progressive levels.' },
+  { mode: 'matching', title: 'Match Pairs', image: 'matching', number: '02', text: 'Connect biblical people, places, and concepts through matching challenges.' },
+  { mode: 'daily_challenge', title: 'Daily Challenge', image: 'daily', number: '03', text: 'Return each day for a fresh Scripture challenge.' },
+] as const;
+
+const steps = [
+  { title: 'Create Your Player', text: 'Create an account and set up your player profile.' },
+  { title: 'Play and Learn', text: 'Answer questions, match related concepts, and read the explanations.' },
+  { title: 'Earn XP and Unlock Levels', text: 'Collect eligible XP and pass levels to unlock the next challenge.' },
 ];
 
 export default function LandingPage() {
-  return (
-    <main className={styles.page}>
-      <header className={styles.nav}>
-        <div className={`${styles.wrap} ${styles.navInner}`}>
-          <Link href="/" className={styles.brand} aria-label="TEYO Bible Quest home">
-            <Image src="/teyo-logo.png" alt="" width={42} height={42} />
-            <span>TEYO Bible Quest</span>
-          </Link>
-          <nav className={styles.navLinks} aria-label="Public navigation">
-            <a href="#modes">Game modes</a>
-            <a href="#how-to-play">How to play</a>
-            <Link href="/login?redirect=%2Fleaderboard">Leaderboard</Link>
-          </nav>
-          <div className={styles.actions}>
-            <Link href="/login" className={styles.secondary}>Log in</Link>
-            <Link href="/register" className={styles.primary}>Join quest</Link>
+  return <LandingPlayerProvider>
+    <div className={styles.page}>
+      <a href="#main-content" className={styles.skip}>Skip to content</a>
+      <LandingNavigation />
+      <main id="main-content">
+        <section className={styles.hero}>
+          <Image src="/assets/landing/hero.webp" alt="" fill sizes="100vw" preload className={styles.heroImage} />
+          <div className={styles.heroShade} />
+          <div className={styles.heroInner}>
+            <p className={styles.heroEyebrow}><span /> TEYO BIBLE QUEST</p>
+            <h1>Discover the Bible<br />Through Play</h1>
+            <p className={styles.heroDescription}>Explore biblical stories, challenge your knowledge, and unlock new levels through interactive Bible games.</p>
+            <LandingActions />
           </div>
-        </div>
-      </header>
-      <div className={styles.wrap}>
-        <section className={`${styles.hero} ${styles.landingHero} mt-5 sm:mt-8`}>
-          <div className={styles.heroContent}>
-            <p className={styles.kicker}><Sparkles size={16} aria-hidden="true" /> TEYO · EGF New Life</p>
-            <h1 className={styles.heroTitle}>Explore Scripture. Level up your knowledge.</h1>
-            <p className={styles.heroText}>Step into a Bible adventure with daily challenges, quizzes, achievements, and a community leaderboard.</p>
-            <div className={styles.actions}>
-              <Link href="/register" className={styles.primary}><Play size={18} fill="currentColor" aria-hidden="true" /> Start playing</Link>
-              <Link href="/login" className={styles.secondary}>Log in <ArrowRight size={18} aria-hidden="true" /></Link>
+          <p className={styles.heroCaption} aria-hidden="true">An illustrated Bible adventure</p>
+        </section>
+
+        <div className={styles.content}>
+          <GameplayPreview />
+          <section id="modes" className={styles.modesSection} data-reveal>
+            <div className={styles.sectionHeading}><p className={styles.eyebrow}>Game modes</p>
+              <h2>Choose Your Adventure</h2><p>Discover different ways to explore Scripture.</p></div>
+            <div className={styles.modeFeatures}>
+              {modes.map(mode => <article key={mode.mode} className={styles.modeFeature}>
+                <div className={styles.modeImage}><Image src={'/assets/landing/' + mode.image + '.webp'} alt="" fill sizes="(max-width: 760px) 100vw, 40vw" /></div>
+                <div className={styles.modeCopy}><span className={styles.modeNumber}>Adventure {mode.number}</span>
+                  <h3>{mode.title}</h3><p>{mode.text}</p><ModeLink mode={mode.mode} /></div>
+              </article>)}
             </div>
-          </div>
-          <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} priority />
-        </section>
-        <section id="modes" className={styles.section}>
-          <p className={styles.kicker}><Gamepad2 size={17} aria-hidden="true" /> Explore</p>
-          <h2 className={styles.sectionTitle}>Choose your game</h2>
-          <p className={styles.muted}>Three ways to learn and grow through play.</p>
-          <div className={`${styles.grid} mt-5`}>
-            {modes.map(({ title, text, icon: Icon, route }) => (
-              <Link key={route} href={`/login?redirect=${encodeURIComponent(route)}`} className={styles.card}>
-                <span className={styles.icon}><Icon size={23} aria-hidden="true" /></span>
-                <h3 className={styles.cardTitle}>{title}</h3>
-                <p className={styles.muted}>{text}</p>
-                <span className={styles.cardLink}>Sign in to play <ArrowRight size={16} aria-hidden="true" /></span>
-              </Link>
-            ))}
-          </div>
-        </section>
-        <section id="how-to-play" className={styles.section}>
-          <p className={styles.kicker}><Compass size={17} aria-hidden="true" /> Getting started</p>
-          <h2 className={styles.sectionTitle}>How to play</h2>
-          <div className={`${styles.steps} mt-5`}>
-            {[
-              ['01', 'Create a player', 'Choose your player name and set up your account.'],
-              ['02', 'Play and learn', 'Answer questions, make matches, and earn XP.'],
-              ['03', 'Track your progress', 'Unlock achievements and opt in to the leaderboard.'],
-            ].map(([number, title, text]) => (
-              <div key={number} className={styles.step}>
-                <span className={styles.stepNumber}>{number}</span>
-                <h3 className={styles.cardTitle}>{title}</h3>
-                <p className={styles.muted}>{text}</p>
+          </section>
+        </div>
+
+        <div className={styles.storyBand}><div className={styles.content}><ScriptureGallery /></div></div>
+        <div className={styles.content}>
+          <ProgressionShowcase />
+          <section id="how-to-play" className={styles.stepsSection} data-reveal>
+            <div className={styles.sectionHeading}><p className={styles.eyebrow}>How to play</p><h2>Your Bible Adventure in 3 Steps</h2></div>
+            <ol className={styles.steps}>
+              {steps.map(({ title, text }, i) => <li key={title}>
+                <div className={styles.stepMark}><StepIllustration step={i} /><span>{i + 1}</span></div>
+                <h3>{title}</h3><p>{text}</p>
+              </li>)}
+            </ol>
+          </section>
+          <section className={styles.community} data-reveal>
+            <div><p className={styles.eyebrow}>Community</p><h2>Join the Community Leaderboard</h2>
+              <p>See how players progress through their Bible journeys. Rankings are available to signed-in players.</p>
+              <LeaderboardLink />
+            </div>
+            <div className={styles.podium} aria-label="Illustrative leaderboard preview">
+              <p>Example podium</p>
+              <div className={styles.podiumRanks}>
+                {[{ rank: 2, label: 'Silver' }, { rank: 1, label: 'Gold' }, { rank: 3, label: 'Bronze' }].map(({ rank, label }) =>
+                  <div key={rank} className={styles['rank' + rank]}><span className={styles.medal}><Trophy size={22} aria-hidden="true" /></span>
+                    <strong>#{rank}</strong><small>{label}</small></div>)}
               </div>
-            ))}
+            </div>
+          </section>
+        </div>
+
+        <section className={styles.closing}>
+          <Image src="/assets/landing/closing.webp" alt="" fill sizes="100vw" className={styles.closingImage} />
+          <div className={styles.closingShade} />
+          <div className={styles.closingInner}><p className={styles.heroEyebrow}><Sparkles size={17} /> YOUR NEXT STEP</p>
+            <h2>Ready to Begin Your Bible Quest?</h2>
+            <p>Explore Scripture, earn XP, and grow through interactive Bible challenges.</p>
+            <LandingActions variant="closing" />
           </div>
         </section>
-        <section className={`${styles.panel} ${styles.ctaPanel} mb-8`}>
-          <div><h2 className={styles.sectionTitle}>Ready for your first quest?</h2><p className={styles.muted}>Create a free player account to get started.</p></div>
-          <Link href="/register" className={styles.primary}><Trophy size={18} aria-hidden="true" /> Join the quest</Link>
-        </section>
-      </div>
-      <footer className={styles.footer}>
-        <div className={styles.wrap}><span>TEYO Bible Quest · EGF New Life – Tiniwisan</span><Link href="/login">Log in</Link></div>
-      </footer>
-    </main>
-  );
+      </main>
+      <LandingFooter />
+      <LandingMotion />
+    </div>
+  </LandingPlayerProvider>;
 }

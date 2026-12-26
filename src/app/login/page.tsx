@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from '../entry.module.css';
+import { authHref, safeReturnPath } from '@/lib/auth/return-path';
 import { Eye, EyeOff, Play, AlertCircle } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
@@ -12,8 +13,7 @@ import { Input } from '@/components/ui/Input';
 function LoginForm() {
   const searchParams = useSearchParams();
   const requestedRedirect = searchParams.get('redirect') || '';
-  const redirectTo = requestedRedirect.startsWith('/') && !requestedRedirect.startsWith('//') && !requestedRedirect.includes('\\')
-    ? requestedRedirect : '/dashboard';
+  const redirectTo = safeReturnPath(requestedRedirect);
 
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
@@ -142,7 +142,7 @@ function LoginForm() {
 
           <div className="pt-3 border-t border-[#F0E4B8] text-center text-sm text-[#43516B]">
             Don&apos;t have an account?{' '}
-            <Link href="/register" className="font-bold text-[#2879D8] hover:underline">
+            <Link href={authHref('/register', redirectTo)} className="font-bold text-[#2879D8] hover:underline">
               Create an account
             </Link>
           </div>

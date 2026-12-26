@@ -22,7 +22,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const queryClient = useQueryClient();
   const previousUserId = useRef<string | undefined>(undefined);
   const clearPrivateData = useCallback(async (id: string) => {
-    for (const key of ['user', 'history', 'leaderboard']) {
+    for (const key of ['user', 'history', 'leaderboard', 'attempts']) {
       await queryClient.cancelQueries({ queryKey: [key, id] });
       queryClient.removeQueries({ queryKey: [key, id] });
     }

@@ -1,9 +1,10 @@
+import { matchingDifficulty } from '@/lib/game/levels';
 import { randomUUID } from 'node:crypto';
 import { unstable_cache } from 'next/cache';
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
 import { createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
-import { gameAction, gameError, shuffle } from '@/lib/game/server';
+import { findAttempt, resumeAttempt, startAttempt, gameError, shuffle } from '@/lib/game/server';
 
 const schema = z.object({ pairCount: z.number().int().min(3).max(10).default(6), topic: z.string().max(100).optional(), level: z.number().int().min(1).max(5).default(1) });
 
@@ -21,12 +22,14 @@ export async function POST(request: NextRequest) {
     const user = await requireAuth();
     const parsed = schema.safeParse(await request.json().catch(() => null));
     if (!parsed.success) return NextResponse.json({ success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid matching configuration' } }, { status: 400 });
+    const existing = await findAttempt(user.id, 'matching', parsed.data.level);
+    if (existing) return NextResponse.json({ success: true, data: await resumeAttempt(user.id, existing) });
     const { topic } = parsed.data;
     const pairCount = 6;
     const data = await getMatchingBank(topic ?? '');
     const pairs: { left: string; right: string }[] = [];
     const leftSeen = new Set<string>(), rightSeen = new Set<string>();
-    const preferred = parsed.data.level >= 4 ? 'hard' : 'medium';
+    const preferred = matchingDifficulty(parsed.data.level);
     const rows = shuffle(data ?? []).sort((a, b) => Number(b.difficulty === preferred) - Number(a.difficulty === preferred));
     for (const row of rows) {
       if (!Array.isArray(row.match_pairs)) continue;
@@ -41,11 +44,7 @@ export async function POST(request: NextRequest) {
     }
     if (pairs.length < pairCount) return NextResponse.json({ success: false, error: { code: 'INSUFFICIENT_PAIRS', message: 'Not enough pairs for this selection.' } }, { status: 404 });
     const payload = pairs.slice(0, pairCount).map(p => ({ ...p, leftId: randomUUID(), rightId: randomUUID() }));
-    const started = await gameAction(user.id, 'start', { kind: 'matching', level: parsed.data.level, payload }) as { sessionId: string; level: number; totalXp: number };
-    return NextResponse.json({ success: true, data: {
-      ...started, session: { totalPairs: payload.length },
-      leftItems: payload.map(p => ({ id: p.leftId, text: p.left })),
-      rightItems: shuffle(payload.map(p => ({ id: p.rightId, text: p.right }))),
-    } });
+    const started = await startAttempt(user.id, { kind: 'matching', level: parsed.data.level, payload });
+    return NextResponse.json({ success: true, data: started });
   } catch (error) { return gameError(error); }
 }

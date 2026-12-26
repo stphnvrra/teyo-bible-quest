@@ -2,15 +2,14 @@
 
 import { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
-import { useSearchParams } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
-import { ArrowRight, BookOpen, CheckCircle2, RotateCcw, Sparkles, XCircle } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, Sparkles, XCircle } from 'lucide-react';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
 import styles from '@/components/game/play.module.css';
 import { useReadingTimer, ReadingProgress } from '@/components/game/AnswerReadingTimer';
 import { modeName, type QuestMode } from '@/lib/game/levels';
-import { LevelUnlock } from '@/components/game/LevelUnlock';
+import { QuizResults, displayQuestion } from '@/components/game/QuizResults';
 import { useGameAudio } from '@/hooks/use-game-audio';
 
 type Question = {
@@ -30,7 +29,7 @@ type Feedback = {
   xpEarned: number;
   totalXp: number;
 };
-type Session = { sessionId: string; questions: Question[]; totalQuestions: number; difficulty?: string; level: number; totalXp: number };
+type Session = { kind?: string; mode?: QuestMode; savedAnswers?: Record<string, { selected: string; feedback: Feedback }>; sessionId: string; questions: Question[]; totalQuestions: number; difficulty?: string; level: number; totalXp: number };
 type Result = { correctAnswers: number; totalQuestions: number; xpEarned: number; passed?: boolean; nextLevel?: number; totalXp?: number; completionBonus?: number; achievementXp?: number };
 
 function elapsedQuestionTime(start: number) {
@@ -50,6 +49,8 @@ async function request(url: string, method: string, body: unknown) {
 
 function Quiz() {
   const params = useSearchParams();
+  const router = useRouter();
+  const attemptId = params.get('attempt');
   const mode = params.get('mode') || 'quiz';
   const topic = params.get('topic') || '';
   const difficulty = params.get('difficulty') || '';
@@ -74,7 +75,6 @@ function Quiz() {
   const questionStart = useRef(0);
   const startRequest = useRef<{ key: string; promise: Promise<Session> } | null>(null);
   const questionHeading = useRef<HTMLHeadingElement>(null);
-  const resultHeading = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
     let active = true;
@@ -90,16 +90,21 @@ function Quiz() {
       setPendingChoice(null);
     });
     // Reuse the in-flight start during React's effect replay. Starting a round writes server state.
-    const key = JSON.stringify([mode, topic, difficulty, questionCount, level, retry]);
+    const key = JSON.stringify([mode, topic, difficulty, questionCount, level, attemptId, retry]);
     if (startRequest.current?.key !== key) {
-      startRequest.current = { key, promise: request('/api/quiz/preload', 'POST', {
+      startRequest.current = { key, promise: attemptId ? request('/api/attempts', 'POST', { sessionId: attemptId }) : request('/api/quiz/preload', 'POST', {
         mode, ...(topic && { topic }), ...(difficulty && { difficulty }), questionCount, level,
       }) };
     }
     startRequest.current.promise.then((data: Session) => {
       if (!active) return;
+      if (data.kind && data.kind !== 'quiz') throw new Error('This saved game is not a quiz.');
       if (!data.questions?.length) throw new Error('No questions are available for this game yet.');
       setSession(data);
+      const saved = data.savedAnswers ?? {};
+      setAnswers(saved);
+      const nextIndex = data.questions.findIndex(q => !saved[q.id]);
+      setIndex(nextIndex < 0 ? data.questions.length - 1 : nextIndex);
       setXp(data.totalXp ?? null);
       setReward(null);
       questionStart.current = Date.now();
@@ -107,13 +112,13 @@ function Quiz() {
       if (active) setError(err.message || 'Unable to start the quiz.');
     }).finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
-  }, [mode, topic, difficulty, questionCount, level, retry]);
+  }, [mode, topic, difficulty, questionCount, level, attemptId, retry]);
 
   useEffect(() => {
-    if (result) resultHeading.current?.focus();
-    else if (index > 0) questionHeading.current?.focus();
+    if (!result && index > 0) questionHeading.current?.focus();
   }, [index, result]);
 
+  const gameMode = session?.mode ?? mode;
   const question = session?.questions[index];
   const answer = question ? answers[question.id] : undefined;
   const reading = useReadingTimer(answer ? question!.id : null);
@@ -139,6 +144,7 @@ function Quiz() {
       if (typeof feedback.totalXp === 'number') setXp(feedback.totalXp);
       setReward(feedback.isCorrect && feedback.xpEarned > 0 ? { id: question.id, amount: feedback.xpEarned } : null);
       if (feedback.isCorrect) { audio.playCorrect(); audio.playXP(); } else audio.playIncorrect();
+      queryClient.invalidateQueries({ queryKey: ['attempts'] });
       queryClient.invalidateQueries({ queryKey: ['user'] });
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not save this answer.');
@@ -164,6 +170,7 @@ function Quiz() {
       const bonus = (completed.completionBonus || 0) + (completed.achievementXp || 0);
       setReward(bonus ? { id: 'completion', amount: bonus } : null);
       audio.playCompletion();
+      queryClient.invalidateQueries({ queryKey: ['attempts'] });
       queryClient.invalidateQueries({ queryKey: ['user'] });
       queryClient.invalidateQueries({ queryKey: ['history'] });
       queryClient.invalidateQueries({ queryKey: ['leaderboard'] });
@@ -185,32 +192,28 @@ function Quiz() {
   );
 
   if (result) return (
-    <PlayFrame kind="quiz" title={modeName[mode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} reward={reward} current={session.questions.length} total={session.questions.length}>
-      <section className={`${styles.panel} ${styles.result} ${styles.appear}`} aria-live="polite">
-        <Image className={styles.medal} src="/assets/illustrations/scripture-reward.webp" alt="" width={112} height={112} />
-        <p className={styles.eyebrow}>Round complete</p>
-        <h1 ref={resultHeading} tabIndex={-1} className={styles.question}>{result.passed === false ? 'Practice complete' : 'Quiz complete!'}</h1>
-        <p>{result.correctAnswers} of {result.totalQuestions} correct · {Math.round(100 * result.correctAnswers / Math.max(1, result.totalQuestions))}%</p>
-        <p data-xp-source className={styles.reward}><Sparkles size={18} aria-hidden="true" /> +{result.xpEarned + (result.achievementXp || 0)} XP</p>
-        {result.nextLevel && <LevelUnlock level={session.level ?? level} next={result.nextLevel} daily={mode === 'daily_challenge'}
-          href={`/quiz?mode=${encodeURIComponent(mode)}&level=${result.nextLevel}`} />}
-        {result.passed === false && <><p>Reach 80% correct to unlock the next level. Try again when you’re ready.</p>
-          <details className="mt-3 text-left"><summary className="cursor-pointer font-bold">Review explanations</summary>
-            {session.questions.map(q => <div key={q.id} className="mt-3"><strong>{q.question}</strong>
-              <p>{answers[q.id]?.feedback.explanation}</p><p>{answers[q.id]?.feedback.scriptureReference}</p></div>)}
-          </details></>}
-        <div className="mt-5"><button className={styles.action} onClick={() => setRetry(n => n + 1)}><RotateCcw size={18} aria-hidden="true" /> Play again</button></div>
-        <Link className={styles.secondary} href="/levels">Back to levels</Link>
-        <Link className={styles.secondary} href="/dashboard">Return to dashboard</Link>
-      </section>
+    <PlayFrame results kind="quiz" title={modeName[gameMode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} current={session.questions.length} total={session.questions.length}>
+      <QuizResults result={result} level={session.level ?? level} mode={gameMode} title={modeName[gameMode as QuestMode] || 'Bible Trivia'}
+        questions={session.questions.map(q => {
+          const answer = answers[q.id];
+          const choices = q.type === 'fill_blank' ? q.fillBlankOptions?.map((text, i) => ({ id: String(i), text })) : q.options;
+          return { id: q.id, question: q.question, correct: answer?.feedback.isCorrect,
+            selected: choices?.find(o => o.id === answer?.selected)?.text,
+            correctAnswer: choices?.find(o => o.id === String(answer?.feedback.correctAnswerId))?.text,
+            explanation: answer?.feedback.explanation, reference: answer?.feedback.scriptureReference,
+            translation: answer?.feedback.translation };
+        })} onReplay={() => {
+          if (attemptId) router.replace(`/quiz?mode=${encodeURIComponent(gameMode)}&level=${session.level}`);
+          else setRetry(n => n + 1);
+        }} />
     </PlayFrame>
   );
 
   return (
-    <PlayFrame kind="quiz" title={modeName[mode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} reward={reward} earned={earned} current={index + 1} total={session.questions.length} confirmExit>
+    <PlayFrame kind="quiz" title={modeName[gameMode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} reward={reward} earned={earned} current={index + 1} total={session.questions.length} confirmExit saving={busy || pendingChoice !== null}>
       <section className={styles.panel}>
         <div className={styles.eyebrow}><BookOpen size={16} aria-hidden="true" className="inline-block mr-1" /> {question.type.replace('_', ' ')}</div>
-        <h1 ref={questionHeading} tabIndex={-1} className={styles.question}>{question.question}</h1>
+        <h1 ref={questionHeading} tabIndex={-1} className={styles.question}>{displayQuestion(question.question)}</h1>
         <div className={`${styles.choices} ${styles.quizChoices}`} role="group" aria-label="Answer choices">
           {options.map((option, i) => {
             const correct = !!answer && String(answer.feedback.correctAnswerId) === option.id;
@@ -230,6 +233,7 @@ function Quiz() {
         {busy && !answer && <p className="mt-3 text-sm" role="status">Checking your answer…</p>}
         {error && <div className={styles.error} role="alert">
           <p>{error}</p>
+          {pendingChoice !== null && <button className={styles.secondary} onClick={() => window.location.reload()}>Reload saved progress</button>}
           {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={() => submit(pendingChoice)}>Retry saving answer</button>}
         </div>}
         {answer && <div className={styles.feedback + " " + (answer.feedback.isCorrect ? styles.feedbackCorrect : styles.feedbackWrong)} data-xp-source role="status" aria-live="polite">

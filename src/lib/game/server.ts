@@ -1,5 +1,6 @@
 import { randomInt } from 'node:crypto';
 import { NextResponse } from 'next/server';
+import { serializeAttempt } from './serialize-attempt';
 import { createAdminSupabaseClient } from '@/lib/supabase/server';
 
 type RpcClient = {
@@ -15,16 +16,33 @@ export function shuffle<T>(items: T[]): T[] {
   return result;
 }
 
-export async function gameAction(userId: string, action: string, data: Record<string, unknown>) {
+export async function gameRpc(name: string, args: Record<string, unknown>) {
   const admin = createAdminSupabaseClient() as unknown as RpcClient;
-  const response = await admin.rpc('game_action', { p_user_id: userId, p_action: action, p_data: data });
+  const response = await admin.rpc(name, args);
   if (response.error) throw new Error(response.error.message);
   return response.data;
+}
+
+export async function gameAction(userId: string, action: string, data: Record<string, unknown>) {
+  return gameRpc('quest_action', { p_user_id: userId, p_action: action, p_data: data });
+}
+
+export async function findAttempt(userId: string, mode: string, level: number) {
+  return await gameRpc('quest_find', { p_user_id: userId, p_mode: mode, p_level: level }) as string | null;
+}
+
+export async function resumeAttempt(userId: string, sessionId: string) {
+  return serializeAttempt(await gameRpc('quest_resume', { p_user_id: userId, p_session_id: sessionId }));
+}
+
+export async function startAttempt(userId: string, data: Record<string, unknown>) {
+  return serializeAttempt(await gameRpc('quest_start', { p_user_id: userId, p_data: data }));
 }
 
 export function gameError(error: unknown) {
   const message = error instanceof Error ? error.message : '';
   const known: Record<string, [number, string]> = {
+    STALE_ANSWER: [409, 'This answer was already saved in another tab. Reload to resume.'],
     UNAUTHORIZED: [401, 'Please log in to play.'],
     DAILY_COMPLETE: [409, 'You have already completed today’s challenge.'],
     RATE_LIMITED: [429, 'Please wait a moment before starting another game.'],

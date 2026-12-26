@@ -22,7 +22,7 @@ const scenes = [
   ['The Resurrection', 'Women found the stone rolled away from Jesus’ tomb.', 'Luke 24:1–8'],
 ] as const;
 
-export function BibleIntroduction({ onStart }: { onStart: () => void }) {
+export function BibleIntroduction({ onStart, loginHref = '/login' }: { onStart: () => void; loginHref?: string }) {
   const [step, setStep] = useState(0);
   const [topic, setTopic] = useState(0);
   const [scene, setScene] = useState(0);
@@ -61,20 +61,20 @@ export function BibleIntroduction({ onStart }: { onStart: () => void }) {
             {step === 0 ? 'Start Journey' : step === 1 ? 'Continue' : 'Create Profile'} <ArrowRight size={18} />
           </button>
         </div>
-        {step === 0 ? <Link href="/login">Log In</Link> : <button type="button" className={styles.skip} onClick={onStart}>Skip introduction</button>}
+        {step === 0 ? <Link href={loginHref}>Log In</Link> : <button type="button" className={styles.skip} onClick={onStart}>Skip introduction</button>}
       </div>
     </section>
   </main>;
 }
 
-export function JourneyWelcome({ name }: { name: string }) {
+export function JourneyWelcome({ name, destination }: { name: string; destination?: string }) {
   return <main className={styles.intro}><section className={styles.welcome}>
     <Sparkles size={36} aria-hidden="true" />
     <h1>Your Journey Begins</h1>
     <p>Welcome, {name}. Your first Bible challenge is ready.</p>
     <div className={styles.actions}>
-      <a className={styles.primary} href="/quiz?level=1">Play Level 1 <ArrowRight size={18} /></a>
-      <a href="/levels">Explore Game Modes</a>
+      <a className={styles.primary} href={destination ?? "/quiz?level=1"}>{destination ? "Continue to your destination" : "Play Level 1"} <ArrowRight size={18} /></a>
+      <a href="/dashboard">Go to Home</a>
     </div>
   </section></main>;
 }
