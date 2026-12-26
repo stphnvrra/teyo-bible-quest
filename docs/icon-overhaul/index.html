@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEYO Bible Quest icon comparison</title>
+<style>
+body{max-width:1500px;margin:auto;padding:1rem;background:#fff8e5;color:#24304a;font:16px/1.5 system-ui}
+nav{display:flex;gap:.75rem;flex-wrap:wrap;position:sticky;top:0;background:#fff8e5;padding:.6rem 0}
+select{font:inherit;padding:.5rem;border:2px solid #24304a;border-radius:8px;background:#ffe5a0;color:inherit}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+figure{margin:0}figcaption{font-weight:700;margin:.5rem 0}img{width:100%;height:auto;border:1px solid #a87508;border-radius:8px}
+@media(max-width:650px){main{grid-template-columns:1fr}}
+</style>
+<h1>Icon comparison</h1>
+<p>Local screenshots at matching viewport sizes. Player progress reflects the local test fixture.</p>
+<nav><select id="route" aria-label="Page">
+<option value="dashboard">Dashboard</option><option value="home">Landing</option><option value="login">Login</option><option value="register">Signup</option><option value="quiz">Quiz</option><option value="matching">Match Pairs</option><option value="daily">Daily</option><option value="achievements">Achievements</option><option value="leaderboard">Leaderboard</option><option value="history">History</option><option value="settings">Settings</option>
+</select><select id="size" aria-label="Viewport"><option value="mobile">Mobile · 390</option><option value="tablet">Tablet · 768</option><option value="desktop">Desktop · 1440</option></select></nav>
+<main></main>
+<script>
+const route=document.querySelector('#route'),size=document.querySelector('#size');
+function show(){document.querySelector('main').innerHTML=['before','after'].map(v=>{
+const path=v+'/'+size.value+'-'+route.value+'.png';
+return '<figure><figcaption>'+v+'</figcaption><a href="'+path+'"><img alt="'+v+' '+route.value+'" src="'+path+'"></a></figure>';
+}).join('')}
+route.onchange=size.onchange=show;show();
+</script></html>

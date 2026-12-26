@@ -426,6 +426,36 @@
   .teyo-wordmark-quest {
     color: var(--color-brand-blue);
   }
+  .teyo-wordmark-lockup {
+    display: inline-flex;
+    flex-direction: column;
+    gap: .22rem;
+    min-width: 0;
+  }
+  .teyo-wordmark-title {
+    font-size: clamp(1rem, 1.3vw, 1.2rem);
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .teyo-wordmark-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: #805600;
+    font-family: var(--font-nunito-sans), ui-sans-serif, sans-serif;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .075em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .teyo-wordmark-subtitle::before {
+    content: '';
+    width: .9rem;
+    height: 2px;
+    border-radius: 2px;
+    background: #c49013;
+  }
 }
 
 @layer utilities {
@@ -833,3 +863,18 @@ body :is(button,a,input,select,summary):focus-visible {outline:3px solid #1259a2
  @keyframes questEnter {from{opacity:.6;transform:translateY(6px)}}
 }
 @media(prefers-reduced-motion:reduce){body *,body *::before,body *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Keep engraved page lines legible at inline icon sizes. */
+svg[data-game-icon][data-compact="true"] [data-detail] { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="off"]) svg[data-game-icon="daily-challenge"],
+  :root:not([data-motion="off"]) [aria-label="Top ranked players"] svg[data-game-icon="medal-gold"],
+  :root:not([data-motion="off"]) [aria-label="Earned badges"] svg[data-game-icon] {
+    animation: game-emblem-reveal .45s ease-out both;
+  }
+  @keyframes game-emblem-reveal {
+    from { filter: brightness(1.15); transform: scale(.96); }
+    to { filter: none; transform: scale(1); }
+  }
+}

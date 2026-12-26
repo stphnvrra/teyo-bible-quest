@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Coins, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
+import { XpCoin as Coins } from '@/components/icons/game-icons';
 import { useMotion } from '@/components/providers/MotionProvider';
 import styles from './play.module.css';
 
@@ -38,7 +39,8 @@ export function XpIndicator({ total, reward = null }: { total: number | null; re
     const coins = Array.from({ length: 3 }, (_, i) => {
       const coin = document.createElement('span');
       coin.className = styles.flyingCoin;
-      coin.textContent = '✦';
+      const artwork = badge.current?.querySelector('svg')?.cloneNode(true);
+      if (artwork) coin.appendChild(artwork);
       coin.setAttribute('aria-hidden', 'true');
       const x = source.left + source.width / 2, y = source.top + source.height / 2;
       Object.assign(coin.style, { left: x + 'px', top: y + 'px' });

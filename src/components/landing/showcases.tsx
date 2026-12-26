@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, XCircle, RotateCcw, LockKeyhole, LockKeyholeOpen, MapPin } from 'lucide-react';
+import { ArrowLeft, ArrowRight, CheckCircle2, XCircle, RotateCcw, LockKeyhole, LockKeyholeOpen, MapPin } from 'lucide-react';
+import { BibleEmblem as BookOpen, XpCoin } from '@/components/icons/game-icons';
 import { LevelEmblem } from './artwork';
 import { useMotion } from '@/components/providers/MotionProvider';
 import { useLandingPlayer } from './player-context';
@@ -12,12 +13,7 @@ import { modeAction } from '@/lib/game/quest-overview';
 import styles from './landing.module.css';
 
 export function GoldCoin({ className = '' }: { className?: string }) {
-  return <svg className={className} viewBox="0 0 64 64" aria-hidden="true">
-    <circle cx="32" cy="34" r="29" fill="#98620b" />
-    <circle cx="32" cy="30" r="28" fill="#e8b63c" stroke="#a87508" strokeWidth="2" />
-    <circle cx="32" cy="30" r="22" fill="#ffe18a" stroke="#bc851a" strokeWidth="1.5" />
-    <path d="M32 12 36 25 49 30 36 35 32 48 27 35 14 30 27 25Z" fill="#b57b12" stroke="#98620b" />
-  </svg>;
+  return <XpCoin className={className} size={24} />;
 }
 
 export function MatchingPreview() {

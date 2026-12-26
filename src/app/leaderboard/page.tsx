@@ -1,19 +1,15 @@
 'use client';
 
+import { GoldMedal, SilverMedal, BronzeMedal } from '@/components/icons/game-icons';
+
 import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useAuth } from '@/components/providers/AuthProvider';
 import Link from 'next/link';
 import { CollectionHero } from '@/components/ui/CollectionHero';
 import styles from '@/components/ui/collection-ui.module.css';
-import {
-  Trophy,
-  RefreshCw,
-  ChevronLeft,
-  ChevronRight,
-  ShieldCheck,
-  AlertCircle,
-} from 'lucide-react';
+import { RefreshCw, ChevronLeft, ChevronRight, ShieldCheck, AlertCircle } from 'lucide-react';
+import { TrophyEmblem as Trophy } from '@/components/icons/game-icons';
 import { AppShell } from '@/components/layout/app-shell';
 import { Button } from '@/components/ui/Button';
 import { formatNumber, getInitials } from '@/lib/utils';
@@ -129,7 +125,9 @@ export default function LeaderboardPage() {
             </div>
             {podium.length > 0 && <ol className={styles.podium} aria-label="Top ranked players">
               {podium.map((entry, i) => <li key={`${entry.rank}-${i}`} data-rank={entry.rank} data-you={entry.isCurrentUser || undefined} className={styles.podiumCard}>
-                <span className={styles.podiumRank}>{entry.rank === 1 ? <Trophy size={19} /> : entry.rank}</span>
+                <span className={styles.podiumRank} aria-label={`Rank ${entry.rank}`}>
+                  {entry.rank === 1 ? <GoldMedal size={19} /> : entry.rank === 2 ? <SilverMedal size={19} /> : entry.rank === 3 ? <BronzeMedal size={19} /> : entry.rank}
+                </span>
                 <PlayerAvatar key={entry.avatarUrl} entry={entry} />
                 <strong>{entry.displayName} {entry.isCurrentUser && '(You)'}</strong>
                 <span className="text-sm text-text-secondary">Level {entry.level} · {formatNumber(entry.totalXp)} XP</span>

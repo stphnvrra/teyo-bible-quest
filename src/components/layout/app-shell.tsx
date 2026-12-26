@@ -4,28 +4,29 @@ import { useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
-  Home, Gamepad2, CalendarDays, Award, Trophy, User, LogOut, History,
-  Link2, Ellipsis, X, type LucideIcon,
+  Home, User, LogOut, History,
+  Ellipsis, X, type LucideIcon,
 } from 'lucide-react';
 import { useAuth } from '@/components/providers/AuthProvider';
+import { BibleEmblem, MatchingEmblem, DailyEmblem, LevelEmblem, TrophyEmblem } from '@/components/icons/game-icons';
 import { BrandWordmark } from './brand-wordmark';
 
 interface NavItem { label: string; href: string; icon: LucideIcon }
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'Home', href: '/dashboard', icon: Home },
-  { label: 'Quiz', href: '/quiz', icon: Gamepad2 },
-  { label: 'Match Pairs', href: '/matching', icon: Link2 },
-  { label: 'Daily Challenge', href: '/daily', icon: CalendarDays },
-  { label: 'Achievements', href: '/achievements', icon: Award },
-  { label: 'Leaderboard', href: '/leaderboard', icon: Trophy },
+  { label: 'Quiz', href: '/quiz', icon: BibleEmblem },
+  { label: 'Match Pairs', href: '/matching', icon: MatchingEmblem },
+  { label: 'Daily Challenge', href: '/daily', icon: DailyEmblem },
+  { label: 'Achievements', href: '/achievements', icon: LevelEmblem },
+  { label: 'Leaderboard', href: '/leaderboard', icon: TrophyEmblem },
   { label: 'History', href: '/history', icon: History },
   { label: 'Profile', href: '/settings', icon: User },
 ];
 
 const MOBILE_ITEMS: NavItem[] = [
-  { label: 'Home', href: '/dashboard', icon: Home }, { label: 'Quiz', href: '/quiz', icon: Gamepad2 },
-  { label: 'Daily', href: '/daily', icon: CalendarDays }, { label: 'Ranks', href: '/leaderboard', icon: Trophy },
+  { label: 'Home', href: '/dashboard', icon: Home }, { label: 'Quiz', href: '/quiz', icon: BibleEmblem },
+  { label: 'Daily', href: '/daily', icon: DailyEmblem }, { label: 'Ranks', href: '/leaderboard', icon: TrophyEmblem },
 ];
 
 function active(pathname: string, href: string) {

@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, BookOpen, Check, CheckCircle2, ChevronDown, LockKeyhole, RotateCcw, UnlockKeyhole, XCircle } from 'lucide-react';
+import { ArrowRight, Check, CheckCircle2, ChevronDown, RotateCcw, XCircle } from 'lucide-react';
+import { BibleEmblem as BookOpen, XpCoin, CompletedLevelEmblem, LevelEmblem, LockedLevelEmblem } from '@/components/icons/game-icons';
 import { PASS_SCORE } from '@/lib/game/levels';
 import { ResultsArtwork } from './ResultsArtwork';
 import styles from './quiz-results.module.css';
@@ -67,12 +68,7 @@ export function QuizResults({ result, level, mode, title, questions, onReplay }:
         <circle className={styles.ringTrack} cx="24" cy="24" r="19" />
         <circle className={styles.ringFill} cx="24" cy="24" r="19" pathLength="100" strokeDasharray="100" strokeDashoffset={100 - accuracy} />
       </svg><div><strong>{accuracy}%</strong><span>Accuracy</span></div></div>
-      <div className={styles.metric}><svg className={styles.coin} viewBox="0 0 48 48" aria-hidden="true">
-        <circle cx="24" cy="25" r="21" fill="#a87508" />
-        <circle cx="24" cy="22" r="20" fill="#edbd42" stroke="#a87508" strokeWidth="2" />
-        <circle cx="24" cy="22" r="15" fill="#f6d87a" stroke="#c08d21" />
-        <path d="m24 9 3.5 9 9 4-9 3.5-3.5 9-3.5-9-9-3.5 9-4z" fill="#b78013" stroke="#966607" />
-      </svg><div><strong>+{result.xpEarned + (result.achievementXp || 0)} XP</strong><span>Earned this round</span></div></div>
+      <div className={styles.metric}><XpCoin className={styles.coin} size={48} /><div><strong>+{result.xpEarned + (result.achievementXp || 0)} XP</strong><span>Earned this round</span></div></div>
     </section>
     <section className={styles.progress} aria-label="Level progress">
       <div className={styles.progressHeading}><h2>Level progress</h2><span>Level {level} · {passed ? 'Completed' : 'Current'}</span></div>
@@ -80,10 +76,10 @@ export function QuizResults({ result, level, mode, title, questions, onReplay }:
         <span style={{ width: accuracy + '%' }} /><i style={{ left: PASS_SCORE + '%' }} />
       </div>
       <div className={styles.progressInfo}><strong>{accuracy}% achieved · {PASS_SCORE}% required</strong></div>
-      {result.passed === false && <p><LockKeyhole size={16} aria-hidden="true" /> Answer at least {required} of {total} questions correctly to {level < 5 ? `unlock Level ${level + 1}` : 'pass this level'}.</p>}
+      {result.passed === false && <p><LockedLevelEmblem size={16} /> Answer at least {required} of {total} questions correctly to {level < 5 ? `unlock Level ${level + 1}` : 'pass this level'}.</p>}
       {next && <div className={showUnlockMotion ? styles.unlock : styles.unlock + ' ' + styles.still}>
-        <span><CheckCircle2 size={19} aria-hidden="true" /> Level {level} completed</span>
-        <i aria-hidden="true" /><span><UnlockKeyhole size={19} aria-hidden="true" /> Level {next} unlocked</span>
+        <span><CompletedLevelEmblem size={19} /> Level {level} completed</span>
+        <i aria-hidden="true" /><span><LevelEmblem size={19} /> Level {next} unlocked</span>
         {showUnlockMotion && <button className={styles.skipMotion} onClick={() => setShowUnlockMotion(false)}>Skip animation</button>}
       </div>}
       {next && mode === 'daily_challenge' && <p>Return after the next UTC day begins to play the next daily challenge.</p>}
