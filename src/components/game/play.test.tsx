@@ -1,0 +1,127 @@
+import React from 'react';
+import '@testing-library/jest-dom/vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import QuizPage from '@/app/quiz/page';
+import MatchingPage from '@/app/matching/page';
+
+const mocks = vi.hoisted(() => ({
+  invalidate: vi.fn(),
+  audio: {
+    playClick: vi.fn(), playCorrect: vi.fn(), playIncorrect: vi.fn(), playXP: vi.fn(),
+    playCompletion: vi.fn(), playMatch: vi.fn(), playMismatch: vi.fn(),
+  },
+}));
+
+vi.mock('@tanstack/react-query', () => ({
+  useQueryClient: () => ({ invalidateQueries: mocks.invalidate }),
+}));
+vi.mock('@/hooks/use-game-audio', () => ({ useGameAudio: () => mocks.audio }));
+vi.mock('next/image', () => ({
+  default: (props: React.ImgHTMLAttributes<HTMLImageElement>) => React.createElement('img', { ...props, alt: props.alt ?? '' }),
+}));
+
+function response(data: unknown, ok = true) {
+  return Promise.resolve({ ok, json: async () => ok ? { success: true, data } : { success: false, error: { message: 'Try again later' } } });
+}
+
+beforeEach(() => {
+  vi.clearAllMocks();
+});
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
+
+describe('quiz player', () => {
+  it('keeps an answer retryable after a network error and completes with server feedback', async () => {
+    const fetchMock = vi.fn()
+      .mockImplementationOnce(() => response({
+        sessionId: 'quiz-1', totalQuestions: 1,
+        questions: [{ id: 'q1', type: 'multiple_choice', question: 'Who built the ark?',
+          options: [{ id: 'a', text: 'Noah' }, { id: 'b', text: 'Moses' }] }],
+      }))
+      .mockImplementationOnce(() => response(null, false))
+      .mockImplementationOnce(() => response({ isCorrect: true, correctAnswerId: 'a', explanation: 'Noah built the ark.', scriptureReference: 'Genesis 6', xpEarned: 10 }))
+      .mockImplementationOnce(() => response({ correctAnswers: 1, totalQuestions: 1, xpEarned: 60 }));
+    vi.stubGlobal('fetch', fetchMock);
+    render(<React.StrictMode><QuizPage /></React.StrictMode>);
+
+    expect(await screen.findByRole('heading', { name: 'Who built the ark?' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Noah/ }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('Try again later');
+    fireEvent.click(screen.getByRole('button', { name: 'Retry saving answer' }));
+    expect(await screen.findByRole('heading', { name: 'Correct!' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Moses/ })).toBeDisabled();
+    fireEvent.click(screen.getByRole('button', { name: 'Finish quiz' }));
+    expect(await screen.findByRole('heading', { name: 'Quiz complete!' })).toBeInTheDocument();
+    expect(screen.getByText('+60 XP')).toBeInTheDocument();
+    expect(mocks.invalidate).toHaveBeenCalledWith({ queryKey: ['history'] });
+    expect(fetchMock).toHaveBeenCalledTimes(4);
+  });
+
+  it('asks before leaving an active round and lets the player keep playing', async () => {
+    const show = Object.getOwnPropertyDescriptor(HTMLDialogElement.prototype, 'showModal');
+    const close = Object.getOwnPropertyDescriptor(HTMLDialogElement.prototype, 'close');
+    Object.defineProperty(HTMLDialogElement.prototype, 'showModal', {
+      configurable: true, value(this: HTMLDialogElement) { this.open = true; },
+    });
+    Object.defineProperty(HTMLDialogElement.prototype, 'close', {
+      configurable: true, value(this: HTMLDialogElement) { this.open = false; },
+    });
+    vi.stubGlobal('fetch', vi.fn(() => response({
+      sessionId: 'quiz-1', totalQuestions: 1,
+      questions: [{ id: 'q1', type: 'true_false', question: 'Is this true?', options: [{ id: 'a', text: 'True' }] }],
+    })));
+    try {
+      render(<QuizPage />);
+      await screen.findByRole('heading', { name: 'Is this true?' });
+      fireEvent.click(screen.getByRole('link', { name: 'Back to dashboard' }));
+      expect(screen.getByRole('dialog', { name: 'Return to dashboard?' })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: 'Keep playing' })).toHaveFocus();
+      fireEvent.click(screen.getByRole('button', { name: 'Keep playing' }));
+      expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+      expect(screen.getByRole('heading', { name: 'Is this true?' })).toBeInTheDocument();
+    } finally {
+      if (show) Object.defineProperty(HTMLDialogElement.prototype, 'showModal', show);
+      else Reflect.deleteProperty(HTMLDialogElement.prototype, 'showModal');
+      if (close) Object.defineProperty(HTMLDialogElement.prototype, 'close', close);
+      else Reflect.deleteProperty(HTMLDialogElement.prototype, 'close');
+    }
+  });
+});
+
+describe('matching player', () => {
+  it('supports selecting either column first, mismatches and completion', async () => {
+    const fetchMock = vi.fn()
+      .mockImplementationOnce(() => response({
+        sessionId: 'match-1', session: { totalPairs: 3 },
+        leftItems: [{ id: 'l1', text: 'Noah' }, { id: 'l2', text: 'Moses' }, { id: 'l3', text: 'David' }],
+        rightItems: [{ id: 'r1', text: 'Ark' }, { id: 'r2', text: 'Exodus' }, { id: 'r3', text: 'Goliath' }],
+      }))
+      .mockImplementationOnce(() => response({ matched: false }))
+      .mockImplementationOnce(() => response({ matched: true, xpEarned: 10 }))
+      .mockImplementationOnce(() => response({ matched: true, xpEarned: 10 }))
+      .mockImplementationOnce(() => response({ matched: true, xpEarned: 10 }))
+      .mockImplementationOnce(() => response({ score: 100, pairsMatched: 3, totalPairs: 3, xpEarned: 80 }));
+    vi.stubGlobal('fetch', fetchMock);
+    render(<React.StrictMode><MatchingPage /></React.StrictMode>);
+    expect(await screen.findByRole('heading', { name: 'Connect the related items' })).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Exodus' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Noah' }));
+    expect(await screen.findByRole('status')).toHaveTextContent('Not quite');
+    fireEvent.click(screen.getByRole('button', { name: 'Ark' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Noah' }));
+    await waitFor(() => expect(screen.getByRole('button', { name: /Noah/ })).toBeDisabled());
+    fireEvent.click(screen.getByRole('button', { name: 'Moses' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Exodus' }));
+    await waitFor(() => expect(screen.getByRole('button', { name: /Moses/ })).toBeDisabled());
+    fireEvent.click(screen.getByRole('button', { name: 'David' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Goliath' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Finish game' }));
+    expect(await screen.findByRole('heading', { name: 'Pairs complete!' })).toBeInTheDocument();
+    expect(screen.getByText('3 of 3 matched · 100%')).toBeInTheDocument();
+    expect(fetchMock).toHaveBeenCalledTimes(6);
+  });
+});

@@ -1,15 +1,15 @@
 'use client';
 
 import { useEffect, useState, Suspense } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
-import { User, Lock, Eye, EyeOff, Play, AlertCircle } from 'lucide-react';
+import styles from '../entry.module.css';
+import { Eye, EyeOff, Play, AlertCircle } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 
 function LoginForm() {
-  const router = useRouter();
   const searchParams = useSearchParams();
   const requestedRedirect = searchParams.get('redirect') || '';
   const redirectTo = requestedRedirect.startsWith('/') && !requestedRedirect.startsWith('//') && !requestedRedirect.includes('\\')
@@ -48,8 +48,14 @@ function LoginForm() {
   };
 
   return (
-    <main className="min-h-screen bg-[#FFD43B] flex flex-col items-center justify-center px-4 py-8">
-      <div className="w-full max-w-md">
+    <main className={styles.auth}>
+      <div className={styles.authGrid}>
+        <aside className={styles.authArt} aria-label="Bible adventure">
+          <p className={styles.kicker}>TEYO Bible Quest</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-extrabold">Your next Scripture quest</h2>
+          <p className="text-sm leading-relaxed">Return to your progress, achievements, and daily challenges.</p>
+        </aside>
+      <div className={styles.authForm}>
         {/* Brand Header */}
         <div className="text-center mb-6">
           <Link href="/" className="inline-flex items-center gap-2.5 mb-3">
@@ -97,7 +103,6 @@ function LoginForm() {
                 onChange={(e) => setUsername(e.target.value)}
                 placeholder="Enter your username"
                 autoComplete="username"
-                autoFocus
                 required
               />
             </div>
@@ -129,7 +134,7 @@ function LoginForm() {
             fullWidth
             size="lg"
             disabled={!ready || loading}
-            className="bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] border-2 border-[#17264A] shadow-[0_4px_0_#17264A] active:translate-y-0.5 font-display text-base"
+            className={styles.authSubmit}
           >
             <Play className="w-4 h-4 mr-2 fill-current" aria-hidden="true" />
             {loading ? 'Logging in...' : 'START PLAYING'}
@@ -142,6 +147,7 @@ function LoginForm() {
             </Link>
           </div>
         </form>
+      </div>
       </div>
     </main>
   );

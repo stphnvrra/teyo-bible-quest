@@ -17,7 +17,7 @@ export interface GameHeaderProps {
 /**
  * Reusable Game HUD / Player Header inspired by mobile quiz game UI.
  * Displays real player profile, level, coin balance, and settings link
- * using the TEYO BIBLE QUEST yellow-first design system.
+ * using the shared TEYO BIBLE QUEST design system.
  */
 export function GameHeader({
   displayName,
@@ -30,7 +30,7 @@ export function GameHeader({
   return (
     <header
       className={cn(
-        'w-full bg-white border-2 border-[#E4C34C] rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 shadow-sm flex items-center justify-between gap-2',
+        'w-full bg-white border border-border-light rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 shadow-sm flex items-center justify-between gap-2',
         className
       )}
     >
@@ -44,11 +44,11 @@ export function GameHeader({
           {avatarUrl ? (
             <img
               src={avatarUrl}
-              alt={displayName}
+              alt=""
               className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl object-cover border-2 border-[#2879D8]"
             />
           ) : (
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#2879D8] text-white font-display font-bold text-sm sm:text-base flex items-center justify-center border-2 border-[#17264A]">
+            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-primary text-white font-display font-bold text-sm sm:text-base flex items-center justify-center border-2 border-[#17264A]">
               {getInitials(displayName || 'Player')}
             </div>
           )}
@@ -76,7 +76,7 @@ export function GameHeader({
 
       {/* Right: Coin Balance + Settings */}
       <div className="flex items-center gap-2 shrink-0">
-        <div className="flex items-center gap-1.5 bg-[#FFF9E8] border-2 border-[#E4C34C] rounded-full px-3 py-1.5" aria-label={`${formatNumber(totalXp ?? 0)} experience points`}>
+        <div className="flex items-center gap-1.5 bg-[#fff6d5] border border-[#ecd799] rounded-full px-3 py-1.5" aria-label={`${formatNumber(totalXp ?? 0)} experience points`}>
           <Sparkles className="w-4 h-4 text-[#A65300]" aria-hidden="true" />
           <span className="font-display font-bold text-xs sm:text-sm text-[#17264A] tabular-nums">
             {formatNumber(totalXp ?? 0)} XP
@@ -85,7 +85,7 @@ export function GameHeader({
 
         <Link
           href="/settings"
-          className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#FFF1B8] hover:bg-[#FFE782] border-2 border-[#E4C34C] text-[#17264A] flex items-center justify-center transition-colors"
+          className="w-11 h-11 rounded-xl bg-background hover:bg-[#e3efff] border border-border text-[#17264A] flex items-center justify-center transition-colors"
           aria-label="Settings"
         >
           <Settings className="w-5 h-5" aria-hidden="true" />

@@ -1,6 +1,8 @@
 'use client';
 
-import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
+import { useQueryClient } from '@tanstack/react-query';
+import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
 import { User as SupabaseUser, Session } from '@supabase/supabase-js';
 
 type User = SupabaseUser;
@@ -17,6 +19,15 @@ interface AuthContextType {
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export function AuthProvider({ children }: { children: ReactNode }) {
+  const queryClient = useQueryClient();
+  const previousUserId = useRef<string | undefined>(undefined);
+  const clearPrivateData = useCallback(async (id: string) => {
+    for (const key of ['user', 'history', 'leaderboard']) {
+      await queryClient.cancelQueries({ queryKey: [key, id] });
+      queryClient.removeQueries({ queryKey: [key, id] });
+    }
+    await clearPlayerSnapshot(id);
+  }, [queryClient]);
   const [user, setUser] = useState<User | null>(null);
   const [session, setSession] = useState<Session | null>(null);
   const [loading, setLoading] = useState(true);
@@ -43,16 +54,25 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     // Supabase emits INITIAL_SESSION after registering the subscription.
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
+      const oldId = previousUserId.current;
+      const newId = session?.user.id;
+      if (oldId && oldId !== newId) {
+        void clearPrivateData(oldId);
+      }
+      previousUserId.current = newId;
       setSession(session);
       setUser(session?.user ?? null);
       setLoading(false);
     });
 
     return () => subscription.unsubscribe();
-  }, [supabase]);
+  }, [supabase, clearPrivateData]);
 
   const signOut = async () => {
-    await supabase.auth.signOut();
+    const response = await fetch('/api/auth/logout', { method: 'POST' }).catch(() => null);
+    if (previousUserId.current) await clearPrivateData(previousUserId.current);
+    if (!response?.ok) throw new Error('Could not log out. Please try again.');
+    previousUserId.current = undefined;
     setUser(null);
     setSession(null);
   };

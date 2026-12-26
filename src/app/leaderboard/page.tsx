@@ -1,8 +1,11 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useState } from 'react';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { useAuth } from '@/components/providers/AuthProvider';
 import Link from 'next/link';
-import Image from 'next/image';
+import { CollectionHero } from '@/components/ui/CollectionHero';
+import styles from '@/components/ui/collection-ui.module.css';
 import {
   Trophy,
   RefreshCw,
@@ -15,7 +18,7 @@ import {
 } from 'lucide-react';
 import { AppShell } from '@/components/layout/app-shell';
 import { Button } from '@/components/ui/Button';
-import { cn, formatNumber, getInitials } from '@/lib/utils';
+import { formatNumber, getInitials } from '@/lib/utils';
 
 interface LeaderboardEntry {
   rank: number;
@@ -37,403 +40,139 @@ interface LeaderboardMeta {
 
 const PAGE_SIZE = 20;
 
-function getRankBadgeStyle(rank: number): {
-  bg: string;
-  text: string;
-  border: string;
-  label: string;
-} {
-  if (rank === 1) {
-    return {
-      bg: 'bg-[#FFD43B]',
-      text: 'text-[#17264A]',
-      border: 'border-[#E8B900]',
-      label: '1st',
-    };
-  }
-  if (rank === 2) {
-    return {
-      bg: 'bg-[#C5CFDC]',
-      text: 'text-[#17264A]',
-      border: 'border-[#A7B5C7]',
-      label: '2nd',
-    };
-  }
-  if (rank === 3) {
-    return {
-      bg: 'bg-[#D99455]',
-      text: 'text-[#17264A]',
-      border: 'border-[#B8773B]',
-      label: '3rd',
-    };
-  }
-  return {
-    bg: 'bg-[#FFF1B8]',
-    text: 'text-[#17264A]',
-    border: 'border-[#E4C34C]',
-    label: `#${rank}`,
-  };
+function PlayerAvatar({ entry }: { entry: LeaderboardEntry }) {
+  const [failed, setFailed] = useState(false);
+  return entry.avatarUrl && !failed ? (
+    // Player images may come from user-provided hosts or embedded uploads.
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src={entry.avatarUrl} alt="" onError={() => setFailed(true)}
+      className="w-10 h-10 rounded-full object-cover border border-border shrink-0" />
+  ) : (
+    <span className="grid place-items-center w-10 h-10 rounded-full bg-deep-navy text-white font-bold shrink-0" aria-hidden="true">
+      {getInitials(entry.displayName)}
+    </span>
+  );
 }
 
 function LeaderboardRow({ entry }: { entry: LeaderboardEntry }) {
-  const badge = getRankBadgeStyle(entry.rank);
-  const isTopThree = entry.rank <= 3;
-
   return (
-    <li
-      className={cn(
-        'flex items-center justify-between gap-3 rounded-xl border px-3 py-3 sm:px-4 transition-colors',
-        entry.isCurrentUser
-          ? 'bg-[#2879D8]/10 border-[#2879D8] ring-2 ring-[#2879D8]/30'
-          : isTopThree
-            ? 'bg-[#FFF9E8] border-[#E4C34C]'
-            : 'bg-white border-[#F0E4B8]'
-      )}
-    >
-      <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-        {/* Rank badge */}
-        <div
-          className={cn(
-            'w-9 h-9 sm:w-10 sm:h-10 rounded-full border-2 flex items-center justify-center font-display font-bold text-sm shrink-0',
-            badge.bg,
-            badge.text,
-            badge.border
-          )}
-          aria-label={`Rank ${entry.rank}`}
-        >
-          {entry.rank}
-        </div>
-
-        {/* Avatar or initials */}
-        {entry.avatarUrl ? (
-          <img
-            src={entry.avatarUrl}
-            alt={entry.displayName}
-            className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover border border-[#E4C34C] shrink-0"
-          />
-        ) : (
-          <div
-            className={cn(
-              'w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-display font-bold text-sm shrink-0',
-              entry.isCurrentUser
-                ? 'bg-[#2879D8] text-white'
-                : 'bg-[#17264A] text-white'
-            )}
-            aria-hidden="true"
-          >
-            {getInitials(entry.displayName)}
-          </div>
-        )}
-
-        {/* Public display name */}
-        <div className="min-w-0">
-          <div className="flex items-center gap-1.5">
-            <span className="font-bold text-[#17264A] truncate text-sm sm:text-base">
-              {entry.displayName}
-            </span>
-            {entry.isCurrentUser && (
-              <span className="inline-flex items-center rounded-full bg-[#2879D8] px-2 py-0.5 text-[11px] font-bold text-white shrink-0">
-                You
-              </span>
-            )}
-          </div>
-        </div>
+    <li className={styles.record + (entry.isCurrentUser ? ' ring-2 ring-primary' : '')}>
+      <span className={styles.podiumRank} aria-label={`Rank ${entry.rank}`}>{entry.rank}</span>
+      <PlayerAvatar key={entry.avatarUrl} entry={entry} />
+      <div className={styles.recordBody}>
+        <h3>{entry.displayName} {entry.isCurrentUser && <span className={styles.chip}>You</span>}</h3>
       </div>
-
-      {/* Total XP */}
-      <div className="text-right shrink-0">
-        <span className="font-display font-bold text-base sm:text-lg text-[#17264A]">
-          {formatNumber(entry.totalXp)}
-        </span>
-        <span className="ml-1 text-xs font-bold uppercase tracking-wide text-[#43516B]">
-          XP
-        </span>
-      </div>
+      <span className="font-display font-bold text-text-primary">{formatNumber(entry.totalXp)} XP</span>
     </li>
   );
 }
 
 export default function LeaderboardPage() {
-  const [entries, setEntries] = useState<LeaderboardEntry[]>([]);
-  const [meta, setMeta] = useState<LeaderboardMeta | null>(null);
+  const { user } = useAuth();
+  const client = useQueryClient();
   const [period, setPeriod] = useState<'all_time' | 'weekly' | 'monthly'>('all_time');
   const [offset, setOffset] = useState(0);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [actionError, setError] = useState<string | null>(null);
   const [updatingConsent, setUpdatingConsent] = useState(false);
-
-  const fetchLeaderboard = useCallback(async (pageOffset: number, activePeriod: 'all_time' | 'weekly' | 'monthly') => {
-    try {
-      const res = await fetch(
-        `/api/leaderboard?limit=${PAGE_SIZE}&offset=${pageOffset}&period=${activePeriod}`,
-        { cache: 'no-store' }
-      );
+  const leaderboard = useQuery<{ entries: LeaderboardEntry[]; meta: LeaderboardMeta | null }>({
+    queryKey: ['leaderboard', user?.id, period, offset],
+    enabled: !!user,
+    staleTime: 30_000,
+    queryFn: async ({ signal }) => {
+      const res = await fetch(`/api/leaderboard?limit=${PAGE_SIZE}&offset=${offset}&period=${period}`, { signal });
       const json = await res.json();
-      if (!res.ok || !json.success) {
-        throw new Error(json.error?.message || 'Unable to load leaderboard.');
-      }
-      setError(null);
-      setEntries(json.data || []);
-      setMeta(json.meta || null);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Unable to load leaderboard.');
-    } finally {
-      setLoading(false);
-    }
-  }, []);
+      if (!res.ok || !json.success) throw new Error(json.error?.message || 'Unable to load leaderboard.');
+      return { entries: json.data || [], meta: json.meta || null };
+    },
+  });
+  const entries = leaderboard.data?.entries ?? [];
+  const meta = leaderboard.data?.meta ?? null;
+  const loading = leaderboard.isPending;
+  const error = actionError || leaderboard.error?.message || null;
+  const fetchLeaderboard = async () => {
+    setError(null);
+    await leaderboard.refetch();
+  };
 
-  useEffect(() => {
-    let active = true;
-    queueMicrotask(() => {
-      if (!active) return;
-      setLoading(true);
-      setError(null);
-      void fetchLeaderboard(offset, period);
-    });
-    return () => { active = false; };
-  }, [fetchLeaderboard, offset, period]);
-
-  const handleJoinLeaderboard = async () => {
+  const updateConsent = async (optedIn: boolean) => {
     setUpdatingConsent(true);
     try {
       const res = await fetch('/api/user/profile', {
-        method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ leaderboardOptedIn: true }),
+        method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ leaderboardOptedIn: optedIn }),
       });
       const json = await res.json();
-      if (!res.ok || !json.success) {
-        throw new Error(json.error?.message || 'Could not update preference.');
-      }
-      await fetchLeaderboard(offset, period);
+      if (!res.ok || !json.success) throw new Error(json.error?.message || 'Could not update preference.');
+      await client.invalidateQueries({ queryKey: ['leaderboard', user?.id] });
+      await client.invalidateQueries({ queryKey: ['user', user?.id] });
+      setError(null);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not update preference.');
-    } finally {
-      setUpdatingConsent(false);
-    }
+    } finally { setUpdatingConsent(false); }
   };
 
   const currentPage = Math.floor(offset / PAGE_SIZE) + 1;
   const totalPages = meta ? Math.max(1, Math.ceil(meta.total / PAGE_SIZE)) : 1;
-  const myEntryInCurrentPage = entries.some((e) => e.isCurrentUser);
+  const myEntryInCurrentPage = entries.some(e => e.isCurrentUser);
+  const podium = offset === 0 ? entries.slice(0, 3) : [];
+  const remaining = podium.length ? entries.slice(podium.length) : entries;
 
   return (
     <AppShell>
-      <main className="page-container max-w-3xl mx-auto px-3 sm:px-6 py-6">
-        {/* Header */}
-        <header className="mb-6 flex items-center gap-4">
-          <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white border-2 border-[#E4C34C] flex items-center justify-center overflow-hidden shrink-0 shadow-sm">
-            <Image
-              src="/images/leaderboard-trophy.jpg"
-              alt="TEYO Leaderboard Trophy"
-              width={64}
-              height={64}
-              className="w-full h-full object-cover"
-              priority
-            />
+      <main className="page-container space-y-5">
+        <CollectionHero eyebrow="Global rankings" title="Leaderboard" description="Celebrate the players leading the Bible Quest community." icon={Trophy} image="/images/leaderboard-trophy.jpg" />
+        {meta && <section className={styles.record + ' ' + styles.consent}>
+          <div className={styles.tile}><EyeOff size={22} aria-hidden="true" /></div>
+          <div className={styles.recordBody}>
+            <h2 className="font-display font-bold">{meta.optedIn ? 'Your ranking is public' : 'Your ranking is private'}</h2>
+            <p className="text-sm text-text-secondary">{meta.optedIn ? 'You can hide your display name and score at any time.' : 'Join to share your display name and XP on the leaderboard.'}</p>
           </div>
-          <div className="min-w-0">
-            <div className="flex items-center gap-2">
-              <Trophy className="w-5 h-5 text-[#17264A] shrink-0" aria-hidden="true" />
-              <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#17264A] tracking-tight">
-                TEYO LEADERBOARD
-              </h1>
-            </div>
-            <p className="text-[#43516B] text-sm sm:text-base mt-0.5">
-              See who&apos;s leading in Bible Quest!
-            </p>
-          </div>
-        </header>
-
-        {/* Opted-out / Consent Notice */}
-        {!loading && meta && !meta.optedIn && (
-          <section
-            aria-label="Leaderboard visibility notice"
-            className="mb-5 rounded-2xl bg-white border-2 border-[#2879D8] p-4 sm:p-5 shadow-sm"
-          >
-            <div className="flex items-start gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#2879D8]/10 text-[#2879D8] flex items-center justify-center shrink-0">
-                <EyeOff className="w-5 h-5" aria-hidden="true" />
-              </div>
-              <div className="flex-1 min-w-0">
-                <h2 className="font-display text-lg font-bold text-[#17264A]">
-                  Leaderboard Visibility is Disabled
-                </h2>
-                <p className="text-sm text-[#43516B] mt-1">
-                  Your personal XP and progress are safely saved, but your display name and
-                  score are currently hidden from the public TEYO leaderboard.
-                </p>
-                <div className="mt-3 flex flex-wrap items-center gap-2">
-                  <Button
-                    onClick={handleJoinLeaderboard}
-                    disabled={updatingConsent}
-                    size="sm"
-                  >
-                    <Sparkles className="w-4 h-4 mr-1.5" aria-hidden="true" />
-                    {updatingConsent ? 'Joining...' : 'Join Leaderboard'}
-                  </Button>
-                  <Link href="/settings">
-                    <Button variant="outline" size="sm">
-                      Manage in Settings
-                    </Button>
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </section>
-        )}
-
-        {/* Period Tabs: All Time / Weekly / Monthly */}
-        <div className="mb-4 flex items-center gap-2" role="tablist" aria-label="Leaderboard timeframe">
-          {(
-            [
-              { id: 'all_time', label: 'All Time' },
-              { id: 'weekly', label: 'Weekly' },
-              { id: 'monthly', label: 'Monthly' },
-            ] as const
-          ).map((tab) => {
-            const active = period === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => {
-                  setOffset(0);
-                  setPeriod(tab.id);
-                }}
-                className={cn(
-                  'px-4 py-2 rounded-xl font-display font-bold text-xs sm:text-sm border-2 border-[#17264A] transition-all',
-                  active
-                    ? 'bg-[#2879D8] text-white shadow-[0_3px_0_#17264A]'
-                    : 'bg-white text-[#17264A] hover:bg-[#FFF9E8]'
-                )}
-              >
-                {tab.label}
-              </button>
-            );
-          })}
+          <Button variant={meta.optedIn ? 'outline' : 'primary'} loading={updatingConsent} onClick={() => void updateConsent(!meta.optedIn)}>
+            <Sparkles size={16} aria-hidden="true" /> {meta.optedIn ? 'Hide my ranking' : 'Join leaderboard'}
+          </Button>
+        </section>}
+        <div className={styles.tabs} aria-label="Leaderboard timeframe">
+          {([{ id: 'all_time', label: 'All time' }, { id: 'weekly', label: 'Weekly' }, { id: 'monthly', label: 'Monthly' }] as const).map(tab => (
+            <button key={tab.id} className={styles.tab} aria-pressed={period === tab.id} onClick={() => { setOffset(0); setPeriod(tab.id); }}>
+              {tab.label}
+            </button>
+          ))}
         </div>
-
-        {/* Main White Leaderboard Panel */}
-        <section className="rounded-2xl bg-white border-2 border-[#E4C34C] p-4 sm:p-6 shadow-sm">
-          {/* Loading State */}
-          {loading && (
-            <div className="py-12 flex flex-col items-center justify-center text-center">
-              <RefreshCw
-                className="w-8 h-8 text-[#2879D8] animate-spin mb-3"
-                aria-hidden="true"
-              />
-              <p className="font-semibold text-[#17264A]">Loading rankings...</p>
+        {loading ? <div className="ui-skeleton h-40" role="status" aria-label="Loading rankings" /> :
+          error ? <section className={styles.empty} role="alert">
+            <AlertCircle className="mx-auto mb-2 text-danger" size={28} />
+            <h2 className="font-display text-xl font-bold">Rankings unavailable</h2>
+            <p className="my-2">{error}</p><button className={styles.link} onClick={() => void fetchLeaderboard()}><RefreshCw size={16} /> Try again</button>
+          </section> : entries.length === 0 ? <section className={styles.empty}>
+            <div className={styles.emptyIcon + ' ' + styles.gold}><Trophy size={28} /></div>
+            <h2 className="font-display text-xl font-bold">No ranked players yet</h2>
+            <p className="my-2 text-text-secondary">Opt in and complete a quest to join the rankings.</p>
+            <Link href="/quiz" className={styles.link}>Play a quiz</Link>
+          </section> : <section className={styles.panel + ' p-4 sm:p-6 space-y-5'}>
+            <div className="flex items-center justify-between gap-3">
+              <h2 className="font-display text-xl font-bold">Rankings</h2>
+              <span className={styles.chip}><ShieldCheck size={14} /> {formatNumber(meta?.total ?? entries.length)} players</span>
             </div>
-          )}
-
-          {/* Error State */}
-          {!loading && error && (
-            <div className="py-10 flex flex-col items-center justify-center text-center">
-              <AlertCircle className="w-10 h-10 text-[#F04455] mb-3" aria-hidden="true" />
-              <h2 className="font-display text-lg font-bold text-[#17264A]">
-                Could not load leaderboard
-              </h2>
-              <p className="text-sm text-[#43516B] mt-1 max-w-md">{error}</p>
-              <Button
-                onClick={() => fetchLeaderboard(offset, period)}
-                className="mt-4"
-                size="sm"
-              >
-                <RefreshCw className="w-4 h-4 mr-1.5" aria-hidden="true" />
-                Try Again
-              </Button>
-            </div>
-          )}
-
-          {/* Empty State */}
-          {!loading && !error && entries.length === 0 && (
-            <div className="py-12 flex flex-col items-center justify-center text-center">
-              <Trophy className="w-12 h-12 text-[#E8B900] mb-3" aria-hidden="true" />
-              <h2 className="font-display text-xl font-bold text-[#17264A]">
-                No Eligible Players Yet
-              </h2>
-              <p className="text-sm text-[#43516B] mt-1 max-w-md">
-                No registered TEYO players have opted into the public leaderboard yet.
-                Join the leaderboard and complete Bible quizzes to claim the top spot!
-              </p>
-            </div>
-          )}
-
-          {/* Success State */}
-          {!loading && !error && entries.length > 0 && (
-            <>
-              <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-[#F0E4B8]">
-                <div className="flex items-center gap-1.5 text-xs font-semibold text-[#43516B]">
-                  <ShieldCheck className="w-4 h-4 text-[#2879D8]" aria-hidden="true" />
-                  <span>
-                    {formatNumber(meta?.total ?? entries.length)} ranked{' '}
-                    {(meta?.total ?? entries.length) === 1 ? 'player' : 'players'}
-                  </span>
-                </div>
-                <Link
-                  href="/settings"
-                  className="text-xs font-bold text-[#2879D8] hover:underline"
-                >
-                  Visibility Settings
-                </Link>
-              </div>
-
-              <ol className="space-y-2.5" aria-label="TEYO Leaderboard Rankings">
-                {entries.map((entry, idx) => (
-                  <LeaderboardRow
-                    key={`${entry.rank}-${entry.displayName}-${idx}`}
-                    entry={entry}
-                  />
-                ))}
-              </ol>
-
-              {/* Pinned Current Player Position when outside current page */}
-              {meta?.optedIn && meta.myEntry && !myEntryInCurrentPage && (
-                <div className="mt-5 pt-4 border-t-2 border-dashed border-[#E4C34C]">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#43516B] mb-2">
-                    Your Current Position
-                  </p>
-                  <ul className="list-none p-0 m-0">
-                    <LeaderboardRow entry={meta.myEntry} />
-                  </ul>
-                </div>
-              )}
-
-              {/* Server-side Pagination */}
-              {meta && meta.total > PAGE_SIZE && (
-                <nav
-                  className="mt-6 pt-4 border-t border-[#F0E4B8] flex items-center justify-between gap-2"
-                  aria-label="Leaderboard pagination"
-                >
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    disabled={offset === 0}
-                    onClick={() => setOffset((prev) => Math.max(0, prev - PAGE_SIZE))}
-                  >
-                    <ChevronLeft className="w-4 h-4 mr-1" aria-hidden="true" />
-                    Previous
-                  </Button>
-                  <span className="text-xs sm:text-sm font-semibold text-[#43516B]">
-                    Page {currentPage} of {totalPages}
-                  </span>
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    disabled={!meta.hasMore}
-                    onClick={() => setOffset((prev) => prev + PAGE_SIZE)}
-                  >
-                    Next
-                    <ChevronRight className="w-4 h-4 ml-1" aria-hidden="true" />
-                  </Button>
-                </nav>
-              )}
-            </>
-          )}
-        </section>
+            {podium.length > 0 && <ol className={styles.podium} aria-label="Top ranked players">
+              {podium.map((entry, i) => <li key={`${entry.rank}-${i}`} className={styles.podiumCard}>
+                <span className={styles.podiumRank}>{entry.rank === 1 ? <Trophy size={19} /> : entry.rank}</span>
+                <strong>{entry.displayName} {entry.isCurrentUser && '(You)'}</strong>
+                <span className="text-sm text-text-secondary">{formatNumber(entry.totalXp)} XP</span>
+              </li>)}
+            </ol>}
+            <ol className="space-y-2" aria-label="Player rankings">
+              {remaining.map((entry, i) => <LeaderboardRow key={`${entry.rank}-${i}`} entry={entry} />)}
+            </ol>
+            {meta?.optedIn && meta.myEntry && !myEntryInCurrentPage && <div>
+              <h3 className="font-display font-bold mb-2">Your position</h3>
+              <ul><LeaderboardRow entry={meta.myEntry} /></ul>
+            </div>}
+            {meta && meta.total > PAGE_SIZE && <nav className="flex items-center justify-between gap-2" aria-label="Leaderboard pagination">
+              <Button variant="outline" disabled={!offset} onClick={() => setOffset(p => Math.max(0, p - PAGE_SIZE))}><ChevronLeft size={16} /> Previous</Button>
+              <span className="text-sm">Page {currentPage} of {totalPages}</span>
+              <Button variant="outline" disabled={!meta.hasMore} onClick={() => setOffset(p => p + PAGE_SIZE)}>Next <ChevronRight size={16} /></Button>
+            </nav>}
+          </section>}
       </main>
     </AppShell>
   );
