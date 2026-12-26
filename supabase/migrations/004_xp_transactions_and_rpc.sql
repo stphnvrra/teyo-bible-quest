@@ -90,24 +90,6 @@ BEGIN
         FROM user_stats
         WHERE user_id = p_user_id;
 
-        -- Calculate new values
-        v_new_total_xp := COALESCE(v_current_stats.total_xp, 0) + p_xp_delta;
-        
-        -- Calculate new level based on XP thresholds
-        SELECT GREATEST(l) INTO v_new_level
-        FROM (
-            SELECT l, threshold FROM (
-                VALUES 
-                    (1, 0), (2, 100), (3, 250), (4, 500), (5, 1000),
-                    (6, 2000), (7, 3500), (8, 5500), (9, 8000), (10, 11000)
-            ) AS t(l, threshold)
-        ) AS thresholds
-        WHERE threshold <= COALESCE((
-            SELECT total_xp FROM user_stats WHERE user_id = p_user_id
-        ), 0) + p_xp_delta
-        ORDER BY threshold DESC
-        LIMIT 1;
-
         -- Update user_stats atomically
         INSERT INTO user_stats (
             user_id,

@@ -25,6 +25,9 @@ export type Database = {
           email: string | null;
           avatar_url: string | null;
           is_admin: boolean;
+          leaderboard_opted_in: boolean;
+          leaderboard_consent_at: string | null;
+          leaderboard_notice_seen: boolean;
           created_at: string;
           updated_at: string;
         };
@@ -35,6 +38,9 @@ export type Database = {
           email?: string | null;
           avatar_url?: string | null;
           is_admin?: boolean;
+          leaderboard_opted_in?: boolean;
+          leaderboard_consent_at?: string | null;
+          leaderboard_notice_seen?: boolean;
           created_at?: string;
           updated_at?: string;
         };
@@ -45,6 +51,9 @@ export type Database = {
           email?: string | null;
           avatar_url?: string | null;
           is_admin?: boolean;
+          leaderboard_opted_in?: boolean;
+          leaderboard_consent_at?: string | null;
+          leaderboard_notice_seen?: boolean;
           created_at?: string;
           updated_at?: string;
         };

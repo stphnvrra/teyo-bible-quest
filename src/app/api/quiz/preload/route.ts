@@ -1,165 +1,74 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import { createServerSupabaseClient, createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
+import { createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
+import { gameAction, gameError, shuffle } from '@/lib/game/server';
+import { createHash } from 'node:crypto';
 import { unstable_cache } from 'next/cache';
 
-const quizPreloadSchema = z.object({
+const schema = z.object({
   mode: z.enum(['quiz', 'daily_challenge', 'practice_mistakes']).default('quiz'),
-  topic: z.string().optional(),
+  topic: z.string().max(100).optional(),
   difficulty: z.enum(['easy', 'medium', 'hard']).optional(),
   questionCount: z.number().int().min(1).max(50).default(10),
 });
 
+// Cache only the server-side approved question bank. Player history is never cached here.
+const getQuestionBank = unstable_cache(async (topic: string, difficulty: string, page: number) => {
+  const admin = createAdminSupabaseClient();
+  let query = admin.from('questions')
+    .select('id,type,question_text,options,correct_option_id,fill_blank_options,correct_fill_blank_index,explanation,scripture_reference,translation,tags')
+    .eq('review_status', 'approved').in('type', ['multiple_choice', 'true_false', 'fill_blank']);
+  if (topic) query = query.eq('topic', topic);
+  if (difficulty) query = query.eq('difficulty', difficulty);
+  const { data, error } = await query.order('id').range(page * 500, page * 500 + 499);
+  if (error) throw new Error(error.message);
+  return data ?? [];
+}, ['approved-quiz-bank-v2'], { revalidate: 300, tags: ['questions'] });
+
 export async function POST(request: NextRequest) {
   try {
     const user = await requireAuth();
-    const rawBody = await request.json().catch(() => ({}));
-    const body = rawBody && typeof rawBody === 'object' ? rawBody : {};
-    const validation = quizPreloadSchema.safeParse(body);
-
-    if (!validation.success) {
-      return NextResponse.json(
-        {
-          success: false,
-          error: {
-            code: 'VALIDATION_ERROR',
-            message: 'Invalid quiz configuration',
-            details: validation.error.flatten().fieldErrors,
-          },
-        },
-        { status: 400 }
-      );
-    }
-
-    const { mode, topic, difficulty, questionCount } = validation.data;
-    const adminSupabase = createAdminSupabaseClient();
-
-    // Use cached query for questions
-    const getCachedQuestions = unstable_cache(
-      async () => {
-        let query = adminSupabase
-          .from('questions')
-          .select(`
-            id,
-            type,
-            question_text,
-            options,
-            correct_option_id,
-            match_pairs,
-            fill_blank_options,
-            correct_fill_blank_index,
-            explanation,
-            scripture_reference,
-            translation,
-            tags
-          `)
-          .eq('review_status', 'approved');
-
-        if (topic) query = query.eq('topic', topic);
-        if (difficulty) query = query.eq('difficulty', difficulty);
-        query = query.in('type', ['multiple_choice', 'true_false', 'fill_blank']);
-        query = query.limit(questionCount * 3);
-
-        return query;
-      },
-      ['quiz-questions-preload', mode, topic ?? '', difficulty ?? '', String(questionCount)],
-      { revalidate: 300, tags: ['questions'] }
-    );
-
-    const { data: questions, error: questionsError } = await getCachedQuestions();
-
-    if (questionsError) {
-      console.error('Quiz questions fetch error:', questionsError);
-      return NextResponse.json(
-        { success: false, error: { code: 'DATABASE_ERROR', message: 'Failed to fetch questions' } },
-        { status: 500 }
-      );
-    }
-
-    if (!questions || questions.length === 0) {
-      return NextResponse.json(
-        { success: false, error: { code: 'NO_QUESTIONS', message: 'No questions available for this configuration' } },
-        { status: 404 }
-      );
-    }
-
-    // Shuffle and limit
-    const shuffledQuestions = questions
-      .sort(() => Math.random() - 0.5)
-      .slice(0, questionCount);
-
-    // Transform for client - INCLUDE correct answers for instant local validation
-    const clientQuestions = shuffledQuestions.map(q => ({
-      id: q.id,
-      type: q.type,
-      question: q.question_text,
-      options: q.options,
-      correctOptionId: q.correct_option_id,
-      matchPairs: q.match_pairs,
-      fillBlankOptions: q.fill_blank_options,
-      correctFillBlankIndex: q.correct_fill_blank_index,
-      explanation: q.explanation,
-      scriptureReference: q.scripture_reference,
-      translation: q.translation,
-      tags: q.tags || [],
-    }));
-
-    // Create quiz session
-    const supabase = await createServerSupabaseClient();
-    const { data: session, error: sessionError } = await supabase
-      .from('quiz_sessions')
-      .insert({
-        user_id: user.id,
-        mode,
-        topic,
-        difficulty,
-        total_questions: shuffledQuestions.length,
-      })
-      .select()
-      .single();
-
-    if (sessionError) {
-      console.error('Quiz session creation error:', sessionError);
-      return NextResponse.json(
-        { success: false, error: { code: 'DATABASE_ERROR', message: 'Failed to create quiz session' } },
-        { status: 500 }
-      );
-    }
-
-    return NextResponse.json({
-      success: true,
-      data: {
-        sessionId: session.id,
-        questions: clientQuestions,
-        mode,
-        topic,
-        difficulty,
-        totalQuestions: shuffledQuestions.length,
-      },
+    const raw = await request.json().catch(() => {
+      const params = Object.fromEntries(request.nextUrl.searchParams);
+      return { ...params, ...(params.questionCount ? { questionCount: Number(params.questionCount) } : {}) };
     });
-  } catch (error) {
-    console.error('Preload quiz error:', error);
-    if (error instanceof z.ZodError) {
-      return NextResponse.json(
-        { success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid quiz configuration', details: error.flatten().fieldErrors } },
-        { status: 400 }
-      );
+    const parsed = schema.safeParse(raw);
+    if (!parsed.success) return NextResponse.json({ success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid quiz configuration' } }, { status: 400 });
+    const { mode } = parsed.data;
+    const topic = mode === 'daily_challenge' ? undefined : parsed.data.topic;
+    const difficulty = mode === 'daily_challenge' ? undefined : parsed.data.difficulty;
+    const questionCount = mode === 'daily_challenge' ? 10 : parsed.data.questionCount;
+    const admin = createAdminSupabaseClient();
+    const questions: Awaited<ReturnType<typeof getQuestionBank>> = [];
+    // Paginate to respect the Data API row limit and include the whole bank.
+    for (let page = 0; page < 20; page++) {
+      const batch = await getQuestionBank(topic ?? '', difficulty ?? '', page);
+      questions.push(...batch);
+      if (batch.length < 500) break;
     }
-    if (error instanceof Error && error.message === 'UNAUTHORIZED') {
-      return NextResponse.json(
-        { success: false, error: { code: 'UNAUTHORIZED', message: 'Authentication required' } },
-        { status: 401 }
-      );
+    let eligibleQuestions = questions;
+    if (mode === 'practice_mistakes') {
+      const { data: mistakes, error } = await admin.from('user_answers').select('question_id')
+        .eq('user_id', user.id).eq('is_correct', false).order('answered_at', { ascending: false }).limit(500);
+      if (error) throw new Error(error.message);
+      const ids = new Set((mistakes ?? []).map(a => a.question_id));
+      eligibleQuestions = questions.filter(q => ids.has(q.id));
     }
-    return NextResponse.json(
-      {
-        success: false,
-        error: {
-          code: 'SERVER_ERROR',
-          message: error instanceof Error ? error.message : 'An unexpected error occurred',
-        },
-      },
-      { status: 500 }
-    );
-  }
+    const available = eligibleQuestions.filter(q => q.type === 'fill_blank'
+      ? Array.isArray(q.fill_blank_options) && q.correct_fill_blank_index !== null
+      : Array.isArray(q.options) && q.correct_option_id !== null);
+    const day = new Date().toISOString().slice(0, 10);
+    // Daily questions are stable for the UTC day across players.
+    const ordered = mode === 'daily_challenge'
+      ? available.sort((a, b) => createHash('sha256').update(day + a.id).digest('hex').localeCompare(createHash('sha256').update(day + b.id).digest('hex')))
+      : shuffle(available);
+    const selected = ordered.slice(0, questionCount);
+    if (!selected.length) return NextResponse.json({ success: false, error: { code: 'NO_QUESTIONS', message: 'No questions available for this selection.' } }, { status: 404 });
+    const started = await gameAction(user.id, 'start', { kind: 'quiz', mode, topic, difficulty, payload: selected }) as { sessionId: string; payload?: typeof selected };
+    const actual = started.payload ?? selected;
+    const clientQuestions = actual.map(q => ({
+      id: q.id, type: q.type, question: q.question_text, options: q.options, fillBlankOptions: q.fill_blank_options
+    }));
+    return NextResponse.json({ success: true, data: { sessionId: started.sessionId, questions: clientQuestions, mode, topic, difficulty, totalQuestions: actual.length } });
+  } catch (error) { return gameError(error); }
 }

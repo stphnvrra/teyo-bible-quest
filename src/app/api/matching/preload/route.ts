@@ -1,115 +1,48 @@
+import { randomUUID } from 'node:crypto';
+import { unstable_cache } from 'next/cache';
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import { createServerSupabaseClient, requireAuth } from '@/lib/supabase/server';
+import { createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
+import { gameAction, gameError, shuffle } from '@/lib/game/server';
 
-const matchingPreloadSchema = z.object({
-  pairCount: z.number().int().min(3).max(10).default(6),
-  topic: z.string().optional(),
-});
+const schema = z.object({ pairCount: z.number().int().min(3).max(10).default(6), topic: z.string().max(100).optional() });
+
+const getMatchingBank = unstable_cache(async (topic: string) => {
+  const admin = createAdminSupabaseClient();
+  let query = admin.from('questions').select('match_pairs').eq('type', 'match_pairs').eq('review_status', 'approved');
+  if (topic) query = query.eq('topic', topic);
+  const { data, error } = await query.order('id').limit(1000);
+  if (error) throw new Error(error.message);
+  return data ?? [];
+}, ['approved-matching-bank-v2'], { revalidate: 300, tags: ['questions'] });
 
 export async function POST(request: NextRequest) {
   try {
     const user = await requireAuth();
-    const body = await request.json();
-    const validation = matchingPreloadSchema.safeParse(body);
-
-    if (!validation.success) {
-      return NextResponse.json(
-        { success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid matching game configuration', details: validation.error.flatten().fieldErrors } },
-        { status: 400 }
-      );
-    }
-
-    const { pairCount, topic } = validation.data;
-    const supabase = await createServerSupabaseClient();
-
-    // Get match_pairs questions
-    const { data: questions, error } = await supabase
-      .from('questions')
-      .select('id, match_pairs')
-      .eq('type', 'match_pairs')
-      .eq('review_status', 'approved');
-
-    if (error || !questions || questions.length === 0) {
-      return NextResponse.json(
-        { success: false, error: { code: 'NO_QUESTIONS', message: 'No matching questions available' } },
-        { status: 404 }
-      );
-    }
-
-    // Collect all pairs from matching questions
-    let allPairs: { left: string; right: string }[] = [];
-    for (const q of questions) {
-      const pairs = q.match_pairs as { left: string; right: string }[] | null;
-      if (pairs && Array.isArray(pairs)) {
-        allPairs.push(...pairs);
+    const parsed = schema.safeParse(await request.json().catch(() => null));
+    if (!parsed.success) return NextResponse.json({ success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid matching configuration' } }, { status: 400 });
+    const { pairCount, topic } = parsed.data;
+    const data = await getMatchingBank(topic ?? '');
+    const pairs: { left: string; right: string }[] = [];
+    const leftSeen = new Set<string>(), rightSeen = new Set<string>();
+    for (const row of shuffle(data ?? [])) {
+      if (!Array.isArray(row.match_pairs)) continue;
+      for (const item of shuffle(row.match_pairs)) {
+        if (!item || typeof item !== 'object' || Array.isArray(item)) continue;
+        const { left, right } = item;
+        if (typeof left !== 'string' || typeof right !== 'string' || !left.trim() || !right.trim()) continue;
+        if (leftSeen.has(left.trim()) || rightSeen.has(right.trim())) continue;
+        leftSeen.add(left.trim()); rightSeen.add(right.trim());
+        pairs.push({ left, right });
       }
     }
-
-    if (allPairs.length < pairCount) {
-      return NextResponse.json(
-        { success: false, error: { code: 'INSUFFICIENT_PAIRS', message: 'Not enough matching pairs available' } },
-        { status: 404 }
-      );
-    }
-
-    // Shuffle and select pairs
-    const shuffledPairs = allPairs.sort(() => Math.random() - 0.5).slice(0, pairCount);
-
-    // Create left/right items with IDs
-    const leftItems = shuffledPairs.map((p, i) => ({ id: `left-${i}`, text: p.left }));
-    const rightItems = shuffledPairs.map((p, i) => ({ id: `right-${i}`, text: p.right }));
-
-    // Shuffle right items for the game
-    const shuffledRightItems = [...rightItems].sort(() => Math.random() - 0.5);
-
-    // Create matching session
-    const { data: session, error: sessionError } = await supabase
-      .from('matching_sessions')
-      .insert({
-        user_id: user.id,
-        total_pairs: pairCount,
-      })
-      .select()
-      .single();
-
-    if (sessionError) {
-      console.error('Matching session creation error:', sessionError);
-      return NextResponse.json(
-        { success: false, error: { code: 'DATABASE_ERROR', message: 'Failed to create matching session' } },
-        { status: 500 }
-      );
-    }
-
-    return NextResponse.json({
-      success: true,
-      data: {
-        sessionId: session.id,
-        leftItems,
-        rightItems: shuffledRightItems,
-        correctMatches: shuffledPairs.map((p, i) => ({
-          leftId: `left-${i}`,
-          rightId: `right-${i}`,
-        })),
-      },
-    });
-  } catch (error) {
-    console.error('Preload matching error:', error);
-    if (error instanceof z.ZodError) {
-      return NextResponse.json(
-        { success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid matching game configuration', details: error.flatten().fieldErrors } },
-        { status: 400 }
-      );
-    }
-    if (error instanceof Error && error.message === 'UNAUTHORIZED') {
-      return NextResponse.json(
-        { success: false, error: { code: 'UNAUTHORIZED', message: 'Authentication required' } },
-        { status: 401 }
-      );
-    }
-    return NextResponse.json(
-      { success: false, error: { code: 'SERVER_ERROR', message: error instanceof Error ? error.message : 'An unexpected error occurred' } },
-      { status: 500 }
-    );
-  }
+    if (pairs.length < pairCount) return NextResponse.json({ success: false, error: { code: 'INSUFFICIENT_PAIRS', message: 'Not enough pairs for this selection.' } }, { status: 404 });
+    const payload = shuffle(pairs).slice(0, pairCount).map(p => ({ ...p, leftId: randomUUID(), rightId: randomUUID() }));
+    const started = await gameAction(user.id, 'start', { kind: 'matching', payload }) as { sessionId: string };
+    return NextResponse.json({ success: true, data: {
+      ...started, session: { totalPairs: payload.length },
+      leftItems: payload.map(p => ({ id: p.leftId, text: p.left })),
+      rightItems: shuffle(payload.map(p => ({ id: p.rightId, text: p.right }))),
+    } });
+  } catch (error) { return gameError(error); }
 }

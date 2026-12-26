@@ -2,17 +2,15 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Settings, Plus, Coins, Sparkles } from 'lucide-react';
+import { Settings, Sparkles } from 'lucide-react';
 import { cn, formatNumber, getInitials } from '@/lib/utils';
 
 export interface GameHeaderProps {
   displayName: string;
   avatarUrl?: string | null;
   level: number;
-  coins?: number;
   totalXp?: number;
   title?: string;
-  onCoinsClick?: () => void;
   className?: string;
 }
 
@@ -25,10 +23,8 @@ export function GameHeader({
   displayName,
   avatarUrl,
   level,
-  coins = 0,
   totalXp,
   title,
-  onCoinsClick,
   className,
 }: GameHeaderProps) {
   return (
@@ -80,29 +76,11 @@ export function GameHeader({
 
       {/* Right: Coin Balance + Settings */}
       <div className="flex items-center gap-2 shrink-0">
-        <div className="flex items-center gap-1.5 bg-[#FFF9E8] border-2 border-[#E4C34C] rounded-full pl-2 pr-1 py-1">
-          <Coins className="w-4 h-4 text-[#FF922E] shrink-0" aria-hidden="true" />
+        <div className="flex items-center gap-1.5 bg-[#FFF9E8] border-2 border-[#E4C34C] rounded-full px-3 py-1.5" aria-label={`${formatNumber(totalXp ?? 0)} experience points`}>
+          <Sparkles className="w-4 h-4 text-[#A65300]" aria-hidden="true" />
           <span className="font-display font-bold text-xs sm:text-sm text-[#17264A] tabular-nums">
-            {formatNumber(coins)}
+            {formatNumber(totalXp ?? 0)} XP
           </span>
-          {onCoinsClick ? (
-            <button
-              type="button"
-              onClick={onCoinsClick}
-              className="w-6 h-6 rounded-full bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] flex items-center justify-center transition-colors"
-              aria-label="Earn more coins"
-            >
-              <Plus className="w-3.5 h-3.5 stroke-[3]" aria-hidden="true" />
-            </button>
-          ) : (
-            <Link
-              href="/daily"
-              className="w-6 h-6 rounded-full bg-[#8AD927] hover:bg-[#77C21D] text-[#17264A] flex items-center justify-center transition-colors"
-              aria-label="Earn coins in Daily Challenge"
-            >
-              <Plus className="w-3.5 h-3.5 stroke-[3]" aria-hidden="true" />
-            </Link>
-          )}
         </div>
 
         <Link

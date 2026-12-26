@@ -32,6 +32,7 @@ export function formatDate(date: string | Date, options?: Intl.DateTimeFormatOpt
  */
 export function formatRelativeTime(date: string | Date): string {
   const d = new Date(date);
+  if (!Number.isFinite(d.getTime())) return 'Date unavailable';
   const now = new Date();
   const diffMs = now.getTime() - d.getTime();
   const diffSecs = Math.floor(diffMs / 1000);

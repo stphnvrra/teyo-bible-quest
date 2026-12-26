@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createServerSupabaseClient } from '@/lib/supabase/server';
+import { createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
-import { requireAuth, requireAdmin } from '@/lib/supabase/server';
+import { requireAdmin } from '@/lib/supabase/server';
 
 // Query schema for filtering questions
 const questionsQuerySchema = z.object({
@@ -57,10 +57,11 @@ const createQuestionSchema = z.object({
 
 export async function GET(request: NextRequest) {
   try {
+    await requireAdmin();
     const { searchParams } = new URL(request.url);
     const query = questionsQuerySchema.parse(Object.fromEntries(searchParams));
 
-    const supabase = await createServerSupabaseClient();
+    const supabase = createAdminSupabaseClient();
 
     // Build query
     let queryBuilder = supabase
@@ -142,6 +143,7 @@ export async function GET(request: NextRequest) {
       },
     });
   } catch (error) {
+    if (error instanceof Error && ['UNAUTHORIZED', 'FORBIDDEN: Admin access required'].includes(error.message)) return NextResponse.json({ success: false, error: { code: 'FORBIDDEN', message: 'Admin access required' } }, { status: 403 });
     console.error('Get questions error:', error);
     if (error instanceof z.ZodError) {
       return NextResponse.json(
@@ -192,7 +194,7 @@ export async function POST(request: NextRequest) {
     }
 
     const q = validation.data;
-    const supabase = await createServerSupabaseClient();
+    const supabase = createAdminSupabaseClient();
 
     const { data: question, error } = await supabase
       .from('questions')

@@ -45,10 +45,7 @@ export function FaithLoader({
 
   useEffect(() => {
     // If a specific message is provided, don't rotate
-    if (message) {
-      setCurrentMessage(message);
-      return;
-    }
+    if (message) return;
 
     let index = 0;
 
@@ -99,7 +96,7 @@ export function FaithLoader({
       />
 
       <p className={`font-display font-bold text-text-primary ${textSizeClasses[size]}`}>
-        {currentMessage}
+        {message ?? currentMessage}
       </p>
 
       <p className={`text-text-muted ${descriptionSizeClasses[size]}`}>

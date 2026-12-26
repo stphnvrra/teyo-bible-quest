@@ -65,7 +65,7 @@ vi.mock('@tanstack/react-query', () => ({
 
 // Mock next/link
 vi.mock('next/link', () => ({
-  default: ({ children, href, ...props }: { children: React.ReactNode; href: string; [key: string]: any }) => (
+  default: ({ children, href, ...props }: { children: React.ReactNode; href: string; [key: string]: unknown }) => (
     React.createElement('a', { href, ...props }, children as React.ReactNode)
   ),
 }));

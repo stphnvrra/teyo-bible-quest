@@ -154,7 +154,7 @@ BEGIN
     total_correct = total_correct + GREATEST(p_correct_delta, 0),
     total_questions = total_questions + GREATEST(p_questions_delta, 0),
     total_quizzes = total_quizzes + GREATEST(p_quizzes_delta, 0),
-    last_played_at = NOW(),
+    last_activity_date = CURRENT_DATE,
     updated_at = NOW()
   WHERE user_id = p_user_id
   RETURNING total_xp INTO v_total_xp;

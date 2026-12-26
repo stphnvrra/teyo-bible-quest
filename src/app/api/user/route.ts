@@ -1,8 +1,9 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { connection, NextRequest, NextResponse } from 'next/server';
 import { createServerSupabaseClient, createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { calculateLevel, xpForNextLevel } from '@/lib/utils';
 
 export async function GET(request: NextRequest) {
+  await connection();
   try {
     const user = await requireAuth();
     const supabase = await createServerSupabaseClient();
@@ -99,7 +100,6 @@ export async function GET(request: NextRequest) {
           id: profile.id,
           username: profile.username,
           displayName: profile.display_name,
-          email: profile.email,
           avatarUrl: profile.avatar_url,
           createdAt: profile.created_at,
         },
@@ -169,69 +169,4 @@ export async function GET(request: NextRequest) {
 }
 
 // PATCH for updating profile
-export async function PATCH(request: NextRequest) {
-  try {
-    const user = await requireAuth();
-    const body = await request.json();
-    const supabase = await createServerSupabaseClient();
-
-    const { displayName, email, currentPassword, newPassword } = body;
-
-    // Update display name
-    if (displayName !== undefined) {
-      const { error } = await supabase
-        .from('profiles')
-        .update({ display_name: displayName, updated_at: new Date().toISOString() })
-        .eq('id', user.id);
-
-      if (error) {
-        console.error('Profile update error:', error);
-        return NextResponse.json(
-          { success: false, error: { code: 'UPDATE_ERROR', message: 'Failed to update profile' } },
-          { status: 500 }
-        );
-      }
-    }
-
-    // Update email
-    if (email !== undefined) {
-      const { error } = await supabase.auth.updateUser({ email });
-      if (error) {
-        return NextResponse.json(
-          { success: false, error: { code: 'EMAIL_ERROR', message: error.message } },
-          { status: 400 }
-        );
-      }
-
-      await supabase
-        .from('profiles')
-        .update({ email, updated_at: new Date().toISOString() })
-        .eq('id', user.id);
-    }
-
-    // Change password
-    if (currentPassword && newPassword) {
-      const { error } = await supabase.auth.updateUser({ password: newPassword });
-      if (error) {
-        return NextResponse.json(
-          { success: false, error: { code: 'PASSWORD_ERROR', message: error.message } },
-          { status: 400 }
-        );
-      }
-    }
-
-    return NextResponse.json({ success: true, message: 'Profile updated successfully' });
-  } catch (error) {
-    console.error('Update profile error:', error);
-    if (error instanceof Error && error.message === 'UNAUTHORIZED') {
-      return NextResponse.json(
-        { success: false, error: { code: 'UNAUTHORIZED', message: 'Authentication required' } },
-        { status: 401 }
-      );
-    }
-    return NextResponse.json(
-      { success: false, error: { code: 'SERVER_ERROR', message: 'An unexpected error occurred' } },
-      { status: 500 }
-    );
-  }
-}
+export { PATCH } from './profile/route';

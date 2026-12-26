@@ -1,4 +1,4 @@
-const fs = require('fs');
+import * as fs from 'node:fs';
 const content = fs.readFileSync('src/app/matching/page.tsx', 'utf8');
 let braceCount = 0;
 let inString = false;

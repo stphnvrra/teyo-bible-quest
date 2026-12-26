@@ -37,12 +37,16 @@ export default function HistoryPage() {
   const [quizSessions, setQuizSessions] = useState<QuizSession[]>([]);
   const [matchingSessions, setMatchingSessions] = useState<MatchingSession[]>([]);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState('');
+  const [retry, setRetry] = useState(0);
   const [activeTab, setActiveTab] = useState<'quizzes' | 'matching'>('quizzes');
   const [filterMode, setFilterMode] = useState<string>('all');
   const [filterDifficulty, setFilterDifficulty] = useState<string>('all');
 
   useEffect(() => {
     const fetchHistory = async () => {
+      setLoading(true);
+      setLoadError('');
       try {
         const [quizzesRes, matchingRes] = await Promise.all([
           fetch('/api/user/history?type=quiz&limit=100'),
@@ -52,17 +56,29 @@ export default function HistoryPage() {
         const quizzesData = await quizzesRes.json();
         const matchingData = await matchingRes.json();
         
-        if (quizzesData.success) setQuizSessions(quizzesData.data);
-        if (matchingData.success) setMatchingSessions(matchingData.data);
+        if (!quizzesRes.ok || !matchingRes.ok || !quizzesData.success || !matchingData.success) throw new Error('History could not be loaded.');
+        if (quizzesData.success) setQuizSessions(quizzesData.data.map((q: Record<string, unknown>) => ({
+          id: q.id, mode: q.mode, topic: q.topic, difficulty: q.difficulty,
+          score: q.score ?? 0, totalQuestions: q.total_questions ?? q.totalQuestions ?? 0,
+          correctAnswers: q.correct_answers ?? q.correctAnswers ?? 0, xpEarned: q.xp_earned ?? q.xpEarned ?? 0,
+          startedAt: q.started_at ?? q.startedAt, completedAt: q.completed_at ?? q.completedAt ?? null,
+        } as unknown as QuizSession)));
+        if (matchingData.success) setMatchingSessions(matchingData.data.map((m: Record<string, unknown>) => ({
+          id: m.id, score: m.score ?? 0, pairsMatched: m.pairs_matched ?? m.pairsMatched ?? 0,
+          totalPairs: m.total_pairs ?? m.totalPairs ?? 0, timeSeconds: m.time_seconds ?? m.timeSeconds ?? 0,
+          xpEarned: m.xp_earned ?? m.xpEarned ?? 0, startedAt: m.started_at ?? m.startedAt,
+          completedAt: m.completed_at ?? m.completedAt ?? null,
+        } as unknown as MatchingSession)));
       } catch (error) {
         console.error('Failed to fetch history:', error);
+        setLoadError('History could not be loaded. Check your connection and try again.');
       } finally {
         setLoading(false);
       }
     };
 
     fetchHistory();
-  }, []);
+  }, [retry]);
 
   const filteredQuizzes = quizSessions.filter(q => {
     if (filterMode !== 'all' && q.mode !== filterMode) return false;
@@ -81,6 +97,14 @@ export default function HistoryPage() {
       </main>
     );
   }
+
+  if (loadError) return <AppShell><main className="page-container">
+    <div className="quest-panel">
+      <h1 className="text-xl font-bold">History unavailable</h1>
+      <p role="alert" className="my-3">{loadError}</p>
+      <button className="quest-action" onClick={() => setRetry(n => n + 1)}>Try again</button>
+    </div>
+  </main></AppShell>;
 
   // Render quizzes tab
   const renderQuizzes = () => {

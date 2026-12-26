@@ -1,4 +1,4 @@
-const crypto = require('crypto');
+import * as crypto from 'node:crypto';
 
 // Generate UUIDs for all questions
 const files = [

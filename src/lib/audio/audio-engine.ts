@@ -11,7 +11,7 @@ const VOLUME_KEY = 'bible-quest-volume';
 
 // Check if Web Audio API is available
 const isAudioSupported = typeof window !== 'undefined' && 
-  !! (window.AudioContext || (window as any).webkitAudioContext);
+  !! (window.AudioContext || (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext);
 
 // Safe defaults
 const DEFAULT_VOLUME = 0.65;
@@ -36,7 +36,7 @@ export function getAudioContext(): AudioContext | null {
 
   if (!audioContext) {
     try {
-      const AudioContextConstructor = window.AudioContext || (window as any).webkitAudioContext;
+      const AudioContextConstructor = window.AudioContext || (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
       audioContext = new AudioContextConstructor();
       
       // Create master gain node for global volume control
@@ -226,11 +226,11 @@ export function createGainEnvelope(
   gainNode.gain.linearRampToValueAtTime(sustainLevel, now + attackTime + decayTime);
 
   // Release will be triggered by caller
-  (gainNode as any).release = (releaseTimeMs: number = releaseTime) => {
+  (gainNode as GainNode & { release: (time?: number) => void }).release = (releaseTimeMs: number = releaseTime) => {
     const now = audioContext.currentTime;
     gainNode.gain.cancelScheduledValues(now);
     gainNode.gain.setValueAtTime(gainNode.gain.value, now);
-    gainNode.gain.linearRampToValueAtTime(0, now + releaseTime);
+    gainNode.gain.linearRampToValueAtTime(0, now + releaseTimeMs);
   };
 
   return gainNode;

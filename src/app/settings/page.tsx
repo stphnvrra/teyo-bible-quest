@@ -15,7 +15,6 @@ import { User, Lock, Shield, Trash2, Eye, EyeOff, Loader2, ArrowLeft, Volume2, L
 interface ProfileData {
   username: string;
   displayName: string;
-  email: string | null;
   avatarUrl: string | null;
   createdAt: string;
   isAdmin: boolean;
@@ -35,6 +34,8 @@ export default function SettingsPage() {
   const [error, setError] = useState('');
   const [success, setSuccess] = useState('');
   const [saving, setSaving] = useState(false);
+  const [deleteOpen, setDeleteOpen] = useState(false);
+  const [deletePassword, setDeletePassword] = useState('');
 
   // Profile form
   const [displayName, setDisplayName] = useState('');
@@ -63,7 +64,9 @@ export default function SettingsPage() {
   }, []);
 
   useEffect(() => {
-    fetchUserData();
+    let active = true;
+    queueMicrotask(() => { if (active) void fetchUserData(); });
+    return () => { active = false; };
   }, [fetchUserData]);
 
   const handleProfileUpdate = async (e: React.FormEvent) => {
@@ -133,38 +136,61 @@ export default function SettingsPage() {
     }
   };
 
-  const handleDeleteAccount = async () => {
-    if (!confirm('Are you sure you want to delete your account? This action cannot be undone.')) {
-      return;
-    }
-
-    if (!confirm('This will permanently delete all your data including quiz history, achievements, and progress. Are you absolutely sure?')) {
-      return;
-    }
-
+  const handleDeleteAccount = async (event: React.FormEvent) => {
+    event.preventDefault();
+    if (!deletePassword || saving) return;
     setError('');
     setSaving(true);
-
     try {
-      const response = await fetch('/api/user', {
+      const response = await fetch('/api/user/profile', {
         method: 'DELETE',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ currentPassword: deletePassword }),
       });
-
       const result = await response.json();
-
-      if (!result.success) {
+      if (!response.ok || !result.success) {
         setError(result.error?.message || 'Failed to delete account');
         return;
       }
-
-      // Sign out and redirect
       await fetch('/api/auth/logout', { method: 'POST' });
-      router.push('/');
+      window.location.assign('/');
     } catch {
-      setError('An unexpected error occurred');
-    } finally {
-      setSaving(false);
-    }
+      setError('Could not delete your account. Please try again.');
+    } finally { setSaving(false); }
+  };
+
+  const handleExport = async () => {
+    if (saving) return;
+    setSaving(true); setError(''); setSuccess('');
+    try {
+      const playerResponse = await fetch('/api/user');
+      const player = await playerResponse.json();
+      if (!playerResponse.ok || !player.success) throw new Error('Could not load player data.');
+      const history: Record<string, unknown[]> = { quiz: [], matching: [] };
+      for (const type of ['quiz', 'matching']) {
+        let offset = 0;
+        while (true) {
+          const response = await fetch(`/api/user/history?type=${type}&limit=100&offset=${offset}`);
+          const result = await response.json();
+          if (!response.ok || !result.success) throw new Error('Could not load game history.');
+          history[type].push(...result.data);
+          if (!result.meta?.hasMore || !result.data.length) break;
+          offset += result.data.length;
+        }
+      }
+      const { username, displayName, avatarUrl, createdAt } = player.data.profile;
+      const blob = new Blob([JSON.stringify({
+        profile: { username, displayName, avatarUrl, createdAt },
+        stats: player.data.stats, achievements: player.data.achievements,
+        dailyChallengeHistory: player.data.dailyChallengeHistory, history,
+      }, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url; link.download = 'teyo-bible-quest-data.json'; link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      setSuccess('Your data export is ready.');
+    } catch (err) { setError(err instanceof Error ? err.message : 'Export failed. Please try again.'); }
+    finally { setSaving(false); }
   };
 
   if (loading) {
@@ -293,12 +319,9 @@ export default function SettingsPage() {
                 <CardContent>
                   <form onSubmit={handlePasswordChange} className="space-y-5">
                     <div>
-                      <div className="flex items-center justify-between mb-1.5">
-                        <label className="form-label">Current Password</label>
-                      </div>
                       <div className="relative">
                         <Input
-                          label=""
+                          label="Current Password"
                           type={showCurrentPassword ? 'text' : 'password'}
                           value={currentPassword}
                           onChange={(e) => setCurrentPassword(e.target.value)}
@@ -319,12 +342,9 @@ export default function SettingsPage() {
                     </div>
 
                     <div>
-                      <div className="flex items-center justify-between mb-1.5">
-                        <label className="form-label">New Password</label>
-                      </div>
                       <div className="relative">
                         <Input
-                          label=""
+                          label="New Password"
                           type={showNewPassword ? 'text' : 'password'}
                           value={newPassword}
                           onChange={(e) => setNewPassword(e.target.value)}
@@ -345,12 +365,9 @@ export default function SettingsPage() {
                     </div>
 
                     <div>
-                      <div className="flex items-center justify-between mb-1.5">
-                        <label className="form-label">Confirm New Password</label>
-                      </div>
                       <div className="relative">
                         <Input
-                          label=""
+                          label="Confirm New Password"
                           type={showConfirmPassword ? 'text' : 'password'}
                           value={confirmNewPassword}
                           onChange={(e) => setConfirmNewPassword(e.target.value)}
@@ -398,9 +415,7 @@ export default function SettingsPage() {
                       <p className="font-medium">Authenticator App</p>
                       <p className="text-slate-400 text-sm">Not enabled</p>
                     </div>
-                    <Button variant="outline" disabled>
-                      Enable 2FA
-                    </Button>
+                    <span className="text-sm text-text-muted">Coming soon</span>
                   </div>
                 </CardContent>
               </Card>
@@ -410,6 +425,8 @@ export default function SettingsPage() {
           {/* Account Tab */}
           {activeTab === 'account' && (
             <div className="animate-slide-up">
+              {error && <Alert variant="danger" className="mb-4">{error}</Alert>}
+              {success && <Alert variant="success" className="mb-4">{success}</Alert>}
               <Card className="game-card border-red-500/30">
                 <CardHeader>
                   <CardTitle className="text-red-400">Danger Zone</CardTitle>
@@ -431,10 +448,17 @@ export default function SettingsPage() {
                           </p>
                         </div>
                       </div>
+                      {deleteOpen && <form onSubmit={handleDeleteAccount} className="mt-4 space-y-3">
+                        <Input label="Confirm your password" type="password" autoComplete="current-password" required value={deletePassword} onChange={e => setDeletePassword(e.target.value)} />
+                        <div className="flex gap-3">
+                          <Button type="submit" variant="danger" loading={saving}>Confirm deletion</Button>
+                          <Button type="button" variant="outline" onClick={() => { setDeleteOpen(false); setDeletePassword(''); }}>Cancel</Button>
+                        </div>
+                      </form>}
                       <div className="flex items-center gap-4 pt-4 border-t border-red-500/30">
                         <Button 
                           variant="danger" 
-                          onClick={handleDeleteAccount}
+                          onClick={() => { setDeleteOpen(true); setError(''); }}
                           loading={saving}
                           className="flex-1"
                         >
@@ -448,7 +472,7 @@ export default function SettingsPage() {
                       <p className="text-slate-400 text-sm mb-4">
                         Download a copy of your data including quiz history, achievements, and progress.
                       </p>
-                      <Button variant="outline" className="w-full" disabled>
+                      <Button variant="outline" className="w-full" onClick={handleExport} loading={saving}>
                         Export My Data
                       </Button>
                     </div>

@@ -101,10 +101,7 @@ CREATE INDEX idx_quiz_sessions_mode ON quiz_sessions(mode);
 CREATE INDEX idx_quiz_sessions_completed_at ON quiz_sessions(completed_at);
 
 -- Trigger for updated_at (not needed as no updates to completed_at typically, but add for consistency)
-CREATE TRIGGER update_quiz_sessions_updated_at
-    BEFORE UPDATE ON quiz_sessions
-    FOR EACH ROW
-    EXECUTE FUNCTION update_updated_at_column();
+
 
 -- ============================================
 -- USER ANSWERS TABLE
@@ -217,8 +214,3 @@ CREATE TABLE matching_sessions (
 
 CREATE INDEX idx_matching_sessions_user_id ON matching_sessions(user_id);
 CREATE INDEX idx_matching_sessions_user_id_started_at ON matching_sessions(user_id, started_at DESC);
-
-CREATE TRIGGER update_matching_sessions_updated_at
-    BEFORE UPDATE ON matching_sessions
-    FOR EACH ROW
-    EXECUTE FUNCTION update_updated_at_column();

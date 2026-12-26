@@ -5,7 +5,7 @@
  * Run with: npx tsx scripts/generate-questions.ts
  */
 
-import { writeFileSync } from 'fs';
+import { readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import { randomUUID } from 'crypto';
 import { fileURLToPath } from 'url';
@@ -916,7 +916,7 @@ const allQuestionSets = [
 
 function generateQuestion(type: 'multiple_choice' | 'true_false' | 'match_pairs' | 'fill_blank', 
   q: string, options: string[], correctIndex: number, explanation: string, ref: string, translation: string, 
-  book: string, topic: string, testament: 'old' | 'new', difficulty: 'easy' | 'medium' | 'hard'): any {
+  book: string, topic: string, testament: 'old' | 'new', difficulty: 'easy' | 'medium' | 'hard') {
   
   const id = randomUUID();
   const optionIds = ['a', 'b', 'c', 'd', 'e', 'f'];
@@ -966,7 +966,7 @@ function generateQuestion(type: 'multiple_choice' | 'true_false' | 'match_pairs'
 function createMatchPairsQuestion(
   question: string, pairs: { left: string; right: string }[], explanation: string, ref: string, translation: string,
   book: string, topic: string, testament: 'old' | 'new', difficulty: 'easy' | 'medium' | 'hard'
-): any {
+) {
   return {
     id: randomUUID(),
     type: 'match_pairs',
@@ -994,7 +994,7 @@ function main() {
   console.log('📝 Generating Bible Quest questions...\n');
   
   // Track questions by category
-  const questionsByFile: Record<string, any[]> = {
+  const questionsByFile: Record<string, Array<{ id: string }>> = {
     'old-testament.json': [],
     'new-testament.json': [],
     'characters.json': [],
@@ -1011,7 +1011,7 @@ function main() {
       const { book, topic, testament, questions } = group;
       
       for (const q of questions) {
-        let questionObj: any;
+        let questionObj: ReturnType<typeof generateQuestion> | ReturnType<typeof createMatchPairsQuestion>;
         
         // Determine file based on book and topic
         let fileName = 'old-testament.json';
@@ -1061,6 +1061,7 @@ function main() {
           );
         }
         
+        if (!questionObj) continue;
         questionsByFile[fileName].push(questionObj);
         totalGenerated++;
       }
@@ -1070,11 +1071,11 @@ function main() {
   // Write files
   for (const [fileName, questions] of Object.entries(questionsByFile)) {
     const filePath = join(QUESTIONS_DIR, fileName);
-    const existingContent = require('fs').readFileSync(filePath, 'utf-8');
+    const existingContent = readFileSync(filePath, 'utf-8');
     const existingQuestions = JSON.parse(existingContent);
     
     // Merge, avoiding duplicates by ID
-    const existingIds = new Set(existingQuestions.map((q: any) => q.id));
+    const existingIds = new Set(existingQuestions.map((q: { id: string }) => q.id));
     const newQuestions = questions.filter(q => !existingIds.has(q.id));
     
     const allQuestions = [...existingQuestions, ...newQuestions];

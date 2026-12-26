@@ -1,14 +1,18 @@
+import { allowAuthAttempt } from '@/lib/supabase/auth-limit';
 import { NextRequest, NextResponse } from 'next/server';
 import { createServerSupabaseClient, createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
 
 const loginSchema = z.object({
-  username: z.string().min(1),
+  username: z.string().regex(/^[a-zA-Z0-9_]{3,20}$/),
   password: z.string().min(1),
 });
 
 export async function POST(request: NextRequest) {
   try {
+    if (!await allowAuthAttempt(request, 'login')) {
+      return NextResponse.json({ success: false, error: { code: 'RATE_LIMITED', message: 'Too many attempts. Please try again later.' } }, { status: 429 });
+    }
     const body = await request.json();
     const validation = loginSchema.safeParse(body);
 
@@ -52,9 +56,15 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Attempt sign in with the email from profile
+    // Resolve the Auth identifier by user ID so legacy accounts retain access.
+    const { data: authUser, error: lookupError } = await adminSupabase.auth.admin.getUserById(profile.id);
+    if (lookupError || !authUser.user?.email) {
+      return NextResponse.json({ success: false, error: { code: 'INVALID_CREDENTIALS', message: 'Invalid username or password' } }, { status: 401 });
+    }
+
+    // The identifier is internal and is never returned to the player.
     const { data: authData, error: authError } = await supabase.auth.signInWithPassword({
-      email: profile.email || `${username.toLowerCase()}@biblequest.local`,
+      email: authUser.user.email,
       password,
     });
 
@@ -100,10 +110,8 @@ export async function POST(request: NextRequest) {
           id: authData.user.id,
           username: updatedProfile?.username,
           displayName: updatedProfile?.display_name,
-          email: updatedProfile?.email,
           avatarUrl: updatedProfile?.avatar_url,
         },
-        session: authData.session,
       },
     });
   } catch (error) {

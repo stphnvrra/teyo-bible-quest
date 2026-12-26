@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { connection, NextRequest, NextResponse } from 'next/server';
 import {
   createServerSupabaseClient,
   createAdminSupabaseClient,
@@ -21,6 +21,7 @@ export interface LeaderboardEntry {
 }
 
 export async function GET(request: NextRequest) {
+  await connection();
   try {
     const user = await requireAuth();
 
