@@ -1,4 +1,5 @@
 import { AppShell } from '@/components/layout/app-shell';
+import { Sparkles } from 'lucide-react';
 
 type Shape = 'dashboard' | 'collection' | 'form' | 'game' | 'public' | 'lobby';
 
@@ -7,6 +8,7 @@ export function RouteSkeleton({ shape = 'collection', shell = false }: { shape?:
     <main className="page-container space-y-5" role="status" aria-label="Loading page">
       <span className="sr-only">Loading page</span>
       <div aria-hidden="true" className="space-y-5">
+        <div className="quest-loading-label"><Sparkles size={18} className="quest-loading-star" /> Preparing your quest</div>
         <div className="ui-skeleton h-36 sm:h-40 rounded-3xl" />
         {shape === 'dashboard' ? (
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">

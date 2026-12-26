@@ -48,7 +48,7 @@ export function GameHeader({
               className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl object-cover border-2 border-[#2879D8]"
             />
           ) : (
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-primary text-white font-display font-bold text-sm sm:text-base flex items-center justify-center border-2 border-[#17264A]">
+            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-primary text-primary-foreground font-display font-bold text-sm sm:text-base flex items-center justify-center border-2 border-[#17264A]">
               {getInitials(displayName || 'Player')}
             </div>
           )}
