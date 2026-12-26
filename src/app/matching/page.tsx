@@ -2,14 +2,14 @@
 
 import { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
-import { CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
+import { ArrowRight, CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
 import styles from '@/components/game/play.module.css';
-import { MatchingEmblem, XpCoin } from '@/components/icons/game-icons';
-import { LevelUnlock } from '@/components/game/LevelUnlock';
+import { MatchingEmblem } from '@/components/icons/game-icons';
+import { CompactResults } from '@/components/game/CompactResults';
+import resultStyles from '@/components/game/quiz-results.module.css';
 import { useGameAudio } from '@/hooks/use-game-audio';
 
 type Item = { id: string; text: string };
@@ -50,11 +50,7 @@ function Matching() {
   const [reward, setReward] = useState<{ id: string; amount: number } | null>(null);
   const lock = useRef(false);
   const startRequest = useRef<{ key: string; promise: Promise<Session> } | null>(null);
-  const resultHeading = useRef<HTMLHeadingElement>(null);
 
-  useEffect(() => {
-    if (result) resultHeading.current?.focus();
-  }, [result]);
 
   useEffect(() => {
     let active = true;
@@ -138,18 +134,15 @@ function Matching() {
     </PlayFrame>
   );
   if (result) return (
-    <PlayFrame kind="matching" level={session.level} xp={xp} reward={reward} current={result.totalPairs} total={result.totalPairs}>
-      <section className={`${styles.panel} ${styles.result} ${styles.appear}`} aria-live="polite">
-        <Image className={styles.medal} src="/assets/illustrations/scripture-reward.webp" alt="" width={112} height={112} />
-        <p className={styles.eyebrow}>Round complete</p>
-        <h1 ref={resultHeading} tabIndex={-1} className={styles.question}>Pairs complete!</h1>
-        <p>{result.pairsMatched} of {result.totalPairs} matched · {result.score}%</p>
-        <p data-xp-source className={styles.reward}><XpCoin size={18} aria-hidden="true" /> +{result.xpEarned + (result.achievementXp || 0)} XP</p>
-        {result.nextLevel ? <LevelUnlock level={session.level} next={result.nextLevel} href={`/matching?level=${result.nextLevel}`} /> :
-          <div className="mt-5"><Link className={styles.action} href="/dashboard">Return Home</Link></div>}
-        {!result.nextLevel && <button className={styles.secondary} onClick={() => attemptId ? router.replace(`/matching?level=${session.level}`) : setRound(n => n + 1)}><RotateCcw size={18} aria-hidden="true" /> Play again</button>}
-        {result.nextLevel && <Link className={styles.secondary} href="/dashboard">Return Home</Link>}
-      </section>
+    <PlayFrame results kind="matching">
+      <CompactResults title={result.passed === undefined ? 'Pairs complete!' : result.passed ? (session.level >= 5 && !result.nextLevel ? 'Final Level Complete' : `Level ${session.level} Complete`) : 'Practice Complete'}
+        correct={result.pairsMatched} total={result.totalPairs} accuracy={result.score}
+        xp={result.xpEarned + (result.achievementXp || 0)} level={session.level}
+        passed={result.passed} next={result.nextLevel} pair
+        homePrimary={!!result.passed && !result.nextLevel}
+        primary={result.nextLevel ? <Link className={resultStyles.primary} href={`/matching?level=${result.nextLevel}`}>Continue to Level {result.nextLevel} <ArrowRight size={18} /></Link>
+          : result.passed ? <Link className={resultStyles.primary} href="/dashboard">Home</Link>
+          : <button className={resultStyles.primary} onClick={() => attemptId ? router.replace(`/matching?level=${session.level}`) : setRound(n => n + 1)}><RotateCcw size={18} /> Retry Level {session.level}</button>} />
     </PlayFrame>
   );
 

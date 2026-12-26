@@ -341,3 +341,24 @@
 
 .flyingCoin svg { width: 100%; height: 100%; }
 .levelBadge { gap: .2rem; }
+
+/* Compact gameplay controls and header-free results. */
+.frame .header { position: sticky; padding: .5rem max(.75rem, env(safe-area-inset-left)) .45rem; }
+.frame .nav { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: .65rem; }
+.frame .back { width: 44px; height: 44px; min-height: 44px; padding: 0; }
+.frame .levelHeader { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: .4rem; font-size: clamp(.95rem, 2vw, 1.2rem); }
+.frame .headerStats { gap: .4rem; }
+.frame .xpBadge { min-height: 34px; }
+.frame .counter { min-height: 34px; }
+.frame .track { height: 7px; margin-top: .45rem; }
+.frame .track span { background: #d9a514; }
+.frame[data-results-frame] { background: #fff9e9; }
+.frame[data-results-frame] .body { width: min(100%, 58rem); max-width: 58rem; padding: clamp(1rem, 2.5vw, 2rem) 1rem max(3rem, env(safe-area-inset-bottom)); }
+@media (max-width: 440px) {
+  .frame .nav { gap: .35rem; }
+  .frame .levelHeader { flex-direction: column; gap: .15rem; font-size: .95rem; }
+  .frame .levelBadge { padding: .1rem .35rem; font-size: .7rem; }
+  .frame .headerStats { flex-direction: column; align-items: flex-end; gap: .15rem; }
+  .frame .xpBadge { min-height: 30px; }
+  .frame .counter { min-height: 22px; padding: .1rem .35rem; }
+}
