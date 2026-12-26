@@ -5,6 +5,30 @@
   min-width: 0;
   animation: resultEnter .25s ease-out both;
 }
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  padding: clamp(.8rem, 2.5vw, 1.5rem) clamp(1rem, 3vw, 2rem);
+  border: 2px solid #172748;
+  border-radius: 14px;
+  box-shadow: 0 3px #172748;
+  background: #f6e5ab;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #fff3ce 0%, #f9e6ac 47%, #f4d77866 100%),
+    url('/assets/illustrations/golden-trail.webp') center / cover;
+}
+.hero .resultTitle { min-width: 0; overflow-wrap: anywhere; }
+.hero :global(.results-art) { flex: 0 0 auto; width: clamp(88px, 20vw, 180px); height: auto; }
 .resultTitle {
   font: 700 clamp(1.75rem, 3vw, 2.4rem)/1.15 var(--font-display, inherit);
   margin: 0;
@@ -49,17 +73,17 @@
 .progressTrack i { position: absolute; top: -3px; width: 2px; height: 15px; background: #76540b; border-radius: 2px; }
 .unlockStatus { display: flex; align-items: center; gap: .4rem; font-weight: 800; animation: unlock .8s ease-out both; }
 .actions, .filters { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
-.primary, .secondary, .textLink, .filters button {
+.primary, .secondary, .filters button {
   display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
   min-height: 44px; padding: .55rem 1rem; border-radius: 10px; font-weight: 750;
 }
 .primary, .secondary, .filters button { border: 2px solid #172748; color: #172748; }
 .primary { background: #ffd43b; box-shadow: 0 3px #172748; }
 .secondary { background: #fffcf5; }
-.textLink { color: #5f4b21; text-decoration: underline; text-underline-offset: 3px; }
+.secondary:hover { background: #f8efd6; }
 .primary:active, .secondary:active { transform: translateY(2px); box-shadow: none; }
 .results :is(button,a):focus-visible { outline: 3px solid #86600e; outline-offset: 3px; }
-.review { display: grid; gap: .75rem; border-top: 1px solid #d9cdb0; padding-top: 1rem; }
+.review { display: grid; gap: .75rem; border-top: 1px solid #d9cdb0; padding-top: 1rem; scroll-margin-top: 8rem; }
 .review h2 { font-size: 1.4rem; font-weight: 800; }
 .filters { gap: .35rem; }
 .filters button { background: #fffcf5; border-width: 1px; padding: .4rem .75rem; font-size: .85rem; }

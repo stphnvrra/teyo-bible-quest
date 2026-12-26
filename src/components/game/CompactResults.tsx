@@ -4,6 +4,7 @@ import { useEffect, useRef, type ReactNode } from 'react';
 import { Check } from 'lucide-react';
 import { LevelEmblem, XpCoin } from '@/components/icons/game-icons';
 import { PASS_SCORE } from '@/lib/game/levels';
+import { ResultsArtwork } from './ResultsArtwork';
 import styles from './quiz-results.module.css';
 
 export function CompactResults({ title, correct, total, accuracy, xp, level, passed, next, primary, onReview, reviewOpen, children, daily = false, pair = false, homePrimary = false }: {
@@ -17,7 +18,10 @@ export function CompactResults({ title, correct, total, accuracy, xp, level, pas
     heading.current?.focus({ preventScroll: true });
   }, []);
   return <div className={styles.results} data-quiz-results>
-    <h1 ref={heading} className={styles.resultTitle} tabIndex={-1}>{title}</h1>
+    <section className={styles.hero} aria-label="Round results">
+      <h1 ref={heading} className={styles.resultTitle} tabIndex={-1}>{title}</h1>
+      <ResultsArtwork passed={passed === true} />
+    </section>
     <section className={styles.metrics} aria-label="Results summary">
       <div className={styles.metric}><Check size={21} aria-hidden="true" /><div><strong>{correct}/{total}</strong><span>{pair ? 'Matched' : 'Correct'}</span></div></div>
       <div className={styles.metric}><span className={styles.ring} aria-hidden="true" style={{ background: 'conic-gradient(#b7860c ' + accuracy + '%, #e9e0c9 0)' }} /><div><strong>{accuracy}%</strong><span>Accuracy</span></div></div>
@@ -35,7 +39,7 @@ export function CompactResults({ title, correct, total, accuracy, xp, level, pas
     <div className={styles.actions}>
       {primary}
       {onReview && <button className={styles.secondary} aria-expanded={!!reviewOpen} aria-controls="answer-review" onClick={onReview}>Review Answers</button>}
-      {!homePrimary && <a className={styles.textLink} href="/dashboard">Home</a>}
+      {!homePrimary && <a className={styles.secondary} href="/dashboard">Home</a>}
     </div>
     {children}
   </div>;

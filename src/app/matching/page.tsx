@@ -134,7 +134,7 @@ function Matching() {
     </PlayFrame>
   );
   if (result) return (
-    <PlayFrame results kind="matching">
+    <PlayFrame results kind="matching" level={session.level} xp={xp} current={result.pairsMatched} total={result.totalPairs}>
       <CompactResults title={result.passed === undefined ? 'Pairs complete!' : result.passed ? (session.level >= 5 && !result.nextLevel ? 'Final Level Complete' : `Level ${session.level} Complete`) : 'Practice Complete'}
         correct={result.pairsMatched} total={result.totalPairs} accuracy={result.score}
         xp={result.xpEarned + (result.achievementXp || 0)} level={session.level}
