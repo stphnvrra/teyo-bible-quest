@@ -127,7 +127,7 @@ export default function DashboardPage() {
       label: 'Quiz',
       description: 'Multiple choice & true/false questions',
       icon: BookOpen,
-      accent: 'text-primary-hover bg-primary/15 border-primary/40',
+      accent: 'text-[#805507] bg-primary/15 border-primary/40',
       href: '/quiz',
     },
     {
@@ -164,7 +164,7 @@ export default function DashboardPage() {
       score: `${q.correct_answers ?? 0}/${q.total_questions ?? 0}`,
       xp: q.xp_earned ?? 0,
       date: q.completed_at || q.started_at || '',
-      accent: 'text-primary-hover bg-primary/15 border-primary/40',
+      accent: 'text-[#805507] bg-primary/15 border-primary/40',
       icon: BookOpen as LucideIcon,
     })),
     ...(recentActivity?.matching || []).slice(0, 2).map(m => ({

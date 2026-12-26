@@ -13,7 +13,7 @@ export const Badge = forwardRef<HTMLSpanElement, BadgeProps>(
   ({ className, variant = 'default', size = 'md', dot = false, children, ...props }, ref) => {
     const variantStyles = {
       default: 'bg-surface-secondary text-text-secondary border border-border-light',
-      primary: 'bg-primary/10 text-blue-300 border border-primary/40',
+      primary: 'bg-primary/15 text-[#805507] border border-primary/40',
       success: 'bg-success/15 text-green-600 border border-success/50',
       warning: 'bg-warning/15 text-orange-600 border border-warning/50',
       danger: 'bg-danger/10 text-red-600 border border-danger/40',

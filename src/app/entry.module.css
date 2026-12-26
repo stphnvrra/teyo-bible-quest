@@ -153,3 +153,32 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 
 .guideHero { position: absolute; right: 7%; bottom: 0; height: 94%; width: auto; max-width: 30%; object-fit: contain; filter: drop-shadow(0 8px 14px rgb(12 22 40 / 25%)); }
 @media (max-width: 767px) { .guideHero { display: none; } }
+
+/* Illustrated gold landscapes */
+.page, .auth { background-color: #fff3c9; }
+.nav { background: rgb(255 249 226 / 96%); border-color: #e6cf85; }
+.hero {
+  background: #e7a919 url('/assets/illustrations/golden-trail.webp') center / cover;
+  border: 1px solid #d9a525;
+}
+.hero::before {
+  background: linear-gradient(90deg, rgb(65 39 5 / .88), rgb(89 51 4 / .68) 48%, rgb(96 57 5 / .12));
+}
+.authArt {
+  background: linear-gradient(0deg, rgb(63 38 5 / .9), transparent 85%), url('/assets/illustrations/golden-scripture.webp') center / cover;
+}
+.card, .panel, .stat, .authGrid { border-color: #e8d49b; }
+.icon { background: #ffe6a0; color: #805507; }
+.cardLink { color: #805507; }
+.page, .auth {
+  background-image: linear-gradient(180deg, rgb(255 244 203 / .88), #fff5d6 34rem),
+    url('/assets/illustrations/golden-trail.webp');
+  background-position: center top; background-size: cover, min(100%, 100rem) auto; background-repeat: no-repeat;
+}
+@media (max-width: 520px) {
+  .navInner { gap: .5rem; }
+  .navInner .brand { min-width: 0; gap: .4rem; }
+  .navInner .brand span { white-space: normal; line-height: 1.15; }
+  .navInner .actions { flex-wrap: nowrap; gap: .35rem; }
+  .navInner .actions a { min-height: 40px; padding: .45rem .55rem; font-size: .82rem; white-space: nowrap; }
+}

@@ -7,6 +7,7 @@ import styles from '@/components/ui/collection-ui.module.css';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { AppShell } from '@/components/layout/app-shell';
 import { AudioSettingsPanel } from '@/components/audio/audio-settings-panel';
+import { useMotion } from '@/components/providers/MotionProvider';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/Card';
@@ -27,6 +28,7 @@ interface UserData {
 }
 
 export default function SettingsPage() {
+  const motion = useMotion();
   const { refreshUser, signOut } = useAuth();
   const { data: userData, isPending: loading, error: loadError, refetch: fetchUserData } = usePlayerData<UserData>();
   const [activeTab, setActiveTab] = useState<'profile' | 'sound' | 'security' | 'account'>('profile');
@@ -216,8 +218,16 @@ export default function SettingsPage() {
 
           {/* Sound Tab */}
           {activeTab === 'sound' && (
-            <div>
+            <div className="space-y-4">
               <AudioSettingsPanel className="mx-auto" />
+              <section className="ui-panel p-5">
+                <h2 className="font-display text-xl font-bold">Motion</h2>
+                <p className="text-text-secondary my-2">Reduce background stars and interface animations. Your device’s reduced-motion setting is always respected.</p>
+                <label className="inline-flex items-center gap-3 min-h-11 font-bold">
+                  <input type="checkbox" checked={motion.disabled} onChange={e => motion.setDisabled(e.target.checked)} />
+                  Reduce motion
+                </label>
+              </section>
             </div>
           )}
 

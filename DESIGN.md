@@ -1,30 +1,17 @@
 # TEYO Bible Quest design system
 
-The frontend uses a light, game-inspired interface with navy typography, calm blue-gray surfaces and gold highlights. The source of truth for tokens and shared shell styles is `src/app/globals.css`.
+The interface takes its primary yellow from the TEYO logo. Warm cream backgrounds, golden actions and navy text establish the visual hierarchy. White cards keep long reading and gameplay content legible. Green and red remain reserved for feedback.
 
-## Color and type
+## Tokens
 
-| Role | Color | Usage |
-| --- | --- | --- |
-| Background | `#EEF2F7` | App canvas |
-| Surface | `#FFFFFF` | Cards, forms and question panels |
-| Navy | `#17264A` | Text and illustrated hero panels |
-| Secondary text | `#43516B` | Supporting copy |
-| Primary | `#246BC2` | Actions and focus treatment |
-| Gold | `#FFD43B` | Quest highlights and rewards |
-| Danger | `#B52C3B` | Errors and destructive actions |
-| Border | `#D3DDE9` | Dividers and card edges |
+The source of truth is `src/app/globals.css`. The canvas uses `#FFF5D6`, primary actions use `#EAB72D`, and text uses `#17264A`. Use semantic tokens for new components. Fredoka supplies display headings and Nunito Sans supplies body text.
 
-Fredoka is used for display headings and Nunito Sans for body text. The wordmark remains text-based until an official logo is supplied. Use semantic color tokens for new components and pair status colors with text or icons.
+## Art and motion
 
-## Layout
+The original golden trail and Scripture illustrations live in `public/assets/illustrations`. Use dark overlays behind text on illustrated heroes. The Jesus guide remains accessible across routes.
 
-Phones use bottom navigation with an accessible More dialog. At 768px the shell switches to a compact navigation rail and at 1024px it expands to a labeled sidebar. Cards and forms reflow with available space. The shared collection hero, route skeletons and game frame maintain consistent spacing and loading states.
+Decorative stars drift slowly. Loading states retain readable status text, and answer feedback and rewards animate briefly. Settings → Sound includes a Reduce motion control. System reduced-motion preferences are respected throughout.
 
-## Interaction and accessibility
+## Accessibility
 
-Use links for navigation and buttons for actions. Keep visible keyboard focus, meaningful control names and generous touch targets. Native dialogs provide focus containment and Escape dismissal. Motion is brief and respects the reduced-motion preference. Game feedback includes text alongside color and icon cues.
-
-## Artwork
-
-Existing quest-world and reward artwork provides visual identity. Use artwork selectively in hero panels and keep decorative images hidden from assistive technology when adjacent text conveys their meaning.
+Keep controls keyboard accessible, preserve visible focus and provide text alongside status colors. See [the Golden Quest UX report](docs/GOLDEN-QUEST-UX.md) for research and verification.

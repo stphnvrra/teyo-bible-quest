@@ -173,3 +173,14 @@
 @media (prefers-reduced-motion: reduce) {
   .tab, .link { transition: none; }
 }
+
+.hero {
+  background: linear-gradient(90deg, rgb(65 39 5 / .91), rgb(98 57 5 / .73) 55%, rgb(98 57 5 / .22)),
+    url('/assets/illustrations/golden-scripture.webp') center / cover;
+  border-color: #d9a525;
+}
+.hero::before { opacity: .12; }
+.eyebrow { color: #ffe48b; }
+.hero p { color: #fff3ce; }
+.panel, .record { border-color: #e8d49b; }
+.tabs { background: #f9e6a9; border-color: #e5cb7b; }

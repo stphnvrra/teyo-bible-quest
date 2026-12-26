@@ -1,6 +1,6 @@
 'use client';
 
-import { BookOpen } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 interface FaithLoaderProps {
@@ -22,7 +22,7 @@ export function FaithLoader({
     <div role="status" aria-live="polite" aria-label="Loading"
       className={cn('ui-loader', fullScreen && 'ui-loader-page', size === 'sm' && 'ui-loader-small', className)}>
       <div className="ui-loader-card">
-        <span className="ui-icon-tile" aria-hidden="true"><BookOpen size={22} /></span>
+        <span className="ui-icon-tile quest-loading-star" aria-hidden="true"><Sparkles size={22} /></span>
         <p className="font-display font-bold text-text-primary">{message}</p>
         <div className="ui-loader-lines" aria-hidden="true">
           <span className="ui-skeleton" />

@@ -29,7 +29,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     const baseStyles = 'inline-flex items-center justify-center font-bold rounded-xl transition-[background-color,border-color,transform,box-shadow] duration-150 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-primary-hover motion-reduce:transition-none motion-reduce:transform-none disabled:opacity-50 disabled:cursor-not-allowed select-none';
 
     const variantStyles = {
-      primary: 'bg-primary text-white hover:bg-primary-hover active:bg-brand-blue',
+      primary: 'bg-primary text-primary-foreground border border-[#bd8b13] shadow-[0_3px_0_#bd8b13] hover:bg-primary-hover active:shadow-none',
       secondary: 'bg-surface text-text-primary border border-border hover:bg-surface-secondary active:bg-background-tertiary',
       outline: 'bg-transparent border-2 border-deep-navy/20 text-text-primary hover:bg-surface hover:border-deep-navy/40',
       ghost: 'bg-transparent text-text-secondary hover:bg-surface-secondary hover:text-text-primary',
