@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build --turbopack && node scripts/check-production-css.mjs",
+    "build": "next build --turbopack",
+    "check:css": "node scripts/check-production-css.mjs",
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
