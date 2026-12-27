@@ -1,0 +1,456 @@
+[
+  {
+    "id": "quiz-phil-023-8842ce54774063eb",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 1:14: Paul describes their confidence as a consequence of his bonds.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-philippians-1-12-14-010112fdc2"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-5b01453bf4199496",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 1:16-17: Paul contrasts their love with the selfish ambition of the other group.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-9b5c7f51146dff"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-48592ee9a0d6a281",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 1:20: He hopes Christ will be magnified in his body whether by life or death.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-4d222b2acdbd",
+      "pair-letters-4fe5f0853464d2"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-be1398fcc50a8d04",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 1:23: He calls departing to be with Christ far better, though remaining is more necessary for the Philippians.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-4d222b2acdbd"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-9fb6c1534dbefd15",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 1:26: He connects this with his hope to remain for their progress and joy in faith.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-113324b5b3eae1ec",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 1:28: He describes it as a sign of their salvation from God and of destruction for their adversaries.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-24c1bc31bdc1"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-c96c2c89902b4096",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 1:30: The statement follows his appeal to stand together for the faith of the Good News.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-24c1bc31bdc1"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-493473b3cee6f675",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:2: The appeal follows his references to encouragement in Christ and fellowship of the Spirit.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-255a76541cc4"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-dc4bf26d598a7699",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:3: He calls for humility and counting others above oneself.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-255a76541cc4",
+      "pair-nt-philippians-2-3-4-62eb01d030"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-0aba6dfb4d46a319",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:10: He names those in heaven, on earth and under the earth.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-561a1b61f2e093"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-25332f034b8ae9b1",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:12: He urges them to obey much more in his absence, as they had in his presence.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-ecc6b3de60c15e34",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:13: The statement follows the instruction to work out their salvation with fear and trembling.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-2a63e5743eea0417",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:15: He describes them as children of God amid a crooked and perverse generation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-6c69b6349330",
+      "quiz-nt-letters-005-da8c2b650cf661",
+      "pair-letters-f235c334b6b37a"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-b7b264d9fa60597c",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:16: He relates their faithfulness to the fruit of his own labor.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-6c69b6349330",
+      "pair-letters-f235c334b6b37a"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-392bc4aee4ec7bcf",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:21: The contrast highlights Timothy's proven service with Paul.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-d0a1b2259709",
+      "pair-letters-c470718601c36e"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-db0454d98580ec6a",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:23: He hopes to send Timothy as soon as he sees how things will go with him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-d0a1b2259709",
+      "quiz-nt-letters-005-b86d530e655478"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-c35917c9b5e8e1fe",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:25: Paul also calls him a brother and fellow worker.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-caace12f32cc",
+      "pair-nt-philippians-2-25-30-f44c3fd20c",
+      "pair-letters-96bcfeabafbccb"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-628930160db0ac50",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:26: Paul says Epaphroditus also longed for them.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-caace12f32cc",
+      "pair-nt-philippians-2-25-30-f44c3fd20c",
+      "pair-letters-96bcfeabafbccb"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-345d8208a6cd675f",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:27: Epaphroditus had been so sick that he nearly died.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-caace12f32cc",
+      "pair-nt-philippians-2-25-30-f44c3fd20c",
+      "pair-letters-96bcfeabafbccb"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-0fa272eea0a903f5",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:28: Paul says this is why he sent him more diligently.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-caace12f32cc",
+      "pair-nt-philippians-2-25-30-f44c3fd20c",
+      "pair-letters-96bcfeabafbccb"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-57d9e7df96136868",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:29-30: Paul links the honor to his costly service in Christ's work.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-caace12f32cc",
+      "pair-nt-philippians-2-25-30-f44c3fd20c",
+      "pair-letters-96bcfeabafbccb"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-d5091ab5bef6a156",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:1: He says it is not tiresome for him and is safe for them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-5d72d8483a644b72",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:3: He describes them as rejoicing in Christ Jesus and having no confidence in the flesh.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-19aea12e7ca5a74b",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:5: He includes this in the list of credentials he could cite for confidence in the flesh.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-db7b07961948"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-3265ea81bc7166aa",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:5: The description belongs to the credentials Paul later counts as loss for Christ.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-db7b07961948"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-c0a5a4dde2ae8887",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:10: He connects this with being conformed to Christ's death.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-a9b2e8e1657b7a73",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:15: Paul then urges them to walk by the same rule to the extent they have attained.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-0954c897ed7b7265",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:16: The appeal follows his discussion of pressing toward the goal.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-fc5055ccb4cbb4bc",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:17: He first asks the readers to be imitators together of him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-f89badd25317e8ec",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:18: He says he has often warned the readers about them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-2766906d06b01c6b",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:19: He also says their god is the belly and they set their minds on earthly things.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-35d6d0e62d4329eb",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:21: He connects this change with Christ's power to subject all things to himself.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-be1070e5c723"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-ae596ae0f5844ecb",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:1: He appeals to them to stand firm in the Lord.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-20779bfffb86a18b",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:3: He also mentions the rest of his fellow workers, whose names are in the book of life.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-f734db2912cd"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-e27a694c758a10d4",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:7: He says this peace will guard the believers' hearts and thoughts in Christ Jesus.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-26662ee224e497",
+      "quiz-nt-philippians-4-6-7-9ca02bb74f"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-2841987c23f2c430",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:9: He connects this practice with the presence of the God of peace.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-dc673ba52e09"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-9ae1705f0270814f",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:10: He says they had been concerned but lacked opportunity to express it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-b3ef79bffa81b8ef",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:14: The statement follows his account of learning contentment in different circumstances.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-5c42b72d10ad8228",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:15: He describes this as the beginning of the Good News in their experience.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-6922268c276a",
+      "pair-letters-b57612becebedb"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-9a0b8b4ee2745150",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:16: The example follows his statement about their partnership in giving and receiving.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-6922268c276a",
+      "pair-letters-b57612becebedb"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-e5780321c3dfe557",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:17: He says he seeks the fruit increasing to their account.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-6922268c276a",
+      "pair-letters-b57612becebedb"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-b07f53fb41d333e5",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:19: The blessing describes those riches as glory in Christ Jesus.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-3a4a65741399e5aa",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:22: The greeting closes the letter alongside a blessing of grace.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-3ae8ee1c50cc8575",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:6: The next verse describes Christ taking the form of a servant.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-6ecca71bba47"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-56d2c682331515c1",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:2: The next verse contrasts confidence in the flesh with worship by God's Spirit.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-722c18f10201ea09",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:11: The statement follows his desire to know Christ and the fellowship of his sufferings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-98bd2e1fba68ee76",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 2:12: The instruction is followed by the assurance that God works in them both to will and to work.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-phil-023-c7d19d79d2256c3b",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 3:6: He names this among the credentials he subsequently counts as loss for Christ.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-db7b07961948"
+    ]
+  },
+  {
+    "id": "quiz-phil-023-c3cc103fcb910bf5",
+    "reviewer": "coordinator-philippians-023-review",
+    "status": "approved",
+    "reason": "WEBP Philippians 4:3: He also mentions the rest of his fellow workers, whose names are in the book of life.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-php-f734db2912cd"
+    ]
+  }
+]

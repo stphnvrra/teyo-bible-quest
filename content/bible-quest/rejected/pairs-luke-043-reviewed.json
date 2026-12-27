@@ -1,0 +1,1181 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-ddc1b69f7af102d5",
+      "factId": "luke-043-ddc1b69f7af102d5",
+      "reference": "Luke 6:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus calls hearers to act toward others as they wish others to act toward them.",
+      "left": "The standard Jesus gives for treating others",
+      "right": "Do to them as you would have them do to you"
+    },
+    "review": {
+      "id": "pair-luke-043-ddc1b69f7af102d5",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Golden Rule is already asked directly in Matthew 7:12.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:2e4932f7-80bb-4773-9747-f3a87c17e7bc"
+      ]
+    },
+    "reason": "The Golden Rule is already asked directly in Matthew 7:12."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-b47eece1586db2ee",
+      "factId": "luke-043-b47eece1586db2ee",
+      "reference": "Luke 6:41-42",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus uses the contrast between a speck and a beam to call for self-examination.",
+      "left": "The first step before helping a brother with the speck",
+      "right": "Remove the beam from your own eye"
+    },
+    "review": {
+      "id": "pair-luke-043-b47eece1586db2ee",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "Matthew 7:3–5 already asks which obstruction must be removed first.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-matthew-7-3-5-8e59f4de3a"
+      ]
+    },
+    "reason": "Matthew 7:3–5 already asks which obstruction must be removed first."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-62b99efd1b8825ae",
+      "factId": "luke-043-62b99efd1b8825ae",
+      "reference": "Luke 6:43-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus connects the nature of a tree with the fruit it produces.",
+      "left": "The way Jesus says a tree is recognized",
+      "right": "By its own fruit"
+    },
+    "review": {
+      "id": "pair-luke-043-62b99efd1b8825ae",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The existing Luke 6:44 item already tests the fruit and tree comparison.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-f00bd0d225b62e04"
+      ]
+    },
+    "reason": "The existing Luke 6:44 item already tests the fruit and tree comparison."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-068a53a213235e58",
+      "factId": "luke-043-068a53a213235e58",
+      "reference": "Luke 11:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK11.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Luke’s form of the prayer includes a request for daily bread.",
+      "left": "The provision requested day by day in Jesus’ prayer",
+      "right": "Daily bread"
+    },
+    "review": {
+      "id": "pair-luke-043-068a53a213235e58",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Lord’s Prayer daily bread petition is already paired in Matthew.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-6-9-13-2166fc331c"
+      ]
+    },
+    "reason": "The Lord’s Prayer daily bread petition is already paired in Matthew."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-91bbd290fa4f35ee",
+      "factId": "luke-043-91bbd290fa4f35ee",
+      "reference": "Luke 11:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK11.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus argues that a kingdom divided against itself cannot stand.",
+      "left": "The image Jesus uses against the claim of a divided kingdom",
+      "right": "A house divided against itself falls"
+    },
+    "review": {
+      "id": "pair-luke-043-91bbd290fa4f35ee",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The divided house or kingdom cannot stand in the existing parallel items.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-d311353ada180256",
+        "pair-nt-mark-3-20-27-0d7fcc6bf6"
+      ]
+    },
+    "reason": "The divided house or kingdom cannot stand in the existing parallel items."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-26319c97d9974f70",
+      "factId": "luke-043-26319c97d9974f70",
+      "reference": "Luke 11:29-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK11.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus compares the Son of Man’s sign to Jonah’s sign to the Ninevites.",
+      "left": "The sign Jesus names for the sign-seeking generation",
+      "right": "The sign of Jonah"
+    },
+    "review": {
+      "id": "pair-luke-043-26319c97d9974f70",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The sign of Jonah is already represented by the Matthew sign pair.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-12-38-40-56d820a938"
+      ]
+    },
+    "reason": "The sign of Jonah is already represented by the Matthew sign pair."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-1e8fd5c2784d0d1e",
+      "factId": "luke-043-1e8fd5c2784d0d1e",
+      "reference": "Luke 11:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK11.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus recalls the queen’s journey when addressing his hearers.",
+      "left": "The visitor who came to hear Solomon’s wisdom",
+      "right": "The queen of the South"
+    },
+    "review": {
+      "id": "pair-luke-043-1e8fd5c2784d0d1e",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Queen of the South and Solomon’s wisdom are already linked in Matthew 12:42.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-25e690939bce0f20"
+      ]
+    },
+    "reason": "The Queen of the South and Solomon’s wisdom are already linked in Matthew 12:42."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-0a2985b0cd5d7218",
+      "factId": "luke-043-0a2985b0cd5d7218",
+      "reference": "Luke 11:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK11.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus contrasts the Ninevites’ repentance with his present generation.",
+      "left": "The response of Nineveh to Jonah’s preaching",
+      "right": "They repented"
+    },
+    "review": {
+      "id": "pair-luke-043-0a2985b0cd5d7218",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "Matthew 12:41 already links Nineveh’s repentance with Jonah’s preaching.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-1c0c87c0f609af45"
+      ]
+    },
+    "reason": "Matthew 12:41 already links Nineveh’s repentance with Jonah’s preaching."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-aec142c17faae86c",
+      "factId": "luke-043-aec142c17faae86c",
+      "reference": "Luke 12:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK12.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus says the Father knows the needs about which the nations are anxious.",
+      "left": "The reason Jesus gives for not anxiously seeking provisions",
+      "right": "The Father knows what you need"
+    },
+    "review": {
+      "id": "pair-luke-043-aec142c17faae86c",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Father’s knowledge of people’s needs is already asked in Matthew 6:8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-matt-039-730612148dbd280b"
+      ]
+    },
+    "reason": "The Father’s knowledge of people’s needs is already asked in Matthew 6:8."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-b9490d1462538c69",
+      "factId": "luke-043-b9490d1462538c69",
+      "reference": "Luke 12:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK12.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus connects giving to the needy with treasure in the heavens.",
+      "left": "The treasure Jesus describes as unfailing",
+      "right": "Treasure in heaven"
+    },
+    "review": {
+      "id": "pair-luke-043-b9490d1462538c69",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The existing Matthew item asks where to store treasure beyond thieves’ reach.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-matthew-6-19-21-7915e747e4"
+      ]
+    },
+    "reason": "The existing Matthew item asks where to store treasure beyond thieves’ reach."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-8c4a555edf1d934c",
+      "factId": "luke-043-8c4a555edf1d934c",
+      "reference": "Luke 12:39-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK12.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus uses the unexpected hour of a thief to urge readiness for the Son of Man.",
+      "left": "The timing illustrated by the unexpected arrival",
+      "right": "An hour you do not expect"
+    },
+    "review": {
+      "id": "pair-luke-043-8c4a555edf1d934c",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The unexpected-thief timing is already the basis of the Matthew 24:42–44 item.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-c115e0185f5ef851"
+      ]
+    },
+    "reason": "The unexpected-thief timing is already the basis of the Matthew 24:42–44 item."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-3b8e5d06995caf99",
+      "factId": "luke-043-3b8e5d06995caf99",
+      "reference": "Luke 12:56",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK12.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus contrasts interpreting weather signs with recognizing the present time.",
+      "left": "What the crowds could interpret in Jesus’ comparison",
+      "right": "The appearance of earth and sky"
+    },
+    "review": {
+      "id": "pair-luke-043-3b8e5d06995caf99",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The contrast between reading the sky and recognizing the time is already tested in Matthew 16:1–3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-953b62dcb4e92386"
+      ]
+    },
+    "reason": "The contrast between reading the sky and recognizing the time is already tested in Matthew 16:1–3."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-fb8ec65acabaf37a",
+      "factId": "luke-043-fb8ec65acabaf37a",
+      "reference": "Luke 14:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK14.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus answers a remark about eating bread in God’s Kingdom with the supper story.",
+      "left": "The occasion imagined in the great supper parable",
+      "right": "A man prepared a great supper and invited many"
+    },
+    "review": {
+      "id": "pair-luke-043-fb8ec65acabaf37a",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The generic setup repeats the great supper context of the existing pair without testing a distinct point.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-nt-luke-14-15-24-be1717641e"
+      ]
+    },
+    "reason": "The generic setup repeats the great supper context of the existing pair without testing a distinct point."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-e0e018a4125d8107",
+      "factId": "luke-043-e0e018a4125d8107",
+      "reference": "Luke 15:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK15.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The father instructed his servants to dress the son before the celebration.",
+      "left": "The items the father ordered for his returning son",
+      "right": "The best robe, a ring and sandals"
+    },
+    "review": {
+      "id": "pair-luke-043-e0e018a4125d8107",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The legacy Prodigal Son question already asks what the father gave the returning son.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:parables.json:8a965d1b-40df-4a13-a381-90588159c51d"
+      ]
+    },
+    "reason": "The legacy Prodigal Son question already asks what the father gave the returning son."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-ce0af7baf89637e8",
+      "factId": "luke-043-ce0af7baf89637e8",
+      "reference": "Luke 15:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK15.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The father went out to appeal to his angry older son.",
+      "left": "The father’s response when the elder son refused to enter",
+      "right": "He went out and begged him"
+    },
+    "review": {
+      "id": "pair-luke-043-ce0af7baf89637e8",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The response repeats the older son’s refusal scene already covered by the existing pair and quiz; the broad response wording is also ambiguous.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-d7fb521a53b0"
+      ]
+    },
+    "reason": "The response repeats the older son’s refusal scene already covered by the existing pair and quiz; the broad response wording is also ambiguous."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-9b58e991bc262b8a",
+      "factId": "luke-043-9b58e991bc262b8a",
+      "reference": "Luke 15:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK15.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elder son complained that he had not been given a goat to celebrate with friends.",
+      "left": "What the elder son said he had never received for a celebration",
+      "right": "A young goat"
+    },
+    "review": {
+      "id": "pair-luke-043-9b58e991bc262b8a",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The older son’s goat complaint is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-36ebf6fdd5a0"
+      ]
+    },
+    "reason": "The older son’s goat complaint is already paired."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-9dbf1a92922cfd78",
+      "factId": "luke-043-9dbf1a92922cfd78",
+      "reference": "Luke 16:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The manager told the first debtor to write fifty in place of one hundred.",
+      "left": "The manager’s change to the first debtor’s oil bill",
+      "right": "From one hundred to fifty batos"
+    },
+    "review": {
+      "id": "pair-luke-043-9dbf1a92922cfd78",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The oil bill reduction is already paired as fifty batos.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-43c1d59784c8"
+      ]
+    },
+    "reason": "The oil bill reduction is already paired as fifty batos."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-5b7cb329c308c4e2",
+      "factId": "luke-043-5b7cb329c308c4e2",
+      "reference": "Luke 16:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next debtor was told to write eighty instead of one hundred cors of wheat.",
+      "left": "The manager’s change to the wheat bill",
+      "right": "From one hundred to eighty cors"
+    },
+    "review": {
+      "id": "pair-luke-043-5b7cb329c308c4e2",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The wheat bill reduction is already paired as eighty cors.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-7a0db1094ec9"
+      ]
+    },
+    "reason": "The wheat bill reduction is already paired as eighty cors."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-ddcf54a6f2d167c6",
+      "factId": "luke-043-ddcf54a6f2d167c6",
+      "reference": "Luke 16:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus connects faithfulness with money to being entrusted with true riches.",
+      "left": "The question about trust with true riches",
+      "right": "Who will commit them to you if you are unfaithful with worldly wealth?"
+    },
+    "review": {
+      "id": "pair-luke-043-ddcf54a6f2d167c6",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The right side repeats the rhetorical question without supplying a direct relationship or answer for matching.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-efa07efaaa5d116d"
+      ]
+    },
+    "reason": "The right side repeats the rhetorical question without supplying a direct relationship or answer for matching."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-7521720e0f232ce5",
+      "factId": "luke-043-7521720e0f232ce5",
+      "reference": "Luke 16:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus asks who will give you your own if you have not been faithful with another’s property.",
+      "left": "The question about receiving what is your own",
+      "right": "Faithfulness with what belongs to another"
+    },
+    "review": {
+      "id": "pair-luke-043-7521720e0f232ce5",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The left asks for a question while the right supplies a condition, making the matching relationship unclear.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-efa07efaaa5d116d"
+      ]
+    },
+    "reason": "The left asks for a question while the right supplies a condition, making the matching relationship unclear."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-4974d5575059a437",
+      "factId": "luke-043-4974d5575059a437",
+      "reference": "Luke 16:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus says a servant cannot serve both God and Mammon.",
+      "left": "The two masters named in Jesus’ warning",
+      "right": "God and Mammon"
+    },
+    "review": {
+      "id": "pair-luke-043-4974d5575059a437",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The same God and Mammon pairing already appears in Luke and Matthew.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-a8a4347c9884",
+        "quiz-nt-matthew-6-24-fcb53d6b86"
+      ]
+    },
+    "reason": "The same God and Mammon pairing already appears in Luke and Matthew."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-c2de375bc89c48dc",
+      "factId": "luke-043-c2de375bc89c48dc",
+      "reference": "Luke 16:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abraham describes a gulf that prevents crossing in either direction.",
+      "left": "What prevented passage between the two places in the account",
+      "right": "A great fixed gulf"
+    },
+    "review": {
+      "id": "pair-luke-043-c2de375bc89c48dc",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The fixed gulf in Luke 16:26 is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-97cfa32a2a5c"
+      ]
+    },
+    "reason": "The fixed gulf in Luke 16:26 is already paired."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-eb7ba85871a71c5c",
+      "factId": "luke-043-eb7ba85871a71c5c",
+      "reference": "Luke 16:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The rich man asked that Lazarus be sent to his father’s house to warn five brothers.",
+      "left": "The family members the rich man wanted warned",
+      "right": "His five brothers"
+    },
+    "review": {
+      "id": "pair-luke-043-eb7ba85871a71c5c",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The five brothers are already paired from the same request.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-5330c034c16b"
+      ]
+    },
+    "reason": "The five brothers are already paired from the same request."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-52b8374c0d44fb85",
+      "factId": "luke-043-52b8374c0d44fb85",
+      "reference": "Luke 16:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abraham points to Moses and the prophets as those the brothers should hear.",
+      "left": "The witnesses Abraham told the brothers to heed",
+      "right": "Moses and the prophets"
+    },
+    "review": {
+      "id": "pair-luke-043-52b8374c0d44fb85",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "Abraham’s instruction to heed Moses and the prophets is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-f6b2f930c6b4"
+      ]
+    },
+    "reason": "Abraham’s instruction to heed Moses and the prophets is already paired."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-35df2d739f99246b",
+      "factId": "luke-043-35df2d739f99246b",
+      "reference": "Luke 17:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK17.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The ten were cleansed as they went to show themselves to the priests.",
+      "left": "Where Jesus told the ten men to present themselves",
+      "right": "To the priests"
+    },
+    "review": {
+      "id": "pair-luke-043-35df2d739f99246b",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The prior quiz already describes the ten being cleansed on the way to the priests, which gives away this low-value answer.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-luke-17-11-19-2196f2a3a0"
+      ]
+    },
+    "reason": "The prior quiz already describes the ten being cleansed on the way to the priests, which gives away this low-value answer."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-866e6a228f2978bc",
+      "factId": "luke-043-866e6a228f2978bc",
+      "reference": "Luke 17:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK17.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus compares the Son of Man’s day to lightning visible across the sky.",
+      "left": "The image Jesus uses for the Son of Man’s day",
+      "right": "Lightning shining across the sky"
+    },
+    "review": {
+      "id": "pair-luke-043-866e6a228f2978bc",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The lightning comparison is already tested in the Matthew parallel.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-e0e4c6eef27eac39"
+      ]
+    },
+    "reason": "The lightning comparison is already tested in the Matthew parallel."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-b3c46513d5c5b05e",
+      "factId": "luke-043-b3c46513d5c5b05e",
+      "reference": "Luke 17:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK17.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus also says the person in the field should not turn back.",
+      "left": "The instruction for someone on the housetop when that day comes",
+      "right": "Do not go down to take possessions"
+    },
+    "review": {
+      "id": "pair-luke-043-b3c46513d5c5b05e",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The parallel warning already tests leaving possessions behind; the field and rooftop examples carry the same instruction.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-mark-020-739b5ac898160491"
+      ]
+    },
+    "reason": "The parallel warning already tests leaving possessions behind; the field and rooftop examples carry the same instruction."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-83081cb7b528f327",
+      "factId": "luke-043-83081cb7b528f327",
+      "reference": "Luke 18:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK18.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Pharisee listed twice-weekly fasting alongside tithing in his prayer.",
+      "left": "The fasting frequency the Pharisee claimed",
+      "right": "Twice a week"
+    },
+    "review": {
+      "id": "pair-luke-043-83081cb7b528f327",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Pharisee’s twice-weekly fasting is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-a86111b065cb"
+      ]
+    },
+    "reason": "The Pharisee’s twice-weekly fasting is already paired."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-a4875cf1e2142b64",
+      "factId": "luke-043-a4875cf1e2142b64",
+      "reference": "Luke 18:28-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK18.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus responds to Peter’s statement that the disciples had left everything.",
+      "left": "What Jesus promised those who left things for the Kingdom",
+      "right": "Many times more in this time and eternal life in the world to come"
+    },
+    "review": {
+      "id": "pair-luke-043-a4875cf1e2142b64",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The promised present and future rewards are already covered by the Mark pair and quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-634ddfd16985",
+        "quiz-mark-020-4f93b9a9d29a8e17"
+      ]
+    },
+    "reason": "The promised present and future rewards are already covered by the Mark pair and quiz."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-b3245ae596553bba",
+      "factId": "luke-043-b3245ae596553bba",
+      "reference": "Luke 18:31-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK18.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke says the meaning of Jesus’ prediction was hidden from the twelve.",
+      "left": "The disciples’ response to the prediction on the way to Jerusalem",
+      "right": "They understood none of it at the time"
+    },
+    "review": {
+      "id": "pair-luke-043-b3245ae596553bba",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The disciples’ lack of understanding is already paired from this passage.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-806225e7a3a1"
+      ]
+    },
+    "reason": "The disciples’ lack of understanding is already paired from this passage."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-deef56bb411488d8",
+      "factId": "luke-043-deef56bb411488d8",
+      "reference": "Luke 19:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK19.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The nobleman asks why the servant had not placed the money in the bank.",
+      "left": "The alternative the nobleman mentions for the unused money",
+      "right": "Deposit it in the bank to earn interest"
+    },
+    "review": {
+      "id": "pair-luke-043-deef56bb411488d8",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Matthew talents item already asks where the money could have been deposited for interest.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-452d46624e7575e3"
+      ]
+    },
+    "reason": "The Matthew talents item already asks where the money could have been deposited for interest."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-9fe62e80c2668e37",
+      "factId": "luke-043-9fe62e80c2668e37",
+      "reference": "Luke 19:35-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK19.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The disciples placed cloaks on the colt and people spread cloaks along the road.",
+      "left": "What people spread on the road as Jesus went",
+      "right": "Their cloaks"
+    },
+    "review": {
+      "id": "pair-luke-043-9fe62e80c2668e37",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The existing Matthew pair already asks what the crowd spread on the road.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-ff480f2d9b45"
+      ]
+    },
+    "reason": "The existing Matthew pair already asks what the crowd spread on the road."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-6d491d1eb3ee8376",
+      "factId": "luke-043-6d491d1eb3ee8376",
+      "reference": "Luke 19:47-48",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK19.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Luke says the people hung on Jesus’ words as he taught daily in the temple.",
+      "left": "Why the leaders could not act readily against Jesus in the temple",
+      "right": "The people listened closely to him"
+    },
+    "review": {
+      "id": "pair-luke-043-6d491d1eb3ee8376",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The existing Matthew item asks why leaders feared the crowd in the same temple incident; both test the crowd’s restraint on the leaders.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-matt-034-1de3e34b1bff0d95"
+      ]
+    },
+    "reason": "The existing Matthew item asks why leaders feared the crowd in the same temple incident; both test the crowd’s restraint on the leaders."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-da3302ad8e893c5c",
+      "factId": "luke-043-da3302ad8e893c5c",
+      "reference": "Luke 20:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK20.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jesus declined to answer their authority question after they said they did not know.",
+      "left": "Jesus’ reply when the leaders would not answer about John",
+      "right": "He would not tell them his authority either"
+    },
+    "review": {
+      "id": "pair-luke-043-da3302ad8e893c5c",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The parallel Matthew quiz already tests Jesus declining to state his authority.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-matt-034-509b074873d9b0bf"
+      ]
+    },
+    "reason": "The parallel Matthew quiz already tests Jesus declining to state his authority."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-dd1842bd9d441f82",
+      "factId": "luke-043-dd1842bd9d441f82",
+      "reference": "Luke 20:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK20.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "After identifying Caesar’s image on the coin, Jesus distinguished what is due to Caesar and to God.",
+      "left": "The two obligations Jesus distinguished in his tax answer",
+      "right": "Give Caesar his things and God his things"
+    },
+    "review": {
+      "id": "pair-luke-043-dd1842bd9d441f82",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Mark true/false item already gives the same Caesar and God distinction.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-mark-020-1c5ab56c57a9c053"
+      ]
+    },
+    "reason": "The Mark true/false item already gives the same Caesar and God distinction."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-07ef00a8ba00cf19",
+      "factId": "luke-043-07ef00a8ba00cf19",
+      "reference": "Luke 20:41-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK20.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jesus cites David’s words in Psalms and asks how the Christ is also his son.",
+      "left": "The title David uses for the Christ in Jesus’ question",
+      "right": "Lord"
+    },
+    "review": {
+      "id": "pair-luke-043-07ef00a8ba00cf19",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Matthew quiz already links David’s Lord with the Christ, reversing the same relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-24ba2cc556b934dd"
+      ]
+    },
+    "reason": "The Matthew quiz already links David’s Lord with the Christ, reversing the same relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-4c9005cefda04073",
+      "factId": "luke-043-4c9005cefda04073",
+      "reference": "Luke 20:46-47",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK20.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jesus warns against scribes who seek honor and make long prayers for a pretense.",
+      "left": "What Jesus says some scribes do for a pretense",
+      "right": "Make long prayers"
+    },
+    "review": {
+      "id": "pair-luke-043-4c9005cefda04073",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Matthew item already asks what the scribes and Pharisees did as a pretense.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-matt-034-ea7d427ff2151314"
+      ]
+    },
+    "reason": "The Matthew item already asks what the scribes and Pharisees did as a pretense."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-daaa2d7fb77dda55",
+      "factId": "luke-043-daaa2d7fb77dda55",
+      "reference": "Luke 21:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK21.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jesus contrasts the passing of heaven and earth with the permanence of his words.",
+      "left": "What Jesus says will not pass away",
+      "right": "His words"
+    },
+    "review": {
+      "id": "pair-luke-043-daaa2d7fb77dda55",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Mark 13:31 quiz already asks what will not pass away.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-mark-020-4bf2c58eab269f34"
+      ]
+    },
+    "reason": "The Mark 13:31 quiz already asks what will not pass away."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-0c72ed93f9179783",
+      "factId": "luke-043-0c72ed93f9179783",
+      "reference": "Luke 21:37-38",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK21.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Luke describes Jesus teaching by day and going to Olivet at night.",
+      "left": "Where Jesus spent the nights while teaching in the temple",
+      "right": "On the mountain called Olivet"
+    },
+    "review": {
+      "id": "pair-luke-043-0c72ed93f9179783",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Luke fill-blank item already asks where Jesus spent the nights.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-177bdcc1daa71145"
+      ]
+    },
+    "reason": "The Luke fill-blank item already asks where Jesus spent the nights."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-c9f33f3b8ffea941",
+      "factId": "luke-043-c9f33f3b8ffea941",
+      "reference": "Luke 22:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK22.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jesus contrasts rulers who seek titles of benefactors with leadership expressed in service.",
+      "left": "The contrast Jesus draws with rulers among the nations",
+      "right": "The greatest among you should be like the younger"
+    },
+    "review": {
+      "id": "pair-luke-043-c9f33f3b8ffea941",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The existing Luke pair covers greatness as service in this supper teaching.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-luke-22-24-27-3654a351da"
+      ]
+    },
+    "reason": "The existing Luke pair covers greatness as service in this supper teaching."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-10046f1876c34bdb",
+      "factId": "luke-043-10046f1876c34bdb",
+      "reference": "Luke 22:33-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK22.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jesus responds to Peter’s declaration of loyalty by predicting three denials.",
+      "left": "The number of times Jesus foretold Peter’s denial",
+      "right": "Three times before the rooster crowed"
+    },
+    "review": {
+      "id": "pair-luke-043-10046f1876c34bdb",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The existing Mark pair covers the rooster and three denials in Jesus’ prediction. Luke’s wording differs on the crow count.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-mark-14-26-31-564c99f939"
+      ]
+    },
+    "reason": "The existing Mark pair covers the rooster and three denials in Jesus’ prediction. Luke’s wording differs on the crow count."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-luke-043-d73f73f5d69115ea",
+      "factId": "luke-043-d73f73f5d69115ea",
+      "reference": "Luke 22:45-46",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK22.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jesus found them sleeping and urged them to pray.",
+      "left": "What Jesus asked the disciples to do after finding them asleep",
+      "right": "Rise and pray so you do not enter temptation"
+    },
+    "review": {
+      "id": "pair-luke-043-d73f73f5d69115ea",
+      "reviewer": "independent-luke-043-review",
+      "status": "rejected",
+      "reason": "The Mark pair already asks Jesus’ instruction to the sleeping disciples to watch and pray.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-mark-14-37-40-34ddbaf1ad"
+      ]
+    },
+    "reason": "The Mark pair already asks Jesus’ instruction to the sleeping disciples to watch and pray."
+  }
+]

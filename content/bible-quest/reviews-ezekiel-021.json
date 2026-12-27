@@ -1,0 +1,641 @@
+[
+  {
+    "id": "pair-ezekiel-021-4e08ce546de91e7d",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 1:6-11: The creatures each had four wings. The arrangement allowed their wings to touch while covering their bodies.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-70bc1f552c3fd1db",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 1:19-21: The spirit of the living creature was in the wheels, and the wheels moved together with the creatures.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-90cb879ef5d7cd6f",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 1:22: Ezekiel describes the expanse above their heads before describing the likeness of a throne.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-23d9e85775cd68a0",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 1:24: When the creatures stood still they lowered their wings; the sound belongs to their movement.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-d0ab828ecdd6bc13",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 1:26: Ezekiel describes a human-like figure above the throne's likeness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-113860bb09d2e8a9",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 1:28: Ezekiel calls the scene the appearance of the likeness of the LORD's glory and falls on his face.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-383404942f759f72",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 2:1-2: The Spirit set Ezekiel upright as the speaker addressed him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-dec5ed153c54243a",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 2:5: The statement holds whether the people listen or refuse.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-0b180778d81dee4f",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 2:6: The images accompany the instruction not to fear the people's words or looks.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-c83c3bfad09543c7",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 3:5-6: The passage contrasts Israel's resistance with the response expected from people of unfamiliar speech.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-0614c014c398c214",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 3:8-9: The hard-forehead image answers the people's obstinacy and accompanies an instruction not to fear them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-b141effecbf7a228",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 3:22-23: Ezekiel recognized the same appearance he had seen by the river and fell on his face.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-eb15ce1a047f0e13",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 4:4-6: The right-side period follows the left-side sign for Israel, with each day appointed for a year.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-59aee3f2ef86e395",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 4:16-17: The people would eat bread by weight and drink water by measure, with fear and dismay.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-f1c082a273a4fd7d",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 8:3: The vision brought him to Jerusalem at the north-facing inner gate.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-e25f786307aa0783",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 8:12: The elders' private rooms of imagery are paired with their claim that the LORD had forsaken the land.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-coordinator-ezk-65779c31eaa7",
+      "pair-coordinator-ezk-9db92c22d98f"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-06e509bc6e233ff4",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 8:14: Ezekiel saw this scene in the temple vision after seeing the elders' hidden images.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-54febdbe5eed4a5f",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 8:16: The vision describes their backs toward the LORD's temple as they faced east.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-d82fc49ce33954a2",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 10:3-4: As the glory moved to the threshold, the house filled with cloud and the court with brightness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-4478e2d27016a5c2",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 10:20: He recognized them as the creatures he had seen by the Chebar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-1d9b5475b4013add",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 11:2-3: The oracle identifies the speakers as men giving wicked counsel in the city.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-98a6de347392a80e",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 11:13: Ezekiel fell on his face while prophesying and appealed for the remnant of Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-6c2b1070fa3c91d5",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 12:3-4: The prophet displayed his baggage by day and went out in the evening as an exile.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-coordinator-ezk-b2a8f5f1cf97",
+      "pair-coordinator-ezk-a13c46eaa04d"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-ad3da78ab41f582e",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 12:12-13: The oracle contrasts being taken to Babylon with not seeing the land.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-724e2f039d504864",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 12:16: Their account of their conduct would help the nations know the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-4686ef4c4e7251aa",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 12:18-19: The explanation describes inhabitants eating bread fearfully and drinking water in dismay.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-b5ac6af73f9cae98",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 13:4: The comparison precedes criticism that the prophets had not repaired the gaps in Israel's wall.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-54029cfc18d273"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-2bf37d6f18610108",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 13:10: The image of plastering a wall illustrates the prophets' misleading assurances.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-364d94dd56b09d"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-3e05bdb5902087a3",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 13:19: The warning condemns misleading the people for these small payments.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-2ac3037cc49bcc"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-2df19dd1228cf661",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 14:4-5: The oracle describes the people's estrangement through idols even as they seek an answer.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-829959f8090b73a0",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 14:9-10: The passage places responsibility on the prophet and the person who seeks him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-2c291d98aac224de",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 16:16-17: The oracle says Jerusalem used gifts received from the LORD to make images.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-eb3d4929fd86d10f",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 16:49-50: The passage names fullness of bread and prosperous ease alongside failure to strengthen the poor and needy.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-dac8b7e817b4fd49",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 16:59-60: The oracle promises to remember the covenant of Jerusalem's youth and establish an everlasting covenant.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-5cfee1e187144794",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 17:24: The closing image announces the LORD's power to bring down and raise up.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-cc83565d463ba9db",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 18:8: The example includes fair judgment between people as part of the person's conduct.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-coordinator-ezk-5e8690c2f495",
+      "pair-coordinator-ezk-7dbb418c3347"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-17642a504a2235cd",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 18:24: The example reverses the preceding account of a wicked person who turns to what is right.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-71c32e776c52de2c",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 19:2: The lament pictures her raising cubs before describing their fates.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-683075ce6310fe"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-74cec2a0df7cbf78",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 19:10-11: The lament describes abundant branches before the vine is cast down and dries out.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-14af87128d30f2"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-e2333efbfd1beb6e",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 20:18-20: The children are told to walk in the LORD's statutes and make his Sabbaths holy.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-5d984c3f24d0b5b6",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 20:27-29: The passage questions the high places and calls one Bamah.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-1396716aaffafbbf",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 20:35-36: The oracle compares this future encounter with judgment of the fathers in the wilderness of Egypt.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-32974ec05cb71da9",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 20:37-38: The image is followed by the removal of rebels from among the people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-3fca1f65b41aab7c",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 23:4: The passage identifies Oholah with Samaria and her sister Oholibah with Jerusalem.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-2bd13cf5cc4f11"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-7833eafded8ea125",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 23:14-16: The account describes the painted figures and the messengers sent to Chaldea.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-043401a07802faca",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 23:31-33: The cup is described as deep and large, linking Jerusalem's judgment with Samaria's.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-2c4c65b52d047e77",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 24:11-13: The oracle compares the stubborn rust with the city's uncleanness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-e732dff1ac87bb49",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 24:17: The instructions also called for restrained grief rather than the customary public mourning.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-coordinator-ezk-8439d659942c",
+      "pair-coordinator-ezk-7ceab5a5f869"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-f884f7b818f8bce3",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 34:13-14: The shepherd image places the flock in good pasture and a place to lie down.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-coordinator-ezk-18c9e85b2f12"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-291dee86b251b256",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 34:16: The promise also names seeking the lost, bringing back the driven away and strengthening the sick.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-coordinator-ezk-18c9e85b2f12"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-ebc29f646b783323",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 34:29: The promise connects a renowned plantation with freedom from famine in the land.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-387f182ec198411b",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 36:24-25: The cleansing follows the promise to gather the people from the countries.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-fcecf73e7986ba04",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 36:27: The promise connects the gift of the Spirit with keeping the ordinances.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-coordinator-ezk-3c1de8ee934f"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-a9596d5a06a08c39",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 36:31: The passage describes recognition and shame about past conduct after the restoration promises.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-b185a4dc001e57bb",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 36:37-38: The comparison uses the flocks gathered at Jerusalem's appointed feasts.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-d30962c32d026940",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 37:16: The first stick was for Judah and his companions, and the two were to be joined.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-dd0ea6e529f4"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-8d2d571856126dea",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 37:21-22: The oracle explains the joined sticks as the gathering of Israel into one land.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-dd0ea6e529f4"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-5d71091e82f3eeed",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 39:21-24: The oracle says the nations would know why Israel had been delivered into captivity.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-2f9d83348c0f497b",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 40:2: From there he saw something resembling a city frame toward the south.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-70e8b5be8577e81e",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 40:22-37: The outer north and south gates have seven steps, while the inner gates have eight.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-f36b4aff63d7d795",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 40:38: The temple vision places the room beside the gate's posts.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-0996d7141a0befb2",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 40:44: The text places them in the inner court near the north and east gates.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-1892b46dcb2cb1"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-c42f7cc6da742928",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 41:4: Its length and width were both twenty cubits in the vision.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-7e1990eb76e6647d",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 41:6-7: The walls narrowed at the higher levels, making the side rooms wider.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-09a88002e1715e84",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 42:20: The wall around the four sides marks the distinction between the two spaces.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-8c29848ab5ee68f2",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 43:7: The vision describes the LORD dwelling among Israel and calls it the place of the soles of his feet.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-c537d4b207b42d3a",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 44:19: They were to leave the holy garments in the holy rooms before entering the outer court.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-4cdd742b153d05"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-8bda6d2da03f5c32",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 44:22: The passage also permits marriage to virgins of the house of Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-4b04c5f67e480e89",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 44:24: The instruction also assigns them duties concerning appointed feasts and Sabbaths.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-39359fe62a8d85eb",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 44:25-26: The passage specifies close relatives for whom a priest may become unclean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-23a05148af285711",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 44:28: The instruction says they are to have no possession in Israel as their inheritance.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-1267933543254150",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 45:7-8: The allocation is followed by a warning that princes must no longer oppress the people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-1b328f05e2cae392",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 45:16-17: The people contribute to the prince, who is to prepare offerings on feasts, new moons and Sabbaths.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-67636eef15c502de",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 46:2: The priests prepare his offerings while he worships at the threshold.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-prophets-17dcd926d2c93ff6"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-c868587c328b123b",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 46:10: The instruction places the prince with the people during their appointed worship.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-561abd5a99f88bca",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 46:12: The gate is opened for the offering and closed again after his departure.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-59fc396a66616e91",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 46:20: The instruction explains the location in terms of keeping the people from being sanctified by the offerings.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-9a236dd5830e6b"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-37bac442e00f5954",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 47:3-5: The measured waters progress from ankles to knees and waist before becoming deep enough to swim in.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-coordinator-ezk-01e05d17919a",
+      "pair-coordinator-ezk-eb27a5b7de08"
+    ]
+  },
+  {
+    "id": "pair-ezekiel-021-66217120ab408459",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 47:13: The boundary instruction introduces the inheritance of the twelve tribes and singles out Joseph's two portions.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-f8e9311d1da63238",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 47:22-23: The instruction treats them as native-born for inheritance and places their share in the tribe where they live.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-4a4775d0e36e207c",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 48:13-14: The instruction protects the holy portion from transfer.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezekiel-021-555f84ae60abcb41",
+    "reviewer": "coordinator-ezekiel-021-review",
+    "status": "approved",
+    "reason": "WEBP Ezekiel 48:18-19: The workers who cultivate it come from all the tribes of Israel.",
+    "duplicateCheck": "distinct"
+  }
+]

@@ -1,0 +1,1447 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-59e491805810e3b5",
+      "factId": "chronicles-016-59e491805810e3b5",
+      "reference": "1 Chronicles 2:50-51",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH02.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy links Salma to Bethlehem and Hareph to Beth Gader.",
+      "left": "Hur's son linked to Kiriath Jearim",
+      "right": "Shobal"
+    },
+    "review": {
+      "id": "pair-chronicles-016-59e491805810e3b5",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The genealogy calls Shobal a son of Caleb, not directly a son of Hur.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The genealogy calls Shobal a son of Caleb, not directly a son of Hur."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-f8142ee9029a3783",
+      "factId": "chronicles-016-f8142ee9029a3783",
+      "reference": "1 Chronicles 3:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH03.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The record continues the royal family after the captivity.",
+      "left": "Jeconiah's captivity in the genealogy",
+      "right": "Shealtiel and the sons listed with him"
+    },
+    "review": {
+      "id": "pair-chronicles-016-f8142ee9029a3783",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The answer refers vaguely to the rest of a list and does not identify a useful relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer refers vaguely to the rest of a list and does not identify a useful relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-4caf7642add9fd69",
+      "factId": "chronicles-016-4caf7642add9fd69",
+      "reference": "1 Chronicles 4:31-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH04.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The record adds nearby villages and says the families kept their genealogy.",
+      "left": "Simeonite settlements held until David's reign",
+      "right": "Beth Marcaboth, Hazar Susim, Beth Biri and Shaaraim"
+    },
+    "review": {
+      "id": "pair-chronicles-016-4caf7642add9fd69",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A long settlement list provides little distinct learning value in this form.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A long settlement list provides little distinct learning value in this form."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-f51fe6fff6d0ee71",
+      "factId": "chronicles-016-f51fe6fff6d0ee71",
+      "reference": "1 Chronicles 5:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH05.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Bela is traced through Azaz, Shema and Joel.",
+      "left": "Bela's territory in the Reubenite record",
+      "right": "Aroer to Nebo and Baal Meon"
+    },
+    "review": {
+      "id": "pair-chronicles-016-f51fe6fff6d0ee71",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated list of territorial endpoints is difficult to distinguish from nearby lists.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated list of territorial endpoints is difficult to distinguish from nearby lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-598131726fda7007",
+      "factId": "chronicles-016-598131726fda7007",
+      "reference": "1 Chronicles 5:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH05.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy describes their spread from Bashan.",
+      "left": "Mountains named in the half-Manasseh settlement",
+      "right": "Baal Hermon, Senir and Mount Hermon"
+    },
+    "review": {
+      "id": "pair-chronicles-016-598131726fda7007",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The long geographical list adds little distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The long geographical list adds little distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-68a756191f21babb",
+      "factId": "chronicles-016-68a756191f21babb",
+      "reference": "1 Chronicles 6:44-47",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH06.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The record traces Ethan's ancestry back to Merari and Levi.",
+      "left": "Singer on the left from the Merari line",
+      "right": "Ethan"
+    },
+    "review": {
+      "id": "pair-chronicles-016-68a756191f21babb",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated genealogy detail with low educational value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated genealogy detail with low educational value."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-9992563968e6160c",
+      "factId": "chronicles-016-9992563968e6160c",
+      "reference": "1 Chronicles 6:60",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH06.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list includes their pasture lands among the thirteen priestly cities.",
+      "left": "Benjaminite towns allotted to Aaron's sons",
+      "right": "Geba, Allemeth and Anathoth"
+    },
+    "review": {
+      "id": "pair-chronicles-016-9992563968e6160c",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The long town list repeats the surrounding allocation lists.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The long town list repeats the surrounding allocation lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-56e944ff7747d4b9",
+      "factId": "chronicles-016-56e944ff7747d4b9",
+      "reference": "1 Chronicles 6:61",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH06.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The record assigns ten cities to these families.",
+      "left": "Tribe providing cities to the remaining Kohathites",
+      "right": "Half of Manasseh"
+    },
+    "review": {
+      "id": "pair-chronicles-016-56e944ff7747d4b9",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A repeated allocation-list task with little contextual learning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A repeated allocation-list task with little contextual learning."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-4c4d965786a842bf",
+      "factId": "chronicles-016-4c4d965786a842bf",
+      "reference": "1 Chronicles 6:62",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH06.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The record counts thirteen cities for this branch.",
+      "left": "Tribes providing cities to Gershom's descendants",
+      "right": "Issachar, Asher, Naphtali and Manasseh"
+    },
+    "review": {
+      "id": "pair-chronicles-016-4c4d965786a842bf",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The long tribal list repeats the surrounding allocation lists.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The long tribal list repeats the surrounding allocation lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-a22a036cd80c5c03",
+      "factId": "chronicles-016-a22a036cd80c5c03",
+      "reference": "1 Chronicles 6:76",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH06.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Naphtali list also names Hammon and Kiriathaim.",
+      "left": "Galilean city allotted to Gershom's descendants",
+      "right": "Kedesh"
+    },
+    "review": {
+      "id": "pair-chronicles-016-a22a036cd80c5c03",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the surrounding allocation-list pattern without a distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the surrounding allocation-list pattern without a distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-10e93527ed535252",
+      "factId": "chronicles-016-10e93527ed535252",
+      "reference": "1 Chronicles 6:78-79",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH06.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list locates them beyond the Jordan at Jericho.",
+      "left": "Merarite cities east of the Jordan from Reuben",
+      "right": "Bezer, Jahzah, Kedemoth and Mephaath"
+    },
+    "review": {
+      "id": "pair-chronicles-016-10e93527ed535252",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The long town list repeats the surrounding allocation lists.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The long town list repeats the surrounding allocation lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-32e53fb71a6e49a0",
+      "factId": "chronicles-016-32e53fb71a6e49a0",
+      "reference": "1 Chronicles 6:80-81",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH06.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account names their pasture lands with the cities.",
+      "left": "Merarite cities in Gad's territory",
+      "right": "Ramoth, Mahanaim, Heshbon and Jazer"
+    },
+    "review": {
+      "id": "pair-chronicles-016-32e53fb71a6e49a0",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The long town list repeats the surrounding allocation lists.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The long town list repeats the surrounding allocation lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-c5770435699a7e77",
+      "factId": "chronicles-016-c5770435699a7e77",
+      "reference": "1 Chronicles 7:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH07.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list names towns and their surrounding settlements.",
+      "left": "Joseph's settlements near Bethel and Gezer",
+      "right": "Bethel, Gezer and Shechem"
+    },
+    "review": {
+      "id": "pair-chronicles-016-c5770435699a7e77",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The selected list is incomplete and does not express a clear relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The selected list is incomplete and does not express a clear relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-e3a3a3038c422fdb",
+      "factId": "chronicles-016-e3a3a3038c422fdb",
+      "reference": "1 Chronicles 9:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH09.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The priest is traced through Hilkiah and Zadok.",
+      "left": "Azariah's office in the house of God",
+      "right": "Ruler of God's house"
+    },
+    "review": {
+      "id": "pair-chronicles-016-e3a3a3038c422fdb",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The title in the verse has an ambiguous grammatical referent.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The title in the verse has an ambiguous grammatical referent."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-7101595ad693f27b",
+      "factId": "chronicles-016-7101595ad693f27b",
+      "reference": "1 Chronicles 9:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH09.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He is named with other Levites who lived in their villages.",
+      "left": "Village connection of Berechiah",
+      "right": "The Netophathites"
+    },
+    "review": {
+      "id": "pair-chronicles-016-7101595ad693f27b",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "The village clause has an ambiguous referent.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The village clause has an ambiguous referent."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-9fce9a873bb448d8",
+      "factId": "chronicles-016-9fce9a873bb448d8",
+      "reference": "1 Chronicles 13:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH13.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people gathered to bring the ark from Kiriath Jearim.",
+      "left": "Geographic span of David's assembly for the ark",
+      "right": "Shihor River to the entrance of Hamath"
+    },
+    "review": {
+      "id": "pair-chronicles-016-9fce9a873bb448d8",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A geographic endpoint list with limited context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A geographic endpoint list with limited context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-aec8be2be54a6bdf",
+      "factId": "chronicles-016-aec8be2be54a6bdf",
+      "reference": "1 Chronicles 13:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH13.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oxen stumbled as the procession reached the floor.",
+      "left": "Threshing floor where Uzza reached toward the ark",
+      "right": "Chidon"
+    },
+    "review": {
+      "id": "pair-chronicles-016-aec8be2be54a6bdf",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated location name adds little to the existing ark procession question.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-1-chronicles-13-7-9-a1ba4b6245"
+      ]
+    },
+    "reason": "An isolated location name adds little to the existing ark procession question."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-3b5a72178bf0c4d9",
+      "factId": "chronicles-016-3b5a72178bf0c4d9",
+      "reference": "1 Chronicles 14:4-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH14.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list distinguishes children born in Jerusalem from those born in Hebron.",
+      "left": "Two sons born to David in Jerusalem named with Shobab and Nathan",
+      "right": "Shammua and Solomon"
+    },
+    "review": {
+      "id": "pair-chronicles-016-3b5a72178bf0c4d9",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Two arbitrarily selected names from a longer list do not make a useful relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Two arbitrarily selected names from a longer list do not make a useful relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-2572f5732eded133",
+      "factId": "chronicles-016-2572f5732eded133",
+      "reference": "1 Chronicles 15:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH15.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David called the leaders of the Levite families together.",
+      "left": "Kohathite chief named for the ark procession",
+      "right": "Uriel"
+    },
+    "review": {
+      "id": "pair-chronicles-016-2572f5732eded133",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats a low-context name from the Levite chief lists.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats a low-context name from the Levite chief lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-118442ea4c03ca3a",
+      "factId": "chronicles-016-118442ea4c03ca3a",
+      "reference": "1 Chronicles 15:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH15.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "His relatives were listed with him.",
+      "left": "Merarite chief named for the ark procession",
+      "right": "Asaiah"
+    },
+    "review": {
+      "id": "pair-chronicles-016-118442ea4c03ca3a",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats a low-context name from the Levite chief lists.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats a low-context name from the Levite chief lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-7fdd5307c5c63f10",
+      "factId": "chronicles-016-7fdd5307c5c63f10",
+      "reference": "1 Chronicles 15:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH15.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account also names priests who sounded trumpets.",
+      "left": "Doorkeepers named for the ark",
+      "right": "Berechiah and Elkanah"
+    },
+    "review": {
+      "id": "pair-chronicles-016-7fdd5307c5c63f10",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated pair of names adds little context to the procession.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated pair of names adds little context to the procession."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-60e6b1baaa1e61a9",
+      "factId": "chronicles-016-60e6b1baaa1e61a9",
+      "reference": "1 Chronicles 15:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH15.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The offerings accompanied the procession.",
+      "left": "Offerings when God helped the ark bearers",
+      "right": "Seven bulls and seven rams"
+    },
+    "review": {
+      "id": "pair-chronicles-016-60e6b1baaa1e61a9",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A numeric offering detail with limited context for this board.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A numeric offering detail with limited context for this board."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-f7230c2694213387",
+      "factId": "chronicles-016-f7230c2694213387",
+      "reference": "1 Chronicles 16:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH16.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They sounded them continually in the account.",
+      "left": "Priests sounding trumpets before the ark",
+      "right": "Benaiah and Jahaziel"
+    },
+    "review": {
+      "id": "pair-chronicles-016-f7230c2694213387",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated pair of names repeats the procession personnel lists.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-history-8ef4bf1dbbd0"
+      ]
+    },
+    "reason": "An isolated pair of names repeats the procession personnel lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-d1d8a1cd0498124f",
+      "factId": "chronicles-016-d1d8a1cd0498124f",
+      "reference": "1 Chronicles 23:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH23.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The allocation appears alongside the larger group overseeing the house.",
+      "left": "Number assigned as officers and judges",
+      "right": "Six thousand"
+    },
+    "review": {
+      "id": "pair-chronicles-016-d1d8a1cd0498124f",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the adjacent numerical allocation task.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-history-f10036b68780"
+      ]
+    },
+    "reason": "Repeats the adjacent numerical allocation task."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-7e698b18d47d0141",
+      "factId": "chronicles-016-7e698b18d47d0141",
+      "reference": "1 Chronicles 23:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH23.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list names Jeriah, Amariah and Jahaziel before him.",
+      "left": "Fourth named son of Hebron",
+      "right": "Jekameam"
+    },
+    "review": {
+      "id": "pair-chronicles-016-7e698b18d47d0141",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An ordinal genealogy detail with little educational context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An ordinal genealogy detail with little educational context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-4e5164fb8744b6be",
+      "factId": "chronicles-016-4e5164fb8744b6be",
+      "reference": "1 Chronicles 23:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH23.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy identifies their respective places.",
+      "left": "First and second in Uzziel's line",
+      "right": "Micah and Isshiah"
+    },
+    "review": {
+      "id": "pair-chronicles-016-4e5164fb8744b6be",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the ordinal genealogy pattern without distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the ordinal genealogy pattern without distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-dab750b9d41a5305",
+      "factId": "chronicles-016-dab750b9d41a5305",
+      "reference": "1 Chronicles 24:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH24.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The line of Ithamar had eight heads of fathers' houses.",
+      "left": "Heads from Eleazar's line in the division",
+      "right": "Sixteen"
+    },
+    "review": {
+      "id": "pair-chronicles-016-dab750b9d41a5305",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A numeric allocation duplicates the adjacent comparison.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-history-403731591fca",
+        "pair-places-2fb4d529de756f"
+      ]
+    },
+    "reason": "A numeric allocation duplicates the adjacent comparison."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-4c29b87c5bfd539a",
+      "factId": "chronicles-016-4c29b87c5bfd539a",
+      "reference": "1 Chronicles 24:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH24.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account contrasts these with sixteen from Eleazar.",
+      "left": "Heads from Ithamar's line in the division",
+      "right": "Eight"
+    },
+    "review": {
+      "id": "pair-chronicles-016-4c29b87c5bfd539a",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A numeric allocation duplicates the adjacent comparison.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-history-403731591fca",
+        "pair-places-2fb4d529de756f"
+      ]
+    },
+    "reason": "A numeric allocation duplicates the adjacent comparison."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-066e208fbd55336b",
+      "factId": "chronicles-016-066e208fbd55336b",
+      "reference": "1 Chronicles 24:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH24.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jedaiah received the second lot.",
+      "left": "First lot in the priestly divisions",
+      "right": "Jehoiarib"
+    },
+    "review": {
+      "id": "pair-chronicles-016-066e208fbd55336b",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated lot number has little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated lot number has little context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-edcc0a66263801bc",
+      "factId": "chronicles-016-edcc0a66263801bc",
+      "reference": "1 Chronicles 24:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH24.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The twenty-fourth lot concluded the list.",
+      "left": "Last lot in the priestly divisions",
+      "right": "Maaziah"
+    },
+    "review": {
+      "id": "pair-chronicles-016-edcc0a66263801bc",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated lot number has little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated lot number has little context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-86eeec3297064bb4",
+      "factId": "chronicles-016-86eeec3297064bb4",
+      "reference": "1 Chronicles 25:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH25.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The second lot went to Gedaliah.",
+      "left": "First musical lot in the list",
+      "right": "Joseph of Asaph's line"
+    },
+    "review": {
+      "id": "pair-chronicles-016-86eeec3297064bb4",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated lot number has little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated lot number has little context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-1d197a0fc727ee80",
+      "factId": "chronicles-016-1d197a0fc727ee80",
+      "reference": "1 Chronicles 26:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH26.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account says God blessed Obed-Edom.",
+      "left": "Eighth son of Obed-Edom in the list",
+      "right": "Peullethai"
+    },
+    "review": {
+      "id": "pair-chronicles-016-1d197a0fc727ee80",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated position in a genealogy has little context.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-history-173fb06d775d"
+      ]
+    },
+    "reason": "An isolated position in a genealogy has little context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-6182dfff1036b86c",
+      "factId": "chronicles-016-6182dfff1036b86c",
+      "reference": "1 Chronicles 26:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH26.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The preceding lot for Shelemiah fell eastward.",
+      "left": "Direction assigned to Zechariah son of Shelemiah",
+      "right": "North"
+    },
+    "review": {
+      "id": "pair-chronicles-016-6182dfff1036b86c",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A compass direction in a list has little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A compass direction in a list has little context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-8a2360247804a09c",
+      "factId": "chronicles-016-8a2360247804a09c",
+      "reference": "1 Chronicles 26:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH26.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "His sons were assigned to the storehouse.",
+      "left": "Direction assigned to Obed-Edom",
+      "right": "South"
+    },
+    "review": {
+      "id": "pair-chronicles-016-8a2360247804a09c",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the compass-direction allocation pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the compass-direction allocation pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-516f6a73cf3105f7",
+      "factId": "chronicles-016-516f6a73cf3105f7",
+      "reference": "1 Chronicles 26:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH26.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account locates it by the ascending causeway.",
+      "left": "Gate near the western assignment of Shuppim and Hosah",
+      "right": "Shallecheth"
+    },
+    "review": {
+      "id": "pair-chronicles-016-516f6a73cf3105f7",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "An isolated gate name has little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated gate name has little context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-90f1309304d62bde",
+      "factId": "chronicles-016-90f1309304d62bde",
+      "reference": "1 Chronicles 26:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH26.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The list gives the distribution of the gatekeepers.",
+      "left": "Westward stations at Parbar",
+      "right": "Four at the causeway and two at Parbar"
+    },
+    "review": {
+      "id": "pair-chronicles-016-90f1309304d62bde",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A numerical station allocation has little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A numerical station allocation has little context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-199e0bd07c2e973b",
+      "factId": "chronicles-016-199e0bd07c2e973b",
+      "reference": "1 Chronicles 27:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The record lists the managers of David's property.",
+      "left": "Overseer of field tillage",
+      "right": "Ezri son of Chelub"
+    },
+    "review": {
+      "id": "pair-chronicles-016-199e0bd07c2e973b",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the administrative name-to-property list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the administrative name-to-property list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-077fbb4d73a80ca3",
+      "factId": "chronicles-016-077fbb4d73a80ca3",
+      "reference": "1 Chronicles 27:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account separately names Shimei over the vineyards.",
+      "left": "Overseer of vineyard produce for wine cellars",
+      "right": "Zabdi the Shiphmite"
+    },
+    "review": {
+      "id": "pair-chronicles-016-077fbb4d73a80ca3",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the adjacent vineyard-management task.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the adjacent vineyard-management task."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-960fac993a756c59",
+      "factId": "chronicles-016-960fac993a756c59",
+      "reference": "1 Chronicles 27:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Joash was over the oil cellars.",
+      "left": "Overseer of lowland olive and sycamore trees",
+      "right": "Baal Hanan the Gederite"
+    },
+    "review": {
+      "id": "pair-chronicles-016-960fac993a756c59",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the administrative name-to-property list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the administrative name-to-property list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-e177ac8f2f3fe7cc",
+      "factId": "chronicles-016-e177ac8f2f3fe7cc",
+      "reference": "1 Chronicles 27:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The lowland trees were under Baal Hanan.",
+      "left": "Overseer of the oil cellars",
+      "right": "Joash"
+    },
+    "review": {
+      "id": "pair-chronicles-016-e177ac8f2f3fe7cc",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the administrative name-to-property list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the administrative name-to-property list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-fbe8b1acdf2a8ced",
+      "factId": "chronicles-016-fbe8b1acdf2a8ced",
+      "reference": "1 Chronicles 27:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The herds in the valleys were under Shaphat son of Adlai.",
+      "left": "Overseer of herds in Sharon",
+      "right": "Shitrai the Sharonite"
+    },
+    "review": {
+      "id": "pair-chronicles-016-fbe8b1acdf2a8ced",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the administrative name-to-property list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the administrative name-to-property list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-5ae76d9e65d2c36a",
+      "factId": "chronicles-016-5ae76d9e65d2c36a",
+      "reference": "1 Chronicles 27:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account distinguishes these herds from those in Sharon.",
+      "left": "Overseer of herds in the valleys",
+      "right": "Shaphat son of Adlai"
+    },
+    "review": {
+      "id": "pair-chronicles-016-5ae76d9e65d2c36a",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the administrative name-to-property list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the administrative name-to-property list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-f0102e040e6b6d78",
+      "factId": "chronicles-016-f0102e040e6b6d78",
+      "reference": "1 Chronicles 27:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The property list names Obil over camels and Jaziz over flocks.",
+      "left": "Overseer of David's donkeys",
+      "right": "Jehdeiah the Meronothite"
+    },
+    "review": {
+      "id": "pair-chronicles-016-f0102e040e6b6d78",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the administrative name-to-property list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the administrative name-to-property list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-a1ea6c8a74c4b91a",
+      "factId": "chronicles-016-a1ea6c8a74c4b91a",
+      "reference": "1 Chronicles 27:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The record places him among the rulers of David's property.",
+      "left": "Overseer of David's flocks",
+      "right": "Jaziz the Hagrite"
+    },
+    "review": {
+      "id": "pair-chronicles-016-a1ea6c8a74c4b91a",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the administrative name-to-property list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the administrative name-to-property list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-c847a14831f1bde8",
+      "factId": "chronicles-016-c847a14831f1bde8",
+      "reference": "1 Chronicles 28:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH28.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David described the plans for vessels of different kinds of service.",
+      "left": "Basis for specifying the service vessels' materials",
+      "right": "Weight of gold and silver"
+    },
+    "review": {
+      "id": "pair-chronicles-016-c847a14831f1bde8",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A general weight description is too vague as a matching relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A general weight description is too vague as a matching relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-0d26acc177022c3d",
+      "factId": "chronicles-016-0d26acc177022c3d",
+      "reference": "1 Chronicles 28:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH28.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The plans also included the cherubim covering the covenant ark.",
+      "left": "Gold specified for the incense altar",
+      "right": "Refined gold by weight"
+    },
+    "review": {
+      "id": "pair-chronicles-016-0d26acc177022c3d",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A material specification adds little context to the other vessel lists.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A material specification adds little context to the other vessel lists."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-5161ee11d02dbd24",
+      "factId": "chronicles-016-5161ee11d02dbd24",
+      "reference": "1 Chronicles 26:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH26.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account places these gifts under Shelomoth and his brothers.",
+      "left": "People whose dedicated things were entrusted to Shelomoth's line",
+      "right": "Samuel, Saul, Abner and Joab"
+    },
+    "review": {
+      "id": "pair-chronicles-016-5161ee11d02dbd24",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A long list of names adds little context to the treasury relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A long list of names adds little context to the treasury relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-8f0f296daa8e24f9",
+      "factId": "chronicles-016-8f0f296daa8e24f9",
+      "reference": "1 Chronicles 26:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH26.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hashabiah and his brothers were assigned the oversight.",
+      "left": "Two kinds of business overseen west of the Jordan",
+      "right": "The LORD's business and the king's service"
+    },
+    "review": {
+      "id": "pair-chronicles-016-8f0f296daa8e24f9",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the earlier oversight assignment without a distinct learning task.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the earlier oversight assignment without a distinct learning task."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-a6d289d24eb7c6ed",
+      "factId": "chronicles-016-a6d289d24eb7c6ed",
+      "reference": "1 Chronicles 28:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH28.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The plans also covered treasuries and the place of the mercy seat.",
+      "left": "Rooms included alongside the temple porch in David's plans",
+      "right": "Upper and inner rooms"
+    },
+    "review": {
+      "id": "pair-chronicles-016-a6d289d24eb7c6ed",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A partial list of rooms is too generic for a unique match.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A partial list of rooms is too generic for a unique match."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-475f1dbf98af685f",
+      "factId": "chronicles-016-475f1dbf98af685f",
+      "reference": "1 Chronicles 28:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH28.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The plan also covered courts and surrounding rooms.",
+      "left": "Treasuries named in David's plan besides those of God's house",
+      "right": "Treasuries of dedicated things"
+    },
+    "review": {
+      "id": "pair-chronicles-016-475f1dbf98af685f",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "A generic treasury label repeats the plans list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A generic treasury label repeats the plans list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-6ee398ac5c4a9247",
+      "factId": "chronicles-016-6ee398ac5c4a9247",
+      "reference": "1 Chronicles 28:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH28.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David also described the gold forks, basins and cups.",
+      "left": "Vessels whose weight was specified for each bowl",
+      "right": "Gold and silver bowls"
+    },
+    "review": {
+      "id": "pair-chronicles-016-6ee398ac5c4a9247",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the vessel specification list pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the vessel specification list pattern."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-821fc9eee3bcd6e4",
+      "factId": "chronicles-016-821fc9eee3bcd6e4",
+      "reference": "1 Chronicles 27:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list then names the rulers of the Simeonites and Levites.",
+      "left": "David's ruler over the Reubenites",
+      "right": "Eliezer son of Zichri"
+    },
+    "review": {
+      "id": "pair-chronicles-016-821fc9eee3bcd6e4",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the tribal ruler list pattern without distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the tribal ruler list pattern without distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-547189275b3fb7b5",
+      "factId": "chronicles-016-547189275b3fb7b5",
+      "reference": "1 Chronicles 27:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Zadok is separately named over Aaron's line.",
+      "left": "Ruler over the Levites in David's list",
+      "right": "Hashabiah son of Kemuel"
+    },
+    "review": {
+      "id": "pair-chronicles-016-547189275b3fb7b5",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the tribal ruler list pattern without distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the tribal ruler list pattern without distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-7fa3d0d90c50568c",
+      "factId": "chronicles-016-7fa3d0d90c50568c",
+      "reference": "1 Chronicles 27:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elihu, one of David's brothers, is named over Judah.",
+      "left": "Ruler over Issachar in David's list",
+      "right": "Omri son of Michael"
+    },
+    "review": {
+      "id": "pair-chronicles-016-7fa3d0d90c50568c",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the tribal ruler list pattern without distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the tribal ruler list pattern without distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-cd2494496aa28afd",
+      "factId": "chronicles-016-cd2494496aa28afd",
+      "reference": "1 Chronicles 27:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ishmaiah son of Obadiah is named over Zebulun.",
+      "left": "Ruler over Naphtali in David's list",
+      "right": "Jeremoth son of Azriel"
+    },
+    "review": {
+      "id": "pair-chronicles-016-cd2494496aa28afd",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the tribal ruler list pattern without distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the tribal ruler list pattern without distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-9673100a45ce4300",
+      "factId": "chronicles-016-9673100a45ce4300",
+      "reference": "1 Chronicles 27:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joel son of Pedaiah is named over half of Manasseh.",
+      "left": "Ruler over Ephraim in David's list",
+      "right": "Hoshea son of Azaziah"
+    },
+    "review": {
+      "id": "pair-chronicles-016-9673100a45ce4300",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the tribal ruler list pattern without distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the tribal ruler list pattern without distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-chronicles-016-3c05f019f492a8cb",
+      "factId": "chronicles-016-3c05f019f492a8cb",
+      "reference": "1 Chronicles 27:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Chronicles and temple service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse concludes the list of tribal captains.",
+      "left": "Ruler over Dan in David's list",
+      "right": "Azarel son of Jeroham"
+    },
+    "review": {
+      "id": "pair-chronicles-016-3c05f019f492a8cb",
+      "reviewer": "coordinator-chronicles-016-review",
+      "status": "rejected",
+      "reason": "Repeats the tribal ruler list pattern without distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the tribal ruler list pattern without distinct context."
+  }
+]

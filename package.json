@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
@@ -14,7 +14,12 @@
     "typecheck": "tsc --noEmit",
     "validate-questions": "tsx scripts/validate-questions.ts",
     "export-question-seed": "tsx scripts/export-question-seed.ts",
-    "generate-questions": "tsx scripts/generate-questions.ts"
+    "generate-questions": "tsx scripts/generate-questions.ts",
+    "content:validate": "node --import tsx scripts/content/cli.ts",
+    "content:report": "node --import tsx scripts/content/cli.ts",
+    "content:deduplicate": "node --import tsx scripts/content/semantic-candidates.ts",
+    "content:import": "node --import tsx scripts/content/cli.ts",
+    "content:test-import": "node --import tsx scripts/content/test-import-postgres.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

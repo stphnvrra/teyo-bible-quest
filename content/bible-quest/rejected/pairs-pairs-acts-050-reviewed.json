@@ -1,0 +1,52 @@
+[
+  {
+    "item": {
+      "id": "pair-acts-050-e2f8e22b3858488e",
+      "factId": "acts-050-e2f8e22b3858488e",
+      "reference": "Acts 1:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT01.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jesus answered that the disciples were not to know the times or seasons the Father had set.",
+      "kind": "pair",
+      "left": "The timing question about restoring Israel's kingdom",
+      "right": "Times set by the Father's authority"
+    },
+    "review": {
+      "id": "pair-acts-050-e2f8e22b3858488e",
+      "reviewer": "coordinator-acts-050",
+      "status": "rejected",
+      "reason": "The answer gives the source of authority but does not directly answer the timing question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer gives the source of authority but does not directly answer the timing question."
+  },
+  {
+    "item": {
+      "id": "pair-acts-050-4a8790b492123ad6",
+      "factId": "acts-050-4a8790b492123ad6",
+      "reference": "Acts 21:37-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT21.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The commander first heard Paul speak Greek and then gave him permission to address the crowd.",
+      "kind": "pair",
+      "left": "The language Paul used on the stairs",
+      "right": "Hebrew to the gathered people"
+    },
+    "review": {
+      "id": "pair-acts-050-4a8790b492123ad6",
+      "reviewer": "coordinator-acts-050",
+      "status": "rejected",
+      "reason": "The language label needs edition and terminology qualification to avoid ambiguity.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The language label needs edition and terminology qualification to avoid ambiguity."
+  }
+]

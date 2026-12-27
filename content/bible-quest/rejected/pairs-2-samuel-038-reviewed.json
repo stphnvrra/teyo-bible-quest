@@ -1,0 +1,329 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-ab713e3afca607a2",
+      "factId": "2samuel-038-ab713e3afca607a2",
+      "reference": "2 Samuel 7:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA07.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD says he will be a father to the offspring, who will be his son.",
+      "left": "The LORD’s stated relationship to David’s promised offspring",
+      "right": "Father to son"
+    },
+    "review": {
+      "id": "pair-2samuel-038-ab713e3afca607a2",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The father-son relationship is already represented in the parallel account, 1 Chronicles 17:13.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-2efae9de1e2fb467"
+      ]
+    },
+    "reason": "The father-son relationship is already represented in the parallel account, 1 Chronicles 17:13."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-b1346c61f9696d49",
+      "factId": "2samuel-038-b1346c61f9696d49",
+      "reference": "2 Samuel 7:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA07.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David went in, sat before the LORD and asked why he and his house had been brought so far.",
+      "left": "David’s first response to the promise of a house",
+      "right": "He sat before the LORD and asked who he and his house were"
+    },
+    "review": {
+      "id": "pair-2samuel-038-b1346c61f9696d49",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "David’s first response is already represented in the parallel account, 1 Chronicles 17:16.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-194131de9cd9583a"
+      ]
+    },
+    "reason": "David’s first response is already represented in the parallel account, 1 Chronicles 17:16."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-eb62120a70457042",
+      "factId": "2samuel-038-eb62120a70457042",
+      "reference": "2 Samuel 7:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA07.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David declares that there is no one like the LORD and no God besides him.",
+      "left": "David’s words about anyone comparable to the LORD",
+      "right": "There is no one like you"
+    },
+    "review": {
+      "id": "pair-2samuel-038-eb62120a70457042",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The declaration of God’s uniqueness is already represented in the parallel account, 1 Chronicles 17:20.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-cda1c1097fa128ee"
+      ]
+    },
+    "reason": "The declaration of God’s uniqueness is already represented in the parallel account, 1 Chronicles 17:20."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-c615900e202b0bbd",
+      "factId": "2samuel-038-c615900e202b0bbd",
+      "reference": "2 Samuel 7:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA07.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David asks the LORD to bless his house so that it will continue before him.",
+      "left": "David’s appeal at the close of his prayer",
+      "right": "Bless your servant’s house forever"
+    },
+    "review": {
+      "id": "pair-2samuel-038-c615900e202b0bbd",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The request to confirm the promise about David’s house is already covered in the existing prayer item, 7:25–26.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-samuel-030-81d581e196c5b1dc"
+      ]
+    },
+    "reason": "The request to confirm the promise about David’s house is already covered in the existing prayer item, 7:25–26."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-17c70670e1f2afd1",
+      "factId": "2samuel-038-17c70670e1f2afd1",
+      "reference": "2 Samuel 8:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA08.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says David executed justice and righteousness for all his people.",
+      "left": "The qualities of David’s rule over Israel",
+      "right": "Justice and righteousness for all his people"
+    },
+    "review": {
+      "id": "pair-2samuel-038-17c70670e1f2afd1",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The description of David’s just and righteous rule is already represented in 1 Chronicles 18:14.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-5a1dd91b686e13a0"
+      ]
+    },
+    "reason": "The description of David’s just and righteous rule is already represented in 1 Chronicles 18:14."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-4c37ad9966266c6f",
+      "factId": "2samuel-038-4c37ad9966266c6f",
+      "reference": "2 Samuel 8:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA08.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account lists Seraiah as scribe.",
+      "left": "Seraiah in David’s administration",
+      "right": "Scribe"
+    },
+    "review": {
+      "id": "pair-2samuel-038-4c37ad9966266c6f",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The scribe’s role in David’s administration is already represented in the parallel account, 1 Chronicles 18:16, with a different form of the name.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-fc2752df2078af91"
+      ]
+    },
+    "reason": "The scribe’s role in David’s administration is already represented in the parallel account, 1 Chronicles 18:16, with a different form of the name."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-d8b455f288c3b58c",
+      "factId": "2samuel-038-d8b455f288c3b58c",
+      "reference": "2 Samuel 10:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA10.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hanun succeeded his father, the king of the children of Ammon.",
+      "left": "Hanun’s succession in Ammon",
+      "right": "He reigned in place of his father"
+    },
+    "review": {
+      "id": "pair-2samuel-038-d8b455f288c3b58c",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The answer merely repeats what succession means without identifying a distinctive detail.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer merely repeats what succession means without identifying a distinctive detail."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-f130a2c06380638e",
+      "factId": "2samuel-038-f130a2c06380638e",
+      "reference": "2 Samuel 10:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA10.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David said he would show kindness to Hanun because his father had shown kindness to him.",
+      "left": "David’s reason for sending comfort to Hanun",
+      "right": "Hanun’s father had shown kindness to David"
+    },
+    "review": {
+      "id": "pair-2samuel-038-f130a2c06380638e",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "David’s reason for sending comforters is already represented in the parallel account, 1 Chronicles 19:2.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-ec2ad965ec218f83"
+      ]
+    },
+    "reason": "David’s reason for sending comforters is already represented in the parallel account, 1 Chronicles 19:2."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-cc67ddcdec5340b4",
+      "factId": "2samuel-038-cc67ddcdec5340b4",
+      "reference": "2 Samuel 10:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA10.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David sent word that the men should wait at Jericho until their beards had grown.",
+      "left": "David’s instruction to the shamed envoys",
+      "right": "Wait in Jericho until their beards grew"
+    },
+    "review": {
+      "id": "pair-2samuel-038-cc67ddcdec5340b4",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The instruction to wait at Jericho is already represented in the parallel account, 1 Chronicles 19:5.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-a6d4b1893d3d6f72"
+      ]
+    },
+    "reason": "The instruction to wait at Jericho is already represented in the parallel account, 1 Chronicles 19:5."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-ee6586a68e691af2",
+      "factId": "2samuel-038-ee6586a68e691af2",
+      "reference": "2 Samuel 12:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA12.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David acknowledged his sin against the LORD when speaking to Nathan.",
+      "left": "David’s confession to Nathan",
+      "right": "I have sinned against the LORD"
+    },
+    "review": {
+      "id": "pair-2samuel-038-ee6586a68e691af2",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "David’s confession is already asked verbatim in the legacy character questions.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:characters.json:a4ccbe9e-41b7-44b1-a84e-66227ab1a8e6"
+      ]
+    },
+    "reason": "David’s confession is already asked verbatim in the legacy character questions."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-3f4934c61e1a7c48",
+      "factId": "2samuel-038-3f4934c61e1a7c48",
+      "reference": "2 Samuel 14:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA14.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joab instructed her to wear mourning clothes and refrain from anointing herself with oil.",
+      "left": "The appearance Joab asked of the wise woman from Tekoa",
+      "right": "A long-mourning woman"
+    },
+    "review": {
+      "id": "pair-2samuel-038-3f4934c61e1a7c48",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The answer restates the general appearance without identifying the specific instructions to wear mourning clothes and forgo oil, 14:2–3.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer restates the general appearance without identifying the specific instructions to wear mourning clothes and forgo oil, 14:2–3."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-2samuel-038-11df7c4f5c20a75c",
+      "factId": "2samuel-038-11df7c4f5c20a75c",
+      "reference": "2 Samuel 17:5-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA17.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "When asked for his view, Hushai said the counsel Ahithophel had given this time was not good.",
+      "left": "Hushai’s initial judgment of Ahithophel’s counsel",
+      "right": "The counsel was not good this time"
+    },
+    "review": {
+      "id": "pair-2samuel-038-11df7c4f5c20a75c",
+      "reviewer": "independent-2-samuel-038-review",
+      "status": "rejected",
+      "reason": "The answer simply restates that the judgment concerns the counsel; it adds little beyond the prompt, 17:5–7.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer simply restates that the judgment concerns the counsel; it adds little beyond the prompt, 17:5–7."
+  }
+]

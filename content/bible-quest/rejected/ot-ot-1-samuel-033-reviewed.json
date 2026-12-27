@@ -1,0 +1,95 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1samuel-033-a29415a0ca11a14d",
+      "factId": "1samuel-033-a29415a0ca11a14d",
+      "reference": "1 Samuel 8:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA08.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "1 Samuel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The sons were appointed judges in Beersheba, but their dishonest gain and distorted justice set them apart from Samuel's ways.",
+      "type": "true_false",
+      "question": "Samuel's sons judged in Beersheba, but the account says they took bribes and perverted justice.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1samuel-033-a29415a0ca11a14d",
+      "reviewer": "coordinator-1-samuel-033",
+      "status": "rejected",
+      "reason": "The true/false statement combines the appointment and misconduct in a direct restatement without a distinct question.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-samuel-6ff0e2afd12beda2"
+      ]
+    },
+    "reason": "The true/false statement combines the appointment and misconduct in a direct restatement without a distinct question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1samuel-033-81bc1c4c40e3a6b3",
+      "factId": "1samuel-033-81bc1c4c40e3a6b3",
+      "reference": "1 Samuel 14:32-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA14.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "1 Samuel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Saul directed the people to bring their animals to the stone so they would not sin by eating meat with the blood.",
+      "type": "true_false",
+      "question": "After the people ate meat with the blood, Saul had them bring their animals to a large stone to be slaughtered there.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1samuel-033-81bc1c4c40e3a6b3",
+      "reviewer": "coordinator-1-samuel-033",
+      "status": "rejected",
+      "reason": "The true/false statement repeats the corrective action in the passage without asking the learner to identify the reason.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The true/false statement repeats the corrective action in the passage without asking the learner to identify the reason."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1samuel-033-bdaf5e6eaa333999",
+      "factId": "1samuel-033-bdaf5e6eaa333999",
+      "reference": "1 Samuel 25:39",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA25.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "1 Samuel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David said the LORD had pleaded his cause against Nabal and had kept his servant from evil.",
+      "type": "true_false",
+      "question": "When David heard of Nabal's death, he blessed the LORD for keeping him from doing evil.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1samuel-033-bdaf5e6eaa333999",
+      "reviewer": "coordinator-1-samuel-033",
+      "status": "rejected",
+      "reason": "The true/false statement repeats the blessing without a distinct learning task.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The true/false statement repeats the blessing without a distinct learning task."
+  }
+]

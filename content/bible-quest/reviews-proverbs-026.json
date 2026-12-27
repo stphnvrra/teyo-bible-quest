@@ -1,0 +1,131 @@
+[
+  {
+    "id": "quiz-proverbs-026-b7514e973a2e7af5",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:2: The proverb contrasts a person's view of their own ways with the LORD's weighing of motives.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-c3065665b2d64d30",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:3: The instruction connects committing deeds to the LORD with the establishment of plans.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-d370e12273999084",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:8: The comparison places righteousness above unjust gain.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-ab126c16efd9df10",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:12: The verse says wrongdoing is an abomination to kings because righteousness establishes the throne.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-073a382203889d3e",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:13: The proverb connects the king's delight in righteous lips with valuing truth.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-918a1de73f228829",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:23: The proverb connects a wise heart with adding learning to the lips.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-0244bb3e24cd96cf",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:28: The prior pair asks what repeating an offense does. This asks what a whisperer does to friends.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-proverbs-020-ec81442e5bc78961"
+    ]
+  },
+  {
+    "id": "quiz-proverbs-026-b3afa4829d0f0bb3",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 17:5: The verse says whoever mocks the poor reproaches their Maker.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-27f8540f5dbfe4e5",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 17:10: The comparison says rebuke enters the understanding person more deeply than many lashes enter a fool.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-54662ff1551b9f3d",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 17:16: The question asks why a fool has money to buy wisdom when he has no understanding.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-2bcb34ed7f5fac43",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 17:27: The verse pairs restraint in speech with an even temper in a person of understanding.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-3c16f7cc5678b5fe",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 18:20: The verse pictures the consequences of speech as a harvest from the lips.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-88665ba806e4a2ce",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 19:17: The verse says the LORD will reward the one who has pity on the poor.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-31effabce1ca7833",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 19:20: The instruction connects receiving counsel with wisdom in later life.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-78dbbf340aab9e73",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 19:22: The verse also says a poor person is better than a liar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-b2b4d88c7f1c703b",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 20:6: Many claim unfailing love, but the proverb asks who can find a faithful person.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-10e57696e6f891fb",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 20:11: The verse says actions reveal whether a child's work is pure and right.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-026-6661bb94c1c4b369",
+    "reviewer": "independent-proverbs-026-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 21:3: The verse places righteous and just action above sacrifice.",
+    "duplicateCheck": "distinct"
+  }
+]

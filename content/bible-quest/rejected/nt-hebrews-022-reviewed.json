@@ -1,0 +1,513 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-9aee22c184e70de9",
+      "factId": "heb-022-9aee22c184e70de9",
+      "reference": "Hebrews 7:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB07.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The previous verse contrasts priests whose service is interrupted by death.",
+      "type": "fill_blank",
+      "question": "Hebrews says Christ's priesthood is unchangeable because he lives ____.",
+      "options": [
+        "among priests",
+        "by the law",
+        "forever",
+        "in Jerusalem"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-heb-022-9aee22c184e70de9",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Repeats the prior question about the unending priesthood in Hebrews 7:24.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-heb-bf55bd4451a6"
+      ]
+    },
+    "reason": "Repeats the prior question about the unending priesthood in Hebrews 7:24."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-9630b58292da5014",
+      "factId": "heb-022-9630b58292da5014",
+      "reference": "Hebrews 7:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB07.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews places the word of the oath after the law.",
+      "type": "fill_blank",
+      "question": "Hebrews contrasts weak men appointed by the law with the Son appointed by the word of the ____.",
+      "options": [
+        "oath",
+        "priest",
+        "people",
+        "assembly"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-heb-022-9630b58292da5014",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Repeats the oath associated with priestly appointment in item 47 of this batch.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-heb-bf55bd4451a6"
+      ]
+    },
+    "reason": "Repeats the oath associated with priestly appointment in item 47 of this batch."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-a813e8f7197ac40d",
+      "factId": "heb-022-a813e8f7197ac40d",
+      "reference": "Hebrews 8:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB08.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The promise says people will no longer need to tell a neighbor or brother to know the Lord.",
+      "type": "fill_blank",
+      "question": "The covenant quotation says all will know the Lord, from the least to the ____.",
+      "options": [
+        "wisest",
+        "greatest",
+        "oldest",
+        "nearest"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-heb-022-a813e8f7197ac40d",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "The missing word is too generic to make a useful standalone question.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-heb-afe5a6b7e447"
+      ]
+    },
+    "reason": "The missing word is too generic to make a useful standalone question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-788fc602c513257b",
+      "factId": "heb-022-788fc602c513257b",
+      "reference": "Hebrews 8:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB08.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The promise is joined to God's mercy toward their unrighteousness.",
+      "type": "fill_blank",
+      "question": "The covenant quotation promises God will remember sins and lawless deeds no ____.",
+      "options": [
+        "later",
+        "more",
+        "less",
+        "further"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-heb-022-788fc602c513257b",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "The missing word is a grammatical ending rather than a meaningful learning task.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-heb-afe5a6b7e447"
+      ]
+    },
+    "reason": "The missing word is a grammatical ending rather than a meaningful learning task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-66c7433fa5547532",
+      "factId": "heb-022-66c7433fa5547532",
+      "reference": "Hebrews 10:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB10.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews uses the quotation to discuss the offering of Christ.",
+      "type": "fill_blank",
+      "question": "The quoted speaker says it is written of him in the scroll of the ____.",
+      "options": [
+        "priest",
+        "book",
+        "law alone",
+        "temple"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-heb-022-66c7433fa5547532",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "The missing word is a generic part of the phrase scroll of the book.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The missing word is a generic part of the phrase scroll of the book."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-79b727f093bc8bd2",
+      "factId": "heb-022-79b727f093bc8bd2",
+      "reference": "Hebrews 10:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB10.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage contrasts the earlier offerings with doing God's will.",
+      "type": "fill_blank",
+      "question": "Hebrews says the first is taken away to establish the ____.",
+      "options": [
+        "former",
+        "second",
+        "third",
+        "last"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-heb-022-79b727f093bc8bd2",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "The missing word has no clear referent without the surrounding passage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The missing word has no clear referent without the surrounding passage."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-000b7ace1bebded1",
+      "factId": "heb-022-000b7ace1bebded1",
+      "reference": "Hebrews 10:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB10.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next verse contrasts this repeated service with Christ sitting after one sacrifice.",
+      "type": "fill_blank",
+      "question": "Hebrews describes every priest as standing and serving ____ in the comparison with Christ.",
+      "options": [
+        "once",
+        "daily",
+        "yearly",
+        "monthly"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-heb-022-000b7ace1bebded1",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "The missing word is too generic for a useful standalone question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The missing word is too generic for a useful standalone question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-2ae2735d76d13ce1",
+      "factId": "heb-022-2ae2735d76d13ce1",
+      "reference": "Hebrews 10:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB10.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction is followed by the call to keep meeting and encouraging one another.",
+      "type": "fill_blank",
+      "question": "Hebrews urges readers to stir up one another to love and good ____.",
+      "options": [
+        "offices",
+        "fortunes",
+        "works",
+        "titles"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-heb-022-2ae2735d76d13ce1",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "The missing word is a generic completion with little context.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-heb-ee45b6d59ef0"
+      ]
+    },
+    "reason": "The missing word is a generic completion with little context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-6ba924b414922a93",
+      "factId": "heb-022-6ba924b414922a93",
+      "reference": "Hebrews 11:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB11.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage says they hid him for three months and did not fear the king's command.",
+      "type": "true_false",
+      "question": "Hebrews says Moses' parents hid him because they saw he was a beautiful child.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-heb-022-6ba924b414922a93",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about Moses being hidden because he was beautiful.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-hebrews-11-23-14b1591cab"
+      ]
+    },
+    "reason": "Repeats the existing question about Moses being hidden because he was beautiful."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-eaeb64bb22c5043a",
+      "factId": "heb-022-eaeb64bb22c5043a",
+      "reference": "Hebrews 11:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB11.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews places this choice alongside his refusal of the title connected with Pharaoh's daughter.",
+      "type": "fill_blank",
+      "question": "Hebrews says Moses chose ill treatment with God's people over temporary pleasures of ____.",
+      "options": [
+        "service",
+        "sin",
+        "worship",
+        "travel"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-heb-022-eaeb64bb22c5043a",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Repeats the existing match about Moses choosing affliction with God’s people.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-heb-2b609d1c2af0",
+        "pair-letters-fa0ef31d8d0643"
+      ]
+    },
+    "reason": "Repeats the existing match about Moses choosing affliction with God’s people."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-9f3625b9dd6ec65e",
+      "factId": "heb-022-9f3625b9dd6ec65e",
+      "reference": "Hebrews 13:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB13.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction follows the call to continue in brotherly love.",
+      "type": "fill_blank",
+      "question": "Hebrews says some have entertained ____ without knowing it when showing hospitality.",
+      "options": [
+        "kings",
+        "prophets",
+        "angels",
+        "priests"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-heb-022-9f3625b9dd6ec65e",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Asks the inverse of the existing question about hospitality and entertaining angels.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-hebrews-13-2-08d9356777"
+      ]
+    },
+    "reason": "Asks the inverse of the existing question about hospitality and entertaining angels."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-5d880de15e290934",
+      "factId": "heb-022-5d880de15e290934",
+      "reference": "Hebrews 13:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB13.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer urges contentment with what one has, free from love of money.",
+      "type": "true_false",
+      "question": "Hebrews urges contentment with what one has in place of love of money.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-heb-022-5d880de15e290934",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about avoiding love of money.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-004-e08536faaaae"
+      ]
+    },
+    "reason": "Repeats the existing question about avoiding love of money."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-2ffd23d70eab3e44",
+      "factId": "heb-022-2ffd23d70eab3e44",
+      "reference": "Hebrews 13:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB13.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer says the heart is established by grace, and those occupied with foods were not benefited.",
+      "type": "true_false",
+      "question": "Hebrews says the heart should be established by foods rather than grace.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-heb-022-2ffd23d70eab3e44",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about establishing the heart by grace rather than foods.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-heb-a477c1102e47"
+      ]
+    },
+    "reason": "Repeats the existing question about establishing the heart by grace rather than foods."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-4569fc580907819f",
+      "factId": "heb-022-4569fc580907819f",
+      "reference": "Hebrews 13:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB13.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The blessing names the God of peace as the one who brought him back from the dead.",
+      "type": "fill_blank",
+      "question": "The closing blessing calls Jesus the great ____ of the sheep.",
+      "options": [
+        "keeper",
+        "teacher",
+        "priest",
+        "shepherd"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-heb-022-4569fc580907819f",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Asks the inverse of the existing question identifying Jesus as the great shepherd.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-004-cd1299b77cb0"
+      ]
+    },
+    "reason": "Asks the inverse of the existing question identifying Jesus as the great shepherd."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-heb-022-0f1d6e771433de36",
+      "factId": "heb-022-0f1d6e771433de36",
+      "reference": "Hebrews 13:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB13.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Hebrews",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer hopes to see the readers with Timothy if he comes shortly.",
+      "type": "fill_blank",
+      "question": "The writer reports that ____ has been freed.",
+      "options": [
+        "Titus",
+        "Silas",
+        "Apollos",
+        "Timothy"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-heb-022-0f1d6e771433de36",
+      "reviewer": "coordinator-hebrews-022-review",
+      "status": "rejected",
+      "reason": "Repeats the existing match about Timothy being freed.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-d61ca333c7663b"
+      ]
+    },
+    "reason": "Repeats the existing match about Timothy being freed."
+  }
+]

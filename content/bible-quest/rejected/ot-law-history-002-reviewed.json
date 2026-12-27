@@ -1,0 +1,1535 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-36585a9a366bcbc9",
+      "factId": "quiz-ot-36585a9a366bcbc9",
+      "reference": "Leviticus 19:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV19.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Eating it on the third day profaned what was holy.",
+      "type": "multiple_choice",
+      "question": "What was to happen to peace-offering meat left until the third day?",
+      "options": [
+        "It was to be burned",
+        "It was given to the priests to sell",
+        "It was buried outside the city",
+        "It was kept for the next feast"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-36585a9a366bcbc9",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The cited verses 7-8 prohibit eating on the third day. The instruction to burn the remainder is in verse 6, which is absent from the reference."
+    },
+    "reason": "The cited verses 7-8 prohibit eating on the third day. The instruction to burn the remainder is in verse 6, which is absent from the reference."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-f203e25d93100b8f",
+      "factId": "quiz-ot-f203e25d93100b8f",
+      "reference": "Leviticus 19:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV19.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Harvesters were instructed to leave portions behind for people in need.",
+      "type": "multiple_choice",
+      "question": "Who was to benefit from grain left at the field's edges and fallen grapes?",
+      "options": [
+        "The poor and the foreigner",
+        "The king's servants",
+        "The city guards",
+        "Only the landowner's relatives"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-f203e25d93100b8f",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the field-edge and fallen-grape beneficiaries already asked in ot-batch3, Leviticus 19:9-10.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the field-edge and fallen-grape beneficiaries already asked in ot-batch3, Leviticus 19:9-10."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-b8f1649a56133466",
+      "factId": "quiz-ot-b8f1649a56133466",
+      "reference": "Leviticus 19:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV19.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The hired worker's wages were not to remain with the employer until morning.",
+      "type": "multiple_choice",
+      "question": "What did the law forbid an employer to hold overnight?",
+      "options": [
+        "A neighbor's seed",
+        "A hired worker's wages",
+        "A priest's offering",
+        "A merchant's weights"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-b8f1649a56133466",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Leviticus 19:13 pair already tests that a hired worker's wages must not be kept overnight.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Leviticus 19:13 pair already tests that a hired worker's wages must not be kept overnight."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-982e66943a0832a2",
+      "factId": "quiz-ot-982e66943a0832a2",
+      "reference": "Leviticus 19:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV19.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The command links these prohibitions with fear of God.",
+      "type": "multiple_choice",
+      "question": "Which pair of actions does the law forbid toward people with disabilities?",
+      "options": [
+        "Ignoring the deaf and refusing food to the blind",
+        "Charging the deaf and taxing the blind",
+        "Cursing the deaf and placing a stumbling block before the blind",
+        "Excluding the deaf and commanding the blind to work"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-982e66943a0832a2",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Leviticus 19:14 quiz already tests the stumbling block before the blind. The combined answer repeats that fact.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Leviticus 19:14 quiz already tests the stumbling block before the blind. The combined answer repeats that fact."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-3dc96337a6b192af",
+      "factId": "quiz-ot-3dc96337a6b192af",
+      "reference": "Leviticus 19:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV19.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The law calls for righteous judgment without partiality.",
+      "type": "multiple_choice",
+      "question": "How should a judge treat the poor and the powerful?",
+      "options": [
+        "Always favor the poor",
+        "Refer every dispute to the wealthy",
+        "Judge without favoring either",
+        "Always favor the powerful"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-3dc96337a6b192af",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the impartial judgment question in ot-batch3, Leviticus 19:15.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the impartial judgment question in ot-batch3, Leviticus 19:15."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-8cb3d7086514767f",
+      "factId": "quiz-ot-8cb3d7086514767f",
+      "reference": "Leviticus 19:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV19.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction calls for rebuking a neighbor rather than harboring hatred.",
+      "type": "multiple_choice",
+      "question": "What response is prescribed instead of hating a brother in one's heart?",
+      "options": [
+        "Rebuke the neighbor openly",
+        "Gather witnesses without speaking",
+        "Repay the wrong later",
+        "Keep a secret grudge"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-8cb3d7086514767f",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Leviticus 19:17-18 pair already tests rebuking a neighbor rather than bearing a grudge.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Leviticus 19:17-18 pair already tests rebuking a neighbor rather than bearing a grudge."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-2c43510b0dd1a282",
+      "factId": "quiz-ot-2c43510b0dd1a282",
+      "reference": "Leviticus 19:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV19.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The command connects honoring the elderly with fear of God.",
+      "type": "multiple_choice",
+      "question": "What response is commanded toward the elderly?",
+      "options": [
+        "Stand only before a ruler",
+        "Rise and honor them",
+        "Speak only after a priest arrives",
+        "Ask them to leave the assembly"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-2c43510b0dd1a282",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Leviticus 19:32 pair already asks for the treatment of the elderly, rising and honoring them.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Leviticus 19:32 pair already asks for the treatment of the elderly, rising and honoring them."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-aeab4434ddfc8808",
+      "factId": "quiz-ot-aeab4434ddfc8808",
+      "reference": "Leviticus 19:35-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV19.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction extends justice to commercial measurements.",
+      "type": "multiple_choice",
+      "question": "Which instruments and measures were to be just?",
+      "options": [
+        "Swords, shields, bows and spears",
+        "Cups, lamps, scrolls and staffs",
+        "Plows, sickles, yokes and ropes",
+        "Balances, weights, ephah and hin"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-aeab4434ddfc8808",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Leviticus 19:35-36 pair already tests just balances and weights. This expands the same list.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Leviticus 19:35-36 pair already tests just balances and weights. This expands the same list."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-b5924a6bc3613f3c",
+      "factId": "quiz-ot-b5924a6bc3613f3c",
+      "reference": "Leviticus 25:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV25.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After six years of sowing and pruning, the seventh year was a Sabbath to the LORD.",
+      "type": "multiple_choice",
+      "question": "What was to happen to the land in the seventh year?",
+      "options": [
+        "It was planted only with vines",
+        "It was to have a Sabbath of solemn rest",
+        "It was reserved for the king",
+        "It was to be sown twice"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-b5924a6bc3613f3c",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the seventh-year Sabbath of the land in ot-batch14, Leviticus 25:3-4.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the seventh-year Sabbath of the land in ot-batch14, Leviticus 25:3-4."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-f5d34a4c85791037",
+      "factId": "quiz-ot-f5d34a4c85791037",
+      "reference": "Leviticus 25:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV25.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The trumpet was sounded on the tenth day of the seventh month.",
+      "type": "multiple_choice",
+      "question": "On which occasion was the Jubilee trumpet sounded throughout the land?",
+      "options": [
+        "The first day of the year",
+        "The Feast of Weeks",
+        "The first day of Passover",
+        "The Day of Atonement"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-f5d34a4c85791037",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the Jubilee trumpet's Day of Atonement in ot-batch14, Leviticus 25:9.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the Jubilee trumpet's Day of Atonement in ot-batch14, Leviticus 25:9."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-c7aa00a4b3269c72",
+      "factId": "quiz-ot-c7aa00a4b3269c72",
+      "reference": "Leviticus 25:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV25.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The provision allowed a relative to restore property sold through poverty.",
+      "type": "multiple_choice",
+      "question": "Who was to redeem a poor relative's sold property if able?",
+      "options": [
+        "A traveling merchant",
+        "The city gatekeeper",
+        "The buyer's eldest child",
+        "His nearest kinsman"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-c7aa00a4b3269c72",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Leviticus 25:23-28 pair already asks about the near relative redeeming land sold through poverty.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Leviticus 25:23-28 pair already asks about the near relative redeeming land sold through poverty."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-4bf4ecb8b72654e4",
+      "factId": "quiz-ot-4bf4ecb8b72654e4",
+      "reference": "Numbers 27:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM27.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD said the daughters had spoken rightly.",
+      "type": "multiple_choice",
+      "question": "To whom was Zelophehad's inheritance to pass?",
+      "options": [
+        "His nearest neighbor",
+        "The priests",
+        "His daughters",
+        "The whole tribe in equal shares"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-4bf4ecb8b72654e4",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Numbers 27:1-4 pair already tests the daughters' petition for their father's inheritance. This asks the same inheritance recipient.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Numbers 27:1-4 pair already tests the daughters' petition for their father's inheritance. This asks the same inheritance recipient."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-ff1bd445e0ab88d2",
+      "factId": "quiz-ot-ff1bd445e0ab88d2",
+      "reference": "Deuteronomy 15:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU15.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The release applied to debts owed by a brother.",
+      "type": "multiple_choice",
+      "question": "At what interval was a creditor to release a neighbor's debt?",
+      "options": [
+        "At each new moon",
+        "At the end of every seven years",
+        "Only at Jubilee",
+        "Every three years"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-ff1bd445e0ab88d2",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Deuteronomy 15:1-3 pair identifies the seventh-year release of fellow Israelites' debts.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Deuteronomy 15:1-3 pair identifies the seventh-year release of fellow Israelites' debts."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-13fcc44cb8eed02d",
+      "factId": "quiz-ot-13fcc44cb8eed02d",
+      "reference": "Deuteronomy 15:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU15.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The release of a brother's debt is set alongside this distinction.",
+      "type": "multiple_choice",
+      "question": "How does the passage distinguish a foreigner's debt from a brother's?",
+      "options": [
+        "Both had to be collected immediately",
+        "Only the brother's debt could be collected",
+        "Neither could ever be collected",
+        "Payment could be required from the foreigner"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-13fcc44cb8eed02d",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Deuteronomy 15:1-3 pair already tests the distinction between fellow Israelites' debts and other debts.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Deuteronomy 15:1-3 pair already tests the distinction between fellow Israelites' debts and other debts."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-b406643bf70b850d",
+      "factId": "quiz-ot-b406643bf70b850d",
+      "reference": "1 Kings 8:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The priests and Levites also brought up the tent and holy vessels.",
+      "type": "multiple_choice",
+      "question": "Who carried the ark into the inner sanctuary?",
+      "options": [
+        "The temple singers",
+        "The tribal heads",
+        "The king's guard",
+        "The priests"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-b406643bf70b850d",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The cited verses 3-4 say the priests picked up the ark. Its entry into the inner sanctuary is stated in verse 6."
+    },
+    "reason": "The cited verses 3-4 say the priests picked up the ark. Its entry into the inner sanctuary is stated in verse 6."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-4da2349e9bcf59fb",
+      "factId": "quiz-ot-4da2349e9bcf59fb",
+      "reference": "1 Kings 8:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account connects the cloud with the LORD's glory.",
+      "type": "multiple_choice",
+      "question": "Why could the priests not continue ministering when they came out?",
+      "options": [
+        "The ark was missing",
+        "The altar fire went out",
+        "The doors were shut",
+        "The cloud filled the house"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-4da2349e9bcf59fb",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 1 Kings 8:10-11 pair already tests the cloud preventing the priests from ministering.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 1 Kings 8:10-11 pair already tests the cloud preventing the priests from ministering."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-88175e7cf411c49d",
+      "factId": "quiz-ot-88175e7cf411c49d",
+      "reference": "1 Kings 8:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He stood before the altar in the assembly's presence.",
+      "type": "multiple_choice",
+      "question": "What gesture did Solomon make before the altar in his prayer?",
+      "options": [
+        "Covered his face with a veil",
+        "Spread his hands toward heaven",
+        "Carried the ark outside",
+        "Sounded a trumpet"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-88175e7cf411c49d",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 1 Kings 8:22-23 pair already tests Solomon spreading his hands toward heaven.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 1 Kings 8:22-23 pair already tests Solomon spreading his hands toward heaven."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-e6c5d44a4c3e8b5f",
+      "factId": "quiz-ot-e6c5d44a4c3e8b5f",
+      "reference": "1 Kings 19:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He ate, drank and lay down again.",
+      "type": "multiple_choice",
+      "question": "What did Elijah find at his head when the angel first woke him?",
+      "options": [
+        "Bread and a bundle of herbs",
+        "A cake on coals and a jar of water",
+        "Manna and a bowl of milk",
+        "Figs and a cup of wine"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-e6c5d44a4c3e8b5f",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 1 Kings 19:4-8 pair already tests Elijah's cake and water.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 1 Kings 19:4-8 pair already tests Elijah's cake and water."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-1d289e6e013d4e7c",
+      "factId": "quiz-ot-1d289e6e013d4e7c",
+      "reference": "1 Kings 19:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says the LORD was not in the wind, earthquake or fire.",
+      "type": "multiple_choice",
+      "question": "Which sound followed the wind, earthquake and fire?",
+      "options": [
+        "A crowd singing",
+        "A roaring sea",
+        "A trumpet blast",
+        "A still small voice"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-1d289e6e013d4e7c",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the still small voice after wind, earthquake and fire in ot-batch8, 1 Kings 19:11-12.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the still small voice after wind, earthquake and fire in ot-batch8, 1 Kings 19:11-12."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-942fcba21091f875",
+      "factId": "quiz-ot-942fcba21091f875",
+      "reference": "1 Kings 19:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He stood at the entrance of the cave.",
+      "type": "multiple_choice",
+      "question": "What did Elijah do when he heard the voice?",
+      "options": [
+        "Ran down the mountain",
+        "Built an altar immediately",
+        "Called his servant from Beersheba",
+        "Wrapped his face in his mantle"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-942fcba21091f875",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats Elijah covering his face with his mantle in the 1 Kings 19:13 pair in ot-batch8.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats Elijah covering his face with his mantle in the 1 Kings 19:13 pair in ot-batch8."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-1dd36cd9f5e3a273",
+      "factId": "quiz-ot-1dd36cd9f5e3a273",
+      "reference": "1 Kings 19:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instructions also named Jehu for Israel and Elisha as prophet.",
+      "type": "multiple_choice",
+      "question": "Whom was Elijah told to anoint as king over Syria?",
+      "options": [
+        "Jehu",
+        "Hazael",
+        "Ahab",
+        "Nimshi"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-1dd36cd9f5e3a273",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 1 Kings 19:15 pair already identifies Hazael as the one named to rule Syria.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 1 Kings 19:15 pair already identifies Hazael as the one named to rule Syria."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-43ec7dec099db94b",
+      "factId": "quiz-ot-43ec7dec099db94b",
+      "reference": "1 Kings 19:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Elisha was from Abel Meholah.",
+      "type": "multiple_choice",
+      "question": "Who was named as prophet in Elijah's place?",
+      "options": [
+        "Micaiah son of Imlah",
+        "Samuel son of Elkanah",
+        "Elisha son of Shaphat",
+        "Gad the seer"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-43ec7dec099db94b",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the identification of Elisha as Elijah's prophetic successor in ot-batch8, 1 Kings 19:15-16.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the identification of Elisha as Elijah's prophetic successor in ot-batch8, 1 Kings 19:15-16."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-358de6df5655248b",
+      "factId": "quiz-ot-358de6df5655248b",
+      "reference": "1 Kings 19:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD's reply challenged Elijah's sense that he was alone.",
+      "type": "multiple_choice",
+      "question": "How many in Israel had not bowed to Baal?",
+      "options": [
+        "Seven thousand",
+        "Seventy",
+        "Twelve thousand",
+        "Four hundred"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-358de6df5655248b",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the seven thousand reserved in ot-batch8, 1 Kings 19:18.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the seven thousand reserved in ot-batch8, 1 Kings 19:18."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-96aaa2d85e88e2c5",
+      "factId": "quiz-ot-96aaa2d85e88e2c5",
+      "reference": "1 Kings 19:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elijah placed his mantle on Elisha.",
+      "type": "multiple_choice",
+      "question": "What was Elisha doing when Elijah approached him?",
+      "options": [
+        "Plowing with oxen",
+        "Tending sheep on a hill",
+        "Drawing water at a well",
+        "Reading in the temple"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-96aaa2d85e88e2c5",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 1 Kings 19:19-21 pair already tests Elisha's work plowing with oxen.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 1 Kings 19:19-21 pair already tests Elisha's work plowing with oxen."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-b4b562188bb1300c",
+      "factId": "quiz-ot-b4b562188bb1300c",
+      "reference": "2 Kings 22:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He gave the book to Shaphan, who read it.",
+      "type": "multiple_choice",
+      "question": "What did Hilkiah report finding in the LORD's house?",
+      "options": [
+        "A record of the exile",
+        "The book of the law",
+        "A letter from Egypt",
+        "A royal census"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-b4b562188bb1300c",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 2 Kings 22:8-11 question identifies the discovered book in its prompt while asking who found it. This reverses that same discovery fact.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 2 Kings 22:8-11 question identifies the discovered book in its prompt while asking who found it. This reverses that same discovery fact."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-20d35dff55968137",
+      "factId": "quiz-ot-20d35dff55968137",
+      "reference": "2 Kings 22:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Shaphan had read the words before the king.",
+      "type": "multiple_choice",
+      "question": "What did Josiah do when he heard the book read?",
+      "options": [
+        "Left Jerusalem",
+        "Tore his clothes",
+        "Closed the book",
+        "Called for a feast"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-20d35dff55968137",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the king tearing his clothes when he heard the law in ot-batch5, 2 Kings 22:10-13.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the king tearing his clothes when he heard the law in ot-batch5, 2 Kings 22:10-13."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-a34101433ee48a50",
+      "factId": "quiz-ot-a34101433ee48a50",
+      "reference": "2 Kings 22:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He was concerned about the people's failure to obey its words.",
+      "type": "multiple_choice",
+      "question": "What did Josiah ask his officials to do about the book?",
+      "options": [
+        "Translate it into Egyptian",
+        "Inquire of the LORD",
+        "Send it to the king of Israel",
+        "Hide it in the treasury"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-a34101433ee48a50",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the king's instruction to inquire of the LORD in ot-batch5, 2 Kings 22:12-13.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the king's instruction to inquire of the LORD in ot-batch5, 2 Kings 22:12-13."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-01721c20dde4c168",
+      "factId": "quiz-ot-01721c20dde4c168",
+      "reference": "2 Kings 22:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Huldah lived in Jerusalem's second quarter.",
+      "type": "multiple_choice",
+      "question": "To which prophetess did the delegation go?",
+      "options": [
+        "Huldah",
+        "Anna",
+        "Miriam",
+        "Deborah"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-01721c20dde4c168",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the identification of Huldah in ot-batch7, 2 Kings 22:14.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the identification of Huldah in ot-batch7, 2 Kings 22:14."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-a94899a9cde81bb9",
+      "factId": "quiz-ot-a94899a9cde81bb9",
+      "reference": "2 Kings 22:15-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Her message described the LORD's anger at their worship of other gods.",
+      "type": "multiple_choice",
+      "question": "What reason did Huldah give for judgment on the place?",
+      "options": [
+        "The people had failed to harvest the fields",
+        "The king had appointed too many priests",
+        "The people had forsaken the LORD and burned incense to other gods",
+        "The people had refused to repair the walls"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-a94899a9cde81bb9",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the reason for judgment, the people's forsaking the LORD, in ot-batch7, 2 Kings 22:16-17.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the reason for judgment, the people's forsaking the LORD, in ot-batch7, 2 Kings 22:16-17."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-bcebeb4935e5032c",
+      "factId": "quiz-ot-bcebeb4935e5032c",
+      "reference": "2 Kings 22:18-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Josiah had torn his clothes and wept when he heard the words.",
+      "type": "multiple_choice",
+      "question": "What did Huldah say the LORD had noticed in Josiah?",
+      "options": [
+        "His plan to invade Egypt",
+        "His humble and tender response",
+        "His command to close the temple",
+        "His desire for a larger palace"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-bcebeb4935e5032c",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats Josiah's humility and weeping as the response the LORD heard in ot-batch7, 2 Kings 22:18-20.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats Josiah's humility and weeping as the response the LORD heard in ot-batch7, 2 Kings 22:18-20."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-6b9e99f4f40442f5",
+      "factId": "quiz-ot-6b9e99f4f40442f5",
+      "reference": "Deuteronomy 6:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU06.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction follows the declaration that the LORD is one.",
+      "type": "multiple_choice",
+      "question": "With what whole-person language does Moses describe loving the LORD?",
+      "options": [
+        "Mind, speech and sacrifice",
+        "Heart, soul and might",
+        "Only at the temple",
+        "Hands, feet and possessions"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-6b9e99f4f40442f5",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Deuteronomy 6:4-5 pair already gives heart, soul and might as the terms of loving the LORD.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Deuteronomy 6:4-5 pair already gives heart, soul and might as the terms of loving the LORD."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-9bca4fadc527f5c2",
+      "factId": "quiz-ot-9bca4fadc527f5c2",
+      "reference": "Deuteronomy 6:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU06.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Moses names sitting, walking, lying down and rising up.",
+      "type": "multiple_choice",
+      "question": "How were the commands to be passed to children?",
+      "options": [
+        "Through teaching in daily life",
+        "Only at the temple",
+        "Only at the annual census",
+        "By sending them to foreign teachers"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-9bca4fadc527f5c2",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The Deuteronomy 6:6-7 question in ot-batch6 already tests teaching the commands through daily life.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The Deuteronomy 6:6-7 question in ot-batch6 already tests teaching the commands through daily life."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-c33fe98f898357d4",
+      "factId": "quiz-ot-c33fe98f898357d4",
+      "reference": "Deuteronomy 6:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU06.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The preceding verse also describes signs on the hand and between the eyes.",
+      "type": "multiple_choice",
+      "question": "Where were the words to be written in the household?",
+      "options": [
+        "Only at the temple",
+        "On the king's armor",
+        "Only on the altar",
+        "On doorposts and gates"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-c33fe98f898357d4",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats the doorposts and gates question in ot-batch6, Deuteronomy 6:8-9.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the doorposts and gates question in ot-batch6, Deuteronomy 6:8-9."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-94ebe46896d6555d",
+      "factId": "quiz-ot-94ebe46896d6555d",
+      "reference": "Deuteronomy 8:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU08.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Moses connects hunger and manna with a lesson about God's word.",
+      "type": "multiple_choice",
+      "question": "What lesson did the manna teach beyond provision of food?",
+      "options": [
+        "Every household should own a vineyard",
+        "The people could end the journey at once",
+        "Bread was forbidden in the wilderness",
+        "Life depends on every word from the LORD"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-94ebe46896d6555d",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Deuteronomy 8:3 pair already tests manna's lesson about dependence on God's word.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Deuteronomy 8:3 pair already tests manna's lesson about dependence on God's word."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-195958afae953e29",
+      "factId": "quiz-ot-195958afae953e29",
+      "reference": "Deuteronomy 8:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU08.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He recalls these signs of care alongside the longer wilderness journey.",
+      "type": "multiple_choice",
+      "question": "What did Moses say had not happened during the forty years?",
+      "options": [
+        "The wilderness had no danger",
+        "The people never felt hunger",
+        "Clothing did not wear out and feet did not swell",
+        "No one had to travel"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-195958afae953e29",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The Deuteronomy 8:4 question in ot-batch1 already tests clothing not wearing out. This adds a second sign to the same answer.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The Deuteronomy 8:4 question in ot-batch1 already tests clothing not wearing out. This adds a second sign to the same answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-a40ddf5e69be0415",
+      "factId": "quiz-ot-a40ddf5e69be0415",
+      "reference": "Deuteronomy 8:7-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU08.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The land is also described as rich in water and crops.",
+      "type": "multiple_choice",
+      "question": "Which pair of metals is named in the description of the good land?",
+      "options": [
+        "Iron and copper",
+        "Lead and silver",
+        "Gold and silver",
+        "Bronze and tin"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-a40ddf5e69be0415",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Deuteronomy 8:7-9 pair already tests iron and copper in the promised land.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Deuteronomy 8:7-9 pair already tests iron and copper in the promised land."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-4032ae804d1b5e1f",
+      "factId": "quiz-ot-4032ae804d1b5e1f",
+      "reference": "Deuteronomy 8:10-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU08.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Moses warns against forgetting the giver when houses and possessions multiply.",
+      "type": "multiple_choice",
+      "question": "When was Israel to bless the LORD for the good land?",
+      "options": [
+        "Only before planting",
+        "When a new king was crowned",
+        "After eating and being full",
+        "Only after a military victory"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-4032ae804d1b5e1f",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The Deuteronomy 8:10 question in ot-batch1 already tests blessing the LORD after eating and being full.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The Deuteronomy 8:10 question in ot-batch1 already tests blessing the LORD after eating and being full."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-4aff9aa404b634cc",
+      "factId": "quiz-ot-4aff9aa404b634cc",
+      "reference": "Numbers 11:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM11.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They were among those written down, and the Spirit rested on them.",
+      "type": "multiple_choice",
+      "question": "Which two men prophesied in the camp rather than going to the Tent?",
+      "options": [
+        "Aaron and Hur",
+        "Joshua and Caleb",
+        "Nadab and Abihu",
+        "Eldad and Medad"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-4aff9aa404b634cc",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Numbers 11:26-28 items already identify Eldad and Medad as prophesying in camp. This reverses the same identification.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Numbers 11:26-28 items already identify Eldad and Medad as prophesying in camp. This reverses the same identification."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-5f25e8e59ae741c5",
+      "factId": "quiz-ot-5f25e8e59ae741c5",
+      "reference": "Numbers 11:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM11.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Moses asked whether Joshua was jealous for his sake.",
+      "type": "multiple_choice",
+      "question": "How did Moses answer Joshua's request to forbid Eldad and Medad?",
+      "options": [
+        "He agreed to silence them",
+        "He sent Joshua to replace them",
+        "He ordered both men to leave",
+        "He wished all the LORD's people were prophets"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-5f25e8e59ae741c5",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "Repeats Moses' wish that all the LORD's people were prophets in ot-batch1, Numbers 11:28-29.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats Moses' wish that all the LORD's people were prophets in ot-batch1, Numbers 11:28-29."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-7e7775a78dcb4d77",
+      "factId": "quiz-ot-7e7775a78dcb4d77",
+      "reference": "Exodus 25:3-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO25.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list included metals, textiles, hides, oil, spices and stones as well.",
+      "type": "multiple_choice",
+      "question": "Which material was named for making the sanctuary furniture?",
+      "options": [
+        "Fig wood",
+        "Olive wood",
+        "Acacia wood",
+        "Cedar of Lebanon"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-7e7775a78dcb4d77",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Exodus 25:10-16 pair already identifies acacia as the ark's wood. This broad material question repeats that answer.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Exodus 25:10-16 pair already identifies acacia as the ark's wood. This broad material question repeats that answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-57a4602f5bea4b44",
+      "factId": "quiz-ot-57a4602f5bea4b44",
+      "reference": "Exodus 25:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO25.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The mercy seat was placed over the ark.",
+      "type": "multiple_choice",
+      "question": "What was Moses to place inside the ark?",
+      "options": [
+        "The bread of the presence",
+        "The lampstand's tools",
+        "The covenant the LORD would give him",
+        "The offerings of spices"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-57a4602f5bea4b44",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The round's 1 Kings 8:9 question already tests the covenant tablets inside the ark. This asks for the same contents as an instruction.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The round's 1 Kings 8:9 question already tests the covenant tablets inside the ark. This asks for the same contents as an instruction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-8cf894a0b577b5e3",
+      "factId": "quiz-ot-8cf894a0b577b5e3",
+      "reference": "Exodus 25:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO25.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The base, shaft, cups, buds and flowers were to be one piece.",
+      "type": "multiple_choice",
+      "question": "How was the lampstand's main form to be made?",
+      "options": [
+        "From separate pieces of bronze",
+        "From silver and linen",
+        "From one piece of hammered gold",
+        "From gold over acacia wood"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-8cf894a0b577b5e3",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing Exodus 25:31-36 pair already tests the lampstand's hammered gold work.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Exodus 25:31-36 pair already tests the lampstand's hammered gold work."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-ec361339eff00504",
+      "factId": "quiz-ot-ec361339eff00504",
+      "reference": "Joshua 1:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS01.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The command not to be dismayed follows that assurance.",
+      "type": "multiple_choice",
+      "question": "What reason did the LORD give Joshua for courage?",
+      "options": [
+        "The people had no need to cross the river",
+        "God would be with him wherever he went",
+        "Moses would lead every battle",
+        "The land had no enemies"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-ec361339eff00504",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The round's Joshua 1:5 question already tests the LORD's assurance of presence with Joshua. This repeats the same assurance in verse 9.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The round's Joshua 1:5 question already tests the LORD's assurance of presence with Joshua. This repeats the same assurance in verse 9."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-82cd55c2b4930ff2",
+      "factId": "quiz-ot-82cd55c2b4930ff2",
+      "reference": "1 Samuel 3:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA03.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Eli told Samuel to lie down again.",
+      "type": "multiple_choice",
+      "question": "How did Eli advise Samuel to answer the next call?",
+      "options": [
+        "Send Eli to the altar",
+        "Here I am, king of Israel",
+        "Let me sleep until morning",
+        "Speak, LORD, for your servant hears"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-82cd55c2b4930ff2",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 1 Samuel 3:5-9 question in ot-batch3 already asks how Eli instructed Samuel to answer the next call.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 1 Samuel 3:5-9 question in ot-batch3 already asks how Eli instructed Samuel to answer the next call."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-698ae24ecdff5c2f",
+      "factId": "quiz-ot-698ae24ecdff5c2f",
+      "reference": "2 Samuel 6:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA06.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David danced with all his might.",
+      "type": "multiple_choice",
+      "question": "What garment was David wearing as he danced before the LORD?",
+      "options": [
+        "A priestly breastplate",
+        "A sackcloth mantle",
+        "A royal purple robe",
+        "A linen ephod"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-698ae24ecdff5c2f",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 2 Samuel 6:12-15 pair already tests David's linen ephod while dancing.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 2 Samuel 6:12-15 pair already tests David's linen ephod while dancing."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-35de40af26736576",
+      "factId": "quiz-ot-35de40af26736576",
+      "reference": "2 Samuel 6:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA06.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says she despised him in her heart.",
+      "type": "multiple_choice",
+      "question": "Who watched David dancing from a window?",
+      "options": [
+        "Michal, Saul's daughter",
+        "Bathsheba",
+        "Ahinoam",
+        "Abigail"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-35de40af26736576",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The existing 2 Samuel 6:16-19 pair already identifies Michal watching David from the window.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing 2 Samuel 6:16-19 pair already identifies Michal watching David from the window."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-9321c515b90fe53e",
+      "factId": "quiz-ot-9321c515b90fe53e",
+      "reference": "Genesis 39:13-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN39.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "She used the garment in her false account of Joseph's actions.",
+      "type": "multiple_choice",
+      "question": "What evidence did the woman retain until her husband returned?",
+      "options": [
+        "A broken bowl",
+        "The prison keys",
+        "Joseph's garment",
+        "A message from Pharaoh"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-9321c515b90fe53e",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The preceding Genesis 39:11-12 question already tests Joseph leaving his garment in the woman's hand. This asks for the same garment again.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The preceding Genesis 39:11-12 question already tests Joseph leaving his garment in the woman's hand. This asks for the same garment again."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-15bd40a3d41e91c7",
+      "factId": "quiz-ot-15bd40a3d41e91c7",
+      "reference": "Genesis 45:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN45.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "History and leadership",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "His heart fainted when told Joseph was alive and ruler in Egypt.",
+      "type": "multiple_choice",
+      "question": "Why did Jacob initially fail to believe the brothers' report?",
+      "options": [
+        "He had seen Joseph leave the land",
+        "He had already moved to Goshen",
+        "He had believed Joseph was dead",
+        "He thought Egypt had no ruler"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-15bd40a3d41e91c7",
+      "reviewer": "independent-ot-law-history-review",
+      "status": "rejected",
+      "reason": "The cited verses say Jacob did not believe the report but do not explicitly state why. The answer infers a motive from the earlier narrative."
+    },
+    "reason": "The cited verses say Jacob did not believe the report but do not explicitly state why. The answer infers a motive from the earlier narrative."
+  }
+]

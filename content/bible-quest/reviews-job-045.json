@@ -1,0 +1,242 @@
+[
+  {
+    "id": "quiz-job-045-6b5e6362be63734f",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 10:2 asks why God contends with him; the related question in 13:23 asks for his disobedience to be made known.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-job-2d94b73b00e03ed3"
+    ]
+  },
+  {
+    "id": "quiz-job-045-45647c9be54783a4",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 10:3 contrasts God’s own work with the counsel of the wicked; 21:16 asks about Job’s distance from that counsel.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-job-f7dc20e77d37ba2c"
+    ]
+  },
+  {
+    "id": "quiz-job-045-021ce75c3ccae348",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 10:4 asks whether God sees as a human does; the neighboring 10:5 item concerns days and years.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-job-3f2f78c9c16b1990"
+    ]
+  },
+  {
+    "id": "quiz-job-045-a2d504135826cc25",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 10:8 juxtaposes being fashioned by God and being destroyed; the earlier clay item asks only about formation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-wisdom-job-9a7ccd0c7e2066"
+    ]
+  },
+  {
+    "id": "quiz-job-045-10cd2182192d3c45",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 10:18–19 imagines going directly from womb to grave, in the context of lamenting his birth.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-cf612a04e48ca2d8",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 10:21–22 describes the land of no return as darkness and shadow; the question preserves that setting.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-2848e5901d4a83a2",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 12:2–3 answers the friends’ claims with irony and asserts that Job also has understanding.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-7e68cb34cd960c61",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 12:4–5 contrasts Job’s mockery with the contempt of those at ease for misfortune.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-3116610e633a69e7",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 12:13 names wisdom, might, counsel and understanding with God; the 12:12 item concerns the aged.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-job-99557188b7e8b77e"
+    ]
+  },
+  {
+    "id": "quiz-job-045-6aad55b86a095709",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 12:17 pictures God making judges fools; the existing 12:20 item asks about elders losing understanding.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-job-281ead800e014ef9"
+    ]
+  },
+  {
+    "id": "quiz-job-045-13b05d0da2c7fd31",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 12:24–25 pictures leaders deprived of understanding wandering and groping in darkness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-b5d07c5c9c9260c4",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 13:4 calls the friends physicians of no value, alongside the charge of falsehood.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-c3af57cf3e4c7325",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 13:5 ironically calls silence wisdom for the friends; the earlier Job 2:13 pair concerns their initial silence.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-ot-job-2-13-38492bee26"
+    ]
+  },
+  {
+    "id": "quiz-job-045-b6271e5778711d47",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 13:8–10 warns that God will reprove the friends if they secretly show partiality for him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-ffbc41aa991a739c",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 13:20–21 asks for God’s hand to be withdrawn and his terror not to frighten Job.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-7e1b173787225ec8",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 13:22 offers two directions of dialogue, with either God or Job calling first.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-d2aedd17ffeb4470",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 13:24–25 compares Job to a driven leaf and dry stubble when he asks why God pursues him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-badab7ca1b0d369e",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 13:26 says the bitter writing makes Job inherit the iniquities of his youth.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-ead1f408a47b1e1b",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 13:28 compares his decay to a moth-eaten garment.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-9f3435a62a1a6b03",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 14:6 uses a hired worker completing the day to picture the rest Job requests; Job 7:2 concerns waiting for wages.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-job-6a0f4823518fd1dd"
+    ]
+  },
+  {
+    "id": "quiz-job-045-1d8436ff9d587491",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 14:10–11 follows the question of human death with disappearing waters; the preceding tree image gives the contrast.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-wisdom-job-42f091655bdf5a"
+    ]
+  },
+  {
+    "id": "quiz-job-045-5014e466b3ee1b10",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 14:16–17 pictures disobedience sealed in a bag while God counts his steps.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-02e48d3d8f0cd1ac",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 14:22 sets pain in the flesh beside mourning in the soul.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-5dae1c77847c3735",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 16:2 calls the friends miserable comforters, distinct from the later question about how Job would comfort them.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-job-8b159363557cf4e0"
+    ]
+  },
+  {
+    "id": "quiz-job-045-0628984195165710",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 16:6 says neither speaking nor holding back relieves his grief.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-b4f1a6f2ee6c2b58",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 16:15–17 describes sewing sackcloth on his skin in a lament that also calls his prayer pure.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-0866361fb5c139bb",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 17:3 asks God himself to be security for Job, a distinctive pledge image.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-3e75b9e274e6304c",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 17:11 says his plans and the thoughts of his heart are broken off.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-f5aa527453358e08",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 17:13–15 asks where hope can be seen after imagining a home in Sheol and a couch in darkness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-job-045-abd6b206ce64c1b2",
+    "reviewer": "independent-job-045-review",
+    "status": "approved",
+    "reason": "Job 32:2–3 says Elihu was angry with the friends because they condemned Job without finding an answer.",
+    "duplicateCheck": "distinct"
+  }
+]

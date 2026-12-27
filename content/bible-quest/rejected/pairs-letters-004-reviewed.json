@@ -1,0 +1,1652 @@
+[
+  {
+    "item": {
+      "id": "pair-letters-20a4002fb7101c",
+      "factId": "letters-20a4002fb7101c",
+      "reference": "Romans 2:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM02.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul warns against despising God's kindness, patience and forbearance.",
+      "kind": "pair",
+      "left": "God's kindness in Paul's appeal",
+      "right": "Leads toward repentance"
+    },
+    "review": {
+      "id": "pair-letters-20a4002fb7101c",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test that God's kindness leads to repentance.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test that God's kindness leads to repentance."
+  },
+  {
+    "item": {
+      "id": "pair-letters-8b7f821bf76387",
+      "factId": "letters-8b7f821bf76387",
+      "reference": "Romans 2:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM02.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts inward Jewish identity with outward appearance.",
+      "kind": "pair",
+      "left": "Circumcision of the heart",
+      "right": "In the spirit rather than the letter"
+    },
+    "review": {
+      "id": "pair-letters-8b7f821bf76387",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test inward circumcision of the heart by the Spirit.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test inward circumcision of the heart by the Spirit."
+  },
+  {
+    "item": {
+      "id": "pair-letters-1e67eab35d995d",
+      "factId": "letters-1e67eab35d995d",
+      "reference": "Romans 3:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM03.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts the law of works with the principle of faith.",
+      "kind": "pair",
+      "left": "Boasting in Paul's account of justification",
+      "right": "Excluded by the law of faith"
+    },
+    "review": {
+      "id": "pair-letters-1e67eab35d995d",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both ask what excludes boasting in justification: faith.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both ask what excludes boasting in justification: faith."
+  },
+  {
+    "item": {
+      "id": "pair-letters-7c52326ad53bce",
+      "factId": "letters-7c52326ad53bce",
+      "reference": "Romans 4:18-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM04.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes Abraham being fully assured of God's ability.",
+      "kind": "pair",
+      "left": "Abraham's confidence in the promise",
+      "right": "God able to accomplish what he promised"
+    },
+    "review": {
+      "id": "pair-letters-7c52326ad53bce",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test Abraham's confidence that God could fulfill his promise.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test Abraham's confidence that God could fulfill his promise."
+  },
+  {
+    "item": {
+      "id": "pair-letters-2bd8e6d6872241",
+      "factId": "letters-2bd8e6d6872241",
+      "reference": "Romans 5:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM05.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul distinguishes reconciliation through Christ's death and salvation through his life.",
+      "kind": "pair",
+      "left": "Reconciliation in Paul's argument",
+      "right": "Through the death of God's Son"
+    },
+    "review": {
+      "id": "pair-letters-2bd8e6d6872241",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test reconciliation through the death of God's Son.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test reconciliation through the death of God's Son."
+  },
+  {
+    "item": {
+      "id": "pair-letters-1110f7cba8c8e6",
+      "factId": "letters-1110f7cba8c8e6",
+      "reference": "Romans 8:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM08.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts adoption with a spirit of bondage to fear.",
+      "kind": "pair",
+      "left": "The Spirit of adoption",
+      "right": "Calls out Abba, Father"
+    },
+    "review": {
+      "id": "pair-letters-1110f7cba8c8e6",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both identify the Spirit of adoption with the cry Abba, Father.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both identify the Spirit of adoption with the cry Abba, Father."
+  },
+  {
+    "item": {
+      "id": "pair-letters-5531dfd11d2e55",
+      "factId": "letters-5531dfd11d2e55",
+      "reference": "Romans 8:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM08.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes believers groaning as they await adoption in its fullness.",
+      "kind": "pair",
+      "left": "The first fruits of the Spirit",
+      "right": "Accompany waiting for bodily redemption"
+    },
+    "review": {
+      "id": "pair-letters-5531dfd11d2e55",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the awaited redemption of the body.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the awaited redemption of the body."
+  },
+  {
+    "item": {
+      "id": "pair-letters-683ce115d7f073",
+      "factId": "letters-683ce115d7f073",
+      "reference": "Romans 9:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM09.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul uses the potter and clay to challenge the creature's objection to the creator.",
+      "kind": "pair",
+      "left": "The potter in Paul's reply",
+      "right": "Has authority over the clay"
+    },
+    "review": {
+      "id": "pair-letters-683ce115d7f073",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both use Paul's potter-and-clay comparison to explain the maker's authority.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both use Paul's potter-and-clay comparison to explain the maker's authority."
+  },
+  {
+    "item": {
+      "id": "pair-letters-71ccade6687b0c",
+      "factId": "letters-71ccade6687b0c",
+      "reference": "Romans 12:6-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM12.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul urges believers to use their differing gifts faithfully.",
+      "kind": "pair",
+      "left": "The gift of teaching in Paul's list",
+      "right": "Exercised in teaching"
+    },
+    "review": {
+      "id": "pair-letters-71ccade6687b0c",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Weak match. The two sides restate the same word 'teaching' and provide no useful matching distinction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Weak match. The two sides restate the same word 'teaching' and provide no useful matching distinction."
+  },
+  {
+    "item": {
+      "id": "pair-letters-ace0a505fafcc8",
+      "factId": "letters-ace0a505fafcc8",
+      "reference": "Romans 12:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM12.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul calls believers to participate in the joy and sorrow of others.",
+      "kind": "pair",
+      "left": "Rejoicing and weeping in Paul's instruction",
+      "right": "Shared with those who rejoice or weep"
+    },
+    "review": {
+      "id": "pair-letters-ace0a505fafcc8",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Weak match. The two sides merely restate the same instruction to rejoice and weep with others.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Weak match. The two sides merely restate the same instruction to rejoice and weep with others."
+  },
+  {
+    "item": {
+      "id": "pair-letters-a37b75486b834e",
+      "factId": "letters-a37b75486b834e",
+      "reference": "1 Corinthians 1:26-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO01.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says God chose the weak and lowly so no flesh should boast before him.",
+      "kind": "pair",
+      "left": "God's choice of the weak in Corinth",
+      "right": "Silences boasting before God"
+    },
+    "review": {
+      "id": "pair-letters-a37b75486b834e",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test God's choice of the weak to shame the strong rather than human boasting.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test God's choice of the weak to shame the strong rather than human boasting."
+  },
+  {
+    "item": {
+      "id": "pair-letters-d7a83bb3bf31bc",
+      "factId": "letters-d7a83bb3bf31bc",
+      "reference": "1 Corinthians 2:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO02.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says spiritual things are discerned spiritually.",
+      "kind": "pair",
+      "left": "The natural person's response to spiritual things",
+      "right": "Does not receive them as wisdom"
+    },
+    "review": {
+      "id": "pair-letters-d7a83bb3bf31bc",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the natural person's rejection of spiritual things as foolishness.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the natural person's rejection of spiritual things as foolishness."
+  },
+  {
+    "item": {
+      "id": "pair-letters-9cbcf837f990d1",
+      "factId": "letters-9cbcf837f990d1",
+      "reference": "1 Corinthians 4:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO04.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes ministers as stewards of God's mysteries.",
+      "kind": "pair",
+      "left": "A steward in Paul's description of ministers",
+      "right": "Required to be found faithful"
+    },
+    "review": {
+      "id": "pair-letters-9cbcf837f990d1",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test that stewards must be faithful.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test that stewards must be faithful."
+  },
+  {
+    "item": {
+      "id": "pair-letters-66f07d2cd97234",
+      "factId": "letters-66f07d2cd97234",
+      "reference": "1 Corinthians 8:9-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO08.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul warns that exercising liberty can harm a fellow believer.",
+      "kind": "pair",
+      "left": "A weak conscience in Paul's warning",
+      "right": "Can be wounded by another's freedom"
+    },
+    "review": {
+      "id": "pair-letters-66f07d2cd97234",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test how liberty can wound a weaker believer's conscience.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test how liberty can wound a weaker believer's conscience."
+  },
+  {
+    "item": {
+      "id": "pair-letters-402425d8ba9f43",
+      "factId": "letters-402425d8ba9f43",
+      "reference": "1 Corinthians 10:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO10.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul links shared participation in the bread with the unity of believers.",
+      "kind": "pair",
+      "left": "The one bread in Paul's communion image",
+      "right": "Corresponds to the many becoming one body"
+    },
+    "review": {
+      "id": "pair-letters-402425d8ba9f43",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both connect the one bread with the many forming one body.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both connect the one bread with the many forming one body."
+  },
+  {
+    "item": {
+      "id": "pair-letters-81e4b59e23911b",
+      "factId": "letters-81e4b59e23911b",
+      "reference": "1 Corinthians 11:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO11.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul calls each person to examine himself before participating.",
+      "kind": "pair",
+      "left": "Self-examination before the Lord's Supper",
+      "right": "Precedes eating the bread and drinking the cup"
+    },
+    "review": {
+      "id": "pair-letters-81e4b59e23911b",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test self-examination before eating the bread and drinking the cup.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test self-examination before eating the bread and drinking the cup."
+  },
+  {
+    "item": {
+      "id": "pair-letters-0ecb33bd1d016d",
+      "factId": "letters-0ecb33bd1d016d",
+      "reference": "1 Corinthians 12:15-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO12.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul counters the idea that differing functions exclude a member.",
+      "kind": "pair",
+      "left": "The foot in Paul's body image",
+      "right": "Still belongs despite not being a hand"
+    },
+    "review": {
+      "id": "pair-letters-0ecb33bd1d016d",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both use body parts needing one another to teach that differing members still belong.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both use body parts needing one another to teach that differing members still belong."
+  },
+  {
+    "item": {
+      "id": "pair-letters-05119fe240f805",
+      "factId": "letters-05119fe240f805",
+      "reference": "2 Corinthians 1:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO01.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects the comfort received from God with comforting others in trouble.",
+      "kind": "pair",
+      "left": "God's comfort in affliction",
+      "right": "Equips believers to comfort others"
+    },
+    "review": {
+      "id": "pair-letters-05119fe240f805",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test receiving God's comfort in order to comfort others.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test receiving God's comfort in order to comfort others."
+  },
+  {
+    "item": {
+      "id": "pair-letters-0f0712e01f7d48",
+      "factId": "letters-0f0712e01f7d48",
+      "reference": "2 Corinthians 1:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO01.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the burden beyond his strength taught him not to rely on himself.",
+      "kind": "pair",
+      "left": "Paul's affliction in Asia",
+      "right": "Taught reliance on God who raises the dead"
+    },
+    "review": {
+      "id": "pair-letters-0f0712e01f7d48",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test how affliction taught Paul reliance on God who raises the dead.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test how affliction taught Paul reliance on God who raises the dead."
+  },
+  {
+    "item": {
+      "id": "pair-letters-c7e76501488173",
+      "factId": "letters-c7e76501488173",
+      "reference": "2 Corinthians 1:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO01.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes God sealing believers and giving the Spirit as a pledge.",
+      "kind": "pair",
+      "left": "The Spirit in believers' hearts",
+      "right": "A pledge from God"
+    },
+    "review": {
+      "id": "pair-letters-c7e76501488173",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both identify the Spirit as God's pledge in believers.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both identify the Spirit as God's pledge in believers."
+  },
+  {
+    "item": {
+      "id": "pair-letters-cce52b085d822d",
+      "factId": "letters-cce52b085d822d",
+      "reference": "2 Corinthians 2:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO02.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul urges the community to reaffirm love lest the person be overwhelmed by sorrow.",
+      "kind": "pair",
+      "left": "The repentant offender in Paul's appeal",
+      "right": "To be forgiven and comforted"
+    },
+    "review": {
+      "id": "pair-letters-cce52b085d822d",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the instruction to comfort the person who caused sorrow.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the instruction to comfort the person who caused sorrow."
+  },
+  {
+    "item": {
+      "id": "pair-letters-96a58902ea1b65",
+      "factId": "letters-96a58902ea1b65",
+      "reference": "2 Corinthians 2:14-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO02.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul pictures God spreading the knowledge of Christ through his messengers.",
+      "kind": "pair",
+      "left": "The aroma in Paul's triumph image",
+      "right": "The knowledge of Christ"
+    },
+    "review": {
+      "id": "pair-letters-96a58902ea1b65",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both identify the aroma with the spreading knowledge of Christ.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both identify the aroma with the spreading knowledge of Christ."
+  },
+  {
+    "item": {
+      "id": "pair-letters-af6569d3c012cf",
+      "factId": "letters-af6569d3c012cf",
+      "reference": "2 Corinthians 3:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO03.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul links the Spirit's freedom with transformation from glory to glory.",
+      "kind": "pair",
+      "left": "The unveiled faces in Paul's image",
+      "right": "Transformed into the Lord's likeness"
+    },
+    "review": {
+      "id": "pair-letters-af6569d3c012cf",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test transformation into the Lord's image.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test transformation into the Lord's image."
+  },
+  {
+    "item": {
+      "id": "pair-letters-fc5afbc068b75c",
+      "factId": "letters-fc5afbc068b75c",
+      "reference": "2 Corinthians 5:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO05.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul pictures mortal life as a tent and anticipates a dwelling from God.",
+      "kind": "pair",
+      "left": "The earthly tent in Paul's image",
+      "right": "Contrasted with an eternal building from God"
+    },
+    "review": {
+      "id": "pair-letters-fc5afbc068b75c",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both use the earthly tent image for the mortal body.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both use the earthly tent image for the mortal body."
+  },
+  {
+    "item": {
+      "id": "pair-letters-3ed0bbb6acca82",
+      "factId": "letters-3ed0bbb6acca82",
+      "reference": "2 Corinthians 5:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO05.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says those who live should no longer live for themselves.",
+      "kind": "pair",
+      "left": "Christ's love in Paul's motivation",
+      "right": "Compels a life directed to Christ"
+    },
+    "review": {
+      "id": "pair-letters-3ed0bbb6acca82",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both identify Christ's love as the force compelling Paul.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both identify Christ's love as the force compelling Paul."
+  },
+  {
+    "item": {
+      "id": "pair-letters-65ded8947d51ec",
+      "factId": "letters-65ded8947d51ec",
+      "reference": "2 Corinthians 6:14-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO06.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul asks what agreement God's temple has with idols.",
+      "kind": "pair",
+      "left": "The temple in Paul's contrast with idols",
+      "right": "The living God's dwelling"
+    },
+    "review": {
+      "id": "pair-letters-65ded8947d51ec",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both identify believers as the temple of the living God.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both identify believers as the temple of the living God."
+  },
+  {
+    "item": {
+      "id": "pair-letters-b5a454c5675dea",
+      "factId": "letters-b5a454c5675dea",
+      "reference": "2 Corinthians 8:1-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO08.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes their joy and willingness to give beyond expectation.",
+      "kind": "pair",
+      "left": "The Macedonian churches in Paul's example",
+      "right": "Gave generously despite deep poverty"
+    },
+    "review": {
+      "id": "pair-letters-b5a454c5675dea",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the Macedonian churches' generosity despite affliction and poverty.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the Macedonian churches' generosity despite affliction and poverty."
+  },
+  {
+    "item": {
+      "id": "pair-letters-db8619852cda05",
+      "factId": "letters-db8619852cda05",
+      "reference": "2 Corinthians 8:13-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO08.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul explains that abundance can supply another's need.",
+      "kind": "pair",
+      "left": "The aim of the collection in Paul's appeal",
+      "right": "Equality of provision"
+    },
+    "review": {
+      "id": "pair-letters-db8619852cda05",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the collection's aim of equality rather than burdening one group.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the collection's aim of equality rather than burdening one group."
+  },
+  {
+    "item": {
+      "id": "pair-letters-0c8a3b2c7fafd1",
+      "factId": "letters-0c8a3b2c7fafd1",
+      "reference": "2 Corinthians 9:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO09.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul uses sowing and reaping to introduce cheerful giving.",
+      "kind": "pair",
+      "left": "Sowing sparingly in Paul's comparison",
+      "right": "Reaps sparingly"
+    },
+    "review": {
+      "id": "pair-letters-0c8a3b2c7fafd1",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test Paul's sowing-and-reaping comparison for giving.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test Paul's sowing-and-reaping comparison for giving."
+  },
+  {
+    "item": {
+      "id": "pair-letters-861d42c17926ea",
+      "factId": "letters-861d42c17926ea",
+      "reference": "2 Corinthians 9:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO09.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul calls for giving willingly rather than reluctantly or under compulsion.",
+      "kind": "pair",
+      "left": "The giver God loves in Paul's instruction",
+      "right": "A cheerful giver"
+    },
+    "review": {
+      "id": "pair-letters-861d42c17926ea",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test willing, cheerful giving rather than compulsion.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test willing, cheerful giving rather than compulsion."
+  },
+  {
+    "item": {
+      "id": "pair-letters-3e61f428c2207a",
+      "factId": "letters-3e61f428c2207a",
+      "reference": "2 Corinthians 12:7-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO12.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the Lord answered his repeated plea with a promise of sufficient grace.",
+      "kind": "pair",
+      "left": "Paul's thorn in the flesh",
+      "right": "An occasion for Christ's power in weakness"
+    },
+    "review": {
+      "id": "pair-letters-3e61f428c2207a",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the Lord's response to Paul's thorn and sufficient grace in weakness.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the Lord's response to Paul's thorn and sufficient grace in weakness."
+  },
+  {
+    "item": {
+      "id": "pair-letters-32e53b5d632f72",
+      "factId": "letters-32e53b5d632f72",
+      "reference": "Galatians 6:2-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL06.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul calls believers to mutual help while also describing personal responsibility.",
+      "kind": "pair",
+      "left": "Bearing one another's burdens",
+      "right": "Fulfills Christ's law"
+    },
+    "review": {
+      "id": "pair-letters-32e53b5d632f72",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test bearing one another's burdens.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test bearing one another's burdens."
+  },
+  {
+    "item": {
+      "id": "pair-letters-929e5c6120288e",
+      "factId": "letters-929e5c6120288e",
+      "reference": "Ephesians 1:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH01.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes believers being sealed after hearing and believing the gospel.",
+      "kind": "pair",
+      "left": "The promised Holy Spirit in Paul's blessing",
+      "right": "A seal and pledge of inheritance"
+    },
+    "review": {
+      "id": "pair-letters-929e5c6120288e",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both identify the promised Spirit as the pledge of inheritance.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both identify the promised Spirit as the pledge of inheritance."
+  },
+  {
+    "item": {
+      "id": "pair-letters-b79ce0a9f1a2ae",
+      "factId": "letters-b79ce0a9f1a2ae",
+      "reference": "Ephesians 2:19-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH02.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul pictures believers as a building joined together in Christ.",
+      "kind": "pair",
+      "left": "The cornerstone of God's household",
+      "right": "Christ Jesus"
+    },
+    "review": {
+      "id": "pair-letters-b79ce0a9f1a2ae",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both identify Christ as the cornerstone of the church.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both identify Christ as the cornerstone of the church."
+  },
+  {
+    "item": {
+      "id": "pair-letters-235d57a7a8f6ff",
+      "factId": "letters-235d57a7a8f6ff",
+      "reference": "Ephesians 6:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH06.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul urges strength in the Lord and the wearing of God's armor.",
+      "kind": "pair",
+      "left": "The armor of God in Paul's appeal",
+      "right": "Enables standing against the devil's schemes"
+    },
+    "review": {
+      "id": "pair-letters-235d57a7a8f6ff",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test putting on God's armor to stand against spiritual opposition.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test putting on God's armor to stand against spiritual opposition."
+  },
+  {
+    "item": {
+      "id": "pair-letters-eaa2ae36abc615",
+      "factId": "letters-eaa2ae36abc615",
+      "reference": "Philippians 1:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP01.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul calls the community to strive together for gospel faith.",
+      "kind": "pair",
+      "left": "Conduct worthy of the gospel in Paul's appeal",
+      "right": "Standing together in one spirit"
+    },
+    "review": {
+      "id": "pair-letters-eaa2ae36abc615",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test standing together rather than divided for gospel faith.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test standing together rather than divided for gospel faith."
+  },
+  {
+    "item": {
+      "id": "pair-letters-749192383d73b4",
+      "factId": "letters-749192383d73b4",
+      "reference": "Colossians 1:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul prays for spiritual wisdom and conduct pleasing to the Lord.",
+      "kind": "pair",
+      "left": "Knowledge of God's will in Paul's prayer",
+      "right": "Leads to a worthy walk and good fruit"
+    },
+    "review": {
+      "id": "pair-letters-749192383d73b4",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test Paul's prayer for fruit in every good work.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test Paul's prayer for fruit in every good work."
+  },
+  {
+    "item": {
+      "id": "pair-letters-abde11f8e45cfa",
+      "factId": "letters-abde11f8e45cfa",
+      "reference": "Colossians 3:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects the word with psalms, hymns and spiritual songs.",
+      "kind": "pair",
+      "left": "Christ's word dwelling richly in believers",
+      "right": "Teaching and admonishing one another in wisdom"
+    },
+    "review": {
+      "id": "pair-letters-abde11f8e45cfa",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the word of Christ dwelling richly in believers.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the word of Christ dwelling richly in believers."
+  },
+  {
+    "item": {
+      "id": "pair-letters-89efd672c09ee5",
+      "factId": "letters-89efd672c09ee5",
+      "reference": "2 Thessalonians 2:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH02.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul urges believers not to be alarmed by such a message.",
+      "kind": "pair",
+      "left": "The unsettling report in Paul's warning",
+      "right": "The day of the Lord had come"
+    },
+    "review": {
+      "id": "pair-letters-89efd672c09ee5",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the warning against being alarmed by a report that the day had come.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the warning against being alarmed by a report that the day had come."
+  },
+  {
+    "item": {
+      "id": "pair-letters-a5fe48ada282d0",
+      "factId": "letters-a5fe48ada282d0",
+      "reference": "1 Timothy 1:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI01.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul tells Timothy to oppose myths and endless genealogies.",
+      "kind": "pair",
+      "left": "Timothy's task in Ephesus",
+      "right": "Charge certain people against different teaching"
+    },
+    "review": {
+      "id": "pair-letters-a5fe48ada282d0",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test Timothy's task in Ephesus concerning different teaching.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test Timothy's task in Ephesus concerning different teaching."
+  },
+  {
+    "item": {
+      "id": "pair-letters-714d1713bfcc04",
+      "factId": "letters-714d1713bfcc04",
+      "reference": "2 Timothy 1:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI01.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul thanks God for Onesiphorus, who was not ashamed of his chain.",
+      "kind": "pair",
+      "left": "Onesiphorus in Paul's remembrance",
+      "right": "Often refreshed Paul and sought him in Rome"
+    },
+    "review": {
+      "id": "pair-letters-714d1713bfcc04",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test Onesiphorus seeking and refreshing Paul in Rome.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test Onesiphorus seeking and refreshing Paul in Rome."
+  },
+  {
+    "item": {
+      "id": "pair-letters-81e4076a09c000",
+      "factId": "letters-81e4076a09c000",
+      "reference": "2 Timothy 3:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI03.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul urges Timothy to continue in what he learned.",
+      "kind": "pair",
+      "left": "The sacred writings Timothy knew from childhood",
+      "right": "Able to make him wise for salvation through faith"
+    },
+    "review": {
+      "id": "pair-letters-81e4076a09c000",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the sacred writings making Timothy wise for salvation through faith.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the sacred writings making Timothy wise for salvation through faith."
+  },
+  {
+    "item": {
+      "id": "pair-letters-af9fa18aaaf360",
+      "factId": "letters-af9fa18aaaf360",
+      "reference": "2 Timothy 3:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI03.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul lists teaching, reproof, correction and training in righteousness.",
+      "kind": "pair",
+      "left": "God-breathed Scripture in Paul's instruction",
+      "right": "Equips for every good work"
+    },
+    "review": {
+      "id": "pair-letters-af9fa18aaaf360",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test Scripture's usefulness for instruction and equipping believers.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test Scripture's usefulness for instruction and equipping believers."
+  },
+  {
+    "item": {
+      "id": "pair-letters-3bbe4d7370680d",
+      "factId": "letters-3bbe4d7370680d",
+      "reference": "Titus 1:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT01.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects sound teaching with an elder's qualifications.",
+      "kind": "pair",
+      "left": "An elder holding the faithful word",
+      "right": "Able to exhort and refute opposition"
+    },
+    "review": {
+      "id": "pair-letters-3bbe4d7370680d",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test an overseer's holding firmly to the faithful word.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test an overseer's holding firmly to the faithful word."
+  },
+  {
+    "item": {
+      "id": "pair-letters-8b4d9ad837899d",
+      "factId": "letters-8b4d9ad837899d",
+      "reference": "Titus 2:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT02.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes qualities and teaching for older women.",
+      "kind": "pair",
+      "left": "Older women in Paul's instruction",
+      "right": "Reverent in conduct and teachers of good"
+    },
+    "review": {
+      "id": "pair-letters-8b4d9ad837899d",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test older women's instruction in what is good.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test older women's instruction in what is good."
+  },
+  {
+    "item": {
+      "id": "pair-letters-55bf106b371c6e",
+      "factId": "letters-55bf106b371c6e",
+      "reference": "Titus 2:11-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT02.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects saving grace with a life of self-control and righteousness.",
+      "kind": "pair",
+      "left": "God's grace in Paul's teaching",
+      "right": "Trains believers to reject ungodliness"
+    },
+    "review": {
+      "id": "pair-letters-55bf106b371c6e",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test grace training believers in self-controlled and godly living.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test grace training believers in self-controlled and godly living."
+  },
+  {
+    "item": {
+      "id": "pair-letters-2220bf472ff91b",
+      "factId": "letters-2220bf472ff91b",
+      "reference": "Hebrews 2:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB02.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews urges careful attention to what was heard.",
+      "kind": "pair",
+      "left": "Attention to the heard message",
+      "right": "Prevents drifting away"
+    },
+    "review": {
+      "id": "pair-letters-2220bf472ff91b",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test attention to the message to avoid drifting away.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test attention to the message to avoid drifting away."
+  },
+  {
+    "item": {
+      "id": "pair-letters-a79201a2050084",
+      "factId": "letters-a79201a2050084",
+      "reference": "Hebrews 7:23-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB07.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews contrasts mortal priests with Jesus' permanent priesthood and intercession.",
+      "kind": "pair",
+      "left": "Jesus' enduring priesthood in Hebrews' argument",
+      "right": "Continues because he lives forever"
+    },
+    "review": {
+      "id": "pair-letters-a79201a2050084",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the permanence of Jesus' priesthood in contrast with mortality.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the permanence of Jesus' priesthood in contrast with mortality."
+  },
+  {
+    "item": {
+      "id": "pair-letters-7501cd9d57faf5",
+      "factId": "letters-7501cd9d57faf5",
+      "reference": "Hebrews 8:10-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB08.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews quotes the promise of God's law within his people.",
+      "kind": "pair",
+      "left": "The law in the new covenant citation",
+      "right": "Written on minds and hearts"
+    },
+    "review": {
+      "id": "pair-letters-7501cd9d57faf5",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the new covenant's law written on the heart.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the new covenant's law written on the heart."
+  },
+  {
+    "item": {
+      "id": "pair-letters-dc2c10e40d64f7",
+      "factId": "letters-dc2c10e40d64f7",
+      "reference": "Hebrews 10:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB10.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews calls believers to consider one another and keep assembling.",
+      "kind": "pair",
+      "left": "Gathering in Hebrews' appeal",
+      "right": "Encourages love and good works"
+    },
+    "review": {
+      "id": "pair-letters-dc2c10e40d64f7",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the instruction not to abandon gathering together.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the instruction not to abandon gathering together."
+  },
+  {
+    "item": {
+      "id": "pair-letters-681aea5e556f4d",
+      "factId": "letters-681aea5e556f4d",
+      "reference": "James 1:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS01.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "James calls for perseverance to complete its work.",
+      "kind": "pair",
+      "left": "The testing of faith in James's instruction",
+      "right": "Produces perseverance"
+    },
+    "review": {
+      "id": "pair-letters-681aea5e556f4d",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test testing of faith producing endurance or perseverance.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test testing of faith producing endurance or perseverance."
+  },
+  {
+    "item": {
+      "id": "pair-letters-f4f8b0f52c0fd7",
+      "factId": "letters-f4f8b0f52c0fd7",
+      "reference": "James 1:5-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS01.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "James contrasts asking in faith with a doubting, unstable person.",
+      "kind": "pair",
+      "left": "Wisdom in James's counsel",
+      "right": "Asked of God in faith"
+    },
+    "review": {
+      "id": "pair-letters-f4f8b0f52c0fd7",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test asking God for wisdom.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test asking God for wisdom."
+  },
+  {
+    "item": {
+      "id": "pair-letters-127df52880be61",
+      "factId": "letters-127df52880be61",
+      "reference": "James 1:22-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS01.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "James calls believers to do the word and remember it.",
+      "kind": "pair",
+      "left": "The mirror in James's comparison",
+      "right": "Exposes forgetfulness in a hearer who does not act"
+    },
+    "review": {
+      "id": "pair-letters-127df52880be61",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both use the mirror to illustrate hearing without doing.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both use the mirror to illustrate hearing without doing."
+  },
+  {
+    "item": {
+      "id": "pair-letters-0516d669100cfc",
+      "factId": "letters-0516d669100cfc",
+      "reference": "James 2:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS02.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "James uses seating in the assembly to expose partiality.",
+      "kind": "pair",
+      "left": "Favoring the finely dressed visitor",
+      "right": "Makes distinctions among believers"
+    },
+    "review": {
+      "id": "pair-letters-0516d669100cfc",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test James's warning against favoring the well-dressed visitor.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test James's warning against favoring the well-dressed visitor."
+  },
+  {
+    "item": {
+      "id": "pair-letters-886621ad5c1083",
+      "factId": "letters-886621ad5c1083",
+      "reference": "James 2:14-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS02.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "James illustrates the emptiness of wishing someone well without supplying needs.",
+      "kind": "pair",
+      "left": "Words without help for a needy believer",
+      "right": "Show faith without works is dead"
+    },
+    "review": {
+      "id": "pair-letters-886621ad5c1083",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both use the needy person's lack of clothing and food to test faith expressed in action.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both use the needy person's lack of clothing and food to test faith expressed in action."
+  },
+  {
+    "item": {
+      "id": "pair-letters-e80f123fd5a112",
+      "factId": "letters-e80f123fd5a112",
+      "reference": "James 2:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS02.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "James connects Abraham's offering of Isaac with faith made complete by works.",
+      "kind": "pair",
+      "left": "Abraham's faith in James's argument",
+      "right": "Worked with his deeds"
+    },
+    "review": {
+      "id": "pair-letters-e80f123fd5a112",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. The existing James 2:21-25 example question already includes Abraham's faith and works.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. The existing James 2:21-25 example question already includes Abraham's faith and works."
+  },
+  {
+    "item": {
+      "id": "pair-letters-e9068da5558749",
+      "factId": "letters-e9068da5558749",
+      "reference": "James 2:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS02.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "James uses Rahab's actions to illustrate living faith.",
+      "kind": "pair",
+      "left": "Rahab's deeds in James's example",
+      "right": "Received the messengers and sent them another way"
+    },
+    "review": {
+      "id": "pair-letters-e9068da5558749",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. The existing James 2:21-25 example question already includes Rahab's actions.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. The existing James 2:21-25 example question already includes Rahab's actions."
+  },
+  {
+    "item": {
+      "id": "pair-letters-00549eb32dde95",
+      "factId": "letters-00549eb32dde95",
+      "reference": "James 3:3-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS03.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "James compares small things with their large effects.",
+      "kind": "pair",
+      "left": "The tongue in James's fire image",
+      "right": "Can set a great forest ablaze"
+    },
+    "review": {
+      "id": "pair-letters-00549eb32dde95",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. The existing question on James's tongue images already covers the destructive fire comparison.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. The existing question on James's tongue images already covers the destructive fire comparison."
+  },
+  {
+    "item": {
+      "id": "pair-letters-cc5b63b17ce4ad",
+      "factId": "letters-cc5b63b17ce4ad",
+      "reference": "James 4:13-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS04.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "James warns against boasting about future business.",
+      "kind": "pair",
+      "left": "Tomorrow in James's merchant example",
+      "right": "Unknown, so plans depend on the Lord's will"
+    },
+    "review": {
+      "id": "pair-letters-cc5b63b17ce4ad",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test James's instruction to condition tomorrow's plans on the Lord's will.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test James's instruction to condition tomorrow's plans on the Lord's will."
+  },
+  {
+    "item": {
+      "id": "pair-letters-e600b0d8819d34",
+      "factId": "letters-e600b0d8819d34",
+      "reference": "1 Peter 2:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE02.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter calls believers to desire pure spiritual milk.",
+      "kind": "pair",
+      "left": "Spiritual milk in Peter's appeal",
+      "right": "Nourishes growth toward salvation"
+    },
+    "review": {
+      "id": "pair-letters-e600b0d8819d34",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both use the newborn and milk comparison for spiritual growth.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both use the newborn and milk comparison for spiritual growth."
+  },
+  {
+    "item": {
+      "id": "pair-letters-aa8310b65dc162",
+      "factId": "letters-aa8310b65dc162",
+      "reference": "1 Peter 4:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE04.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Peter joins hospitality with stewardship of God's varied grace.",
+      "kind": "pair",
+      "left": "Hospitality in Peter's instruction",
+      "right": "Practiced without grumbling"
+    },
+    "review": {
+      "id": "pair-letters-aa8310b65dc162",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test offering hospitality without grumbling.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test offering hospitality without grumbling."
+  },
+  {
+    "item": {
+      "id": "pair-letters-408fabac414c4e",
+      "factId": "letters-408fabac414c4e",
+      "reference": "2 Peter 1:5-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE01.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter urges growth in virtues that make knowledge fruitful.",
+      "kind": "pair",
+      "left": "Knowledge in Peter's sequence of virtues",
+      "right": "Accompanied by self-control and perseverance"
+    },
+    "review": {
+      "id": "pair-letters-408fabac414c4e",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the sequence of knowledge and self-control in Peter's list.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the sequence of knowledge and self-control in Peter's list."
+  },
+  {
+    "item": {
+      "id": "pair-letters-4e19da93571800",
+      "factId": "letters-4e19da93571800",
+      "reference": "2 Peter 2:4-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE02.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Peter cites Noah and Lot while describing judgment and rescue.",
+      "kind": "pair",
+      "left": "Noah in Peter's judgment examples",
+      "right": "Preserved as a preacher of righteousness"
+    },
+    "review": {
+      "id": "pair-letters-4e19da93571800",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test Noah's preservation in Peter's judgment example.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test Noah's preservation in Peter's judgment example."
+  },
+  {
+    "item": {
+      "id": "pair-letters-dbb7353f56f63c",
+      "factId": "letters-dbb7353f56f63c",
+      "reference": "2 Peter 3:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE03.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Peter calls believers to be diligent in peace while awaiting them.",
+      "kind": "pair",
+      "left": "The promised new heavens and earth",
+      "right": "A home of righteousness"
+    },
+    "review": {
+      "id": "pair-letters-dbb7353f56f63c",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the promised new heavens and earth as the dwelling of righteousness.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the promised new heavens and earth as the dwelling of righteousness."
+  },
+  {
+    "item": {
+      "id": "pair-letters-4e6b4a03397032",
+      "factId": "letters-4e6b4a03397032",
+      "reference": "1 John 4:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1JN04.htm",
+      "book": "1 John",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John warns that many false prophets have gone out.",
+      "kind": "pair",
+      "left": "The testing of spirits in John's instruction",
+      "right": "Includes confessing Jesus Christ come in flesh"
+    },
+    "review": {
+      "id": "pair-letters-4e6b4a03397032",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the instruction to test spirits for their confession about Christ.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the instruction to test spirits for their confession about Christ."
+  },
+  {
+    "item": {
+      "id": "pair-letters-f294e0864efc49",
+      "factId": "letters-f294e0864efc49",
+      "reference": "2 John 1:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2JN01.htm",
+      "book": "2 John",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The elder describes love as walking according to God's commandments.",
+      "kind": "pair",
+      "left": "Walking in truth in the elder's joy",
+      "right": "Includes loving one another"
+    },
+    "review": {
+      "id": "pair-letters-f294e0864efc49",
+      "reviewer": "independent-letters-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Both test the command in 2 John to love one another.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Both test the command in 2 John to love one another."
+  }
+]

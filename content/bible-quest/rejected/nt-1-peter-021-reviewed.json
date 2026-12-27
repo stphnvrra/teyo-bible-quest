@@ -1,0 +1,288 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-1836730d81808676",
+      "factId": "1peter-021-1836730d81808676",
+      "reference": "1 Peter 1:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE01.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The preceding verses describe love and joy in Christ even without seeing him.",
+      "type": "multiple_choice",
+      "question": "What outcome of faith does Peter say his readers are receiving?",
+      "options": [
+        "The salvation of their souls",
+        "A place among the prophets",
+        "Deliverance from every trial",
+        "A new earthly inheritance"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1peter-021-1836730d81808676",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The explanation describes the preceding verses but never identifies or explains the salvation of souls requested by this question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation describes the preceding verses but never identifies or explains the salvation of souls requested by this question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-e938ccace717a8e0",
+      "factId": "1peter-021-e938ccace717a8e0",
+      "reference": "1 Peter 1:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE01.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter connects sincere brotherly affection with obedience to the truth through the Spirit.",
+      "type": "fill_blank",
+      "question": "Peter tells readers to love one another fervently from the ____.",
+      "options": [
+        "Only when others first show love",
+        "In public but never in private",
+        "With a focus on outward honor",
+        "Fervently from the heart"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1peter-021-e938ccace717a8e0",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The fill-blank answer repeats words already in the prompt. “From the Fervently from the heart” does not complete the sentence.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The fill-blank answer repeats words already in the prompt. “From the Fervently from the heart” does not complete the sentence."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-fc5d3d0660f28823",
+      "factId": "1peter-021-fc5d3d0660f28823",
+      "reference": "1 Peter 2:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE02.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Peter links the people's calling and identity to proclaiming the excellence of the one who called them.",
+      "type": "fill_blank",
+      "question": "Peter says God's people were called out of darkness to proclaim his ____.",
+      "options": [
+        "To proclaim God's excellence",
+        "To build a new earthly kingdom",
+        "To hide their faith from neighbors",
+        "To replace the prophets"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1peter-021-fc5d3d0660f28823",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The fill-blank answer does not fit the prompt. The blank calls for the excellence being proclaimed, while the selected option repeats the action and cannot complete the sentence.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The fill-blank answer does not fit the prompt. The blank calls for the excellence being proclaimed, while the selected option repeats the action and cannot complete the sentence."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-d084c4b98c628f42",
+      "factId": "1peter-021-d084c4b98c628f42",
+      "reference": "1 Peter 2:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE02.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter addresses readers as foreigners and pilgrims when urging them to abstain from these desires.",
+      "type": "fill_blank",
+      "question": "Peter says fleshly desires wage war against the ____.",
+      "options": [
+        "Fleshly desires",
+        "Good works",
+        "Prayer",
+        "Brotherly love"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1peter-021-d084c4b98c628f42",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The answer is incorrect. WEBP 1 Peter 2:11 says fleshly lusts war against the soul, not against fleshly desires.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer is incorrect. WEBP 1 Peter 2:11 says fleshly lusts war against the soul, not against fleshly desires."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-df987afaf464888c",
+      "factId": "1peter-021-df987afaf464888c",
+      "reference": "1 Peter 3:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE03.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter calls them joint heirs while urging husbands to live with understanding and honor.",
+      "type": "fill_blank",
+      "question": "Peter describes husbands and wives as joint heirs of the grace of ____.",
+      "options": [
+        "The gift of prophecy",
+        "The grace of life",
+        "The office of elder",
+        "The authority of a king"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1peter-021-df987afaf464888c",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The fill-blank answer repeats the phrase already in the prompt. “Grace of The grace of life” does not complete the sentence.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The fill-blank answer repeats the phrase already in the prompt. “Grace of The grace of life” does not complete the sentence."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-7bde64dd1216301e",
+      "factId": "1peter-021-7bde64dd1216301e",
+      "reference": "1 Peter 3:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE03.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The quotation contrasts the Lord's attention to the righteous with his face against those who do evil.",
+      "type": "fill_blank",
+      "question": "The quotation says the Lord's ears are open to the prayer of the ____.",
+      "options": [
+        "Those who do evil",
+        "The righteous",
+        "Only kings",
+        "Only priests"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1peter-021-7bde64dd1216301e",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The selected fill-blank option repeats the article in the prompt, producing “the The righteous.” The options need to fit the sentence.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The selected fill-blank option repeats the article in the prompt, producing “the The righteous.” The options need to fit the sentence."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-512d8cd76614b1a0",
+      "factId": "1peter-021-512d8cd76614b1a0",
+      "reference": "1 Peter 3:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE03.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter describes the righteous one suffering for the unrighteous and being made alive in the Spirit.",
+      "type": "fill_blank",
+      "question": "Peter says Christ suffered once for sins to bring people to ____.",
+      "options": [
+        "To appoint earthly governors",
+        "To end all human work",
+        "To establish a new harvest",
+        "To bring people to God"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1peter-021-512d8cd76614b1a0",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The selected fill-blank option repeats the infinitive already in the prompt, producing “to To bring people to God.”",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The selected fill-blank option repeats the infinitive already in the prompt, producing “to To bring people to God.”"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-ce9a559723523e1e",
+      "factId": "1peter-021-ce9a559723523e1e",
+      "reference": "1 Peter 5:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE05.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter also looks ahead to sharing in the glory that will be revealed.",
+      "type": "fill_blank",
+      "question": "Peter identifies himself to the elders as a fellow elder and a witness of Christ's ____.",
+      "options": [
+        "A priest serving in the temple",
+        "A messenger from the emperor",
+        "A fellow elder and witness of Christ's sufferings",
+        "A governor of the provinces"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1peter-021-ce9a559723523e1e",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The selected fill-blank option repeats the entire identifying phrase instead of supplying “sufferings” after “Christ’s.”",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The selected fill-blank option repeats the entire identifying phrase instead of supplying “sufferings” after “Christ’s.”"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1peter-021-acea16365df2afd2",
+      "factId": "1peter-021-acea16365df2afd2",
+      "reference": "1 Peter 5:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE05.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "First Peter",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter calls elders to serve voluntarily and contrasts dishonest gain with willingness.",
+      "type": "true_false",
+      "question": "Peter tells elders to seek dishonest gain when exercising oversight.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1peter-021-acea16365df2afd2",
+      "reviewer": "independent-1-peter-021-review",
+      "status": "rejected",
+      "reason": "The false statement simply reverses the explicit prohibition of dishonest gain. It is too obvious to provide a useful test of the passage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The false statement simply reverses the explicit prohibition of dishonest gain. It is too obvious to provide a useful test of the passage."
+  }
+]

@@ -22,45 +22,8 @@ import {
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { cn, isValidUsername, validatePassword } from '@/lib/utils';
+import { prepareProfilePicture } from '@/lib/prepare-profile-picture';
 import { BibleIntroduction, JourneyWelcome, BIBLE_TOPICS } from '@/components/game/BibleIntroduction';
-
-const MAX_BYTES = 1024 * 1024; // 1 MB
-
-/**
- * Compresses an image file using HTML5 Canvas to < 1 MB while keeping it sharp (max 512x512).
- */
-async function compressProfileImage(file: File): Promise<{ dataUrl: string; sizeBytes: number }> {
-  const imageBitmap = await createImageBitmap(file);
-  const maxDim = 512;
-  const scale = Math.min(1, maxDim / Math.max(imageBitmap.width, imageBitmap.height));
-  const targetWidth = Math.max(1, Math.round(imageBitmap.width * scale));
-  const targetHeight = Math.max(1, Math.round(imageBitmap.height * scale));
-
-  const canvas = document.createElement('canvas');
-  canvas.width = targetWidth;
-  canvas.height = targetHeight;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) throw new Error('Canvas not supported');
-
-  ctx.imageSmoothingEnabled = true;
-  ctx.imageSmoothingQuality = 'high';
-  ctx.drawImage(imageBitmap, 0, 0, targetWidth, targetHeight);
-  imageBitmap.close();
-
-  let quality = 0.9;
-  let dataUrl = canvas.toDataURL('image/jpeg', quality);
-
-  // Reduce quality step-by-step only if still >= 1 MB
-  while (dataUrl.length * 0.75 >= MAX_BYTES && quality > 0.4) {
-    quality -= 0.1;
-    dataUrl = canvas.toDataURL('image/jpeg', quality);
-  }
-
-  return {
-    dataUrl,
-    sizeBytes: Math.round(dataUrl.length * 0.75),
-  };
-}
 
 export default function RegisterPage() {
   const [destination, setDestination] = useState<string | null>(null);
@@ -125,11 +88,11 @@ export default function RegisterPage() {
     setError(null);
     setCompressing(true);
     try {
-      const { dataUrl, sizeBytes } = await compressProfileImage(file);
+      const { dataUrl, size: sizeBytes } = await prepareProfilePicture(file);
       setAvatarUrl(dataUrl);
       setAvatarSizeKb(Math.max(1, Math.round(sizeBytes / 1024)));
-    } catch {
-      setError('Could not process that image. Please try another photo.');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not process that image. Please try another photo.');
     } finally {
       setCompressing(false);
     }

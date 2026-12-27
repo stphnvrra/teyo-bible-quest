@@ -289,7 +289,6 @@
 .frame[data-results-frame] .headerStats { justify-self: end; }
 .frame[data-results-frame] .levelBadge, .frame[data-results-frame] .xpBadge { border-radius: 8px; }
 .frame[data-results-frame] .header { background: #fffcf5; }
-:global(body:has([data-results-frame])) :global(.quest-atmosphere) { display: none; }
 @media (max-width: 440px) {
   .frame[data-results-frame] .nav { gap: .3rem; }
   .frame[data-results-frame] .header { padding-left: .65rem; padding-right: .65rem; }
@@ -369,3 +368,14 @@
   .frame[data-results-frame] .nav { grid-template-columns: 44px minmax(0, 1fr) auto; }
   .frame[data-results-frame] .back { width: 44px; padding: 0; }
 }
+
+.matchFeedback {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: #fff5d6;
+  color: #17243a;
+  border-left: 3px solid #d9a514;
+  border-radius: 0.5rem;
+  line-height: 1.5;
+}
+.matchFeedback p + p { margin-top: 0.25rem; }

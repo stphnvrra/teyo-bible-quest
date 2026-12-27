@@ -1,0 +1,183 @@
+[
+  {
+    "item": {
+      "id": "pair-psalms-036-03a8d6d64d882331",
+      "factId": "psalms-036-03a8d6d64d882331",
+      "reference": "Psalms 61:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA61.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Biblical poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The closing line joins continuing praise with carrying out the promises made.",
+      "kind": "pair",
+      "left": "The speaker’s daily response to God’s hearing vows",
+      "right": "Fulfilling the vows"
+    },
+    "review": {
+      "id": "pair-psalms-036-03a8d6d64d882331",
+      "reviewer": "coordinator-psalms-036",
+      "status": "rejected",
+      "reason": "The prompt and answer both restate fulfilling vows, without a distinct relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt and answer both restate fulfilling vows, without a distinct relationship."
+  },
+  {
+    "item": {
+      "id": "pair-psalms-036-afa948ab14976b7f",
+      "factId": "psalms-036-afa948ab14976b7f",
+      "reference": "Psalms 63:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA63.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Biblical poetry",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The speaker connects this satisfaction with praising God and remembering him at night.",
+      "kind": "pair",
+      "left": "The food comparison for the soul’s satisfaction",
+      "right": "The richest food"
+    },
+    "review": {
+      "id": "pair-psalms-036-afa948ab14976b7f",
+      "reviewer": "coordinator-psalms-036",
+      "status": "rejected",
+      "reason": "The isolated food comparison adds little context beyond the wording of the verse.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-wisdom-ps-377aeda92ce3a7"
+      ]
+    },
+    "reason": "The isolated food comparison adds little context beyond the wording of the verse."
+  },
+  {
+    "item": {
+      "id": "pair-psalms-036-5b97ad1083382f58",
+      "factId": "psalms-036-5b97ad1083382f58",
+      "reference": "Psalms 73:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA73.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Biblical poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse pairs violence as clothing with pride as a chain around the neck.",
+      "kind": "pair",
+      "left": "The clothing image for violence among the proud",
+      "right": "A garment"
+    },
+    "review": {
+      "id": "pair-psalms-036-5b97ad1083382f58",
+      "reviewer": "coordinator-psalms-036",
+      "status": "rejected",
+      "reason": "The clothing image gives away the answer in the prompt.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The clothing image gives away the answer in the prompt."
+  },
+  {
+    "item": {
+      "id": "pair-psalms-036-c7b548674f99e605",
+      "factId": "psalms-036-c7b548674f99e605",
+      "reference": "Psalms 81:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA81.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Biblical poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise pairs honey from rock with the finest wheat.",
+      "kind": "pair",
+      "left": "The honey in the promise of provision",
+      "right": "Honey from the rock"
+    },
+    "review": {
+      "id": "pair-psalms-036-c7b548674f99e605",
+      "reviewer": "coordinator-psalms-036",
+      "status": "rejected",
+      "reason": "The prompt repeats honey and the answer supplies only its location; the relation adds little beyond the phrase.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The prompt repeats honey and the answer supplies only its location; the relation adds little beyond the phrase."
+  },
+  {
+    "item": {
+      "id": "pair-psalms-036-c791fb3e935c287c",
+      "factId": "psalms-036-c791fb3e935c287c",
+      "reference": "Psalms 85:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA85.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Biblical poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse pairs their meeting with the embrace of righteousness and peace.",
+      "kind": "pair",
+      "left": "The two qualities that meet in the poem",
+      "right": "Mercy and truth"
+    },
+    "review": {
+      "id": "pair-psalms-036-c791fb3e935c287c",
+      "reviewer": "coordinator-psalms-036",
+      "status": "rejected",
+      "reason": "The complementary half of the same meeting-and-embrace image is already tested in the existing Psalm 85:10 question.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-psalms-81be5f7b65e65980"
+      ]
+    },
+    "reason": "The complementary half of the same meeting-and-embrace image is already tested in the existing Psalm 85:10 question."
+  },
+  {
+    "item": {
+      "id": "pair-psalms-036-49effc4acbf18791",
+      "factId": "psalms-036-49effc4acbf18791",
+      "reference": "Psalms 88:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA88.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Biblical poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prayer pictures the speaker in a pit with waves of affliction passing over him.",
+      "kind": "pair",
+      "left": "The place of the speaker’s affliction in the image",
+      "right": "The darkest depths"
+    },
+    "review": {
+      "id": "pair-psalms-036-49effc4acbf18791",
+      "reviewer": "coordinator-psalms-036",
+      "status": "rejected",
+      "reason": "The prompt and answer describe the same generic depths without a distinctive learning task.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt and answer describe the same generic depths without a distinctive learning task."
+  },
+  {
+    "item": {
+      "id": "pair-psalms-036-2965e4f353012185",
+      "factId": "psalms-036-2965e4f353012185",
+      "reference": "Psalms 91:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA91.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Biblical poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise of deliverance pairs the snare with deadly pestilence.",
+      "kind": "pair",
+      "left": "The fowler’s danger in the psalm",
+      "right": "A snare"
+    },
+    "review": {
+      "id": "pair-psalms-036-2965e4f353012185",
+      "reviewer": "coordinator-psalms-036",
+      "status": "rejected",
+      "reason": "The fowler and snare relationship offers little beyond a familiar word association.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The fowler and snare relationship offers little beyond a familiar word association."
+  }
+]

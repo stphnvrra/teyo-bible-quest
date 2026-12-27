@@ -1,0 +1,694 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-9895c6ba588b28fa",
+      "factId": "rev-052-9895c6ba588b28fa",
+      "reference": "Revelation 1:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV01.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John describes the head and hair as white and then gives the fiery comparison for the eyes.",
+      "type": "true_false",
+      "question": "John said the figure's eyes were like white wool.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-9895c6ba588b28fa",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The wool comparison is for the head and hair, 1:14; this repeats the earlier hair/eye distinction in an inversion.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The wool comparison is for the head and hair, 1:14; this repeats the earlier hair/eye distinction in an inversion."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-b5e6b3f507329eef",
+      "factId": "rev-052-b5e6b3f507329eef",
+      "reference": "Revelation 1:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV01.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The description moves from the feet to the voice, which John compares to many waters.",
+      "type": "multiple_choice",
+      "question": "What comparison does John make for the figure's feet?",
+      "options": [
+        "A rainbow like emerald",
+        "Clear crystal like the sea",
+        "White wool like snow",
+        "Burnished brass as if refined in a furnace"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-rev-052-b5e6b3f507329eef",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The burnished-brass feet image repeats the existing description of the same figure in 2:18.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The burnished-brass feet image repeats the existing description of the same figure in 2:18."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-10a7a8d7aa276fb0",
+      "factId": "rev-052-10a7a8d7aa276fb0",
+      "reference": "Revelation 2:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV02.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction distinguishes those who did not hold the teaching from those addressed in the preceding warning.",
+      "type": "multiple_choice",
+      "question": "What additional burden did the speaker place on the rest in Thyatira who did not hold the teaching?",
+      "options": [
+        "They had to leave the city",
+        "None; they were to hold firmly what they had",
+        "They had to take a new teaching",
+        "They had to fast for forty days"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-10a7a8d7aa276fb0",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The response to the faithful repeats the existing instruction to hold firmly until Christ comes, 2:25.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The response to the faithful repeats the existing instruction to hold firmly until Christ comes, 2:25."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-ac55466baab86d7a",
+      "factId": "rev-052-ac55466baab86d7a",
+      "reference": "Revelation 3:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV03.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Remembering is followed by the commands to keep it and repent.",
+      "type": "fill_blank",
+      "question": "The message to Sardis tells it to remember how it received and ____.",
+      "options": [
+        "heard",
+        "ruled",
+        "traveled",
+        "gathered"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-rev-052-ac55466baab86d7a",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The blank is a generic word in a formula; the surrounding instruction can be tested more meaningfully.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank is a generic word in a formula; the surrounding instruction can be tested more meaningfully."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-671d67d2a254ed84",
+      "factId": "rev-052-671d67d2a254ed84",
+      "reference": "Revelation 3:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV03.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker says Philadelphia kept the command to endure and promises to keep it from the hour of testing coming on the world.",
+      "type": "true_false",
+      "question": "The message to Philadelphia says the assembly had refused to keep the command to endure.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-671d67d2a254ed84",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "This is a direct negation of the explicit kept-the-command statement, with little learning value beyond the inversion.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a direct negation of the explicit kept-the-command statement, with little learning value beyond the inversion."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-dd4ad826ccb02368",
+      "factId": "rev-052-dd4ad826ccb02368",
+      "reference": "Revelation 3:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV03.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next verse calls the assembly lukewarm, contrasting its condition with the speaker's wish that it were cold or hot.",
+      "type": "true_false",
+      "question": "The speaker to Laodicea wished the assembly would remain lukewarm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-dd4ad826ccb02368",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The proposed wish is an obvious inversion of the cold-or-hot wish, 3:15, and repeats the existing temperature contrast.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The proposed wish is an obvious inversion of the cold-or-hot wish, 3:15, and repeats the existing temperature contrast."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-1a7e3aaddaff6eb2",
+      "factId": "rev-052-1a7e3aaddaff6eb2",
+      "reference": "Revelation 3:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV03.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker also offers refined gold and eye salve, answering the assembly's claim to need nothing.",
+      "type": "fill_blank",
+      "question": "The counsel to Laodicea connects white garments with covering the shame of its ____.",
+      "options": [
+        "poverty",
+        "silence",
+        "nakedness",
+        "hunger"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-rev-052-1a7e3aaddaff6eb2",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The shame of nakedness is already part of the existing Laodicea condition pair, 3:17-18.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The shame of nakedness is already part of the existing Laodicea condition pair, 3:17-18."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-62d06f37c6492c93",
+      "factId": "rev-052-62d06f37c6492c93",
+      "reference": "Revelation 4:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV04.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Their acclamation of holiness is described as continuing day and night.",
+      "type": "fill_blank",
+      "question": "The living creatures say that the Lord God is the Almighty, who was, is and is to ____.",
+      "options": [
+        "reign",
+        "judge",
+        "come",
+        "return"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-rev-052-62d06f37c6492c93",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The generic blank “come” is a weak test of the recurring description of God.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The generic blank “come” is a weak test of the recurring description of God."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-47e5ba8589daddcc",
+      "factId": "rev-052-47e5ba8589daddcc",
+      "reference": "Revelation 7:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV07.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elder then explains that they came out of great suffering and washed their robes in the Lamb's blood.",
+      "type": "multiple_choice",
+      "question": "How did John answer when an elder asked who the people in white robes were?",
+      "options": [
+        "I saw them come from Patmos",
+        "My lord, you know",
+        "They are the seven angels",
+        "They are the twelve apostles"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-47e5ba8589daddcc",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The response is accurately quoted, 7:14, but the implausible distractors and stock response offer little educational value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The response is accurately quoted, 7:14, but the implausible distractors and stock response offer little educational value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-1d6048389ea75cd1",
+      "factId": "rev-052-1d6048389ea75cd1",
+      "reference": "Revelation 7:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV07.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage places their service before the throne and describes God's tabernacle spread over them.",
+      "type": "fill_blank",
+      "question": "Those in white robes serve God in his temple day and ____.",
+      "options": [
+        "night",
+        "week",
+        "year",
+        "morning"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-rev-052-1d6048389ea75cd1",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The day-and-night blank is a generic completion with little distinctive learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The day-and-night blank is a generic completion with little distinctive learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-cd430512e393f422",
+      "factId": "rev-052-cd430512e393f422",
+      "reference": "Revelation 7:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV07.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The vision promises no more hunger or thirst, and the next verse describes the Lamb leading the multitude to life-giving waters.",
+      "type": "true_false",
+      "question": "The multitude before the throne will continue to hunger and thirst, according to the vision.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-cd430512e393f422",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The statement reverses the explicit promise of no more hunger or thirst, 7:16, without adding a distinct learning task.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The statement reverses the explicit promise of no more hunger or thirst, 7:16, without adding a distinct learning task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-4fa4cec5c8db3825",
+      "factId": "rev-052-4fa4cec5c8db3825",
+      "reference": "Revelation 8:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV08.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The star is named Wormwood; the waters made bitter by it bring death to many who drink them.",
+      "type": "true_false",
+      "question": "The waters affected by Wormwood became sweet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-4fa4cec5c8db3825",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The false sweet-versus-bitter inversion is obvious from the existing Wormwood association, 8:10-11.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The false sweet-versus-bitter inversion is obvious from the existing Wormwood association, 8:10-11."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-da3f09fa0bc9a2d8",
+      "factId": "rev-052-da3f09fa0bc9a2d8",
+      "reference": "Revelation 11:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV11.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song also speaks of the time for the dead to be judged.",
+      "type": "multiple_choice",
+      "question": "Besides the prophets, whom does the elders' song mention as receiving reward?",
+      "options": [
+        "The saints and those who fear God's name, small and great",
+        "Only the twenty-four elders",
+        "Only the kings of the earth",
+        "The merchants of the nations"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-rev-052-da3f09fa0bc9a2d8",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "This tests another part of the same reward-recipient list already tested in the existing 11:18 prophets item.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "This tests another part of the same reward-recipient list already tested in the existing 11:18 prophets item."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-c80ae11fa182de50",
+      "factId": "rev-052-c80ae11fa182de50",
+      "reference": "Revelation 14:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV14.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage says only the 144,000 redeemed from the earth could learn the song.",
+      "type": "fill_blank",
+      "question": "The new song was sung before the throne, the four living creatures and the ____.",
+      "options": [
+        "prophets",
+        "kings",
+        "elders",
+        "nations"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-rev-052-c80ae11fa182de50",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The blank is a low-value list completion about the elders, 14:3.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank is a low-value list completion about the elders, 14:3."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-251ce04bd30b64bf",
+      "factId": "rev-052-251ce04bd30b64bf",
+      "reference": "Revelation 14:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV14.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The same verse says they follow the Lamb wherever he goes.",
+      "type": "fill_blank",
+      "question": "The redeemed are described as first fruits to God and to the ____.",
+      "options": [
+        "elders",
+        "angels",
+        "Lamb",
+        "witnesses"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-rev-052-251ce04bd30b64bf",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The blank asks for the generic title Lamb, with the same figure central to the adjacent existing pair, 14:4.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank asks for the generic title Lamb, with the same figure central to the adjacent existing pair, 14:4."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-a117fc9fa82cf89d",
+      "factId": "rev-052-a117fc9fa82cf89d",
+      "reference": "Revelation 16:8-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV16.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Both accounts describe blasphemy in response to suffering, with no repentance or giving God glory.",
+      "type": "true_false",
+      "question": "Under the fourth and fifth bowls, the people repented of their works and gave God glory.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-a117fc9fa82cf89d",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The false statement simply reverses the repeated lack of repentance, 16:9,11, and combines two accounts imprecisely.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The false statement simply reverses the repeated lack of repentance, 16:9,11, and combines two accounts imprecisely."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-8649c9040d0e9cd3",
+      "factId": "rev-052-8649c9040d0e9cd3",
+      "reference": "Revelation 17:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV17.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The angel says God put it in their hearts to be of one mind.",
+      "type": "fill_blank",
+      "question": "The kings give their kingdom to the beast until the words of ____ should be accomplished.",
+      "options": [
+        "the elders",
+        "the city",
+        "God",
+        "the merchants"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-rev-052-8649c9040d0e9cd3",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The blank “God” repeats the existing explanation of the kings' unity, 17:17, and gives little discrimination.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank “God” repeats the existing explanation of the kings' unity, 17:17, and gives little discrimination."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-f3cd42f01647e180",
+      "factId": "rev-052-f3cd42f01647e180",
+      "reference": "Revelation 18:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV18.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The kings stand far away for fear of her torment as they watch the smoke.",
+      "type": "fill_blank",
+      "question": "The kings lament that Babylon's judgment came in one ____.",
+      "options": [
+        "month",
+        "hour",
+        "year",
+        "day"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-f3cd42f01647e180",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The one-hour blank is a generic completion; the judgment's timing can be tested more substantively.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The one-hour blank is a generic completion; the judgment's timing can be tested more substantively."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-f5c2938c778406eb",
+      "factId": "rev-052-f5c2938c778406eb",
+      "reference": "Revelation 18:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV18.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The lament also says the nations were deceived and the sounds of a wedding would no longer be heard.",
+      "type": "multiple_choice",
+      "question": "What had become of Babylon's merchants in the lament?",
+      "options": [
+        "They were the princes of the earth",
+        "They had become the seven angels",
+        "They had become the twelve apostles",
+        "They were the keepers of the temple"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-rev-052-f5c2938c778406eb",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The wording “had become” implies a change not stated in 18:23, which says the merchants were the princes of the earth.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The wording “had become” implies a change not stated in 18:23, which says the merchants were the princes of the earth."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-3db55522bc747d38",
+      "factId": "rev-052-3db55522bc747d38",
+      "reference": "Revelation 19:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV19.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The angel directs John to worship God and speaks of Jesus' testimony as the Spirit of prophecy.",
+      "type": "multiple_choice",
+      "question": "Why did the angel tell John not to worship him?",
+      "options": [
+        "He was a fellow bondservant with John and the prophets",
+        "The angel had not heard John's testimony",
+        "He had not yet received a crown",
+        "John was expected to worship the elders"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-rev-052-3db55522bc747d38",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The answer adds “the prophets” to 19:10, which says John and his brothers holding Jesus' testimony; it also overlaps the existing angel-worship response.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The answer adds “the prophets” to 19:10, which says John and his brothers holding Jesus' testimony; it also overlaps the existing angel-worship response."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-de991063ec8c74ca",
+      "factId": "rev-052-de991063ec8c74ca",
+      "reference": "Revelation 20:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV20.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage says the second death has no power over them and that they will reign with him for a thousand years.",
+      "type": "fill_blank",
+      "question": "Those in the first resurrection will be priests of God and of ____.",
+      "options": [
+        "David",
+        "Christ",
+        "Moses",
+        "John"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-de991063ec8c74ca",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The generic Christ blank in 20:6 adds little beyond the adjacent existing first-resurrection item.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The generic Christ blank in 20:6 adds little beyond the adjacent existing first-resurrection item."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-rev-052-5199d1732bbea21e",
+      "factId": "rev-052-5199d1732bbea21e",
+      "reference": "Revelation 22:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV22.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse then invites the hearer to say “Come” and offers the water of life freely to the thirsty.",
+      "type": "multiple_choice",
+      "question": "Who is first said to say “Come” in the closing invitation?",
+      "options": [
+        "The four living creatures",
+        "The Spirit and the bride",
+        "The seven elders",
+        "The kings of the earth"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rev-052-5199d1732bbea21e",
+      "reviewer": "independent-revelation-052-review",
+      "status": "rejected",
+      "reason": "The question extracts the first words of the closing invitation already tested in the legacy 22:17 item.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The question extracts the first words of the closing invitation already tested in the legacy 22:17 item."
+  }
+]

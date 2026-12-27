@@ -1,0 +1,160 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-coordinator-ezk-bd27f3aed335",
+      "factId": "quiz-coordinator-ezk-bd27f3aed335",
+      "reference": "Ezekiel 37:11-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK37.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Ezekiel’s visions and signs",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The explanation identifies the bones as the whole house of Israel, which says its hope is lost.",
+      "type": "multiple_choice",
+      "question": "What do the bones in the valley represent according to the explanation given to Ezekiel?",
+      "options": [
+        "The whole house of Israel",
+        "The rulers of Babylon alone",
+        "The priests of Jerusalem",
+        "The twelve tribes of Egypt"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-coordinator-ezk-bd27f3aed335",
+      "reviewer": "independent-final-qa",
+      "status": "rejected",
+      "reason": "Duplicates OT batch 4: Ezekiel 37:11 identifies the dry bones as the whole house of Israel.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-coordinator-dan-32493ea824cf",
+      "factId": "quiz-coordinator-dan-32493ea824cf",
+      "reference": "Daniel 3:19-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN03.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel in Babylon and the visions",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nebuchadnezzar ordered the furnace heated seven times more than usual.",
+      "type": "multiple_choice",
+      "question": "How much hotter did the king order the furnace to be heated?",
+      "options": [
+        "Twice its usual heat",
+        "Three times its usual heat",
+        "Ten times its usual heat",
+        "Seven times its usual heat"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-coordinator-dan-32493ea824cf",
+      "reviewer": "independent-final-qa",
+      "status": "rejected",
+      "reason": "Duplicates OT batch 8: the king ordered the furnace heated seven times more than usual.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-coordinator-ezk-15d0774d3396",
+      "factId": "pair-coordinator-ezk-15d0774d3396",
+      "reference": "Ezekiel 34:11-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK34.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Ezekiel’s visions and signs",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD promises to seek out the scattered sheep and bring them into their own land.",
+      "left": "The scattered sheep in Ezekiel’s image",
+      "right": "Gathered from the countries"
+    },
+    "review": {
+      "id": "pair-coordinator-ezk-15d0774d3396",
+      "reviewer": "independent-final-qa",
+      "status": "rejected",
+      "reason": "Repeats the quiz in this batch asking what the LORD will do for the scattered sheep.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-coordinator-dan-9020eb5d155d",
+      "factId": "pair-coordinator-dan-9020eb5d155d",
+      "reference": "Daniel 1:3-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN01.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel in Babylon and the visions",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king appointed three years of preparation before the youths stood before him.",
+      "left": "The length of the court training",
+      "right": "Three years"
+    },
+    "review": {
+      "id": "pair-coordinator-dan-9020eb5d155d",
+      "reviewer": "independent-final-qa",
+      "status": "rejected",
+      "reason": "Duplicates OT batch 2: the palace youths underwent three years of training.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-coordinator-dan-247a63a22ec2",
+      "factId": "pair-coordinator-dan-247a63a22ec2",
+      "reference": "Daniel 1:8-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN01.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel in Babylon and the visions",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel asked the steward to give the youths vegetables and water for the test.",
+      "left": "Daniel’s requested test diet",
+      "right": "Vegetables and water"
+    },
+    "review": {
+      "id": "pair-coordinator-dan-247a63a22ec2",
+      "reviewer": "independent-final-qa",
+      "status": "rejected",
+      "reason": "Duplicates OT batch 2: Daniel requested vegetables and water for the ten-day test.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-coordinator-dan-7fc0c73f7111",
+      "factId": "pair-coordinator-dan-7fc0c73f7111",
+      "reference": "Daniel 6:16-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN06.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel in Babylon and the visions",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says the stone was sealed with the signets of the king and his lords.",
+      "left": "The stone over the lions’ den",
+      "right": "Sealed with the king’s and lords’ signets"
+    },
+    "review": {
+      "id": "pair-coordinator-dan-7fc0c73f7111",
+      "reviewer": "independent-final-qa",
+      "status": "rejected",
+      "reason": "Duplicates OT batch 6: a stone was sealed with signets over the lions’ den.",
+      "duplicateCheck": "duplicate"
+    }
+  }
+]

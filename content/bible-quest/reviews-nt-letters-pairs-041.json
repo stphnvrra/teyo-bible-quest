@@ -1,0 +1,834 @@
+[
+  {
+    "id": "pair-nt-letters-041-4c8df85ef12a68c8",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John says the witnesses proclaim what they have seen and heard so readers may share their fellowship. (WEBP, 1 John 1:2-3).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-9343b597f8a6f243",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John connects the written testimony with the joy of those sharing fellowship. (WEBP, 1 John 1:4).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-ee8b45c5e952995b",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John introduces the light image before testing claims of fellowship against conduct. (WEBP, 1 John 1:5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-7daccc75c24133d2",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John says someone claiming fellowship while walking in darkness lies. (WEBP, 1 John 1:6).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-b8170fadc8fca550",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John links walking in the light with fellowship with one another and cleansing. (WEBP, 1 John 1:7).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-0be229c9a8b663f4",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John extends the statement beyond the immediate community. (WEBP, 1 John 2:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-6fd0b9995424e8f0",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks about knowing God by obedience; this asks what is perfected.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-1jn-d0ebe7dddf7c"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-6037857bfab4b6be",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item tests knowing God by obedience; this asks for Christ\u2019s pattern of walking.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-1jn-d0ebe7dddf7c"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-f3eb1f9a212ba9fd",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John addresses several groups in a series of personal assurances. (WEBP, 1 John 2:12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-2c8b425b4c344eb6",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John distinguishes the fathers' knowledge from his statements to the young men and children. (WEBP, 1 John 2:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-270779e41e956b91",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John joins the abiding word with their overcoming the evil one. (WEBP, 1 John 2:14).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-5378933b89dcc444",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item tests the world\u2019s passing; this asks for the three expressions listed.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-1-john-2-15-17-d5c1f0d329"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-f5c401be2db5fd66",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks what passes away; this asks who remains.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-1-john-2-15-17-d5c1f0d329"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-68d76db659885c62",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John distinguishes the expected antichrist from the many already present. (WEBP, 1 John 2:18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-313f7716f1c18af2",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John reasons that if they had belonged they would have remained. (WEBP, 1 John 2:19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-7832bfec772937e1",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John connects the anointing with their knowledge. (WEBP, 1 John 2:20).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-b293bfd2b4953f4e",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John says the message heard from the beginning should remain in readers. (WEBP, 1 John 2:25).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-4f6f3a8a1cb907fc",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John connects abiding with boldness when Christ appears. (WEBP, 1 John 2:28).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-7fb328519d034fab",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John relates doing righteousness to the righteous character of the one who gives birth. (WEBP, 1 John 2:29).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-ff42fb4ca51db77e",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John distinguishes present identity as God's children from what will later be revealed. (WEBP, 1 John 3:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1ed83f56c4d55b01",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John places this response after describing future likeness to Christ. (WEBP, 1 John 3:3).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-f2723293a44da7f1",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John includes love for a brother alongside righteous conduct. (WEBP, 1 John 3:10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-c4395d9a433ea211",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item concerns Cain\u2019s deeds; this asks what indicates passing from death to life.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-1jn-4c273f0e15aa"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-abedff8ea32e3a46",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John connects confidence in asking with obedience in the preceding verse. (WEBP, 1 John 3:22).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-0eb04f9eba8af045",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John places belief in the Son's name together with mutual love. (WEBP, 1 John 3:23).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-f3f72b1dba9f231e",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks what to do with spirits; this identifies the confession.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-1jn-26040e0e5fe5"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-94a8dba011cfa661",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John presents the sending of God's only born Son as revealing God's love. (WEBP, 1 John 4:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-18c9ab9ee8d126cc",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John says no one has seen God, yet God remains in those who love one another. (WEBP, 1 John 4:12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1e28c3792acef828",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John describes mutual abiding in God and the person who confesses the Son. (WEBP, 1 John 4:15).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-5be18b6ee4d27248",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John places this mutual abiding alongside his statement that God is love. (WEBP, 1 John 4:16).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-69c975010b814aab",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John contrasts receiving God's testimony with making God a liar by not believing it. (WEBP, 1 John 5:10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-516265cc1e6624dc",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John also calls readers to continue believing in the Son's name. (WEBP, 1 John 5:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-9d3526b6b3c07f25",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John distinguishes sin not leading to death from sin leading to death. (WEBP, 1 John 5:16).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-e0b564b262affa55",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "John distinguishes this protection from the world lying in the evil one's power. (WEBP, 1 John 5:18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-bcf179ef909b3c34",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul includes thrones, dominions, principalities and powers. (WEBP, Colossians 1:16).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-75f17999a703b1a9",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul places Christ before all things and describes their coherence in him. (WEBP, Colossians 1:17).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1ba9da6fb72ad342",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item concerns former alienation; this asks the purpose of reconciliation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-6f57738c10abf1"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-3619e6cec8f95e2f",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul urges them to continue grounded and steadfast in faith. (WEBP, Colossians 1:23).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-3705ec318828df7e",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier pair asks about stewardship; this identifies the body for whose sake Paul suffers.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-53055363464716"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-7959bca077ccf64f",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item names the mystery\u2019s content; this asks how its disclosure changed.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-b3790ffe5834"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-8170bca94019c8b3",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks how believers should walk; this asks for the accompanying thanksgiving.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-9263ae24e7c3"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-e6fbd3517cc149c6",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul describes it in terms of putting off the body of the sins of the flesh. (WEBP, Colossians 2:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-8f4fd62d25d59826",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul notes that the things governed by these rules perish with use. (WEBP, Colossians 2:20-22).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-3e8a2ea17faf6043",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier question asks what to seek; this asks where Christ is seated.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "legacy:new-testament.json:67ec8765-b812-412e-ad04-3aa947db0b6d"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-7aff9cc0bdabb295",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks where to set the mind; this asks what happens when Christ is revealed.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-73ed9f0eb027"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-2fbd322b8cadb131",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul includes Greek and Jew, circumcised and uncircumcised, and bound and free. (WEBP, Colossians 3:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1561be428356e42b",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul calls husbands to love their wives in the same instruction. (WEBP, Colossians 3:18-19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-16389b11f8fc8404",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul addresses children before giving fathers a separate instruction. (WEBP, Colossians 3:20).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-4b250f5dded18fef",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul says they serve the Lord Christ in their work. (WEBP, Colossians 3:24).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-c6588f2694adf519",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul says the wrongdoer will receive back for the wrong done. (WEBP, Colossians 3:25).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-9d3ff5c7c58e8657",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul urges steadfast prayer with watchfulness and thanksgiving. (WEBP, Colossians 4:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-3d4a3a3340723794",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul asks for an open door for the word while in bonds. (WEBP, Colossians 4:4).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-32db655e39871eb0",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul says these coworkers have been a comfort to him. (WEBP, Colossians 4:10-11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-0ef35b81185f2926",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul asks the community to pass on this charge to Archippus. (WEBP, Colossians 4:17).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-f04f62605b0b7919",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul adds this greeting in his own hand. (WEBP, Colossians 4:18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-7e59e283fd065b3e",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier pair asks what the person forgets; this asks about limited sight.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-6d0e91b1d963f4"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-a3d40baf5aa18161",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter connects this entrance with the preceding call to make calling and election sure. (WEBP, 2 Peter 1:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-fbd36325489b8cd4",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter uses the tent image for his present life before his departure. (WEBP, 2 Peter 1:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-d1094581dfedf1fe",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter describes the putting off of his tent as coming swiftly. (WEBP, 2 Peter 1:14).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-a6c77601f3733bff",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks where the voice was heard; this asks the basis of the testimony.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-2pe-66c73a87d391"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-fd3dba60dbb96adb",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter says Noah was preserved with seven others. (WEBP, 2 Peter 2:5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-4e0c3b8e050a141c",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter draws this conclusion from the preceding examples of judgment and rescue. (WEBP, 2 Peter 2:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1cec66743e71671f",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter describes false teachers as following Balaam's way. (WEBP, 2 Peter 2:15).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-594f1bac2b171ad4",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter says the teachers use such speech to draw people toward bodily desires. (WEBP, 2 Peter 2:18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-2044c4144842077d",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter contrasts the teachers' promise of freedom with their own corruption. (WEBP, 2 Peter 2:19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-9cfdddebfeca518b",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter recalls creation before describing the flood that overwhelmed the former world. (WEBP, 2 Peter 3:5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-516ec2dba6d01a32",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter contrasts the present world's reservation with the earlier world overwhelmed by water. (WEBP, 2 Peter 3:7).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-9ef7b2c4f0faa6e9",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter draws a practical question from his description of the world's coming change. (WEBP, 2 Peter 3:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-390dcebcea5648db",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter connects the Lord's patience with salvation and refers to Paul's letters. (WEBP, 2 Peter 3:15).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-f8611a9112613d99",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item identifies the writings twisted; this asks what difficulty Peter notes.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-04e0588ecaa5"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-04077ec425b639f2",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter urges vigilance because the readers already know the warning. (WEBP, 2 Peter 3:17).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-8238a32457979034",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James places this encouragement beside the warning about the rich person's fading prosperity. (WEBP, James 1:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-85f28d672c2816f6",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James denies that God tempts people with evil and locates enticement in desire. (WEBP, James 1:14).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-86efc25ee13b00f3",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James describes desire conceiving, giving birth to sin, and mature sin producing death. (WEBP, James 1:15).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-870c2213292c65a5",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James gives this reason for being slow to anger. (WEBP, James 1:20).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-9a944c7481f500d3",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James uses two commandments to illustrate the unity of the law. (WEBP, James 2:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-7e31d8f9090aa5d6",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James contrasts showing faith without works with demonstrating it through action. (WEBP, James 2:18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-4368388ef38ca2d7",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James compares the tongue's small size and great effects with the spread of fire. (WEBP, James 3:5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-fc9174e15f59f43f",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The legacy all-of-the-above item is broad; this specifically contrasts the taming of animals with the tongue.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "legacy:new-testament.json:b6d4b4c3-5e62-4b45-baea-fbdde96014ed"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-8d49de1c29871eae",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James addresses sinners and the double-minded in this appeal. (WEBP, James 4:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-a27d024774b2b9eb",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James describes corrupted riches and damaged garments before speaking of corroded metals. (WEBP, James 5:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-9d13509e2b7e49ac",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James links the prayer of faith with raising the sick person and mentions forgiveness. (WEBP, James 5:15).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-c4e963b0e490cb36",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "James stresses that Elijah had a nature like ours and prayed again for rain. (WEBP, James 5:17-18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-eb51da3a0314e584",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The legacy question identifies the recipients generally; this asks for the named regions.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "legacy:new-testament.json:88c48237-b739-4a0c-9394-10c744eae815"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-c30e25da08227210",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item identifies the Spirit; this asks the stated purpose of sanctification.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-a0ab2a812ee1"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-dceef246fefa8775",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter connects obedience through the Spirit with sincere brotherly affection. (WEBP, 1 Peter 1:22).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-d54d656a190c5c02",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter describes believers as living stones built into a spiritual house, with sacrifices acceptable through Christ. (WEBP, 1 Peter 2:5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-8c3fe4d37219cf46",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks the name of the priesthood; this asks why the people were called.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-1pe-9fb7e0639598"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-8ead149e7876a4aa",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter urges his readers, as foreigners and pilgrims, to abstain from these desires. (WEBP, 1 Peter 2:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-18c1085dfaa27fec",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier question asks how husbands should live; this identifies the shared inheritance.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-1peter-021-49ca56305f5dfe0d"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-3748f9737019ad04",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The quotation contrasts this attention with the Lord's face against those who do evil. (WEBP, 1 Peter 3:12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1a793061ab4d8938",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter describes the righteous Christ suffering once for the unrighteous. (WEBP, 1 Peter 3:18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-b5843a162ca5795b",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter pairs this instruction with serving by the strength God supplies. (WEBP, 1 Peter 4:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-2a7b334e0d899643",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter also speaks of sharing in the glory to be revealed. (WEBP, 1 Peter 5:1).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-ed1c6157b7dd1150",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Peter passes on a greeting from one who is in Babylon and chosen together with the readers. (WEBP, 1 Peter 5:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-114bae1126e25eeb",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul says God witnesses his conduct and that the missionaries did not seek praise from people. (WEBP, 1 Thessalonians 2:5-6).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-b2422aa573b73ebf",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul reminds them that they already knew suffering had been foretold. (WEBP, 1 Thessalonians 3:4).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-12e4640eda412fed",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul expresses relief and joy over their steadfastness. (WEBP, 1 Thessalonians 3:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1425f79703ee280c",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul says rejecting the instruction means rejecting God, who gives his Holy Spirit. (WEBP, 1 Thessalonians 4:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1a2da5571977e93f",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks what to do with the hands; this identifies who teaches mutual love.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-1-thessalonians-4-9-12-c1fdc6edb3"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-64aeae9106d39ae1",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks about working with the hands; this asks for the two additional aims.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-1-thessalonians-4-9-12-c1fdc6edb3"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-f28e3f7c68d79a64",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul contrasts the readers' situation with his image of a thief in the night. (WEBP, 1 Thessalonians 5:4).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-5fabee205a9c6d0d",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul distinguishes this response from admonishing the disorderly and supporting the weak. (WEBP, 1 Thessalonians 5:14).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-e2b2c32fe0aa4089",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul places this instruction after urging readers to test things and hold to what is good. (WEBP, 1 Thessalonians 5:22).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-305aeb5f68c07380",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul grounds the assurance in God's faithfulness after praying for the readers to be kept blameless. (WEBP, 1 Thessalonians 5:24).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-1bf29a09970f2619",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul asks for prayer before requesting a greeting and the reading of the letter. (WEBP, 1 Thessalonians 5:25).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-106b8077db85a9a7",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul solemnly requests that the letter be read to the whole community. (WEBP, 1 Thessalonians 5:27).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-nt-letters-041-d4f0057211bded17",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "The earlier item asks how the message was received; this asks what the word does in believers.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-1th-acbcf87879c2"
+    ]
+  },
+  {
+    "id": "pair-nt-letters-041-3e9077c950c5f099",
+    "reviewer": "independent-nt-letters-pairs-041-review",
+    "status": "approved",
+    "reason": "Paul specifies conduct contrary to the tradition received from the missionaries and later urges admonition as a brother. (WEBP, 2 Thessalonians 3:6).",
+    "duplicateCheck": "distinct"
+  }
+]

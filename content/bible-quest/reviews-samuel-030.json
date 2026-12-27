@@ -1,0 +1,105 @@
+[
+  {
+    "id": "pair-samuel-030-f75aad7645d874cd",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "David calls the daughters of Israel to weep for Saul, recalling the clothing he provided. The prior item asks about ornaments.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-4557b681bb076d91"
+    ]
+  },
+  {
+    "id": "pair-samuel-030-6d2981b7e1dd7064",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "The firstborn in the Hebron list is Amnon, 3:2. The prior item asks his mother.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-1aea24f311bb0d28"
+    ]
+  },
+  {
+    "id": "pair-samuel-030-7626022ce4ce6d52",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "Rizpah is identified as Saul’s concubine and Aiah’s daughter in 3:7.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-samuel-030-5462805a9a8cce56",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "David followed the bier and wept at the grave in 3:31–32. The prior item asks where he wept.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-aa445886adace9ea"
+    ]
+  },
+  {
+    "id": "pair-samuel-030-bd66dca7927e705d",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "Mephibosheth was five when the news arrived and his nurse fled, 4:4.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-samuel-030-8743ad101800d180",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "The account identifies Rechab and Baanah as sons of Rimmon the Beerothite, 4:2.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-samuel-030-3994d3f9b6887dee",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "The elders and David made their covenant in Hebron before the LORD, 5:3.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-samuel-030-af5acbb30f667d29",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "The Jerusalem portion of David’s reign lasted thirty-three years, 5:5.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-samuel-030-43b52c95e643ef7f",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "Nathan and Solomon appear in the list of children born to David in Jerusalem, 5:14.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-samuel-030-81d581e196c5b1dc",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "David asks the LORD to confirm the word concerning his house and magnify his name, 7:25–26.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-samuel-030-84f23df86a0d7a6b",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "Joram brought silver, gold and bronze vessels; David dedicated them to the LORD, 8:10–11. The parallel item asks who was sent.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-chronicles-016-0bc6e0cd062062cc"
+    ]
+  },
+  {
+    "id": "pair-samuel-030-7024c464b0ce03ba",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "Bathsheba is identified as Eliam’s daughter and Uriah’s wife in 11:3.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-samuel-030-b1a16669438a3b37",
+    "reviewer": "independent-samuel-030-review",
+    "status": "approved",
+    "reason": "Uriah contrasts the ark and Israel’s forces staying in tents with returning to his own house, 11:11.",
+    "duplicateCheck": "distinct"
+  }
+]

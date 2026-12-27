@@ -1,0 +1,142 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-acts-037-3cd41a5590c2d56b",
+      "factId": "acts-037-3cd41a5590c2d56b",
+      "reference": "Acts 25:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT25.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After conferring with the council, Festus answered that Paul would go to Caesar.",
+      "type": "true_false",
+      "question": "Festus conferred with his council before telling Paul he would go to Caesar.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-acts-037-3cd41a5590c2d56b",
+      "reviewer": "coordinator-acts-037",
+      "status": "rejected",
+      "reason": "Repeats the existing appeal-to-Caesar outcome with little additional learning.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-25-8-12-2cc92a2ae4"
+      ]
+    },
+    "reason": "Repeats the existing appeal-to-Caesar outcome with little additional learning."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-acts-037-4088eaffc6e39ec8",
+      "factId": "acts-037-4088eaffc6e39ec8",
+      "reference": "Acts 24:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT24.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Felix became terrified and said he would summon Paul again when it was convenient.",
+      "type": "multiple_choice",
+      "question": "How did Felix respond when Paul reasoned about righteousness, self-control and judgment?",
+      "options": [
+        "He was frightened and dismissed Paul for the time",
+        "He released Paul immediately",
+        "He asked Paul to sail for Rome",
+        "He summoned the council to hear the case"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-acts-037-4088eaffc6e39ec8",
+      "reviewer": "coordinator-acts-037",
+      "status": "rejected",
+      "reason": "Repeats the existing Felix reaction and subjects of Paul’s address.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-3c558153e2a131b9",
+        "pair-nt-acts-24-22-27-398a785faf",
+        "pair-acts-013-7359d63bfaf0912b"
+      ]
+    },
+    "reason": "Repeats the existing Felix reaction and subjects of Paul’s address."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-acts-037-ff4cafa3fa83a957",
+      "factId": "acts-037-ff4cafa3fa83a957",
+      "reference": "Acts 26:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT26.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the Christ would suffer and, by resurrection, be first to proclaim light to the people and the Gentiles.",
+      "type": "multiple_choice",
+      "question": "How did Paul connect the Christ's resurrection with his message?",
+      "options": [
+        "The Christ would end all need for testimony",
+        "The Christ would become a Roman governor",
+        "The Christ would keep the message within Jerusalem",
+        "The Christ would proclaim light to the people and the Gentiles"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-acts-037-ff4cafa3fa83a957",
+      "reviewer": "coordinator-acts-037",
+      "status": "rejected",
+      "reason": "Repeats item 34 on the Christ proclaiming light through resurrection.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-26-19-23-345266b43a"
+      ]
+    },
+    "reason": "Repeats item 34 on the Christ proclaiming light through resurrection."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-acts-037-fc5fef602bdbf848",
+      "factId": "acts-037-fc5fef602bdbf848",
+      "reference": "Acts 27:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT27.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul reports that the angel told him he must stand before Caesar and that God had granted him all who sailed with him.",
+      "type": "multiple_choice",
+      "question": "What did the angel say God had granted Paul in addition to his appearance before Caesar?",
+      "options": [
+        "Everyone sailing with him",
+        "A new ship for the journey",
+        "A pardon written by Agrippa",
+        "Permission to remain in Crete"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-acts-037-fc5fef602bdbf848",
+      "reviewer": "coordinator-acts-037",
+      "status": "rejected",
+      "reason": "Repeats the existing assurance that all aboard would survive.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-acts-013-8c2537d9675ea095"
+      ]
+    },
+    "reason": "Repeats the existing assurance that all aboard would survive."
+  }
+]

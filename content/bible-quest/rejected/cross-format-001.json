@@ -1,0 +1,40 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-infra-hosea-0f7c913ad7c0",
+      "factId": "prophetic-0f7c913ad7c0",
+      "reference": "Hosea 1:3",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hosea 1 identifies Gomer, whom Hosea married, as Diblaim's daughter.",
+      "left": "Gomer",
+      "right": "Daughter of Diblaim"
+    },
+    "reason": "Repeats an existing learning fact in another item.",
+    "status": "rejected"
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-infra-micah-d120227ffa01",
+      "factId": "prophetic-d120227ffa01",
+      "reference": "Micah 6:4",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD's speech in Micah names Moses, Aaron and Miriam as sent before the people.",
+      "left": "The three leaders named in the exodus reminder",
+      "right": "Moses, Aaron and Miriam"
+    },
+    "reason": "Repeats an existing learning fact in another item.",
+    "status": "rejected"
+  }
+]

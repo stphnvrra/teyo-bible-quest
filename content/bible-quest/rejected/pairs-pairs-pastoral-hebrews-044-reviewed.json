@@ -1,0 +1,494 @@
+[
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-563eea56ea0ed16a",
+      "factId": "pastoral-hebrews-044-563eea56ea0ed16a",
+      "reference": "2 Timothy 3:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI03.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects these uses with Scripture's divine inspiration.",
+      "kind": "pair",
+      "left": "The uses of Scripture in Paul's list",
+      "right": "Teaching, reproof, correction and instruction in righteousness"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-563eea56ea0ed16a",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The legacy Scripture question already lists teaching, reproof, correction and training.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:5dc31cf8-5fd2-40e2-baa5-e0cda9fe6e57"
+      ]
+    },
+    "reason": "The legacy Scripture question already lists teaching, reproof, correction and training."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-c4ee115db07628be",
+      "factId": "pastoral-hebrews-044-c4ee115db07628be",
+      "reference": "2 Timothy 4:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI04.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul says they turn from sound teaching and turn toward fables.",
+      "kind": "pair",
+      "left": "The motive behind the teachers gathered by people with itching ears",
+      "right": "Their own desires"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-c4ee115db07628be",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The phrase \u201cmotive behind the teachers\u201d can refer to the teachers themselves, while the verse describes the desires of those gathering them.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The phrase \u201cmotive behind the teachers\u201d can refer to the teachers themselves, while the verse describes the desires of those gathering them."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-e1f4b6b7212011f9",
+      "factId": "pastoral-hebrews-044-e1f4b6b7212011f9",
+      "reference": "2 Timothy 4:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI04.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul also charges Timothy to do the work of an evangelist.",
+      "kind": "pair",
+      "left": "The response urged alongside fulfilling Timothy's ministry",
+      "right": "Be sober and endure hardship"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-e1f4b6b7212011f9",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The broad prompt does not distinguish sober endurance from the other instructions alongside fulfilling the ministry, including evangelism.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The broad prompt does not distinguish sober endurance from the other instructions alongside fulfilling the ministry, including evangelism."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-c2262b4978255d3d",
+      "factId": "pastoral-hebrews-044-c2262b4978255d3d",
+      "reference": "2 Timothy 4:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI04.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul reports sending Tychicus there after asking Timothy to bring Mark.",
+      "kind": "pair",
+      "left": "The destination of Tychicus in Paul's closing news",
+      "right": "Ephesus"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-c2262b4978255d3d",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "Tychicus being sent to Ephesus is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-d67fa66a5248c3"
+      ]
+    },
+    "reason": "Tychicus being sent to Ephesus is already paired."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-0cbe16fd4a8b5193",
+      "factId": "pastoral-hebrews-044-0cbe16fd4a8b5193",
+      "reference": "Titus 1:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT01.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul also names blameless conduct and the character of the household.",
+      "kind": "pair",
+      "left": "The marital qualification in Paul's description of an elder",
+      "right": "The husband of one wife"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-0cbe16fd4a8b5193",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The same marital qualification is already included in the overseer list in 1 Timothy 3:1\u20137.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:1e988e05-bbcc-461b-a9e9-0ea8508d09d8"
+      ]
+    },
+    "reason": "The same marital qualification is already included in the overseer list in 1 Timothy 3:1\u20137."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-7379a870c2899ced",
+      "factId": "pastoral-hebrews-044-7379a870c2899ced",
+      "reference": "Titus 2:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT02.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects this outcome with teaching that cannot be condemned.",
+      "kind": "pair",
+      "left": "The hoped-for response of an opponent to sound speech",
+      "right": "Being ashamed, with no evil to say about them"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-7379a870c2899ced",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The existing pair already links sound speech to leaving opponents without a valid accusation.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-026-7d83f99a625dc4f4"
+      ]
+    },
+    "reason": "The existing pair already links sound speech to leaving opponents without a valid accusation."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-7b29f07dd2d1d62b",
+      "factId": "pastoral-hebrews-044-7b29f07dd2d1d62b",
+      "reference": "Titus 2:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT02.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul also tells Titus to let no one despise him.",
+      "kind": "pair",
+      "left": "The authority Titus should use in exhorting and reproving",
+      "right": "All authority"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-7b29f07dd2d1d62b",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The prompt repeats the answer\u2019s key word and tests little beyond the wording of the verse.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt repeats the answer\u2019s key word and tests little beyond the wording of the verse."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-010d063c1f23452f",
+      "factId": "pastoral-hebrews-044-010d063c1f23452f",
+      "reference": "Titus 3:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT03.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul pairs humility with gentleness and avoiding contentious or evil speech.",
+      "kind": "pair",
+      "left": "The scope of the humility urged in Paul's reminder",
+      "right": "Toward all people"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-010d063c1f23452f",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The existing item explicitly tests humility and gentleness toward all people.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-tit-e570dc19079b"
+      ]
+    },
+    "reason": "The existing item explicitly tests humility and gentleness toward all people."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-6cf2d3567e8be08a",
+      "factId": "pastoral-hebrews-044-6cf2d3567e8be08a",
+      "reference": "Hebrews 1:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB01.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The description also calls the Son the radiance of God's glory.",
+      "kind": "pair",
+      "left": "The Son's relation to God's substance in Hebrews' opening",
+      "right": "The very image of his substance"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-6cf2d3567e8be08a",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The legacy question already identifies the Son as the exact imprint of God\u2019s nature.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:5d7db1b1-f2e9-4232-8b34-06f14e86d884"
+      ]
+    },
+    "reason": "The legacy question already identifies the Son as the exact imprint of God\u2019s nature."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-200bbbaf32e15882",
+      "factId": "pastoral-hebrews-044-200bbbaf32e15882",
+      "reference": "Hebrews 4:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB04.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The writer argues that the invitation came long after the earlier wilderness events.",
+      "kind": "pair",
+      "left": "The speaker through whom the later invitation called today is given",
+      "right": "David"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-200bbbaf32e15882",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The existing prompt already identifies David as the speaker of the later invitation.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-004-4db955e03b02"
+      ]
+    },
+    "reason": "The existing prompt already identifies David as the speaker of the later invitation."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-52b3e2b0de0dda4a",
+      "factId": "pastoral-hebrews-044-52b3e2b0de0dda4a",
+      "reference": "Hebrews 6:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB06.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The writer says God added an oath to show the unchangeable nature of his counsel.",
+      "kind": "pair",
+      "left": "The two unchangeable assurances in the account of God's promise",
+      "right": "His promise and his oath"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-52b3e2b0de0dda4a",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "Verse 18 refers to two immutable things without naming them; the reference should include verse 17 for the promise and oath.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Verse 18 refers to two immutable things without naming them; the reference should include verse 17 for the promise and oath."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-a0c41a300b7c4c05",
+      "factId": "pastoral-hebrews-044-a0c41a300b7c4c05",
+      "reference": "Hebrews 8:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB08.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The writer connects Christ's more excellent ministry with his mediation of the better covenant.",
+      "kind": "pair",
+      "left": "What makes the covenant mediated by Christ better in the argument",
+      "right": "Better promises"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-a0c41a300b7c4c05",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The existing covenant question already includes better promises.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:37f5f5fa-b9dc-4f7c-a9f0-cdc5affd9bd8"
+      ]
+    },
+    "reason": "The existing covenant question already includes better promises."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-56cfd72a29477182",
+      "factId": "pastoral-hebrews-044-56cfd72a29477182",
+      "reference": "Hebrews 9:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB09.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The writer also names Aaron's budding rod and the covenant tablets.",
+      "kind": "pair",
+      "left": "The contents of the golden pot in the ark's description",
+      "right": "Manna"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-56cfd72a29477182",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The existing question already names manna among the ark\u2019s contents.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:old-testament.json:c6a9c8f7-2a31-422f-bc7b-7bfbef2e5bea"
+      ]
+    },
+    "reason": "The existing question already names manna among the ark\u2019s contents."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-ecfa0ae70e0122dc",
+      "factId": "pastoral-hebrews-044-ecfa0ae70e0122dc",
+      "reference": "Hebrews 9:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB09.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer recounts the sprinkling of the book and the people before describing the tabernacle's vessels.",
+      "kind": "pair",
+      "left": "Moses' declaration when sprinkling the covenant book and people",
+      "right": "This is the blood of the covenant God commanded"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-ecfa0ae70e0122dc",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The Exodus item tests the same covenant-blood declaration by Moses.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-exodus-042-2595059ac81edce7"
+      ]
+    },
+    "reason": "The Exodus item tests the same covenant-blood declaration by Moses."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-68592c4a2938751e",
+      "factId": "pastoral-hebrews-044-68592c4a2938751e",
+      "reference": "Hebrews 11:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB11.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer says pleasing God is impossible without faith.",
+      "kind": "pair",
+      "left": "The two beliefs required of one who comes to God",
+      "right": "That God exists and rewards those who seek him"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-68592c4a2938751e",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The existing item asks about belief in God as rewarder in this same sentence.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-004-b255b07548ae"
+      ]
+    },
+    "reason": "The existing item asks about belief in God as rewarder in this same sentence."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-09ecdbbfa1c702e6",
+      "factId": "pastoral-hebrews-044-09ecdbbfa1c702e6",
+      "reference": "Hebrews 12:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB12.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer compares God's discipline with a father's care for his children.",
+      "kind": "pair",
+      "left": "The absence of discipline in the writer's family analogy",
+      "right": "Not being treated as a child"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-09ecdbbfa1c702e6",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The existing item already connects being God\u2019s children with discipline; this repeats the relationship in reverse.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:15299982-9219-492c-96c0-24a582ba6eba"
+      ]
+    },
+    "reason": "The existing item already connects being God\u2019s children with discipline; this repeats the relationship in reverse."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-09837dde3136e2c4",
+      "factId": "pastoral-hebrews-044-09837dde3136e2c4",
+      "reference": "Hebrews 12:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB12.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer connects receiving this kingdom with serving God acceptably.",
+      "kind": "pair",
+      "left": "The kind of kingdom the readers are receiving",
+      "right": "One that cannot be shaken"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-09837dde3136e2c4",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "The existing prompt already states that the kingdom cannot be shaken.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-heb-022-e8f809d70b9910fb"
+      ]
+    },
+    "reason": "The existing prompt already states that the kingdom cannot be shaken."
+  },
+  {
+    "item": {
+      "id": "pair-pastoral-hebrews-044-477b1c0b7e88f81f",
+      "factId": "pastoral-hebrews-044-477b1c0b7e88f81f",
+      "reference": "Hebrews 11:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB11.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer places the promise alongside Abraham's reasoning about resurrection.",
+      "kind": "pair",
+      "left": "The son through whom Abraham's offspring was to be reckoned in the quotation",
+      "right": "Isaac"
+    },
+    "review": {
+      "id": "pair-pastoral-hebrews-044-477b1c0b7e88f81f",
+      "reviewer": "independent-pastoral-hebrews-044-review",
+      "status": "rejected",
+      "reason": "Romans quotes the same promise identifying Isaac as the line of Abraham\u2019s offspring.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-rom-fcd1a59c738a"
+      ]
+    },
+    "reason": "Romans quotes the same promise identifying Isaac as the line of Abraham\u2019s offspring."
+  }
+]

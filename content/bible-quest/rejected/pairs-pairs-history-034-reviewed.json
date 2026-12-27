@@ -1,0 +1,161 @@
+[
+  {
+    "item": {
+      "id": "pair-history-034-5d1947844e629600",
+      "factId": "history-034-5d1947844e629600",
+      "reference": "Job 31:39-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB31.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Biblical literature",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job asks for a sign of judgment if he has taken the land’s produce without paying or harmed its owners.",
+      "kind": "pair",
+      "left": "The land’s fruit in Job’s oath",
+      "right": "Eating it without payment"
+    },
+    "review": {
+      "id": "pair-history-034-5d1947844e629600",
+      "reviewer": "coordinator-history-034",
+      "status": "rejected",
+      "reason": "The prompt is vague and the answer restates the condition in the verse.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-job-43c11625130a6b8f"
+      ]
+    },
+    "reason": "The prompt is vague and the answer restates the condition in the verse."
+  },
+  {
+    "item": {
+      "id": "pair-history-034-66b3bd58123b723b",
+      "factId": "history-034-66b3bd58123b723b",
+      "reference": "Job 35:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB35.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Biblical literature",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elihu contrasts cries of oppression with seeking God the Maker who gives songs in the night.",
+      "kind": "pair",
+      "left": "God as giver of songs",
+      "right": "Songs in the night"
+    },
+    "review": {
+      "id": "pair-history-034-66b3bd58123b723b",
+      "reviewer": "coordinator-history-034",
+      "status": "rejected",
+      "reason": "The prompt already names the songs; the isolated time detail adds little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt already names the songs; the isolated time detail adds little context."
+  },
+  {
+    "item": {
+      "id": "pair-history-034-51646d16bb9b06b7",
+      "factId": "history-034-51646d16bb9b06b7",
+      "reference": "Job 36:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB36.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Biblical literature",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elihu warns against being swayed by the size of a bribe while addressing judgment.",
+      "kind": "pair",
+      "left": "The danger of a large bribe in Elihu’s warning",
+      "right": "Being turned aside"
+    },
+    "review": {
+      "id": "pair-history-034-51646d16bb9b06b7",
+      "reviewer": "coordinator-history-034",
+      "status": "rejected",
+      "reason": "The prompt gives away the warning’s response and offers little distinct learning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt gives away the warning’s response and offers little distinct learning."
+  },
+  {
+    "item": {
+      "id": "pair-history-034-2f5d9515edcd8ba6",
+      "factId": "history-034-2f5d9515edcd8ba6",
+      "reference": "Job 38:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB38.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Biblical literature",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD asks who determined the earth’s measurements and stretched a line upon it.",
+      "kind": "pair",
+      "left": "The line in the LORD’s question about earth",
+      "right": "Measuring its dimensions"
+    },
+    "review": {
+      "id": "pair-history-034-2f5d9515edcd8ba6",
+      "reviewer": "coordinator-history-034",
+      "status": "rejected",
+      "reason": "The line and measuring dimensions are nearly the same idea in the prompt and answer.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-places-f99903953fcaef"
+      ]
+    },
+    "reason": "The line and measuring dimensions are nearly the same idea in the prompt and answer."
+  },
+  {
+    "item": {
+      "id": "pair-history-034-e559fe11c2910a7d",
+      "factId": "history-034-e559fe11c2910a7d",
+      "reference": "Job 39:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB39.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Biblical literature",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD asks Job about their births and describes their young growing strong and going away.",
+      "kind": "pair",
+      "left": "The young of mountain goats and deer",
+      "right": "Growing strong in the open field"
+    },
+    "review": {
+      "id": "pair-history-034-e559fe11c2910a7d",
+      "reviewer": "coordinator-history-034",
+      "status": "rejected",
+      "reason": "The general observation that young animals grow adds little distinct biblical learning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The general observation that young animals grow adds little distinct biblical learning."
+  },
+  {
+    "item": {
+      "id": "pair-history-034-91eed019d4c15e07",
+      "factId": "history-034-91eed019d4c15e07",
+      "reference": "Habakkuk 3:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB03.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Biblical literature",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Habakkuk’s prayer describes God coming from Teman and the Holy One from Mount Paran.",
+      "kind": "pair",
+      "left": "The place paired with Mount Paran",
+      "right": "Teman"
+    },
+    "review": {
+      "id": "pair-history-034-91eed019d4c15e07",
+      "reviewer": "coordinator-history-034",
+      "status": "rejected",
+      "reason": "Repeats the Teman and Mount Paran pairing already tested in the existing prayer question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-db28b8b83523465d"
+      ]
+    },
+    "reason": "Repeats the Teman and Mount Paran pairing already tested in the existing prayer question."
+  }
+]

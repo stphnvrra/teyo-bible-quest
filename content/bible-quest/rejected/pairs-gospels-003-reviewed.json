@@ -1,0 +1,2801 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-4cbf2e06dc32",
+      "factId": "gospels-4cbf2e06dc32",
+      "reference": "Matthew 13:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The sun scorched the seedlings because the soil was shallow and they lacked roots.",
+      "left": "Why the rocky-ground seedlings withered",
+      "right": "They had no root"
+    },
+    "review": {
+      "id": "pair-gospels-4cbf2e06dc32",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "Mark 4:5-6 already asks why rocky-ground seed withered: it had no root.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Mark 4:5-6 already asks why rocky-ground seed withered: it had no root."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-71433bbb0f71",
+      "factId": "gospels-71433bbb0f71",
+      "reference": "Matthew 13:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The thorns grew up and choked the seed.",
+      "left": "Seed falling among thorns",
+      "right": "Choked by growing thorns"
+    },
+    "review": {
+      "id": "pair-gospels-71433bbb0f71",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "Mark 4:1-9 already asks what happened to seed among thorns.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Mark 4:1-9 already asks what happened to seed among thorns."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-7689dae9673e",
+      "factId": "gospels-7689dae9673e",
+      "reference": "Matthew 13:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The disciples asked why Jesus used parables in addressing the people.",
+      "left": "The disciples' question about parables",
+      "right": "Why speak to the crowds in parables?"
+    },
+    "review": {
+      "id": "pair-gospels-7689dae9673e",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The prompt and answer merely restate the disciples’ question; it does not test Jesus’ explanation."
+    },
+    "reason": "The prompt and answer merely restate the disciples’ question; it does not test Jesus’ explanation."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-f8e1a18510c4",
+      "factId": "gospels-f8e1a18510c4",
+      "reference": "Matthew 13:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus explained that this hearer has no root and falls away when trouble comes.",
+      "left": "The rocky-ground hearer under persecution",
+      "right": "Stumbles quickly"
+    },
+    "review": {
+      "id": "pair-gospels-f8e1a18510c4",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "Luke 8:13 already tests the rocky-ground hearer without roots, and the same interpretation is repeated in the new Mark 4:16-17 quiz.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Luke 8:13 already tests the rocky-ground hearer without roots, and the same interpretation is repeated in the new Mark 4:16-17 quiz."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-bda0b35bcab4",
+      "factId": "gospels-bda0b35bcab4",
+      "reference": "Matthew 13:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "These concerns choke the word and leave the hearer unfruitful.",
+      "left": "Thorns in Jesus' explanation of sowing",
+      "right": "Cares of the age and deceit of riches"
+    },
+    "review": {
+      "id": "pair-gospels-bda0b35bcab4",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "Mark 4:18-19 already asks what choked the word among thorns: cares, riches and desires.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Mark 4:18-19 already asks what choked the word among thorns: cares, riches and desires."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-014aa8c3073e",
+      "factId": "gospels-014aa8c3073e",
+      "reference": "Matthew 13:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The mustard seed grows large enough for birds to lodge in its branches.",
+      "left": "The grown mustard plant in the parable",
+      "right": "A lodging place for birds"
+    },
+    "review": {
+      "id": "pair-gospels-014aa8c3073e",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "Mark 4:30-32 already pairs the grown mustard plant with shelter for birds.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Mark 4:30-32 already pairs the grown mustard plant with shelter for birds."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b6d98765d91e",
+      "factId": "gospels-b6d98765d91e",
+      "reference": "Matthew 13:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The woman mixed yeast into meal until all of it was leavened.",
+      "left": "Yeast in the woman's parable",
+      "right": "Hidden in three measures of meal"
+    },
+    "review": {
+      "id": "pair-gospels-b6d98765d91e",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "Luke 13:20-21 already asks how much flour the woman mixed with yeast.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Luke 13:20-21 already asks how much flour the woman mixed with yeast."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-a1285f3b5c45",
+      "factId": "gospels-a1285f3b5c45",
+      "reference": "Matthew 13:44",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "In his joy the finder sold all he had and bought the field.",
+      "left": "The finder of hidden treasure",
+      "right": "Bought the field"
+    },
+    "review": {
+      "id": "pair-gospels-a1285f3b5c45",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy parables bank asks what the finder of the treasure did, including buying the field.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy parables bank asks what the finder of the treasure did, including buying the field."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-7671b22d7a7c",
+      "factId": "gospels-7671b22d7a7c",
+      "reference": "Matthew 13:47-48",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The fishermen kept the good fish and threw the bad away.",
+      "left": "The good fish in the dragnet",
+      "right": "Gathered into containers"
+    },
+    "review": {
+      "id": "pair-gospels-7671b22d7a7c",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 13:47-50 pair already tests sorting the fish on shore.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 13:47-50 pair already tests sorting the fish on shore."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-ecea29c197a1",
+      "factId": "gospels-ecea29c197a1",
+      "reference": "Matthew 18:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT18.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus used the child to teach humility in the Kingdom.",
+      "left": "Whom Jesus placed among the disciples",
+      "right": "A little child"
+    },
+    "review": {
+      "id": "pair-gospels-ecea29c197a1",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "Matthew 18:1-4 and Mark 9:35-37 quiz items already ask whom Jesus placed among the disciples.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Matthew 18:1-4 and Mark 9:35-37 quiz items already ask whom Jesus placed among the disciples."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-6c3b6089ed17",
+      "factId": "gospels-6c3b6089ed17",
+      "reference": "Matthew 18:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT18.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus used the image to stress the seriousness of causing a believer to stumble.",
+      "left": "The image of a huge millstone",
+      "right": "A warning about causing little ones to stumble"
+    },
+    "review": {
+      "id": "pair-gospels-6c3b6089ed17",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 9:42 quiz already asks about the millstone warning for causing little ones to stumble.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 9:42 quiz already asks about the millstone warning for causing little ones to stumble."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-8558a082a40a",
+      "factId": "gospels-8558a082a40a",
+      "reference": "Matthew 18:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT18.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus described a shepherd seeking one sheep that had gone astray.",
+      "left": "The shepherd after finding the wandering sheep",
+      "right": "Rejoices over it"
+    },
+    "review": {
+      "id": "pair-gospels-8558a082a40a",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy lost-sheep item already connects the finding with rejoicing; this repeats the parable’s result.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy lost-sheep item already connects the finding with rejoicing; this repeats the parable’s result."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-15c1e8584135",
+      "factId": "gospels-15c1e8584135",
+      "reference": "Matthew 18:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT18.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus instructed the listener to show the fault between the two alone.",
+      "left": "The first step when a brother sins against you",
+      "right": "Speak to him privately"
+    },
+    "review": {
+      "id": "pair-gospels-15c1e8584135",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 18:15-17 quiz already asks for the private first step in addressing a brother’s sin.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 18:15-17 quiz already asks for the private first step in addressing a brother’s sin."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-aac000d52716",
+      "factId": "gospels-aac000d52716",
+      "reference": "Matthew 18:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT18.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus called for witnesses if the private conversation failed.",
+      "left": "The next step if the brother will not listen",
+      "right": "Take one or two others"
+    },
+    "review": {
+      "id": "pair-gospels-aac000d52716",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 18:16 quiz already tests taking one or two others as witnesses.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 18:16 quiz already tests taking one or two others as witnesses."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-373b699f0d8b",
+      "factId": "gospels-373b699f0d8b",
+      "reference": "Matthew 20:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT20.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They objected that those who worked only an hour received the same wage.",
+      "left": "The early workers' complaint",
+      "right": "The last workers received equal pay"
+    },
+    "review": {
+      "id": "pair-gospels-373b699f0d8b",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 20:8-12 quiz already asks why the early workers complained: equal pay for the last workers.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 20:8-12 quiz already asks why the early workers complained: equal pay for the last workers."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-94a686c95521",
+      "factId": "gospels-94a686c95521",
+      "reference": "Matthew 20:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT20.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "She asked for her sons to sit beside Jesus in his Kingdom.",
+      "left": "The request of Zebedee's sons' mother",
+      "right": "Seats at Jesus' right and left"
+    },
+    "review": {
+      "id": "pair-gospels-94a686c95521",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The existing Mark 10:35-40 quiz already asks about the brothers’ request to sit at Jesus’ right and left.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing Mark 10:35-40 quiz already asks about the brothers’ request to sit at Jesus’ right and left."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-dfc01a3d294c",
+      "factId": "gospels-dfc01a3d294c",
+      "reference": "Matthew 20:26-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT20.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus pointed to his own service when teaching about greatness.",
+      "left": "Greatness among Jesus' disciples",
+      "right": "Being a servant"
+    },
+    "review": {
+      "id": "pair-gospels-dfc01a3d294c",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 10:45 quiz already tests the Son of Man’s service and ransom teaching about greatness.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 10:45 quiz already tests the Son of Man’s service and ransom teaching about greatness."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b88f278c82e1",
+      "factId": "gospels-b88f278c82e1",
+      "reference": "Matthew 21:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT21.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus instructed two disciples to bring the animals from the village.",
+      "left": "The animals the disciples were sent to bring",
+      "right": "A donkey and her colt"
+    },
+    "review": {
+      "id": "pair-gospels-b88f278c82e1",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 21:1-7 pair already asks which animals the disciples brought: a donkey and colt.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 21:1-7 pair already asks which animals the disciples brought: a donkey and colt."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-33b8536d004f",
+      "factId": "gospels-33b8536d004f",
+      "reference": "Matthew 21:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT21.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The crowd identified Jesus when the city asked who he was.",
+      "left": "The crowd's answer about Jesus in Jerusalem",
+      "right": "The prophet from Nazareth of Galilee"
+    },
+    "review": {
+      "id": "pair-gospels-33b8536d004f",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 21:10-11 quiz already asks how the crowd identified Jesus in Jerusalem.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 21:10-11 quiz already asks how the crowd identified Jesus in Jerusalem."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-6c265f30f74f",
+      "factId": "gospels-6c265f30f74f",
+      "reference": "Matthew 21:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT21.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus drove out buyers and sellers and overturned the money changers' tables.",
+      "left": "The overturned tables in the temple",
+      "right": "Those of the money changers"
+    },
+    "review": {
+      "id": "pair-gospels-6c265f30f74f",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 21:12-13 quiz already asks what Jesus overturned in the temple.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 21:12-13 quiz already asks what Jesus overturned in the temple."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-740bf596b977",
+      "factId": "gospels-740bf596b977",
+      "reference": "Matthew 21:23-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT21.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus asked the leaders about the source of John's baptism.",
+      "left": "Jesus' counterquestion about John's baptism",
+      "right": "From heaven or from men?"
+    },
+    "review": {
+      "id": "pair-gospels-740bf596b977",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 11:27-33 quiz already asks Jesus’ counterquestion about the source of John’s baptism.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 11:27-33 quiz already asks Jesus’ counterquestion about the source of John’s baptism."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-f09e0002554b",
+      "factId": "gospels-f09e0002554b",
+      "reference": "Matthew 21:28-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT21.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The first son changed his mind and did his father's work.",
+      "left": "The first son in the vineyard parable",
+      "right": "Initially refused but then went"
+    },
+    "review": {
+      "id": "pair-gospels-f09e0002554b",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 21:28-32 pair already asks about the first son’s initial refusal and later obedience.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 21:28-32 pair already asks about the first son’s initial refusal and later obedience."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-663f66ae576f",
+      "factId": "gospels-663f66ae576f",
+      "reference": "Matthew 21:37-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT21.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The farmers recognized the son as heir and threw him out.",
+      "left": "The owner's final messenger to the vineyard",
+      "right": "His son"
+    },
+    "review": {
+      "id": "pair-gospels-663f66ae576f",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Mark 12:1-9 pair already asks about the vineyard owner’s final messenger: his son.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Mark 12:1-9 pair already asks about the vineyard owner’s final messenger: his son."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-891bc074a286",
+      "factId": "gospels-891bc074a286",
+      "reference": "Matthew 22:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT22.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The servants gathered everyone they found, both bad and good.",
+      "left": "Where the servants found wedding guests",
+      "right": "The intersections of the highways"
+    },
+    "review": {
+      "id": "pair-gospels-891bc074a286",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 22:1-10 pair already tests the servants gathering guests from the roads after the first invitees refused.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 22:1-10 pair already tests the servants gathering guests from the roads after the first invitees refused."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-2cb3c83a22a1",
+      "factId": "gospels-2cb3c83a22a1",
+      "reference": "Matthew 22:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT22.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king asked how the guest entered without wedding clothing.",
+      "left": "The guest questioned by the king",
+      "right": "A man without wedding clothing"
+    },
+    "review": {
+      "id": "pair-gospels-2cb3c83a22a1",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 22:11-13 quiz already asks what the guest lacked: wedding clothing.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 22:11-13 quiz already asks what the guest lacked: wedding clothing."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-cb661472999a",
+      "factId": "gospels-cb661472999a",
+      "reference": "Matthew 22:17-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT22.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus asked whose image and inscription appeared on the coin.",
+      "left": "The coin shown in the tax question",
+      "right": "A denarius"
+    },
+    "review": {
+      "id": "pair-gospels-cb661472999a",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 12:13-17 quiz already asks which coin Jesus requested in the tax discussion.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 12:13-17 quiz already asks which coin Jesus requested in the tax discussion."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b4d5526e0c8e",
+      "factId": "gospels-b4d5526e0c8e",
+      "reference": "Matthew 22:29-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT22.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus said people in the resurrection are like angels in this respect.",
+      "left": "Marriage in Jesus' answer about resurrection",
+      "right": "People neither marry nor are given in marriage"
+    },
+    "review": {
+      "id": "pair-gospels-b4d5526e0c8e",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 22:23-33 quiz already asks what Jesus said about marriage in the resurrection.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 22:23-33 quiz already asks what Jesus said about marriage in the resurrection."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-0377c88a9083",
+      "factId": "gospels-0377c88a9083",
+      "reference": "Matthew 22:39-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT22.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus said the law and prophets depend on these two commandments.",
+      "left": "The second commandment in Jesus' answer",
+      "right": "Love your neighbor as yourself"
+    },
+    "review": {
+      "id": "pair-gospels-0377c88a9083",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 22:34-40 quiz already asks for the command to love one’s neighbor as oneself.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 22:34-40 quiz already asks for the command to love one’s neighbor as oneself."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-61ea074fa31e",
+      "factId": "gospels-61ea074fa31e",
+      "reference": "Matthew 22:41-45",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT22.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus asked how David calls the Christ Lord while the Pharisees call him David's son.",
+      "left": "David's title for the Christ in Jesus' question",
+      "right": "Lord"
+    },
+    "review": {
+      "id": "pair-gospels-61ea074fa31e",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 22:41-46 quiz already asks about David calling the Christ Lord.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 22:41-46 quiz already asks about David calling the Christ Lord."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-4ee7cf04d3ea",
+      "factId": "gospels-4ee7cf04d3ea",
+      "reference": "Matthew 24:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told the disciples that the buildings would be thrown down.",
+      "left": "The temple buildings in Jesus' prediction",
+      "right": "Not one stone left on another"
+    },
+    "review": {
+      "id": "pair-gospels-4ee7cf04d3ea",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The existing temple-prophecy material and the new Luke 21:5-6 quiz already test the temple stones being thrown down.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing temple-prophecy material and the new Luke 21:5-6 quiz already test the temple stones being thrown down."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b124c5e981c0",
+      "factId": "gospels-b124c5e981c0",
+      "reference": "Matthew 24:10-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus warned of betrayal, false prophets, and cooling love.",
+      "left": "The effect of multiplied iniquity",
+      "right": "The love of many grows cold"
+    },
+    "review": {
+      "id": "pair-gospels-b124c5e981c0",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 24:10-14 quiz already asks about love growing cold as iniquity increases.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 24:10-14 quiz already asks about love growing cold as iniquity increases."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b8a7a656cd74",
+      "factId": "gospels-b8a7a656cd74",
+      "reference": "Matthew 24:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told those in Judea to flee when they saw the sign he described.",
+      "left": "Those in Judea when the desolation appears",
+      "right": "Flee to the mountains"
+    },
+    "review": {
+      "id": "pair-gospels-b8a7a656cd74",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 24:15-20 quiz already asks what those in Judea should do: flee to the mountains.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 24:15-20 quiz already asks what those in Judea should do: flee to the mountains."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-2f60fb90b334",
+      "factId": "gospels-2f60fb90b334",
+      "reference": "Matthew 24:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus compared his coming to lightning visible from east to west.",
+      "left": "The lightning comparison in Jesus' teaching",
+      "right": "The coming of the Son of Man"
+    },
+    "review": {
+      "id": "pair-gospels-2f60fb90b334",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 24:27 quiz already tests the lightning comparison for the Son of Man’s coming.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 24:27 quiz already tests the lightning comparison for the Son of Man’s coming."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-ae827f138dd9",
+      "factId": "gospels-ae827f138dd9",
+      "reference": "Matthew 24:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus used the fig tree as an illustration of recognizing nearness.",
+      "left": "The tender branch and leaves of the fig tree",
+      "right": "Summer is near"
+    },
+    "review": {
+      "id": "pair-gospels-ae827f138dd9",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 24:32-35 quiz already links tender fig branches and leaves to approaching summer.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 24:32-35 quiz already links tender fig branches and leaves to approaching summer."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-dd8f29642ad8",
+      "factId": "gospels-dd8f29642ad8",
+      "reference": "Matthew 24:36",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus said the day and hour were unknown to the hearers.",
+      "left": "Who knows the day and hour in Jesus' teaching",
+      "right": "The Father only"
+    },
+    "review": {
+      "id": "pair-gospels-dd8f29642ad8",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 13:32 quiz already asks who knows the day and hour: the Father.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 13:32 quiz already asks who knows the day and hour: the Father."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-390b326d014f",
+      "factId": "gospels-390b326d014f",
+      "reference": "Matthew 24:43-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus used the example of a thief to urge readiness.",
+      "left": "The householder and the thief",
+      "right": "Watch for the unexpected arrival"
+    },
+    "review": {
+      "id": "pair-gospels-390b326d014f",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 24:42-44 quiz already tests the householder watching for a thief.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 24:42-44 quiz already tests the householder watching for a thief."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-736598134b29",
+      "factId": "gospels-736598134b29",
+      "reference": "Matthew 25:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT25.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The wise virgins carried extra oil while the foolish did not.",
+      "left": "The wise virgins' preparation",
+      "right": "Oil in vessels with their lamps"
+    },
+    "review": {
+      "id": "pair-gospels-736598134b29",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 25:1-13 quiz already asks what extra supply the wise bridesmaids carried: oil.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 25:1-13 quiz already asks what extra supply the wise bridesmaids carried: oil."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-d1849af9de3e",
+      "factId": "gospels-d1849af9de3e",
+      "reference": "Matthew 25:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT25.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The master gave the servants five, two, and one talent according to ability.",
+      "left": "The first servant's entrusted amount",
+      "right": "Five talents"
+    },
+    "review": {
+      "id": "pair-gospels-d1849af9de3e",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 25:14-18 quiz already asks how many talents the first servant received.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 25:14-18 quiz already asks how many talents the first servant received."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b3c2f5ffc7e8",
+      "factId": "gospels-b3c2f5ffc7e8",
+      "reference": "Matthew 25:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT25.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The servant dug a hole and concealed his master's money.",
+      "left": "The one-talent servant's action",
+      "right": "Hid the money in the earth"
+    },
+    "review": {
+      "id": "pair-gospels-b3c2f5ffc7e8",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 25:24-27 quiz already asks what the third servant did with his talent.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 25:24-27 quiz already asks what the third servant did with his talent."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-11c5eeb3f0bd",
+      "factId": "gospels-11c5eeb3f0bd",
+      "reference": "Matthew 25:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT25.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The master said the money could have earned interest.",
+      "left": "The master's suggested alternative to hiding money",
+      "right": "Deposit it with bankers"
+    },
+    "review": {
+      "id": "pair-gospels-11c5eeb3f0bd",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 25:26-27 quiz already asks where the servant could have deposited the money.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 25:26-27 quiz already asks where the servant could have deposited the money."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-9074a74a7f32",
+      "factId": "gospels-9074a74a7f32",
+      "reference": "Matthew 25:39-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT25.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king identified care for the least with care for him.",
+      "left": "Care for the least of the king's brothers",
+      "right": "Done to the king himself"
+    },
+    "review": {
+      "id": "pair-gospels-9074a74a7f32",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 25:31-40 pair already connects care for the least with care for the king himself.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 25:31-40 pair already connects care for the least with care for the king himself."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-7ae1ef9327c1",
+      "factId": "gospels-7ae1ef9327c1",
+      "reference": "Mark 4:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus contrasted a lampstand with hiding a lamp under a basket or bed.",
+      "left": "The proper place for a lit lamp in Jesus' saying",
+      "right": "On a stand"
+    },
+    "review": {
+      "id": "pair-gospels-7ae1ef9327c1",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 4:21 quiz already asks where the lamp belongs.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 4:21 quiz already asks where the lamp belongs."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-98dc0ebc1557",
+      "factId": "gospels-98dc0ebc1557",
+      "reference": "Mark 4:38",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The disciples woke Jesus while waves were filling the boat.",
+      "left": "Jesus' place in the storm-tossed boat",
+      "right": "Asleep on a cushion in the stern"
+    },
+    "review": {
+      "id": "pair-gospels-98dc0ebc1557",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 4:38 quiz already asks where Jesus slept during the storm.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 4:38 quiz already asks where Jesus slept during the storm."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-35f556c0fa98",
+      "factId": "gospels-35f556c0fa98",
+      "reference": "Mark 4:39",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The wind ceased and a great calm followed Jesus' command.",
+      "left": "Jesus' command to the stormy sea",
+      "right": "Peace! Be still!"
+    },
+    "review": {
+      "id": "pair-gospels-35f556c0fa98",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy bank already asks what Jesus said to the storm: Peace! Be still!",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy bank already asks what Jesus said to the storm: Peace! Be still!"
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-f97d8f4d4323",
+      "factId": "gospels-f97d8f4d4323",
+      "reference": "Mark 7:2-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The objection concerned the tradition of the elders about washing.",
+      "left": "The Pharisees' objection to the disciples' meal",
+      "right": "They ate with unwashed hands"
+    },
+    "review": {
+      "id": "pair-gospels-f97d8f4d4323",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 15:1-2 quiz already tests the same objection to the disciples eating with unwashed hands.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 15:1-2 quiz already tests the same objection to the disciples eating with unwashed hands."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-89d27bc7f334",
+      "factId": "gospels-89d27bc7f334",
+      "reference": "Mark 7:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus cited Isaiah when challenging the leaders' traditions.",
+      "left": "The contrast in Jesus' quotation from Isaiah",
+      "right": "Honoring with lips while hearts are far away"
+    },
+    "review": {
+      "id": "pair-gospels-89d27bc7f334",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 7:6-8 quiz already asks about the contrast of honoring with lips and a distant heart.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 7:6-8 quiz already asks about the contrast of honoring with lips and a distant heart."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-771915fa71f5",
+      "factId": "gospels-771915fa71f5",
+      "reference": "Mark 7:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus described a tradition by which declared gifts could prevent helping parents.",
+      "left": "The term used to declare a gift to God",
+      "right": "Corban"
+    },
+    "review": {
+      "id": "pair-gospels-771915fa71f5",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 7:10-13 quiz already asks what Corban meant.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 7:10-13 quiz already asks what Corban meant."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-73f3ee597726",
+      "factId": "gospels-73f3ee597726",
+      "reference": "Mark 7:14-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus contrasted what enters from outside with what proceeds from within.",
+      "left": "What Jesus said defiles a person",
+      "right": "What comes out of the person"
+    },
+    "review": {
+      "id": "pair-gospels-73f3ee597726",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 7:21-23 quiz already asks where the defiling evils come from.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 7:21-23 quiz already asks where the defiling evils come from."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-546a7d2587b1",
+      "factId": "gospels-546a7d2587b1",
+      "reference": "Mark 7:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus explained the distinction to his disciples in the house.",
+      "left": "Food passing through the body in Jesus' explanation",
+      "right": "Into the stomach rather than the heart"
+    },
+    "review": {
+      "id": "pair-gospels-546a7d2587b1",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 7:14-20 quiz already asks where food entering the body goes: the stomach.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 7:14-20 quiz already asks where food entering the body goes: the stomach."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-c64a3ae10aa0",
+      "factId": "gospels-c64a3ae10aa0",
+      "reference": "Mark 7:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus listed evil thoughts, thefts, pride and other things proceeding from within.",
+      "left": "The source of the evils in Jesus' teaching",
+      "right": "The human heart"
+    },
+    "review": {
+      "id": "pair-gospels-c64a3ae10aa0",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 7:21-23 quiz already asks the source of the evils that defile a person.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 7:21-23 quiz already asks the source of the evils that defile a person."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-1446f8f887c7",
+      "factId": "gospels-1446f8f887c7",
+      "reference": "Mark 7:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The woman answered Jesus' illustration with an appeal about crumbs under the table.",
+      "left": "The woman's reply about the dogs",
+      "right": "They eat the children's crumbs"
+    },
+    "review": {
+      "id": "pair-gospels-1446f8f887c7",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 15:26-27 quiz already asks about the woman’s answer concerning the dogs and crumbs.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 15:26-27 quiz already asks about the woman’s answer concerning the dogs and crumbs."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-031b8f2916bd",
+      "factId": "gospels-031b8f2916bd",
+      "reference": "Mark 7:32-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark translates the word as an instruction to be opened.",
+      "left": "The word Jesus spoke when healing the deaf man",
+      "right": "Ephphatha"
+    },
+    "review": {
+      "id": "pair-gospels-031b8f2916bd",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Mark 7:31-37 pair already asks for the word Ephphatha.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Mark 7:31-37 pair already asks for the word Ephphatha."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-75f98b62de87",
+      "factId": "gospels-75f98b62de87",
+      "reference": "Mark 10:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus welcomed the children and laid his hands on them.",
+      "left": "Jesus' response when children were brought to him",
+      "right": "Took them in his arms and blessed them"
+    },
+    "review": {
+      "id": "pair-gospels-75f98b62de87",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Mark 10:13-16 pair already asks how Jesus received the children and answers that he blessed them.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Mark 10:13-16 pair already asks how Jesus received the children and answers that he blessed them."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-6807ce9a0b62",
+      "factId": "gospels-6807ce9a0b62",
+      "reference": "Mark 10:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The man went away sorrowful because he had many possessions.",
+      "left": "Jesus' instruction to the wealthy man",
+      "right": "Sell his possessions and give to the poor"
+    },
+    "review": {
+      "id": "pair-gospels-6807ce9a0b62",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 19:21-22 quiz already asks what the rich man was to give to the poor after selling his possessions.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 19:21-22 quiz already asks what the rich man was to give to the poor after selling his possessions."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-bd10c1b7cb14",
+      "factId": "gospels-bd10c1b7cb14",
+      "reference": "Mark 10:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus answered the disciples' question about who could be saved.",
+      "left": "What Jesus said was possible with God",
+      "right": "What is impossible with people"
+    },
+    "review": {
+      "id": "pair-gospels-bd10c1b7cb14",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Matthew 19:26 quiz already tests what is possible with God and impossible with people.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Matthew 19:26 quiz already tests what is possible with God and impossible with people."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-ca64ec0385e1",
+      "factId": "gospels-ca64ec0385e1",
+      "reference": "Mark 10:46",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark identifies the beggar sitting beside the road.",
+      "left": "The blind beggar named near Jericho",
+      "right": "Bartimaeus, son of Timaeus"
+    },
+    "review": {
+      "id": "pair-gospels-ca64ec0385e1",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Mark 10:46-52 quiz already asks the blind beggar’s name: Bartimaeus.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Mark 10:46-52 quiz already asks the blind beggar’s name: Bartimaeus."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-a5f707a19d1f",
+      "factId": "gospels-a5f707a19d1f",
+      "reference": "Mark 10:49-50",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Bartimaeus came to Jesus after the crowd told him to take courage.",
+      "left": "Bartimaeus when Jesus called him",
+      "right": "Cast away his cloak and sprang up"
+    },
+    "review": {
+      "id": "pair-gospels-a5f707a19d1f",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Mark 10:46-52 quiz already tests Bartimaeus throwing away his cloak when called.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Mark 10:46-52 quiz already tests Bartimaeus throwing away his cloak when called."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b27140119f06",
+      "factId": "gospels-b27140119f06",
+      "reference": "Mark 10:51-52",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told him his faith had made him well, and he followed Jesus.",
+      "left": "Bartimaeus's request",
+      "right": "To see again"
+    },
+    "review": {
+      "id": "pair-gospels-b27140119f06",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 10:46-52 quiz already asks what Bartimaeus requested.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 10:46-52 quiz already asks what Bartimaeus requested."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-a4b702049896",
+      "factId": "gospels-a4b702049896",
+      "reference": "Luke 8:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke names Joanna among the women who helped from their resources.",
+      "left": "Joanna's husband in the account of women supporting Jesus",
+      "right": "Chuzas, Herod's steward"
+    },
+    "review": {
+      "id": "pair-gospels-a4b702049896",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:1-3 pair already asks which woman was Chuzas’s wife, testing the same relationship.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:1-3 pair already asks which woman was Chuzas’s wife, testing the same relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-65ccad449aeb",
+      "factId": "gospels-65ccad449aeb",
+      "reference": "Luke 8:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke names Mary Magdalene among the women accompanying Jesus.",
+      "left": "The number of demons gone out of Mary Magdalene",
+      "right": "Seven"
+    },
+    "review": {
+      "id": "pair-gospels-65ccad449aeb",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:2 quiz already says Mary Magdalene had been delivered from seven demons.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:2 quiz already says Mary Magdalene had been delivered from seven demons."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-75c2f5f1043a",
+      "factId": "gospels-75c2f5f1043a",
+      "reference": "Luke 8:4-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus described the good-hearted hearer as retaining the word.",
+      "left": "The good soil in Luke's explanation",
+      "right": "Holding the word and bearing fruit with perseverance"
+    },
+    "review": {
+      "id": "pair-gospels-75c2f5f1043a",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:15 quiz already tests retaining the word and bearing fruit with perseverance.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:15 quiz already tests retaining the word and bearing fruit with perseverance."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-02382ff2cbd7",
+      "factId": "gospels-02382ff2cbd7",
+      "reference": "Luke 8:19-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus gave this answer when his mother and brothers came to see him.",
+      "left": "Jesus' description of his family",
+      "right": "Those who hear God's word and do it"
+    },
+    "review": {
+      "id": "pair-gospels-02382ff2cbd7",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:19-21 quiz already tests Jesus’ description of his family as those who hear and do God’s word.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:19-21 quiz already tests Jesus’ description of his family as those who hear and do God’s word."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-7990ccb67349",
+      "factId": "gospels-7990ccb67349",
+      "reference": "Luke 8:22-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The disciples woke Jesus when the boat was taking on water.",
+      "left": "Jesus during the storm on the lake",
+      "right": "Fell asleep"
+    },
+    "review": {
+      "id": "pair-gospels-7990ccb67349",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:22-23 quiz already tests Jesus falling asleep during the crossing.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:22-23 quiz already tests Jesus falling asleep during the crossing."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-7bd0161f2812",
+      "factId": "gospels-7bd0161f2812",
+      "reference": "Luke 8:26-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke explains that many demons had entered the man.",
+      "left": "The name given by the man with demons",
+      "right": "Legion"
+    },
+    "review": {
+      "id": "pair-gospels-7bd0161f2812",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:30 quiz already asks the name Legion.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:30 quiz already asks the name Legion."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b437e236eb8d",
+      "factId": "gospels-b437e236eb8d",
+      "reference": "Luke 8:31-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The herd rushed down the steep bank into the lake.",
+      "left": "The herd the demons entered",
+      "right": "Pigs feeding on the mountain"
+    },
+    "review": {
+      "id": "pair-gospels-b437e236eb8d",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:32-33 quiz already tests the demons entering the pigs; the Matthew 8:28-32 pair also asks their request.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:32-33 quiz already tests the demons entering the pigs; the Matthew 8:28-32 pair also asks their request."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b6f064fc5824",
+      "factId": "gospels-b6f064fc5824",
+      "reference": "Luke 8:35",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people found him in his right mind and were afraid.",
+      "left": "The healed man when the townspeople arrived",
+      "right": "Clothed and sitting at Jesus' feet"
+    },
+    "review": {
+      "id": "pair-gospels-b6f064fc5824",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:35 quiz already tests the healed man’s clothed, restored condition.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:35 quiz already tests the healed man’s clothed, restored condition."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-95e4566d0c6c",
+      "factId": "gospels-95e4566d0c6c",
+      "reference": "Luke 8:38-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The man proclaimed throughout the city what Jesus had done.",
+      "left": "Jesus' instruction to the healed man",
+      "right": "Return home and tell what God did"
+    },
+    "review": {
+      "id": "pair-gospels-95e4566d0c6c",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:37-39 quiz already tests the healed man being sent home to tell what God did.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:37-39 quiz already tests the healed man being sent home to tell what God did."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-1af87b705c1c",
+      "factId": "gospels-1af87b705c1c",
+      "reference": "Luke 8:43-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Her bleeding stopped immediately after she touched the fringe.",
+      "left": "The woman's illness before touching Jesus' cloak",
+      "right": "A flow of blood for twelve years"
+    },
+    "review": {
+      "id": "pair-gospels-1af87b705c1c",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 5:25-26 quiz already asks how long the woman had suffered bleeding: twelve years.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 5:25-26 quiz already asks how long the woman had suffered bleeding: twelve years."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-d9b7e5ea4fcc",
+      "factId": "gospels-d9b7e5ea4fcc",
+      "reference": "Luke 8:45-46",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus distinguished the woman's touch from the crowd pressing around him.",
+      "left": "Jesus' reason for asking who touched him",
+      "right": "He perceived power had gone out of him"
+    },
+    "review": {
+      "id": "pair-gospels-d9b7e5ea4fcc",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:45-46 quiz already tests Jesus perceiving that power had gone out of him.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:45-46 quiz already tests Jesus perceiving that power had gone out of him."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-d98f48d95ae6",
+      "factId": "gospels-d98f48d95ae6",
+      "reference": "Luke 8:47-48",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told her to go in peace.",
+      "left": "Jesus' words to the healed woman",
+      "right": "Her faith had made her well"
+    },
+    "review": {
+      "id": "pair-gospels-d98f48d95ae6",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 5:30-34 quiz already asks what Jesus told the healed woman about her faith.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 5:30-34 quiz already asks what Jesus told the healed woman about her faith."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-d9f5e5f36248",
+      "factId": "gospels-d9f5e5f36248",
+      "reference": "Luke 8:51",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus also allowed the girl's father and mother to enter.",
+      "left": "The disciples allowed into Jairus's house",
+      "right": "Peter, John, and James"
+    },
+    "review": {
+      "id": "pair-gospels-d9f5e5f36248",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:51 quiz already names Peter, John, James and the girl’s parents.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:51 quiz already names Peter, John, James and the girl’s parents."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-410a8f37f79e",
+      "factId": "gospels-410a8f37f79e",
+      "reference": "Luke 8:54-55",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke says her spirit returned and she rose immediately.",
+      "left": "Jesus' command after the girl rose",
+      "right": "Give her something to eat"
+    },
+    "review": {
+      "id": "pair-gospels-410a8f37f79e",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8:54-55 quiz and the new Mark 5:40-43 quiz already test the command to give the girl food.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8:54-55 quiz and the new Mark 5:40-43 quiz already test the command to give the girl food."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-ccf9f5e787d8",
+      "factId": "gospels-ccf9f5e787d8",
+      "reference": "Luke 10:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK10.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus said the harvest was plentiful but the laborers few.",
+      "left": "The disciples' prayer about the harvest",
+      "right": "Ask the Lord to send laborers"
+    },
+    "review": {
+      "id": "pair-gospels-ccf9f5e787d8",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 9:35-38 quiz already asks what to request from the Lord of the harvest.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 9:35-38 quiz already asks what to request from the Lord of the harvest."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-0620131671f7",
+      "factId": "gospels-0620131671f7",
+      "reference": "Luke 10:17-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK10.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The seventy returned joyful that demons were subject to them.",
+      "left": "The reason Jesus gave for rejoicing",
+      "right": "Their names are written in heaven"
+    },
+    "review": {
+      "id": "pair-gospels-0620131671f7",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 10:17-20 quiz already asks what the returning messengers should rejoice in.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 10:17-20 quiz already asks what the returning messengers should rejoice in."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-a1a55a65ed00",
+      "factId": "gospels-a1a55a65ed00",
+      "reference": "Luke 10:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK10.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Both saw the injured traveler and passed by.",
+      "left": "The priest and Levite in the parable",
+      "right": "Passed by on the other side"
+    },
+    "review": {
+      "id": "pair-gospels-a1a55a65ed00",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy Good Samaritan quiz already tests whether the priest and Levite stopped to help.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy Good Samaritan quiz already tests whether the priest and Levite stopped to help."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b819b1b25ee8",
+      "factId": "gospels-b819b1b25ee8",
+      "reference": "Luke 10:36-37",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK10.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus instructed the lawyer to go and do likewise.",
+      "left": "The lawyer's answer about the neighbor",
+      "right": "The one who showed mercy"
+    },
+    "review": {
+      "id": "pair-gospels-b819b1b25ee8",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 10:36-37 pair already asks which person was the neighbor: the one who showed mercy.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 10:36-37 pair already asks which person was the neighbor: the one who showed mercy."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-559948db8fa5",
+      "factId": "gospels-559948db8fa5",
+      "reference": "Luke 10:38-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK10.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mary listened to Jesus while Martha served.",
+      "left": "Mary's place while Martha welcomed Jesus",
+      "right": "At Jesus' feet listening"
+    },
+    "review": {
+      "id": "pair-gospels-559948db8fa5",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 10:38-42 quiz already asks what Mary was doing while Martha served.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 10:38-42 quiz already asks what Mary was doing while Martha served."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-79dda916b921",
+      "factId": "gospels-79dda916b921",
+      "reference": "Luke 15:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK15.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The woman searched diligently until she found the coin.",
+      "left": "The woman's search for her lost coin",
+      "right": "Lit a lamp and swept the house"
+    },
+    "review": {
+      "id": "pair-gospels-79dda916b921",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 15:8-10 quiz already asks how the woman searched for her lost coin.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 15:8-10 quiz already asks how the woman searched for her lost coin."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-f17b47de2d17",
+      "factId": "gospels-f17b47de2d17",
+      "reference": "Luke 15:14-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK15.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The son longed for the pods the pigs ate.",
+      "left": "The younger son's work during the famine",
+      "right": "Feeding pigs"
+    },
+    "review": {
+      "id": "pair-gospels-f17b47de2d17",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 15:11-16 pair already asks what work the younger son took after losing his inheritance.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 15:11-16 pair already asks what work the younger son took after losing his inheritance."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-9f1780ceb488",
+      "factId": "gospels-9f1780ceb488",
+      "reference": "Luke 15:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK15.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The father was moved with compassion while the son was still far away.",
+      "left": "The father's response on seeing his returning son",
+      "right": "Ran to embrace and kiss him"
+    },
+    "review": {
+      "id": "pair-gospels-9f1780ceb488",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 15:20-24 pair already asks how the father responded to his returning son.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 15:20-24 pair already asks how the father responded to his returning son."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-9b5905f13264",
+      "factId": "gospels-9b5905f13264",
+      "reference": "Luke 15:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK15.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The father told the servants to dress the returning son.",
+      "left": "The gifts the father ordered for the son",
+      "right": "A robe, a ring, and sandals"
+    },
+    "review": {
+      "id": "pair-gospels-9b5905f13264",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy parables bank already asks what the father gave the returning son, including robe, ring and sandals.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy parables bank already asks what the father gave the returning son, including robe, ring and sandals."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-4190ff2474f2",
+      "factId": "gospels-4190ff2474f2",
+      "reference": "Luke 16:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus connected conduct in small matters with conduct in larger ones.",
+      "left": "Faithfulness in little in Jesus' teaching",
+      "right": "Faithfulness in much"
+    },
+    "review": {
+      "id": "pair-gospels-4190ff2474f2",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Luke 16:10-12 quiz already links faithfulness in little with faithfulness in much.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Luke 16:10-12 quiz already links faithfulness in little with faithfulness in much."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-70910b0944ed",
+      "factId": "gospels-70910b0944ed",
+      "reference": "Luke 16:19-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Lazarus was covered with sores and longed for crumbs.",
+      "left": "The beggar at the rich man's gate",
+      "right": "Lazarus"
+    },
+    "review": {
+      "id": "pair-gospels-70910b0944ed",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 16:19-31 pair already identifies Lazarus as the poor man at the rich man’s gate.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 16:19-31 pair already identifies Lazarus as the poor man at the rich man’s gate."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-e78df5742e84",
+      "factId": "gospels-e78df5742e84",
+      "reference": "Luke 16:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK16.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The rich man also died and was buried.",
+      "left": "Lazarus after death in the parable",
+      "right": "Carried by angels to Abraham's bosom"
+    },
+    "review": {
+      "id": "pair-gospels-e78df5742e84",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy rich-man-and-Lazarus quiz already asks where Lazarus went after death.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy rich-man-and-Lazarus quiz already asks where Lazarus went after death."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-a8b950317228",
+      "factId": "gospels-a8b950317228",
+      "reference": "Luke 18:1-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK18.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The widow persisted in seeking justice from the judge.",
+      "left": "The widow's repeated appeal to the judge",
+      "right": "Defend me from my adversary"
+    },
+    "review": {
+      "id": "pair-gospels-a8b950317228",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing Luke 18:1-8 quiz already asks what the widow repeatedly requested from the judge.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 18:1-8 quiz already asks what the widow repeatedly requested from the judge."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-f2be3d51e2d3",
+      "factId": "gospels-f2be3d51e2d3",
+      "reference": "Luke 18:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK18.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke says the ruler was very rich.",
+      "left": "The ruler's response to selling his possessions",
+      "right": "Became very sad"
+    },
+    "review": {
+      "id": "pair-gospels-f2be3d51e2d3",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new Mark 10:17-22 quiz already tests why the wealthy man departed sorrowful after the instruction to sell.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new Mark 10:17-22 quiz already tests why the wealthy man departed sorrowful after the instruction to sell."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-56539e1a1b6a",
+      "factId": "gospels-56539e1a1b6a",
+      "reference": "John 4:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN04.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus contrasted the water he gives with water that leaves people thirsty again.",
+      "left": "The water Jesus promised",
+      "right": "A spring leading to eternal life"
+    },
+    "review": {
+      "id": "pair-gospels-56539e1a1b6a",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 4:13-14 quiz already tests the water becoming a spring toward eternal life.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 4:13-14 quiz already tests the water becoming a spring toward eternal life."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-04a14ce15c04",
+      "factId": "gospels-04a14ce15c04",
+      "reference": "John 4:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN04.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus said the Father seeks worshipers who worship in spirit and truth.",
+      "left": "The worship Jesus described",
+      "right": "In spirit and truth"
+    },
+    "review": {
+      "id": "pair-gospels-04a14ce15c04",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 4:19-24 pair and quiz already test worship in spirit and truth.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 4:19-24 pair and quiz already test worship in spirit and truth."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-04ed912a88ca",
+      "factId": "gospels-04ed912a88ca",
+      "reference": "John 4:28-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN04.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "She went into town to tell the people about Jesus.",
+      "left": "The object the woman left at the well",
+      "right": "Her water pot"
+    },
+    "review": {
+      "id": "pair-gospels-04ed912a88ca",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 4:27-30 quiz already asks what the woman left behind at the well.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 4:27-30 quiz already asks what the woman left behind at the well."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-8538d6c15e3e",
+      "factId": "gospels-8538d6c15e3e",
+      "reference": "John 4:31-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN04.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus also spoke of accomplishing the Father's work.",
+      "left": "Jesus' food in his answer to the disciples",
+      "right": "Doing the will of the one who sent him"
+    },
+    "review": {
+      "id": "pair-gospels-8538d6c15e3e",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 4:31-34 pair already asks what Jesus meant by his food.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 4:31-34 pair already asks what Jesus meant by his food."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-02afff233f03",
+      "factId": "gospels-02afff233f03",
+      "reference": "John 4:35",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN04.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus urged the disciples to lift their eyes to the fields.",
+      "left": "The fields in Jesus' harvest image",
+      "right": "White for harvest already"
+    },
+    "review": {
+      "id": "pair-gospels-02afff233f03",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 4:34-38 quiz already asks what the fields were white for.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 4:34-38 quiz already asks what the fields were white for."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-721deac630a8",
+      "factId": "gospels-721deac630a8",
+      "reference": "John 4:39-42",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN04.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The woman's testimony first brought many to believe.",
+      "left": "Why more Samaritans came to believe",
+      "right": "They heard Jesus' own word"
+    },
+    "review": {
+      "id": "pair-gospels-721deac630a8",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 4:39-42 quiz already tests that the Samaritans heard Jesus for themselves.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 4:39-42 quiz already tests that the Samaritans heard Jesus for themselves."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-49222aa16a92",
+      "factId": "gospels-49222aa16a92",
+      "reference": "John 4:51-53",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN04.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The father realized it was the hour Jesus spoke to him.",
+      "left": "The hour the nobleman's son's fever left",
+      "right": "The seventh hour the previous day"
+    },
+    "review": {
+      "id": "pair-gospels-49222aa16a92",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The existing John 4:46-53 quiz and the new quiz review material already test the servants’ report and its timing.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The existing John 4:46-53 quiz and the new quiz review material already test the servants’ report and its timing."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-00615b62c798",
+      "factId": "gospels-00615b62c798",
+      "reference": "John 6:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN06.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus withdrew to the mountain alone.",
+      "left": "The crowd's intention after the sign",
+      "right": "Make Jesus king by force"
+    },
+    "review": {
+      "id": "pair-gospels-00615b62c798",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 6:14-15 quiz already tests the crowd’s intention to make Jesus king by force.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 6:14-15 quiz already tests the crowd’s intention to make Jesus king by force."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-ef7f94f5c793",
+      "factId": "gospels-ef7f94f5c793",
+      "reference": "John 6:19-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN06.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told the frightened disciples not to be afraid.",
+      "left": "Jesus approaching the boat",
+      "right": "Walking on the sea"
+    },
+    "review": {
+      "id": "pair-gospels-ef7f94f5c793",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 6:16-21 quiz already asks what the disciples saw Jesus doing on the sea.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 6:16-21 quiz already asks what the disciples saw Jesus doing on the sea."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-ec9b30b52fd9",
+      "factId": "gospels-ec9b30b52fd9",
+      "reference": "John 6:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN06.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus answered the crowd's question about doing God's works.",
+      "left": "The work of God in Jesus' answer",
+      "right": "Believe in the one God sent"
+    },
+    "review": {
+      "id": "pair-gospels-ec9b30b52fd9",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 6:28-29 quiz already asks what Jesus called the work of God.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 6:28-29 quiz already asks what Jesus called the work of God."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-b6b4766ab8d7",
+      "factId": "gospels-b6b4766ab8d7",
+      "reference": "John 6:35",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN06.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus linked coming to him and believing in him with freedom from hunger and thirst.",
+      "left": "Jesus' description of himself in the bread discourse",
+      "right": "The bread of life"
+    },
+    "review": {
+      "id": "pair-gospels-b6b4766ab8d7",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy John 6:35 quiz already tests Jesus’ description as the bread of life.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy John 6:35 quiz already tests Jesus’ description as the bread of life."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-82d822cece8f",
+      "factId": "gospels-82d822cece8f",
+      "reference": "John 6:49-51",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN06.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus described himself as the living bread from heaven.",
+      "left": "The contrast with the ancestors who ate manna",
+      "right": "They died, but the living bread gives life"
+    },
+    "review": {
+      "id": "pair-gospels-82d822cece8f",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 6:49-51 quiz already asks how manna contrasts with the living bread.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 6:49-51 quiz already asks how manna contrasts with the living bread."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-10c480870568",
+      "factId": "gospels-10c480870568",
+      "reference": "John 6:66-68",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN06.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Many disciples had stopped walking with Jesus.",
+      "left": "Peter's answer when Jesus asked the twelve about leaving",
+      "right": "You have the words of eternal life"
+    },
+    "review": {
+      "id": "pair-gospels-10c480870568",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 6:66-69 quiz already asks about Peter’s response when others stopped following Jesus.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 6:66-69 quiz already asks about Peter’s response when others stopped following Jesus."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-f788e2bf4b26",
+      "factId": "gospels-f788e2bf4b26",
+      "reference": "John 6:70-71",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN06.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John explains whom Jesus meant among the twelve.",
+      "left": "The disciple identified as the future betrayer",
+      "right": "Judas, son of Simon Iscariot"
+    },
+    "review": {
+      "id": "pair-gospels-f788e2bf4b26",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy bank already asks who betrayed Jesus: Judas Iscariot.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy bank already asks who betrayed Jesus: Judas Iscariot."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-53038bef07ea",
+      "factId": "gospels-53038bef07ea",
+      "reference": "John 9:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus spoke of doing the work of the one who sent him while it was day.",
+      "left": "The image Jesus used for his presence in the world",
+      "right": "The light of the world"
+    },
+    "review": {
+      "id": "pair-gospels-53038bef07ea",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 8:12 quiz already asks Jesus’ light-of-the-world image.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 8:12 quiz already asks Jesus’ light-of-the-world image."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-64cdf9b63f31",
+      "factId": "gospels-64cdf9b63f31",
+      "reference": "John 9:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John gives the meaning of Siloam as Sent.",
+      "left": "The pool where the man washed",
+      "right": "Siloam"
+    },
+    "review": {
+      "id": "pair-gospels-64cdf9b63f31",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 9:6-7 quiz already asks which pool the man was sent to wash in.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 9:6-7 quiz already asks which pool the man was sent to wash in."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-641102e13fac",
+      "factId": "gospels-641102e13fac",
+      "reference": "John 9:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The man reported washing as Jesus instructed and receiving sight.",
+      "left": "The material Jesus put on the man's eyes",
+      "right": "Mud"
+    },
+    "review": {
+      "id": "pair-gospels-641102e13fac",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 9:1-7 pair already asks what Jesus put on the blind man’s eyes: clay made with saliva.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 9:1-7 pair already asks what Jesus put on the blind man’s eyes: clay made with saliva."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-1aa5e70badf4",
+      "factId": "gospels-1aa5e70badf4",
+      "reference": "John 9:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Pharisees differed over the significance of the healing.",
+      "left": "The day Jesus made the mud",
+      "right": "A Sabbath"
+    },
+    "review": {
+      "id": "pair-gospels-1aa5e70badf4",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 9:13-17 quiz already asks on which day the healing took place.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 9:13-17 quiz already asks on which day the healing took place."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-8928f6058fe7",
+      "factId": "gospels-8928f6058fe7",
+      "reference": "John 9:20-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John explains that confession of Jesus as Christ could lead to exclusion.",
+      "left": "The parents' reason for referring questions to their son",
+      "right": "Fear of being put out of the synagogue"
+    },
+    "review": {
+      "id": "pair-gospels-8928f6058fe7",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 9:18-23 quiz already asks why the parents referred the questioners to their son.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 9:18-23 quiz already asks why the parents referred the questioners to their son."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-71fa00c0286b",
+      "factId": "gospels-71fa00c0286b",
+      "reference": "John 9:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He distinguished his experience from the accusation against Jesus.",
+      "left": "What the healed man knew for certain",
+      "right": "Though blind before, he could now see"
+    },
+    "review": {
+      "id": "pair-gospels-71fa00c0286b",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 9:24-25 quiz already asks what the healed man knew for certain.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 9:24-25 quiz already asks what the healed man knew for certain."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-1729c8dc42d8",
+      "factId": "gospels-1729c8dc42d8",
+      "reference": "John 11:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN11.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus remained where he was before returning toward Judea.",
+      "left": "Jesus' stay after hearing of Lazarus's illness",
+      "right": "Two days longer"
+    },
+    "review": {
+      "id": "pair-gospels-1729c8dc42d8",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 11:6-10 pair already asks about Jesus’ delay after hearing of Lazarus’s illness.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 11:6-10 pair already asks about Jesus’ delay after hearing of Lazarus’s illness."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-981bc524d1b9",
+      "factId": "gospels-981bc524d1b9",
+      "reference": "John 11:11-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN11.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus spoke plainly after the disciples misunderstood him.",
+      "left": "What Jesus meant by Lazarus's sleep",
+      "right": "Lazarus had died"
+    },
+    "review": {
+      "id": "pair-gospels-981bc524d1b9",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 11:11-16 quiz already tests the misunderstanding of Lazarus’s sleep and the explanation of his death.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 11:11-16 quiz already tests the misunderstanding of Lazarus’s sleep and the explanation of his death."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-c73465b3e0f2",
+      "factId": "gospels-c73465b3e0f2",
+      "reference": "John 11:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN11.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John reports this when Jesus arrived near Bethany.",
+      "left": "The time Lazarus had been in the tomb",
+      "right": "Four days"
+    },
+    "review": {
+      "id": "pair-gospels-c73465b3e0f2",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 11:17-19 quiz already asks how long Lazarus had been in the tomb.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 11:17-19 quiz already asks how long Lazarus had been in the tomb."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-cecd22a2a6a0",
+      "factId": "gospels-cecd22a2a6a0",
+      "reference": "John 11:25-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN11.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus had spoken of himself as the resurrection and the life.",
+      "left": "Martha's confession after Jesus' teaching",
+      "right": "He is the Christ, God's Son"
+    },
+    "review": {
+      "id": "pair-gospels-cecd22a2a6a0",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "An existing John 11:20-27 pair already tests Martha’s confession about Jesus.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 11:20-27 pair already tests Martha’s confession about Jesus."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-7401d605ede1",
+      "factId": "gospels-7401d605ede1",
+      "reference": "John 11:33-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN11.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John describes Jesus as troubled when he saw the mourners.",
+      "left": "Jesus' response at the place of mourning",
+      "right": "He wept"
+    },
+    "review": {
+      "id": "pair-gospels-7401d605ede1",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The new John 11:32-36 quiz already tests Jesus weeping at the mourning.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The new John 11:32-36 quiz already tests Jesus weeping at the mourning."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-gospels-975903d1a4ed",
+      "factId": "gospels-975903d1a4ed",
+      "reference": "John 11:43-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN11.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teaching and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Lazarus emerged with his hands and feet bound in wrappings.",
+      "left": "Jesus' loud command at the tomb",
+      "right": "Lazarus, come out!"
+    },
+    "review": {
+      "id": "pair-gospels-975903d1a4ed",
+      "reviewer": "independent-gospel-pairs-review",
+      "status": "rejected",
+      "reason": "The legacy John 11:43 quiz already asks what Jesus said at Lazarus’s tomb.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy John 11:43 quiz already asks what Jesus said at Lazarus’s tomb."
+  }
+]

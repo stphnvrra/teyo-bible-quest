@@ -1,0 +1,649 @@
+[
+  {
+    "id": "quiz-matt-039-63f82e32f32e313c",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:1: Matthew opens with Jesus Christ as son of David and son of Abraham before giving the genealogy.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-4d9d603a2c92b12b",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:5: Matthew names Rahab with Salmon and Ruth with Boaz, then traces the line through Obed to Jesse.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-5941a84641c4a672",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:6: The genealogy names David and Solomon but identifies Solomon's mother by her former relationship to Uriah.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-33b6a39b72941b13",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:11: Matthew places Jechoniah and his brothers at the time of the exile to Babylon.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-4a9a16ca8da4b43c",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:12: After mentioning Jechoniah and Shealtiel, Matthew continues the post-exile line through Zerubbabel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-7b674374a820b047",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:17: Matthew summarizes three groups of fourteen generations, using David and the Babylonian exile as dividing points.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-b0dabc379f135f0e",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:19: Matthew describes Joseph as righteous and unwilling to expose Mary publicly, so he considered a quiet separation. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-1-18-21-1fc572d96e"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-c6e9a962fca62dd5",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:20: The angel told Joseph in a dream not to fear taking Mary as his wife, explaining that what was conceived in her was of the Holy Spirit. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-1-18-21-1fc572d96e"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-fb8d1a7c93fcc526",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 1:24: Matthew says Joseph acted on the angel's instruction and took his wife to himself.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-474e8f0082f25e04",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:3: Matthew connects Herod's troubled response with the disturbance of all Jerusalem.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-1c42153c4f2e8c24",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:4: Herod assembled the chief priests and scribes of the people to ask about the Christ's birthplace.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-447ba0c1c3e4f055",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:6: The citation identifies Bethlehem as the place from which a governor would come to shepherd Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-35f4d2474e9da750",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:7: Herod called the visitors secretly and learned the exact time the star appeared.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-bffa329e39bc5476",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:8: Herod sent them to search carefully and asked for a report, saying he too wanted to worship the child.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-caa8e62baf83c9a5",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:9: Matthew says the star they had seen went ahead until it stood over the place where the child was.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-e7a926702f143187",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:12: A dream warned the visitors against returning to Herod, so they went to their own country another way.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-49bbc930d7946e60",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:13: The angel instructed Joseph to take the child and his mother to Egypt and stay until further word.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-17a4ef4e385d0d6c",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:15: Matthew says the family's stay until Herod's death fulfilled the words about calling the son out of Egypt.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-f6cfcfc602bd0658",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:22: Joseph heard that Archelaus had succeeded his father Herod in Judea; after a dream warning, he withdrew to Galilee. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-2-22-23-14a0df5738"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-d9db5fdb77d5524f",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:23: Matthew connects the move to Nazareth with the prophetic designation Nazarene. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-2-22-23-14a0df5738"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-bbef54dd2b3b5c5a",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 3:5: Matthew describes people coming from Jerusalem, Judea and the Jordan region to John in the wilderness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-9c3d6e13f6590366",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 3:8: John calls for fruit consistent with repentance before warning against relying on descent from Abraham.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-1ce832f5e5960477",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 3:9: John warns against relying on having Abraham as father, saying God could raise children for Abraham even from stones.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-3d8037e3c6e23f13",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 3:14: John protested that he needed to be baptized by Jesus, yet Jesus had come to him. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-3-13-15-2a59545efd"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-85932e590fdd5424",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 3:15: Jesus told John to allow it for the time because it was fitting for them to fulfill all righteousness. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-3-13-15-2a59545efd"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-127dfa1962c6c167",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 3:17: After Jesus came up from the water and the Spirit descended, the heavenly voice expressed the Father's pleasure in his beloved Son. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-3-16-17-1fc7cd51b6"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-2ae54651584c06cc",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 4:1: Matthew says the Spirit led Jesus into the wilderness, where the devil tempted him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-5606bb0f19643d08",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 4:7: Jesus answers the temptation with the written command not to test the Lord God. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-4-5-7-0845ab01dc"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-87725264c273a713",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 4:10: Jesus rejects the offer of the kingdoms by citing the command to worship and serve the Lord God alone.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-721fc8cd9ef879ba",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 4:13: Matthew says Jesus came to live in Capernaum by the sea in the region of Zebulun and Naphtali.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-0910acbadcdc344e",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 4:16: Matthew quotes Isaiah's picture of light dawning on people in darkness and in the region of death's shadow.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-21fbfcc3697b0e70",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 4:24: Matthew says the report went throughout Syria, and people brought the sick to Jesus for healing.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-a9e2fc97a6ccc113",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 4:25: Matthew lists Galilee, the Decapolis, Jerusalem, Judea and the region beyond the Jordan among the crowds' places of origin.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-9e62b625e71f04d4",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:6: The Beatitude links hunger and thirst for righteousness with being filled, alongside other blessings in the opening teaching.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-c147c527925db8b7",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:16: Jesus links visible good works with the observers glorifying the heavenly Father.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-4602242c5e301142",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:18: Jesus uses the smallest written details to emphasize the endurance of the law until its accomplishment.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-df0483163cf4a37d",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:19: Jesus contrasts breaking and teaching against a commandment with doing and teaching it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-9302cb680b0ab18c",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:20: Jesus uses the scribes and Pharisees as the comparison when speaking of entry into the Kingdom of Heaven.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-ea27757918536907",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:22: After recalling the command against murder, Jesus addresses anger and contempt toward a brother.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-9c4b4c456784b2c2",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:25-26: Jesus urges agreement on the way before the dispute reaches the judge and officer.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-d8a826e1781e866d",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:28: Jesus moves from the command about adultery to the inward intention expressed in lustful looking.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-c2690ec5019001e3",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:33: Jesus recalls the prohibition on false vows and the requirement to fulfill vows to the Lord.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-75fff3b934ee29c3",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:36: Jesus points to a person's inability to change even one hair's color as a reason not to swear by the head.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-12ed9e533d781737",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:42: Jesus pairs giving to the person who asks with not turning away someone who wants to borrow.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-d8a4f8649f0ca21e",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:45: Jesus points to the sun rising on evil and good and rain falling on just and unjust in explaining love beyond one's own circle. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-5-44-45-851653dbe1"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-e781b2663007000b",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:48: Jesus closes the discussion of love for enemies by directing the hearers to be perfect as their heavenly Father is perfect.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-a71cf979666c7b44",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:1: Jesus warns that charitable giving done for an audience forfeits the reward from the Father in heaven.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-354987f7b20aad4c",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:3-4: Jesus uses the two hands as a picture of discreet giving and says the Father sees what is done in secret.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-5ea07845c2bb486f",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:7: Jesus says the Gentiles think they will be heard for their many words, then reminds hearers that the Father knows their needs.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-730612148dbd280b",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:8: Jesus gives the Father's prior knowledge of their needs as a reason not to imitate empty repetition in prayer.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-abc1b1131da18a90",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:9: The prayer begins by addressing the Father in heaven and asking that his name be kept holy. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-6-9-13-2166fc331c"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-f0b6be73e88e86ae",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:10: The prayer asks for the Kingdom to come and for God's will to be done on earth as in heaven. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-6-9-13-2166fc331c"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-986d559ee3b98bf5",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:13: The final petitions ask not to be brought into temptation but to be delivered from the evil one. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-6-9-13-2166fc331c"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-a99f0601a610c6ce",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:14-15: Jesus states both the positive and negative sides of the connection between forgiving others and receiving the Father's forgiveness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-5c924287f8ca5bb7",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:16: Jesus says they disfigure their faces to be seen fasting, contrasting that display with fasting before the Father. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-6-16-18-6c5a2990c1"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-b68a0f56c2bbb026",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:19: Jesus names moth and rust, along with thieves who break in and steal, when warning against storing treasure on earth. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-6-19-21-7915e747e4"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-306e6aa68cc16f62",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:25: Jesus asks whether life is more than food and the body more than clothing before pointing to birds and flowers.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-dd1d8bbcb405f5b5",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:27: Jesus poses the question to show the limits of anxiety in changing the span of life.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-163724ab0909d601",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:30: Jesus notes that the grass is here today and cast into the oven tomorrow, yet God clothes it; he reasons that God will much more clothe his hearers.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-a8c4ac911f1f37d8",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:34: Jesus concludes the passage on anxiety by saying each day has enough trouble of its own.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-dd500e85f698e213",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 7:6: Jesus warns that the pigs may trample the pearls and turn against the giver, alongside the image of giving holy things to dogs.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-54dc751d9cc2217b",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 7:15: Jesus contrasts the outward appearance of sheep's clothing with the inward nature of ravenous wolves. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-7-15-20-9ba8efeb71"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-f764872eb1cfb19b",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 7:22: Jesus lists the speakers' claims before describing his reply that he never knew them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-1fba0831424c26f6",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 7:23: Jesus contrasts the speakers' claims of mighty works with his declaration that he never knew them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-3c2d94a433c0ea29",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 2:17-18: Matthew introduces the quotation about Rachel's lament as spoken through Jeremiah.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-b3f191272b3c60bc",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 3:7: Matthew identifies Pharisees and Sadducees among those coming to John's baptism before recording his warning.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-56a02074991d8f43",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 3:13: Matthew says Jesus came from Galilee to John at the Jordan. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-3-13-15-2a59545efd"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-af59154b7d3a8ed2",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 4:8: Matthew places the view of the kingdoms on a very high mountain, after the temple temptation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-618a107a9c2dbd77",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:32: Matthew records an exception concerning sexual immorality in Jesus' teaching following the earlier saying about a written divorce.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-a52b9aed33dc8a62",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 5:43: Jesus quotes the saying about loving one's neighbor and hating one's enemy, then calls his hearers to love their enemies.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-f91bdaef8a57b480",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 6:17: Jesus pairs anointing the head with washing the face so that the fast is not displayed to other people. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-6-16-18-6c5a2990c1"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-25fc0e97b07132a1",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 8:4: Jesus told the man to show himself to the priest and offer the gift Moses commanded as a testimony. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-8-2-4-6d4a3d81a2"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-f6bf967232edb68d",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 8:10: Jesus marvels at the centurion's faith after the man says a word from Jesus is enough for his servant's healing. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-8-5-13-d6d200b9e7"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-8221cbddd09ec410",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 8:17: Matthew links the evening healings to the words of Isaiah about bearing infirmities and diseases.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-2822ee9c371610c7",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 8:20: Jesus answers the scribe's offer by contrasting animals' shelters with the Son of Man's lack of a place to lay his head.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-6993a799d791de80",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 8:22: Jesus answers the disciple's request with a call to follow him and a saying about the dead burying their own dead.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-3e37d8b961771658",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 8:28: Matthew describes two people coming from the tombs in the country of the Gergesenes. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-8-28-32-19127629a7"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-06db60ffad0d19ec",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 9:5: Jesus asks which is easier to say before healing the paralytic to show the Son of Man's authority to forgive sins.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-219cde05e4679620",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 9:8: Matthew says the crowd marveled and glorified God for giving such authority to people, after the man arose and went home.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-f5fe792a3b336cd7",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 9:23: Matthew describes flute players and a noisy crowd at the house when Jesus arrived. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-matthew-9-18-26-1f513c4666"
+    ]
+  },
+  {
+    "id": "quiz-matt-039-63caa88e60fb1f6f",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 9:28: The two men answered yes when Jesus asked whether they believed he was able to heal them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-2beb961c5ce08c49",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 9:33-34: Matthew contrasts the crowd's amazement with the Pharisees' claim about the source of Jesus' power.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-matt-039-25d37d9dba62d186",
+    "reviewer": "coordinator-matthew-039",
+    "status": "approved",
+    "reason": "WEBP Matthew 9:36: Jesus' compassion for the crowds is explained by the image of sheep without a shepherd, leading into the harvest saying. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-matthew-9-35-38-73e28c8e74"
+    ]
+  }
+]

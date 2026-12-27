@@ -1,0 +1,987 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-6fd8a3e7da3c62c6",
+      "factId": "1kings-042-6fd8a3e7da3c62c6",
+      "reference": "1 Kings 2:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI02.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "David urged Solomon to walk in the LORD\u2019s ways and keep the instruction written in Moses\u2019 law.",
+      "type": "multiple_choice",
+      "question": "What did David tell Solomon to keep according to Moses\u2019 law?",
+      "options": [
+        "The records of the prophets",
+        "The LORD\u2019s statutes and commandments",
+        "Hiram\u2019s trade terms",
+        "The schedule of royal meals"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-6fd8a3e7da3c62c6",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "David\u2019s charge to keep the LORD\u2019s instruction is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-9246044a5f18"
+      ]
+    },
+    "reason": "David\u2019s charge to keep the LORD\u2019s instruction is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-27c06e6888f63e20",
+      "factId": "1kings-042-27c06e6888f63e20",
+      "reference": "1 Kings 2:17-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI02.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Adonijah asked Bathsheba to speak to Solomon about Abishag the Shunammite.",
+      "type": "multiple_choice",
+      "question": "What did Adonijah ask Bathsheba to request from Solomon?",
+      "options": [
+        "A place as chief scribe",
+        "Abishag as his wife",
+        "A house in Gibeon",
+        "A journey to Egypt"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-27c06e6888f63e20",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "Adonijah\u2019s request through Bathsheba is already paired with marriage to Abishag.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-kings-014-7b204d135e624fdc"
+      ]
+    },
+    "reason": "Adonijah\u2019s request through Bathsheba is already paired with marriage to Abishag."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-9c131084f83abff6",
+      "factId": "1kings-042-9c131084f83abff6",
+      "reference": "1 Kings 2:35",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI02.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Solomon placed Zadok in Abiathar\u2019s position.",
+      "type": "multiple_choice",
+      "question": "Who replaced Abiathar as priest under Solomon?",
+      "options": [
+        "Zadok",
+        "Nathan",
+        "Ahijah",
+        "Benaiah"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1kings-042-9c131084f83abff6",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "Zadok replacing Abiathar is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-kings-014-466143c571e80d56"
+      ]
+    },
+    "reason": "Zadok replacing Abiathar is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-af6a50bb14b7e022",
+      "factId": "1kings-042-af6a50bb14b7e022",
+      "reference": "1 Kings 3:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI03.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "One woman told Solomon that the other delivered three days after her.",
+      "type": "multiple_choice",
+      "question": "What did the two women say about the births in their house?",
+      "options": [
+        "The births took place in different towns",
+        "The second birth came three days after the first",
+        "Both births came on the same day",
+        "The second birth came a month later"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-af6a50bb14b7e022",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The passage reports the timing in one woman\u2019s testimony; it does not say both women agreed about the births.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage reports the timing in one woman\u2019s testimony; it does not say both women agreed about the births."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-732c0984428ab9f8",
+      "factId": "1kings-042-732c0984428ab9f8",
+      "reference": "1 Kings 4:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The list of officials places Ahishar over the household.",
+      "type": "multiple_choice",
+      "question": "Who was over Solomon\u2019s household?",
+      "options": [
+        "Adoniram",
+        "Ahishar",
+        "Zabud",
+        "Azariah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-732c0984428ab9f8",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "This isolated administrative or supply detail has little context or learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This isolated administrative or supply detail has little context or learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-453dad9da82a4e8d",
+      "factId": "1kings-042-453dad9da82a4e8d",
+      "reference": "1 Kings 4:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ben Hur is listed for the hill country of Ephraim.",
+      "type": "multiple_choice",
+      "question": "Which district was assigned to Ben Hur?",
+      "options": [
+        "The height of Dor",
+        "The land of Gilead",
+        "The region of Naphtali",
+        "The hill country of Ephraim"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-453dad9da82a4e8d",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "This isolated administrative or supply detail has little context or learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This isolated administrative or supply detail has little context or learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-18d9d8f32cbc321b",
+      "factId": "1kings-042-18d9d8f32cbc321b",
+      "reference": "1 Kings 4:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The district list gives Ben Hesed Arubboth, Socoh and the land of Hepher.",
+      "type": "multiple_choice",
+      "question": "What territory was assigned to Ben Hesed?",
+      "options": [
+        "Arubboth, including Socoh and the land of Hepher",
+        "The height of Dor",
+        "The land of Benjamin",
+        "Mahanaim"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1kings-042-18d9d8f32cbc321b",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "This isolated administrative or supply detail has little context or learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This isolated administrative or supply detail has little context or learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-a34d0a705cd2099f",
+      "factId": "1kings-042-a34d0a705cd2099f",
+      "reference": "1 Kings 4:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ahinadab son of Iddo is named for Mahanaim.",
+      "type": "multiple_choice",
+      "question": "Who was assigned to Mahanaim?",
+      "options": [
+        "Ben Geber",
+        "Ahinadab son of Iddo",
+        "Shimei son of Ela",
+        "Ben Hur"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-a34d0a705cd2099f",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "This isolated administrative or supply detail has little context or learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This isolated administrative or supply detail has little context or learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-a13a2ffb4b017d64",
+      "factId": "1kings-042-a13a2ffb4b017d64",
+      "reference": "1 Kings 4:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list places Jehoshaphat son of Paruah in Issachar.",
+      "type": "multiple_choice",
+      "question": "Which district was assigned to Jehoshaphat son of Paruah?",
+      "options": [
+        "Asher and Bealoth",
+        "Benjamin",
+        "Naphtali",
+        "Issachar"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-a13a2ffb4b017d64",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "This isolated administrative or supply detail has little context or learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This isolated administrative or supply detail has little context or learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-d170d906d8eba348",
+      "factId": "1kings-042-d170d906d8eba348",
+      "reference": "1 Kings 4:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The daily provisions included fine flour and meal alongside other foods.",
+      "type": "multiple_choice",
+      "question": "Which grain products were included in Solomon\u2019s daily provisions?",
+      "options": [
+        "Barley and rye only",
+        "Oats and millet",
+        "Wheat and lentils only",
+        "Fine flour and meal"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-d170d906d8eba348",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "This isolated administrative or supply detail has little context or learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This isolated administrative or supply detail has little context or learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-533d08dda8c12de9",
+      "factId": "1kings-042-533d08dda8c12de9",
+      "reference": "1 Kings 4:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The officers brought barley and straw to the appointed place.",
+      "type": "multiple_choice",
+      "question": "What did the officers bring for the horses?",
+      "options": [
+        "Fine flour and oil",
+        "Barley and straw",
+        "Figs and olives",
+        "Wine and honey"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-533d08dda8c12de9",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "This isolated administrative or supply detail has little context or learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This isolated administrative or supply detail has little context or learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-ff283e34694218f7",
+      "factId": "1kings-042-ff283e34694218f7",
+      "reference": "1 Kings 5:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI05.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Solomon had stone cutters in the mountains as well as burden bearers and overseers.",
+      "type": "multiple_choice",
+      "question": "Where did the stone cutters work?",
+      "options": [
+        "Inside the inner sanctuary",
+        "In the mountains",
+        "In the royal vineyards",
+        "At the harbor of Tyre"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-ff283e34694218f7",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The location of the cutters in the mountains is incidental and the options add little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The location of the cutters in the mountains is incidental and the options add little context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-b04e81234738a12d",
+      "factId": "1kings-042-b04e81234738a12d",
+      "reference": "1 Kings 7:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The hall of pillars had a porch, pillars and a threshold before it.",
+      "type": "multiple_choice",
+      "question": "What stood before the hall of pillars?",
+      "options": [
+        "A porch with pillars and a threshold",
+        "A pool with twelve oxen",
+        "A cedar altar",
+        "A tent for the ark"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1kings-042-b04e81234738a12d",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The question largely repeats the description of the hall of pillars and tests a generic architectural label.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question largely repeats the description of the hall of pillars and tests a generic architectural label."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-51e063f04a8e5f39",
+      "factId": "1kings-042-51e063f04a8e5f39",
+      "reference": "1 Kings 7:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Three oxen faced each of north, west, south and east.",
+      "type": "multiple_choice",
+      "question": "How were the oxen beneath the bronze sea oriented?",
+      "options": [
+        "All faced east",
+        "Six faced north and six south",
+        "All faced the center",
+        "Three faced each of the four directions"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-51e063f04a8e5f39",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The bronze sea\u2019s outward-facing oxen are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-a2fb73cca48473"
+      ]
+    },
+    "reason": "The bronze sea\u2019s outward-facing oxen are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-ebf0ff9bd510a526",
+      "factId": "1kings-042-ebf0ff9bd510a526",
+      "reference": "1 Kings 7:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The brim is described as cup-like, resembling a lily flower.",
+      "type": "multiple_choice",
+      "question": "What flower is compared with the brim of the bronze sea?",
+      "options": [
+        "An almond flower",
+        "A lily",
+        "A rose",
+        "A fig blossom"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-ebf0ff9bd510a526",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The lily-shaped rim of the bronze sea is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-af6785a4b21fdf"
+      ]
+    },
+    "reason": "The lily-shaped rim of the bronze sea is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-3a9a5d32407f4764",
+      "factId": "1kings-042-3a9a5d32407f4764",
+      "reference": "1 Kings 7:46",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account locates the casting in the Jordan plain between Succoth and Zarethan.",
+      "type": "multiple_choice",
+      "question": "Where were the bronze vessels cast?",
+      "options": [
+        "In the cedar forest of Lebanon",
+        "At Gibeon\u2019s high place",
+        "In clay ground between Succoth and Zarethan",
+        "At the gate of Jerusalem"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1kings-042-3a9a5d32407f4764",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The bronze casting location between Succoth and Zarethan is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-db9e41b581a64e"
+      ]
+    },
+    "reason": "The bronze casting location between Succoth and Zarethan is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-4a2d4db8c4325c9c",
+      "factId": "1kings-042-4a2d4db8c4325c9c",
+      "reference": "1 Kings 7:51",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Solomon placed David\u2019s dedicated silver, gold and vessels in the treasuries.",
+      "type": "multiple_choice",
+      "question": "What did Solomon bring into the temple treasuries at completion?",
+      "options": [
+        "The records of the census",
+        "The food sent by the Sidonians",
+        "The silver, gold and vessels David had dedicated",
+        "Only the cedar beams of Hiram"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1kings-042-4a2d4db8c4325c9c",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "David\u2019s dedicated valuables in the temple treasuries are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-037-29689be61234f8e6"
+      ]
+    },
+    "reason": "David\u2019s dedicated valuables in the temple treasuries are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-7dab2a00fc7ff0e0",
+      "factId": "1kings-042-7dab2a00fc7ff0e0",
+      "reference": "1 Kings 9:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI09.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "In the second appearance the LORD said he had made the house holy to put his name there.",
+      "type": "multiple_choice",
+      "question": "What did the LORD say he had put in the house Solomon built?",
+      "options": [
+        "A royal throne",
+        "The records of Israel",
+        "The king\u2019s treasure",
+        "His name"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-7dab2a00fc7ff0e0",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The LORD\u2019s choice of the temple for his name is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-35c541068ccf"
+      ]
+    },
+    "reason": "The LORD\u2019s choice of the temple for his name is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-e58d2bad29fb94d2",
+      "factId": "1kings-042-e58d2bad29fb94d2",
+      "reference": "1 Kings 9:17-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI09.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Tamar is described as in the wilderness in the list of places Solomon built.",
+      "type": "multiple_choice",
+      "question": "Which place does the account name as being in the wilderness?",
+      "options": [
+        "Gezer",
+        "Beth Horon",
+        "Mahanaim",
+        "Tamar"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-e58d2bad29fb94d2",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The wilderness city in Solomon\u2019s building list is already paired as Tadmor in Chronicles.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-037-4dde5aea538c8480"
+      ]
+    },
+    "reason": "The wilderness city in Solomon\u2019s building list is already paired as Tadmor in Chronicles."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-d071e0a20d440aac",
+      "factId": "1kings-042-d071e0a20d440aac",
+      "reference": "1 Kings 10:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI10.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The queen came after hearing of Solomon\u2019s fame and tested him with hard questions.",
+      "type": "multiple_choice",
+      "question": "Why did the queen of Sheba come to Solomon?",
+      "options": [
+        "To test him with hard questions",
+        "To ask for a priestly appointment",
+        "To collect the temple vessels",
+        "To bring David a letter"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1kings-042-d071e0a20d440aac",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The Queen of Sheba\u2019s visit to test Solomon\u2019s wisdom is already covered.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:characters.json:f84c6b1d-9f9a-40da-96c3-96a1e07648f8"
+      ]
+    },
+    "reason": "The Queen of Sheba\u2019s visit to test Solomon\u2019s wisdom is already covered."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-dd1009ab34f874b9",
+      "factId": "1kings-042-dd1009ab34f874b9",
+      "reference": "1 Kings 10:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI10.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "She said she had not believed the report until she came and saw it.",
+      "type": "multiple_choice",
+      "question": "When did the queen say she believed the report about Solomon?",
+      "options": [
+        "Before leaving her land",
+        "When Hiram sent a letter",
+        "Before speaking to Solomon",
+        "After seeing it for herself"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-dd1009ab34f874b9",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The queen\u2019s response to seeing wisdom beyond the report is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-kings-014-a6b40e1ad3ff16e9"
+      ]
+    },
+    "reason": "The queen\u2019s response to seeing wisdom beyond the report is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-630090aa15236978",
+      "factId": "1kings-042-630090aa15236978",
+      "reference": "1 Kings 10:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI10.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The queen called the servants happy because they stood before Solomon and heard his wisdom.",
+      "type": "multiple_choice",
+      "question": "What made Solomon\u2019s servants fortunate in the queen\u2019s words?",
+      "options": [
+        "They were exempt from all duties",
+        "They continually heard his wisdom",
+        "They owned the city of Tyre",
+        "They had built the ark"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-630090aa15236978",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "Solomon\u2019s servants hearing his wisdom are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-kings-014-670053501e325f9c"
+      ]
+    },
+    "reason": "Solomon\u2019s servants hearing his wisdom are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-190b444e94698e9d",
+      "factId": "1kings-042-190b444e94698e9d",
+      "reference": "1 Kings 10:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI10.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The almug wood was used for pillars and for harps and stringed instruments.",
+      "type": "multiple_choice",
+      "question": "What did Solomon make for the singers from almug trees?",
+      "options": [
+        "Trumpets of silver",
+        "Cymbals of bronze",
+        "Drums with leather heads",
+        "Harps and stringed instruments"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-190b444e94698e9d",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The wood for Solomon\u2019s instruments is already paired in the parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-a23d7d8657f2"
+      ]
+    },
+    "reason": "The wood for Solomon\u2019s instruments is already paired in the parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-57edd9242a0b5c03",
+      "factId": "1kings-042-57edd9242a0b5c03",
+      "reference": "1 Kings 10:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI10.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The fleet is described as bringing its cargo once every three years.",
+      "type": "multiple_choice",
+      "question": "How often did the fleet of Tarshish arrive with its cargo?",
+      "options": [
+        "Every seven years",
+        "Once every three years",
+        "Every month",
+        "Once a year"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-57edd9242a0b5c03",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The Tarshish fleet returning every three years is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-kings-014-5d8854f881a8a64c"
+      ]
+    },
+    "reason": "The Tarshish fleet returning every three years is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-1488eef8b5675c13",
+      "factId": "1kings-042-1488eef8b5675c13",
+      "reference": "1 Kings 13:15-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI13.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The older prophet claimed an angel had spoken, and the narrator says he lied.",
+      "type": "multiple_choice",
+      "question": "What did the older prophet say had authorized the invitation to return?",
+      "options": [
+        "An angel had spoken to him",
+        "The king had sent a decree",
+        "A priest had read a scroll",
+        "The people had asked for a feast"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1kings-042-1488eef8b5675c13",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The older prophet\u2019s claim of an angel is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-30c4a0d5b1169a"
+      ]
+    },
+    "reason": "The older prophet\u2019s claim of an angel is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-b197246913641a1f",
+      "factId": "1kings-042-b197246913641a1f",
+      "reference": "1 Kings 15:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI15.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Asa removed Maacah as queen and burned the image at the brook Kidron.",
+      "type": "multiple_choice",
+      "question": "Where did Asa burn the image made by Maacah?",
+      "options": [
+        "At the well of Bethlehem",
+        "At the high place in Gibeon",
+        "At the gate of Tyre",
+        "At the brook Kidron"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1kings-042-b197246913641a1f",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The brook Kidron as the place Asa burned Maacah\u2019s image is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-037-3f025c4e535f5edd"
+      ]
+    },
+    "reason": "The brook Kidron as the place Asa burned Maacah\u2019s image is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-9f300dd9aa2ac755",
+      "factId": "1kings-042-9f300dd9aa2ac755",
+      "reference": "1 Kings 15:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI15.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account notes that the high places remained, even as it speaks favorably of Asa\u2019s heart.",
+      "type": "multiple_choice",
+      "question": "What qualification follows the account of Asa\u2019s reforms?",
+      "options": [
+        "The royal house was abandoned",
+        "The high places were not removed",
+        "The temple was moved to Samaria",
+        "The priests ceased to serve"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-9f300dd9aa2ac755",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "The high places remaining during Asa\u2019s reign are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-037-e8ee239d0a6db30a"
+      ]
+    },
+    "reason": "The high places remaining during Asa\u2019s reign are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-842efe64aba11891",
+      "factId": "1kings-042-842efe64aba11891",
+      "reference": "1 Kings 15:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI15.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Asa sent silver and gold from the temple and royal treasuries.",
+      "type": "multiple_choice",
+      "question": "What did Asa send to Ben Hadad to seek a treaty?",
+      "options": [
+        "Silver and gold from the treasuries",
+        "Cedar from Lebanon",
+        "A collection of temple songs",
+        "Wheat from the royal fields"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1kings-042-842efe64aba11891",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "Asa\u2019s gift of silver and gold from the treasuries is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-7b47e63052cd81"
+      ]
+    },
+    "reason": "Asa\u2019s gift of silver and gold from the treasuries is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-fff24df9e04cfaad",
+      "factId": "1kings-042-fff24df9e04cfaad",
+      "reference": "1 Kings 15:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI15.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Asa reused Ramah\u2019s stones and timber to build Geba of Benjamin and Mizpah.",
+      "type": "multiple_choice",
+      "question": "Which towns did Asa build using materials from Ramah?",
+      "options": [
+        "Jebus and Hebron",
+        "Geba and Mizpah",
+        "Dan and Bethel",
+        "Samaria and Tirzah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1kings-042-fff24df9e04cfaad",
+      "reviewer": "independent-1-kings-042-review",
+      "status": "rejected",
+      "reason": "Geba and Mizpah built with materials from Ramah are already tested in Chronicles.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-137684d6e0a8b2ec"
+      ]
+    },
+    "reason": "Geba and Mizpah built with materials from Ramah are already tested in Chronicles."
+  }
+]

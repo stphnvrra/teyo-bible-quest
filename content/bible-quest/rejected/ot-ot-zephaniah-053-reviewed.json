@@ -1,0 +1,34 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-zephaniah-053-44770145cf8bf2a1",
+      "factId": "zephaniah-053-44770145cf8bf2a1",
+      "reference": "Zephaniah 3:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEP03.htm",
+      "book": "Zephaniah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The call to sing is joined by a call for Israel to shout and for Jerusalem to rejoice wholeheartedly.",
+      "type": "multiple_choice",
+      "question": "What response is urged of the daughter of Zion?",
+      "options": [
+        "Sing",
+        "Keep silence in the temple",
+        "Gather grain for winter",
+        "Build a watchtower"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-zephaniah-053-44770145cf8bf2a1",
+      "reviewer": "coordinator-zephaniah-053",
+      "status": "rejected",
+      "reason": "The passage also urges shouting and rejoicing, so the question has multiple valid answers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage also urges shouting and rejoicing, so the question has multiple valid answers."
+  }
+]

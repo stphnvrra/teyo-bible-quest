@@ -1,0 +1,649 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-1e01cb58c3387b07",
+      "factId": "jeremiah-016-1e01cb58c3387b07",
+      "reference": "Jeremiah 1:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER01.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeremiah is introduced as one of the priests at Anathoth in Benjamin.",
+      "type": "fill_blank",
+      "question": "Jeremiah came from the priestly town of ____ in Benjamin.",
+      "options": [
+        "Bethlehem",
+        "Hebron",
+        "Gibeon",
+        "Anathoth"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-1e01cb58c3387b07",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-prophets-e342335a8233698f.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-e342335a8233698f"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-prophets-e342335a8233698f."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-0f893a73fae77d25",
+      "factId": "jeremiah-016-0f893a73fae77d25",
+      "reference": "Jeremiah 1:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER01.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The pot tilted from the north, and the LORD spoke of trouble breaking out from that direction.",
+      "type": "multiple_choice",
+      "question": "From which direction did Jeremiah see the boiling pot leaning?",
+      "options": [
+        "From the south",
+        "From the east",
+        "From the west",
+        "From the north"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-0f893a73fae77d25",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Jeremiah 1:13-14: WEBP describes the pot as tipping away from the north. The question asks for the direction of leaning, so “from the north” is ambiguous.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Jeremiah 1:13-14: WEBP describes the pot as tipping away from the north. The question asks for the direction of leaning, so “from the north” is ambiguous."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-8ca799b771c01d5a",
+      "factId": "jeremiah-016-8ca799b771c01d5a",
+      "reference": "Jeremiah 3:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER03.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The invitation to return begins with acknowledging rebellion and failure to obey.",
+      "type": "multiple_choice",
+      "question": "What does the LORD first tell the people to acknowledge?",
+      "options": [
+        "Their ignorance",
+        "Their iniquity",
+        "Their poverty",
+        "Their exile"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-8ca799b771c01d5a",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-prophets-29c9a9869e588b96.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-29c9a9869e588b96"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-prophets-29c9a9869e588b96."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-0e4db80fdec248a5",
+      "factId": "jeremiah-016-0e4db80fdec248a5",
+      "reference": "Jeremiah 5:30-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER05.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The passage says prophets prophesy falsely, priests rule by their means, and the people love it.",
+      "type": "multiple_choice",
+      "question": "What two failures mark the astonishing thing in the land?",
+      "options": [
+        "Kings cease to reign and judges leave the cities",
+        "The people forget their language and law",
+        "Priests abandon the temple and prophets leave Judah",
+        "Prophets prophesy falsely and priests rule by their means"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-0e4db80fdec248a5",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Jeremiah 5:30-31: WEBP says the priests rule by their own authority. “By their means” is imprecise and does not state the source wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Jeremiah 5:30-31: WEBP says the priests rule by their own authority. “By their means” is imprecise and does not state the source wording."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-bf70ea8b4d27117b",
+      "factId": "jeremiah-016-bf70ea8b4d27117b",
+      "reference": "Jeremiah 7:12-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER07.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD points to Shiloh as a place where his name had dwelt and which he judged.",
+      "type": "fill_blank",
+      "question": "The LORD pointed to the earlier sanctuary at ____ as a warning.",
+      "options": [
+        "Shiloh",
+        "Bethel",
+        "Gilgal",
+        "Hebron"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-bf70ea8b4d27117b",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-prophets-6f08b334702ccea8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-6f08b334702ccea8"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-prophets-6f08b334702ccea8."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-81f86220adf576e0",
+      "factId": "jeremiah-016-81f86220adf576e0",
+      "reference": "Jeremiah 9:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER09.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage contrasts boasting in wisdom, might and riches with knowing the LORD's loving kindness, justice and righteousness.",
+      "type": "multiple_choice",
+      "question": "What should a person boast in according to Jeremiah's message?",
+      "options": [
+        "Understanding and knowing the LORD",
+        "Wisdom alone",
+        "Physical strength",
+        "Great wealth"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-81f86220adf576e0",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-prophets-664e0c5b8b9953.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-664e0c5b8b9953"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-prophets-664e0c5b8b9953."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-edb454fb2420aa09",
+      "factId": "jeremiah-016-edb454fb2420aa09",
+      "reference": "Jeremiah 13:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER13.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The LORD says he made Israel and Judah cling to him as a belt clings to a person's waist.",
+      "type": "multiple_choice",
+      "question": "What relationship does the belt illustrate?",
+      "options": [
+        "The LORD's desire to cling to Israel and Judah",
+        "A king's duty to clothe priests",
+        "A merchant's care of goods",
+        "A farmer's work at harvest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-edb454fb2420aa09",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Jeremiah 13:10-11: The passage says Israel and Judah cling to the LORD like a belt. The answer reverses the relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Jeremiah 13:10-11: The passage says Israel and Judah cling to the LORD like a belt. The answer reverses the relationship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-6fc5435e3f9403ac",
+      "factId": "jeremiah-016-6fc5435e3f9403ac",
+      "reference": "Jeremiah 19:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER19.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction names elders of the people and elders of the priests.",
+      "type": "multiple_choice",
+      "question": "Whom was Jeremiah to take to the valley of Hinnom?",
+      "options": [
+        "Scribes and palace guards",
+        "Farmers and merchants",
+        "Levites and soldiers",
+        "Elders of the people and priests"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-6fc5435e3f9403ac",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Jeremiah 19:2: The cited verse 2 does not name the elders. They are introduced in verse 1, so the reference does not support the full answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Jeremiah 19:2: The cited verse 2 does not name the elders. They are introduced in verse 1, so the reference does not support the full answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-dcbf3aa22c63510a",
+      "factId": "jeremiah-016-dcbf3aa22c63510a",
+      "reference": "Jeremiah 20:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER20.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Pashhur, the priest and chief officer in the LORD's house, put Jeremiah in the stocks.",
+      "type": "multiple_choice",
+      "question": "Who put Jeremiah in the stocks at the upper gate of Benjamin?",
+      "options": [
+        "Zephaniah",
+        "Pashhur son of Immer",
+        "Hilkiah",
+        "Baruch"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-dcbf3aa22c63510a",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-prophets-d29d1d07de7a9d9d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-d29d1d07de7a9d9d"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-prophets-d29d1d07de7a9d9d."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-48e437f4216d404b",
+      "factId": "jeremiah-016-48e437f4216d404b",
+      "reference": "Jeremiah 22:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER22.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The charge calls for justice and forbids wronging the foreigner, fatherless and widow.",
+      "type": "multiple_choice",
+      "question": "Whom does the king's instruction forbid mistreating?",
+      "options": [
+        "The foreigner, fatherless and widow",
+        "The priests, scribes and singers",
+        "The farmers, merchants and herdsmen",
+        "The captains, judges and officers"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-48e437f4216d404b",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-jeremiah-016-fe689c75e73e508f.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-jeremiah-016-fe689c75e73e508f"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-jeremiah-016-fe689c75e73e508f."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-6947061443233938",
+      "factId": "jeremiah-016-6947061443233938",
+      "reference": "Jeremiah 26:1-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER26.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeremiah warned that the LORD could make the house like Shiloh if the people refused to listen.",
+      "type": "multiple_choice",
+      "question": "What earlier sanctuary did Jeremiah compare with the threatened temple?",
+      "options": [
+        "Hebron",
+        "Shiloh",
+        "Bethel",
+        "Gilgal"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-6947061443233938",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-prophets-6f08b334702ccea8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-6f08b334702ccea8"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-prophets-6f08b334702ccea8."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-38fc5c9f4c65c800",
+      "factId": "jeremiah-016-38fc5c9f4c65c800",
+      "reference": "Jeremiah 29:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER29.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "They were to seek and pray for the peace of the city where they lived in exile.",
+      "type": "multiple_choice",
+      "question": "For what city were the exiles told to pray?",
+      "options": [
+        "The city where they were carried",
+        "Only Jerusalem",
+        "Only Nineveh",
+        "The nearest coastal city"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-38fc5c9f4c65c800",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Jeremiah 29:7: The question asks for a city but the answer only repeats the description. The verse does not name the city.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Jeremiah 29:7: The question asks for a city but the answer only repeats the description. The verse does not name the city."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-8107b4d309cf5fda",
+      "factId": "jeremiah-016-8107b4d309cf5fda",
+      "reference": "Jeremiah 31:31-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER31.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise names both houses and describes the law written within and on the heart.",
+      "type": "multiple_choice",
+      "question": "With which houses does the LORD promise a new covenant?",
+      "options": [
+        "Benjamin and Moab",
+        "Israel and Judah",
+        "Judah and Edom",
+        "Israel and Egypt"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-8107b4d309cf5fda",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-jeremiah-31-31-32-3db1912187.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-jeremiah-31-31-32-3db1912187"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-jeremiah-31-31-32-3db1912187."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-48e83439b2e91d55",
+      "factId": "jeremiah-016-48e83439b2e91d55",
+      "reference": "Jeremiah 32:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER32.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The LORD told Jeremiah to place the deeds in an earthen vessel, pointing to future purchases in the land.",
+      "type": "multiple_choice",
+      "question": "Where were the deeds to be stored for a long time?",
+      "options": [
+        "In an earthen vessel",
+        "In the temple ark",
+        "In a wooden chest at the gate",
+        "In the king's treasury"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-48e83439b2e91d55",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-jeremiah-32-13-15-dee26e03e8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-jeremiah-32-13-15-dee26e03e8"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-jeremiah-32-13-15-dee26e03e8."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-8380a4dc63027b4d",
+      "factId": "jeremiah-016-8380a4dc63027b4d",
+      "reference": "Jeremiah 37:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER37.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The princes made the house of Jonathan the scribe into a prison.",
+      "type": "multiple_choice",
+      "question": "Where did the princes first imprison Jeremiah in this account?",
+      "options": [
+        "Jonathan the scribe's house",
+        "The king's winter house",
+        "The temple treasury",
+        "The house of Baruch"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-8380a4dc63027b4d",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-prophets-c686471bf74c78.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-c686471bf74c78"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-prophets-c686471bf74c78."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-4df93d4e3d89389c",
+      "factId": "jeremiah-016-4df93d4e3d89389c",
+      "reference": "Jeremiah 40:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER40.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeremiah chose to remain in the land and went to Gedaliah at Mizpah.",
+      "type": "multiple_choice",
+      "question": "Whom did Jeremiah join at Mizpah after his release?",
+      "options": [
+        "Johanan son of Kareah",
+        "Ishmael son of Nethaniah",
+        "Baruch son of Neriah",
+        "Gedaliah son of Ahikam"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-4df93d4e3d89389c",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-jeremiah-016-2e5543ff9c620c06.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-jeremiah-016-2e5543ff9c620c06"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-jeremiah-016-2e5543ff9c620c06."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-44f2f3d08b9a1300",
+      "factId": "jeremiah-016-44f2f3d08b9a1300",
+      "reference": "Jeremiah 48:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER48.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The lament speaks of the vine of Sibmah and its branches reaching the sea.",
+      "type": "multiple_choice",
+      "question": "Which vine does the speaker lament alongside Jazer?",
+      "options": [
+        "The vine of Carmel",
+        "The vine of Sorek",
+        "The vine of Sibmah",
+        "The vine of Engedi"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-44f2f3d08b9a1300",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-prophets-5cbef9585cde1e.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-5cbef9585cde1e"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-prophets-5cbef9585cde1e."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-56026659f0c27b40",
+      "factId": "jeremiah-016-56026659f0c27b40",
+      "reference": "Jeremiah 15:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER15.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD promises to make Jeremiah a fortified bronze wall that his opponents cannot overcome.",
+      "type": "multiple_choice",
+      "question": "What does the LORD promise to make Jeremiah toward the people?",
+      "options": [
+        "A spring of water",
+        "A stone altar",
+        "A fortified bronze wall",
+        "A cedar tree"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-56026659f0c27b40",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-prophets-3ea8ce9ce65b3d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-3ea8ce9ce65b3d"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-prophets-3ea8ce9ce65b3d."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-jeremiah-016-b29196f09fefdcaa",
+      "factId": "jeremiah-016-b29196f09fefdcaa",
+      "reference": "Jeremiah 20:3-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER20.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Jeremiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeremiah called Pashhur Magor Misabib after his release from the stocks.",
+      "type": "multiple_choice",
+      "question": "What new name did Jeremiah give Pashhur?",
+      "options": [
+        "Jerub-Baal",
+        "Maher Shalal Hash Baz",
+        "Lo-Ammi",
+        "Magor Misabib"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-jeremiah-016-b29196f09fefdcaa",
+      "reviewer": "independent-jeremiah-016-review",
+      "status": "rejected",
+      "reason": "Jeremiah 20:3-6: The name is rendered Magormissabib in this WEBP passage. The supplied spelling does not match the source.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Jeremiah 20:3-6: The name is rendered Magormissabib in this WEBP passage. The supplied spelling does not match the source."
+  }
+]

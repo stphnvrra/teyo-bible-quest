@@ -1,0 +1,1090 @@
+[
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-6402a704731c",
+      "factId": "quiz-nt-letters-003-6402a704731c",
+      "reference": "2 Corinthians 5:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO05.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says everyone will appear before Christ's judgment seat.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says everyone will appear before Christ's judgment temple.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-6402a704731c",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The fabricated phrase judgment temple is an implausible distractor.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The fabricated phrase judgment temple is an implausible distractor."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-f608e49f8a80",
+      "factId": "quiz-nt-letters-003-f608e49f8a80",
+      "reference": "1 Corinthians 13:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO13.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul names faith, hope and love, calling the greatest of these love.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Which of faith, hope and love does Paul call greatest?",
+      "options": [
+        "knowledge",
+        "faith",
+        "hope",
+        "love"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-f608e49f8a80",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Repeats the existing bank question about love being greatest in 1 Corinthians 13:13.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the existing bank question about love being greatest in 1 Corinthians 13:13."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-36b8f0f80dba",
+      "factId": "quiz-nt-letters-003-36b8f0f80dba",
+      "reference": "Romans 10:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM10.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul calls Christ the end of the law for righteousness to everyone who believes.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul calls Christ the end of the law for righteousness to everyone who believes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-36b8f0f80dba",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The wording end does not match the indexed WEB wording fulfillment; revise the textual framing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The wording end does not match the indexed WEB wording fulfillment; revise the textual framing."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-4b2ff09fb627",
+      "factId": "quiz-nt-letters-003-4b2ff09fb627",
+      "reference": "1 Corinthians 15:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul names death as the last enemy to be abolished.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Which enemy does Paul say will be abolished last?",
+      "options": [
+        "exile",
+        "death",
+        "sin",
+        "hunger"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-4b2ff09fb627",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Repeats the existing bank question identifying death as the last enemy.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the existing bank question identifying death as the last enemy."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-be4b3d237450",
+      "factId": "quiz-nt-letters-003-be4b3d237450",
+      "reference": "1 Corinthians 3:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO03.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul tells the community that God's Spirit dwells in God's temple.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul tells the community that God's Spirit dwells in God's city.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-be4b3d237450",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "A city and a temple are not mutually exclusive; the false statement is weakly framed.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A city and a temple are not mutually exclusive; the false statement is weakly framed."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-4212ecdd7405",
+      "factId": "quiz-nt-letters-003-4212ecdd7405",
+      "reference": "Romans 7:22-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM07.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul thanks God through Jesus Christ when asking who will deliver him from death's body.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul thanks God through Jesus Christ when asking who will deliver him from death's body.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-4212ecdd7405",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The phrase death’s body is awkward and obscures the passage’s wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The phrase death’s body is awkward and obscures the passage’s wording."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-a431ac85dc6d",
+      "factId": "quiz-nt-letters-003-a431ac85dc6d",
+      "reference": "1 Corinthians 16:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO16.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Aquila and Priscilla send greetings with the assembly in their house.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Aquila and Priscilla send greetings with the assembly in their city.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-a431ac85dc6d",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Being in a house does not contradict being in a city; the false statement is ambiguous.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Being in a house does not contradict being in a city; the false statement is ambiguous."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-182c835f17ef",
+      "factId": "quiz-nt-letters-003-182c835f17ef",
+      "reference": "Romans 10:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM10.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Israel had zeal for God without knowledge.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says Israel had zeal for God without knowledge.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-182c835f17ef",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Without knowledge is stronger than not according to knowledge in the indexed passage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Without knowledge is stronger than not according to knowledge in the indexed passage."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-e3d3342f762a",
+      "factId": "quiz-nt-letters-003-e3d3342f762a",
+      "reference": "Romans 13:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM13.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says love does not harm a neighbor.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says love does not harm a ruler.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-e3d3342f762a",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "A ruler may also be a neighbor; the substitution does not establish falsity.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A ruler may also be a neighbor; the substitution does not establish falsity."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-04f5fb5c1b31",
+      "factId": "quiz-nt-letters-003-04f5fb5c1b31",
+      "reference": "2 Corinthians 12:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO12.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says parents ought to save for their children.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says parents ought to save for their servants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-04f5fb5c1b31",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Saving for children does not exclude saving for servants; the proposed false statement is unsupported.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Saving for children does not exclude saving for servants; the proposed false statement is unsupported."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-0efe4f4b5793",
+      "factId": "quiz-nt-letters-003-0efe4f4b5793",
+      "reference": "Romans 1:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM01.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says God's invisible qualities can be perceived through the things made.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says God's invisible qualities can be perceived through the things spoken.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-0efe4f4b5793",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Spoken and made are not mutually exclusive descriptions in this formulation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Spoken and made are not mutually exclusive descriptions in this formulation."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-66f204afe564",
+      "factId": "quiz-nt-letters-003-66f204afe564",
+      "reference": "1 Corinthians 4:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO04.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul asks what anyone has that they did not receive.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul asks what anyone has that they did not earn.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-66f204afe564",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Earning and receiving are different concepts; the false wording obscures the actual question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Earning and receiving are different concepts; the false wording obscures the actual question."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-75dfe04bb32a",
+      "factId": "quiz-nt-letters-003-75dfe04bb32a",
+      "reference": "Romans 9:30-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM09.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Israel stumbled over a stumbling stone in seeking righteousness by works.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says Israel stumbled over a sealed book in seeking righteousness by works.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-75dfe04bb32a",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "A sealed book is an implausible substitution for the stumbling stone.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A sealed book is an implausible substitution for the stumbling stone."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-067d122becc8",
+      "factId": "quiz-nt-letters-003-067d122becc8",
+      "reference": "Romans 10:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM10.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says faith comes by hearing the message of Christ.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says faith comes by ____ the message of Christ.",
+      "options": [
+        "travel",
+        "ancestry",
+        "hearing",
+        "silence"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-067d122becc8",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The question says message of Christ while the indexed WEB text says word of God; clarify edition wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question says message of Christ while the indexed WEB text says word of God; clarify edition wording."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-ee5acc086483",
+      "factId": "quiz-nt-letters-003-ee5acc086483",
+      "reference": "1 Corinthians 9:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO09.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul quotes the law about not muzzling an ox treading grain.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul quotes the law about not muzzling an donkey treading grain.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-ee5acc086483",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The question has an article error and an implausible substitution for the ox.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question has an article error and an implausible substitution for the ox."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-e07c5552a41d",
+      "factId": "quiz-nt-letters-003-e07c5552a41d",
+      "reference": "2 Corinthians 8:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO08.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Christ became poor so others might become rich through his poverty.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says Christ became poor so others might become wise through his poverty.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-e07c5552a41d",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The substitution of wise for rich is a weak and unrelated false statement.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The substitution of wise for rich is a weak and unrelated false statement."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-bdf7cc53cd83",
+      "factId": "quiz-nt-letters-003-bdf7cc53cd83",
+      "reference": "1 Corinthians 2:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO02.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the Spirit searches even the deep things of God.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the Spirit searches even the secrets of rulers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-bdf7cc53cd83",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The invented secrets of rulers substitution makes the false answer too obvious.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented secrets of rulers substitution makes the false answer too obvious."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-4b368c07fa98",
+      "factId": "quiz-nt-letters-003-4b368c07fa98",
+      "reference": "1 Corinthians 7:32-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO07.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says he wants believers to attend to the Lord without distraction.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says he wants believers to attend to the Lord without hope.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-4b368c07fa98",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Without hope is an implausible substitution for without distraction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Without hope is an implausible substitution for without distraction."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-088d723d236e",
+      "factId": "quiz-nt-letters-003-088d723d236e",
+      "reference": "Romans 8:19-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM08.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes the whole creation as groaning in the pains of childbirth.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul describes the whole creation as groaning in the pains of ____.",
+      "options": [
+        "childbirth",
+        "winter",
+        "harvest",
+        "exile"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-088d723d236e",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The indexed passage describes travail in pain without explicitly naming childbirth.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The indexed passage describes travail in pain without explicitly naming childbirth."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-ac2be6189233",
+      "factId": "quiz-nt-letters-003-ac2be6189233",
+      "reference": "1 Corinthians 13:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO13.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul says love does not envy or boast.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says love does not envy or serve.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-ac2be6189233",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The compound false statement mixes a textual claim with a broader claim about service.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The compound false statement mixes a textual claim with a broader claim about service."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-7050ffd102e9",
+      "factId": "quiz-nt-letters-003-7050ffd102e9",
+      "reference": "Romans 8:28-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM08.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says those God justified he also glorified.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says those God justified he also forgot.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-7050ffd102e9",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Forgot is an implausible substitution for glorified.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Forgot is an implausible substitution for glorified."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-1b0991c008aa",
+      "factId": "quiz-nt-letters-003-1b0991c008aa",
+      "reference": "Romans 15:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM15.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the strong should bear the weaknesses of the weak.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the strong should bear the weaknesses of the rulers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-1b0991c008aa",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Rulers is an implausible substitution for the weak.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Rulers is an implausible substitution for the weak."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-0309b23da02f",
+      "factId": "quiz-nt-letters-003-0309b23da02f",
+      "reference": "2 Corinthians 13:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO13.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the Lord gave authority for building up, not tearing down.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the Lord gave authority for building up, not traveling abroad.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-0309b23da02f",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Traveling abroad is an unrelated substitution for tearing down.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Traveling abroad is an unrelated substitution for tearing down."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-c525a1a505e9",
+      "factId": "quiz-nt-letters-003-c525a1a505e9",
+      "reference": "1 Corinthians 4:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO04.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the apostles bless when they are cursed.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the apostles bless when they are praised.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-c525a1a505e9",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Blessing when praised is not explicitly ruled out by the verse.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Blessing when praised is not explicitly ruled out by the verse."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-026cc2d571af",
+      "factId": "quiz-nt-letters-003-026cc2d571af",
+      "reference": "Romans 12:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM12.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul urges believers to present their bodies as a living sacrifice.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul urges believers to present their bodies as a living temple.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-026cc2d571af",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Living temple and living sacrifice are both familiar biblical images; this substitution is ambiguous.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Living temple and living sacrifice are both familiar biblical images; this substitution is ambiguous."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-cab7409658f6",
+      "factId": "quiz-nt-letters-003-cab7409658f6",
+      "reference": "Romans 9:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM09.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul recalls that the elder would serve the younger in the words spoken to Rebekah.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul recalls that the elder would serve the father in the words spoken to Rebekah.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-cab7409658f6",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The father substitution does not meaningfully test the elder and younger relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The father substitution does not meaningfully test the elder and younger relationship."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-afb34018f0b7",
+      "factId": "quiz-nt-letters-003-afb34018f0b7",
+      "reference": "1 Corinthians 10:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO10.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul warns the person who thinks they stand to be careful lest they fall.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul warns the person who thinks they stand to be careful lest they boast.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-afb34018f0b7",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The verse does not rule out boasting; the contrast is ambiguous.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The verse does not rule out boasting; the contrast is ambiguous."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-80e30896df17",
+      "factId": "quiz-nt-letters-003-80e30896df17",
+      "reference": "1 Corinthians 9:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO09.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says those proclaiming the Good News may live from the Good News.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says those proclaiming the Good News may live from the law courts.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-80e30896df17",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Law courts is an implausible substitution for the Good News.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Law courts is an implausible substitution for the Good News."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-90f76f41a9c0",
+      "factId": "quiz-nt-letters-003-90f76f41a9c0",
+      "reference": "1 Corinthians 13:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO13.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul says love rejoices with the truth.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says love rejoices with the unrighteousness.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-90f76f41a9c0",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "The false statement is grammatically awkward and gives away the answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The false statement is grammatically awkward and gives away the answer."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-913d76db83cf",
+      "factId": "quiz-nt-letters-003-913d76db83cf",
+      "reference": "2 Corinthians 1:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO01.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says his conduct was in God's grace rather than fleshly wisdom.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says his conduct was in God's grace rather than fleshly strength.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-913d76db83cf",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Fleshly strength and fleshly wisdom are distinct claims; the false wording is not directly contradicted.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Fleshly strength and fleshly wisdom are distinct claims; the false wording is not directly contradicted."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-f5394fe5d8f2",
+      "factId": "quiz-nt-letters-003-f5394fe5d8f2",
+      "reference": "Romans 1:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM01.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says people exchanged God's truth for a lie.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says people exchanged God's truth for a mystery.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-f5394fe5d8f2",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Mystery is an implausible substitution for lie.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Mystery is an implausible substitution for lie."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-81dcead13d4d",
+      "factId": "quiz-nt-letters-003-81dcead13d4d",
+      "reference": "1 Corinthians 14:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says speakers in another language should be silent in the assembly if there is no interpreter.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says speakers in another language should be silent in the assembly if there is no teacher.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-81dcead13d4d",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Teacher and interpreter can overlap; the false statement is ambiguous.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Teacher and interpreter can overlap; the false statement is ambiguous."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-a29de24f4322",
+      "factId": "quiz-nt-letters-003-a29de24f4322",
+      "reference": "2 Corinthians 2:9-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO02.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul urges forgiveness so Satan will not gain an advantage over them.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul urges forgiveness so Satan will not gain an inheritance over them.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-a29de24f4322",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Inheritance is an implausible substitute for advantage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Inheritance is an implausible substitute for advantage."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-b091cafaedcd",
+      "factId": "quiz-nt-letters-003-b091cafaedcd",
+      "reference": "1 Corinthians 6:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO06.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says he will not be brought under the power of anything.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says he will not be brought under the power of teachers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-b091cafaedcd",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Teachers is an implausible substitute for anything.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Teachers is an implausible substitute for anything."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-e4d84c9af53c",
+      "factId": "quiz-nt-letters-003-e4d84c9af53c",
+      "reference": "Romans 3:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM03.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the law speaks so that every mouth may be closed.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the law speaks so that every mouth may be heard.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-e4d84c9af53c",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Being heard and being closed are not mutually exclusive in this wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Being heard and being closed are not mutually exclusive in this wording."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-003-5ca89f25bcdc",
+      "factId": "quiz-nt-letters-003-5ca89f25bcdc",
+      "reference": "Galatians 4:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL04.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Pauline letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul compares his distress for the Galatians to being in labor until Christ is formed in them.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul compares his distress for the Galatians to being in prison until Christ is formed in them.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-003-5ca89f25bcdc",
+      "reviewer": "coordinator-nt-letters-review",
+      "status": "rejected",
+      "reason": "Prison is an implausible substitute for labor in the metaphor.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Prison is an implausible substitute for labor in the metaphor."
+  }
+]

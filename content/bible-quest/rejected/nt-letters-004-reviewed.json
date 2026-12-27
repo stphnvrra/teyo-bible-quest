@@ -1,0 +1,1266 @@
+[
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-b414eef5df4e",
+      "factId": "quiz-nt-letters-004-b414eef5df4e",
+      "reference": "Hebrews 10:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB10.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews quotes God saying vengeance belongs to him.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Hebrews quotes God saying vengeance belongs to ____.",
+      "options": [
+        "the rulers",
+        "him",
+        "the nations",
+        "the priests"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-b414eef5df4e",
+      "status": "rejected",
+      "reason": "The pronoun blank tests grammatical substitution for God rather than the meaning of the quotation.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The pronoun blank tests grammatical substitution for God rather than the meaning of the quotation."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-63826f75e355",
+      "factId": "quiz-nt-letters-004-63826f75e355",
+      "reference": "1 Peter 1:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE01.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter says God raised Christ and gave him glory.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Peter says God raised Christ and gave him riches.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-63826f75e355",
+      "status": "rejected",
+      "reason": "Replacing glory with riches makes an implausible contrast and weakens the point about resurrection and faith.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Replacing glory with riches makes an implausible contrast and weakens the point about resurrection and faith."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-cd37d2ab8392",
+      "factId": "quiz-nt-letters-004-cd37d2ab8392",
+      "reference": "1 Peter 4:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE04.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Peter urges living the rest of earthly life for God's will.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Peter urges living the rest of earthly life for God's wealth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-cd37d2ab8392",
+      "status": "rejected",
+      "reason": "God’s wealth is an implausible substitution for God’s will and makes the answer obvious.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "God’s wealth is an implausible substitution for God’s will and makes the answer obvious."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-551637847eeb",
+      "factId": "quiz-nt-letters-004-551637847eeb",
+      "reference": "1 Peter 2:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE02.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter describes governors as sent to punish wrongdoers and praise those who do well.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Peter describes governors as sent to punish wrongdoers and praise those who do ____.",
+      "options": [
+        "nothing",
+        "evil",
+        "well",
+        "harm"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-551637847eeb",
+      "status": "rejected",
+      "reason": "The blank is almost supplied by “wrongdoers”; the choices test a basic antonym rather than the passage.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The blank is almost supplied by “wrongdoers”; the choices test a basic antonym rather than the passage."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-75984831cf6a",
+      "factId": "quiz-nt-letters-004-75984831cf6a",
+      "reference": "Hebrews 11:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB11.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Noah prepared a ship after being warned about things not yet seen.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Noah prepared a ship after being warned about things not yet written.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-75984831cf6a",
+      "status": "rejected",
+      "reason": "“Things not yet written” is an implausible substitute for things not yet seen.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "“Things not yet written” is an implausible substitute for things not yet seen."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-5151fdcadb82",
+      "factId": "quiz-nt-letters-004-5151fdcadb82",
+      "reference": "Hebrews 10:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB10.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The covenant quotation says God will remember sins no more.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The covenant quotation says God will remember sins no ____.",
+      "options": [
+        "before judgment",
+        "without witnesses",
+        "more",
+        "longer in secret"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-5151fdcadb82",
+      "status": "rejected",
+      "reason": "The missing word “more” completes a fixed expression and the alternatives do not fit naturally.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The missing word “more” completes a fixed expression and the alternatives do not fit naturally."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-ab968fe8dbc5",
+      "factId": "quiz-nt-letters-004-ab968fe8dbc5",
+      "reference": "James 4:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS04.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "James says there is only one lawgiver and judge.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "James says there is only one lawgiver and ____.",
+      "options": [
+        "king",
+        "scribe",
+        "judge",
+        "teacher"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-ab968fe8dbc5",
+      "status": "rejected",
+      "reason": "The cited verse explicitly names one lawgiver; the question presents “judge” as a second title without clear support in this verse.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The cited verse explicitly names one lawgiver; the question presents “judge” as a second title without clear support in this verse."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-67b8fe1c249a",
+      "factId": "quiz-nt-letters-004-67b8fe1c249a",
+      "reference": "1 John 2:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/1JN02.htm",
+      "book": "1 John",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "John says everyone practicing righteousness has been born of God.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "John says everyone practicing righteousness has been born of the world.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-67b8fe1c249a",
+      "status": "rejected",
+      "reason": "Being born of the world is an implausible substitution for born of God in this statement.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Being born of the world is an implausible substitution for born of God in this statement."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-c55b44e091dd",
+      "factId": "quiz-nt-letters-004-c55b44e091dd",
+      "reference": "Hebrews 13:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB13.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer asks for prayer and says the writers have a good conscience.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The writer asks for prayer and says the writers have a good harvest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-c55b44e091dd",
+      "status": "rejected",
+      "reason": "A good harvest is an arbitrary substitute for a good conscience.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "A good harvest is an arbitrary substitute for a good conscience."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-469e8fba06e0",
+      "factId": "quiz-nt-letters-004-469e8fba06e0",
+      "reference": "1 Peter 1:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE01.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Peter names Pontus and Bithynia among the regions addressed.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Peter names Pontus and Bithynia among the regions addressed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-469e8fba06e0",
+      "status": "rejected",
+      "reason": "The legacy 1 Peter audience question already covers the same recipients and regions.",
+      "duplicateCheck": "duplicate",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The legacy 1 Peter audience question already covers the same recipients and regions."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-49278414e450",
+      "factId": "quiz-nt-letters-004-49278414e450",
+      "reference": "Revelation 6:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV06.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The souls beneath the altar were told to rest until their fellow servants completed their course.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The souls beneath the altar were told to rest until their fellow servants completed their journey to Rome.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-49278414e450",
+      "status": "rejected",
+      "reason": "The reference to a journey to Rome is invented and makes the false statement conspicuous.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The reference to a journey to Rome is invented and makes the false statement conspicuous."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-4ca90e482070",
+      "factId": "quiz-nt-letters-004-4ca90e482070",
+      "reference": "Revelation 11:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV11.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "After the second woe, the third was coming quickly.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "After the second woe, the third was coming slowly.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-4ca90e482070",
+      "status": "rejected",
+      "reason": "The slowly/quickly reversal tests an isolated adverb with little context about the woes.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The slowly/quickly reversal tests an isolated adverb with little context about the woes."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-5166914af31c",
+      "factId": "quiz-nt-letters-004-5166914af31c",
+      "reference": "1 Peter 1:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE01.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter calls salvation the result of believers' faith.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Peter calls salvation the result of believers' wealth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-5166914af31c",
+      "status": "rejected",
+      "reason": "Wealth is an implausible substitute for faith in the statement about salvation.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Wealth is an implausible substitute for faith in the statement about salvation."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-a883b5df5c97",
+      "factId": "quiz-nt-letters-004-a883b5df5c97",
+      "reference": "Hebrews 12:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB12.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews calls the received kingdom one that cannot be shaken.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Hebrews calls the received kingdom one that cannot be ____.",
+      "options": [
+        "shaken",
+        "described",
+        "entered",
+        "seen"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-a883b5df5c97",
+      "status": "rejected",
+      "reason": "The alternatives do not naturally complete “a kingdom that cannot be”; the answer is largely cued by phrasing.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The alternatives do not naturally complete “a kingdom that cannot be”; the answer is largely cued by phrasing."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-e0ebecf1e001",
+      "factId": "quiz-nt-letters-004-e0ebecf1e001",
+      "reference": "2 Peter 1:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE01.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter calls his present body a tent.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Peter calls his present body a ____.",
+      "options": [
+        "temple",
+        "tent",
+        "palace",
+        "city"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-e0ebecf1e001",
+      "status": "rejected",
+      "reason": "The verse calls the present dwelling a tent but does not identify the body explicitly; cite the following verse for that interpretation.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The verse calls the present dwelling a tent but does not identify the body explicitly; cite the following verse for that interpretation."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-7a5cb78bc869",
+      "factId": "quiz-nt-letters-004-7a5cb78bc869",
+      "reference": "Revelation 8:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV08.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "At the first trumpet a third of the trees and all green grass were burned.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "At the first trumpet a third of the trees and all green grain were burned.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-7a5cb78bc869",
+      "status": "rejected",
+      "reason": "“Green grain” is a weak substitution for the specific image of green grass.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "“Green grain” is a weak substitution for the specific image of green grass."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-72b753d788b7",
+      "factId": "quiz-nt-letters-004-72b753d788b7",
+      "reference": "Revelation 5:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV05.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The slain Lamb is called worthy to receive wisdom, power and honor.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The slain Lamb is called worthy to receive wisdom, power and ____.",
+      "options": [
+        "judgment",
+        "exile",
+        "silence",
+        "honor"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-72b753d788b7",
+      "status": "rejected",
+      "reason": "The other choices are not gifts of praise and make the honor blank too easy.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The other choices are not gifts of praise and make the honor blank too easy."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-242bdd11578c",
+      "factId": "quiz-nt-letters-004-242bdd11578c",
+      "reference": "James 3:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS03.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "James says people tame many creatures but no one can tame the tongue.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "James says people tame many creatures but no one can tame the tongue.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-242bdd11578c",
+      "status": "rejected",
+      "reason": "The legacy James tongue question explicitly tests its untamable nature.",
+      "duplicateCheck": "duplicate",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The legacy James tongue question explicitly tests its untamable nature."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-c17869ed04f0",
+      "factId": "quiz-nt-letters-004-c17869ed04f0",
+      "reference": "Hebrews 7:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB07.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews asks why another priest was needed if perfection came through the Levitical priesthood.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Hebrews asks why another priest was needed if perfection came through the Roman rulers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-c17869ed04f0",
+      "status": "rejected",
+      "reason": "Roman rulers are an implausible substitute for the Levitical priesthood.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Roman rulers are an implausible substitute for the Levitical priesthood."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-28035841eeb8",
+      "factId": "quiz-nt-letters-004-28035841eeb8",
+      "reference": "1 Peter 3:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE03.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Peter quotes a call to keep the tongue from evil and lips from deceit.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Peter quotes a call to keep the tongue from evil and lips from prayer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-28035841eeb8",
+      "status": "rejected",
+      "reason": "Prayer is an implausible substitute for deceit in the quoted warning about speech.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Prayer is an implausible substitute for deceit in the quoted warning about speech."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-583da98c2494",
+      "factId": "quiz-nt-letters-004-583da98c2494",
+      "reference": "2 Peter 1:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE01.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter asks grace and peace to multiply in the knowledge of God and Jesus.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Peter asks grace and peace to multiply in the knowledge of God and ____.",
+      "options": [
+        "Moses",
+        "Jesus",
+        "Peter",
+        "David"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-583da98c2494",
+      "status": "rejected",
+      "reason": "Jesus is the only plausible name after God in this formula; the alternatives make it a generic name-completion exercise.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Jesus is the only plausible name after God in this formula; the alternatives make it a generic name-completion exercise."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-e3b2d920b7aa",
+      "factId": "quiz-nt-letters-004-e3b2d920b7aa",
+      "reference": "Revelation 13:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV13.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Lamb's book of life is described as written from the foundation of the world.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The Lamb's book of life is described as written from the foundation of the temple.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-e3b2d920b7aa",
+      "status": "rejected",
+      "reason": "The foundation of the temple is an arbitrary substitute for the foundation of the world.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The foundation of the temple is an arbitrary substitute for the foundation of the world."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-63ff5f148389",
+      "factId": "quiz-nt-letters-004-63ff5f148389",
+      "reference": "Revelation 21:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV21.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "John says the city's length, width and height were equal.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "John says the city's length, width and height were unknown.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-63ff5f148389",
+      "status": "rejected",
+      "reason": "The legacy New Jerusalem explanation already gives the equal dimensions.",
+      "duplicateCheck": "duplicate",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The legacy New Jerusalem explanation already gives the equal dimensions."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-035bf28b3b2e",
+      "factId": "quiz-nt-letters-004-035bf28b3b2e",
+      "reference": "James 4:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS04.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "James says to resist the devil and he will flee.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "James says to resist the devil and he will speak.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-035bf28b3b2e",
+      "status": "rejected",
+      "reason": "“He will speak” is an arbitrary substitution for “he will flee,” making the statement too easy.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "“He will speak” is an arbitrary substitution for “he will flee,” making the statement too easy."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-9e47b8d011b3",
+      "factId": "quiz-nt-letters-004-9e47b8d011b3",
+      "reference": "Hebrews 13:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB13.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The writer hopes through prayer to be restored to the readers sooner.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The writer hopes through prayer to be restored to the readers ____.",
+      "options": [
+        "never",
+        "alone",
+        "secretly",
+        "sooner"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-9e47b8d011b3",
+      "status": "rejected",
+      "reason": "The options “never,” “alone,” and “secretly” do not fit the request as naturally as “sooner.”",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The options “never,” “alone,” and “secretly” do not fit the request as naturally as “sooner.”"
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-90801f3bb90f",
+      "factId": "quiz-nt-letters-004-90801f3bb90f",
+      "reference": "1 John 5:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1JN05.htm",
+      "book": "1 John",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John urges prayer for a brother committing sin not leading to death.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "John urges prayer for a brother committing sin not leading to exile.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-90801f3bb90f",
+      "status": "rejected",
+      "reason": "Exile is an arbitrary substitute for death in the distinction between kinds of sin.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Exile is an arbitrary substitute for death in the distinction between kinds of sin."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-2fc8b625d91a",
+      "factId": "quiz-nt-letters-004-2fc8b625d91a",
+      "reference": "Hebrews 8:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB08.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews says each high priest is appointed to offer gifts and sacrifices.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Hebrews says each high priest is appointed to offer gifts and ____.",
+      "options": [
+        "letters",
+        "sacrifices",
+        "prayers",
+        "laws"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-2fc8b625d91a",
+      "status": "rejected",
+      "reason": "The generic list of gifts and sacrifices is cued by options that do not provide meaningful alternatives.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The generic list of gifts and sacrifices is cued by options that do not provide meaningful alternatives."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-457b882e402a",
+      "factId": "quiz-nt-letters-004-457b882e402a",
+      "reference": "1 Peter 3:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE03.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter says the righteous Christ suffered for the unrighteous to bring them to God.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Peter says the righteous Christ suffered for the unrighteous to bring them to ____.",
+      "options": [
+        "God",
+        "the rulers",
+        "the temple",
+        "Rome"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-457b882e402a",
+      "status": "rejected",
+      "reason": "God is the only natural answer among the options, which makes the blank too predictable.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "God is the only natural answer among the options, which makes the blank too predictable."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-5ad32082c3f8",
+      "factId": "quiz-nt-letters-004-5ad32082c3f8",
+      "reference": "Revelation 2:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV02.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The faithful rest in Thyatira were given no other burden.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The faithful rest in Thyatira were given no other crown.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-5ad32082c3f8",
+      "status": "rejected",
+      "reason": "The crown/burden swap creates a weak false statement without addressing the situation of the faithful in Thyatira.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The crown/burden swap creates a weak false statement without addressing the situation of the faithful in Thyatira."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-52b688651b47",
+      "factId": "quiz-nt-letters-004-52b688651b47",
+      "reference": "1 Peter 3:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE03.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Peter places the ascended Christ at God's right hand.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Peter places the ascended Christ at God's right ____.",
+      "options": [
+        "hand",
+        "foot",
+        "side gate",
+        "altar"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-52b688651b47",
+      "status": "rejected",
+      "reason": "The familiar phrase “right hand” supplies the answer without knowledge of the passage.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The familiar phrase “right hand” supplies the answer without knowledge of the passage."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-5b0a446e42b7",
+      "factId": "quiz-nt-letters-004-5b0a446e42b7",
+      "reference": "2 Peter 2:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE02.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter says angels do not bring a slanderous judgment before the Lord despite greater might.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Peter says angels do not bring a slanderous judgment before the Lord despite greater wealth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-5b0a446e42b7",
+      "status": "rejected",
+      "reason": "Wealth is an arbitrary substitute for might and power.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Wealth is an arbitrary substitute for might and power."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-17496ed182c0",
+      "factId": "quiz-nt-letters-004-17496ed182c0",
+      "reference": "2 Peter 3:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE03.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Peter calls this his second letter to the readers.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Peter calls this his ____ letter to the readers.",
+      "options": [
+        "first",
+        "third",
+        "last",
+        "second"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-17496ed182c0",
+      "status": "rejected",
+      "reason": "The item tests the letter number rather than a meaningful point of teaching.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The item tests the letter number rather than a meaningful point of teaching."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-3a65a4ce821d",
+      "factId": "quiz-nt-letters-004-3a65a4ce821d",
+      "reference": "Hebrews 10:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB10.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews says repeated sacrifices gave a yearly reminder of sins.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Hebrews says repeated sacrifices gave a yearly reminder of victories.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-3a65a4ce821d",
+      "status": "rejected",
+      "reason": "Victories are an arbitrary substitute for sins in the explanation of repeated sacrifices.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "Victories are an arbitrary substitute for sins in the explanation of repeated sacrifices."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-13db1919b1ba",
+      "factId": "quiz-nt-letters-004-13db1919b1ba",
+      "reference": "1 Peter 4:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE04.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Peter urges the same mind as Christ in relation to suffering in the flesh.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Peter urges the same mind as Christ in relation to suffering in the world.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-13db1919b1ba",
+      "status": "rejected",
+      "reason": "“In the world” is a vague substitute for “in the flesh” and makes the statement an imprecise paraphrase.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "“In the world” is a vague substitute for “in the flesh” and makes the statement an imprecise paraphrase."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-aeb3517c6315",
+      "factId": "quiz-nt-letters-004-aeb3517c6315",
+      "reference": "1 Peter 3:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE03.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter says a wife's conduct may win a husband without a word.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Peter says a wife's conduct may win a husband without a ____.",
+      "options": [
+        "word",
+        "gift",
+        "journey",
+        "meal"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-aeb3517c6315",
+      "status": "rejected",
+      "reason": "The fixed phrase “without a word” is heavily cued by alternatives that do not fit the contrast with conduct.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The fixed phrase “without a word” is heavily cued by alternatives that do not fit the contrast with conduct."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-72a422d2f4f7",
+      "factId": "quiz-nt-letters-004-72a422d2f4f7",
+      "reference": "Hebrews 6:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB06.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews mentions tasting the powers of the age to come.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Hebrews mentions tasting the powers of the age to ____.",
+      "options": [
+        "come",
+        "pass away",
+        "be forgotten",
+        "rule Rome"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-72a422d2f4f7",
+      "status": "rejected",
+      "reason": "The idiom “age to come” is completed by grammar alone; the other options do not make plausible alternatives.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "The idiom “age to come” is completed by grammar alone; the other options do not make plausible alternatives."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-b043cb1e0dd7",
+      "factId": "quiz-nt-letters-004-b043cb1e0dd7",
+      "reference": "Hebrews 2:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB02.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews notes that not yet all things are visibly subject to the Son.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Hebrews notes that not yet all things are visibly known to the Son.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-b043cb1e0dd7",
+      "status": "rejected",
+      "reason": "“Visibly known to the Son” is an awkward and misleading substitute for all things being subjected to him.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "“Visibly known to the Son” is an awkward and misleading substitute for all things being subjected to him."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-ec1fbfc9a3ea",
+      "factId": "quiz-nt-letters-004-ec1fbfc9a3ea",
+      "reference": "Hebrews 3:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB03.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews links sharing in Christ to holding confidence firm to the end.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Hebrews links sharing in Christ to holding confidence firm to the ____.",
+      "options": [
+        "sabbath",
+        "end",
+        "harvest",
+        "beginning"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-ec1fbfc9a3ea",
+      "status": "rejected",
+      "reason": "“Firm to the end” is a predictable phrase and the options offer little meaningful discrimination.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "“Firm to the end” is a predictable phrase and the options offer little meaningful discrimination."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-e89e0d46fb22",
+      "factId": "quiz-nt-letters-004-e89e0d46fb22",
+      "reference": "Hebrews 11:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB11.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews says the faithful desired a better, heavenly country.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Hebrews says the faithful desired a better, heavenly harvest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-e89e0d46fb22",
+      "status": "rejected",
+      "reason": "A heavenly harvest is an arbitrary substitute for the better country in the passage.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "A heavenly harvest is an arbitrary substitute for the better country in the passage."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-352a4aaaf0b7",
+      "factId": "quiz-nt-letters-004-352a4aaaf0b7",
+      "reference": "Hebrews 11:35",
+      "sourceUrl": "https://www.ebible.org/engwebp/HEB11.htm",
+      "book": "Hebrews",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hebrews says some refused release in hope of a better resurrection.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Hebrews says some refused release in hope of a better harvest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-352a4aaaf0b7",
+      "status": "rejected",
+      "reason": "A better harvest is an arbitrary substitute for resurrection.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "A better harvest is an arbitrary substitute for resurrection."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-004-434f991cb8c2",
+      "factId": "quiz-nt-letters-004-434f991cb8c2",
+      "reference": "Revelation 5:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV05.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Lamb took the sealed book from the enthroned one's right hand.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The Lamb took the sealed book from the enthroned one's right ____.",
+      "options": [
+        "hand",
+        "shoulder",
+        "foot",
+        "side"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-004-434f991cb8c2",
+      "status": "rejected",
+      "reason": "“Right hand” is a fixed phrase and the alternative body parts make the blank trivial.",
+      "duplicateCheck": "distinct",
+      "reviewer": "independent-ot-wisdom-nt004-review"
+    },
+    "reason": "“Right hand” is a fixed phrase and the alternative body parts make the blank trivial."
+  }
+]

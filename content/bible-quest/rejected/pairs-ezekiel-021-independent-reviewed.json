@@ -1,0 +1,30 @@
+[
+  {
+    "item": {
+      "id": "pair-ezekiel-021-0fee95cfb9d2311c",
+      "factId": "ezekiel-021-0fee95cfb9d2311c",
+      "reference": "Ezekiel 43:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK43.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Ezekiel and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction includes the house's entrances, exits, structure and ordinances.",
+      "kind": "pair",
+      "left": "The temple plan shown to Israel",
+      "right": "Written in their sight"
+    },
+    "review": {
+      "id": "pair-ezekiel-021-0fee95cfb9d2311c",
+      "reviewer": "coordinator-ezekiel-021-review",
+      "status": "rejected",
+      "reason": "The same temple plan prompt already appears in pair-prophets-a3cf6f5b58c4a7 with a different answer. This creates an ambiguous relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-a3cf6f5b58c4a7"
+      ]
+    },
+    "reason": "The same temple plan prompt already appears in pair-prophets-a3cf6f5b58c4a7 with a different answer. This creates an ambiguous relationship."
+  }
+]

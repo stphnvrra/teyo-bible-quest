@@ -1,0 +1,355 @@
+[
+  {
+    "id": "quiz-rev-052-da4b9e3d8e748eb9",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "John explicitly shares oppression, kingdom and perseverance in Christ, 1:9; the legacy question asks where he was.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-rev-052-5fe7ea4993fd4590",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "John falls at the figure's feet as if dead, 1:17; the existing key item concerns what the Living One holds.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-rev-052-8acba739ace700da",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The stars are the angels of the assemblies, 1:20; the existing paired item identifies the lamp stands.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-a09b45ffb9a1f9"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-c312010ea1a7bc0c",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Ephesus endured for the name without weariness, 2:3; this differs from testing claimed apostles.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-2-1-7-fb19744a84",
+      "pair-revelation-e7f7a072b636dd"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-be9ea45303657855",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Ephesus is told to do the first works after repentance, 2:5; the existing question asks what it left.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-2-1-7-fb19744a84",
+      "pair-revelation-8e9d5742d004a6"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-078c6e64d293eaf8",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The prison in Smyrna is explicitly for testing, 2:10; existing items cover the city, duration and promise.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-revelation-2-8-11-0cf530fe71",
+      "pair-nt-revelation-2-8-11-c584e60f21",
+      "pair-revelation-558ba883d2a676"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-9b49e0a4d14224cc",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Pergamum holds the speaker's name, 2:13; the existing Antipas item asks about the witness.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-2-12-17-b6293a68f8",
+      "pair-revelation-e4bb9d8a6b5b87"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-da3794cc6e9e826b",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The warning names the Nicolaitans at Pergamum, 2:15; the existing Ephesus item concerns its rejection of their works.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-2-12-17-b6293a68f8"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-25403b584dc762ed",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The speaker is called the Son of God, 2:18; the existing item tests the comparison of his feet.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-3a78ddb4f3f4"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-02dfcad644ec6e72",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The reason given is that Sardis's works were not found complete before God, 3:2; the existing question asks what to strengthen.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-3-1-6-28c32f9698",
+      "pair-revelation-cd8d6645c965a7"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-cc059e477b909857",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The promise is to confess the name before the Father and his angels, 3:5; the existing item concerns not blotting it out.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-3-1-6-28c32f9698",
+      "pair-revelation-85085a5984764e"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-f60eddc5a57153c0",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Philadelphia kept the word and did not deny the name, 3:8; the existing item identifies the church with an open door.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-revelation-3-7-13-06f3b228ae"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-05679b227982c989",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The instruction warns against losing the crown, 3:11; the existing open-door pair tests a different image.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-revelation-3-7-13-06f3b228ae"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-546e49c91d32b96e",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The three names are God's, the city's and the speaker's new name, 3:12; the existing pillar item tests a separate promise.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-revelation-3-7-13-06f3b228ae",
+      "pair-revelation-c465067f868ffc"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-fd9089fbf21adce5",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The title is Faithful and True Witness, 3:14; the existing Laodicea question tests its temperature.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-3-14-22-817db24c6b"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-6d869790188083dc",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Eye salve is counseled so the assembly may see, 3:18; the existing pair describes its claimed wealth and actual condition.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-3-14-22-817db24c6b",
+      "pair-revelation-b94e2817a9e64b"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-cbe6ea669b57f110",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The elders fall down and worship when the creatures give thanks, 4:9-10; the existing item asks what they do with their crowns.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-revelation-4-6-11-6a866895cf"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-a88b3f75ac2262e9",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The Lamb takes the book from the right hand of the one on the throne, 5:7.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-rev-052-6a65e00f2b753726",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Every creature directs blessing to the one on the throne and the Lamb, 5:13; the existing pair concerns the creatures' response.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-8efefe41087fa0"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-c86c2232a550d1c7",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The third seal gives one measure of wheat or three of barley per denarius, 6:6; the existing pair concerns the rider's balance.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-0965df50ad32db"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-2484426c93bdcd2a",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The souls are told to rest a little longer, 6:11, distinct from why they were slain.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-rev-052-3acaf2d55bea4601",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Each named tribe has twelve thousand sealed, 7:5-8; the repeated number is explicit in the list.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-rev-052-3f1f6b035f53e836",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The descending angel is clothed with a cloud, 10:1; the existing question concerns the rainbow on his head.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-b4a85b7feba6"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-3050ba8bbbb38dea",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The mystery was declared to the servants the prophets, 10:7; the existing pair tests its completion.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-7b098e61dcb532"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-d5f298b2fcc7d883",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The voice calls heaven to rejoice and pronounces woe on earth and sea, 12:12; the existing question asks why the devil is angry.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-871503c0ff76"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-4a34891a71be02c8",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The worshippers described have names absent from the Lamb's book of life, 13:8.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-rev-052-b38714bfd3f57cff",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The song gives the revelation of righteous acts as the reason, 15:4; the existing pair tests the nations' response.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-04aae01bad1b8e"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-98f17782d3b8ebac",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Entry was impossible until the seven plagues were finished, 15:8; the existing pair asks the smoke's source.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-b20f5ad6909ef8"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-2bec4e88aa5e33d5",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Babylon is remembered before God, 16:19; the existing pair concerns the great city's division.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-e2345633d0ffbd"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-d1759ded0c47a362",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The woman wears purple and scarlet, 17:4; the existing pair concerns the contents of the cup.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-cc2d394717048d"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-9c0dff9ec83254a7",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The earth-dwellers not written in the book of life marvel at the beast, 17:8; the existing question asks its origin.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-2d292c512801"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-ea9d7c47f0df9deb",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Those with the Lamb are called, chosen and faithful, 17:14; the existing pair describes the Lamb's victory.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-8e66be6b06df47"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-c2060bb6cc0d85f7",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "Earth and sky flee from the face of the one on the great white throne, 20:11.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-rev-052-f9b79a9918387c2a",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The additional book is the book of life, 20:12; the existing pair concerns the books as the record of works.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-revelation-06ca22e0470207"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-f5bfebdbd7255f68",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The kings bring the glory and honor of the nations, 21:24-26; the existing question concerns the light by which nations walk.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-62ae570f4776",
+      "pair-revelation-7e06be19a4e25a"
+    ]
+  },
+  {
+    "id": "quiz-rev-052-6e925a3303dd00d8",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The Lord God illuminates the servants, 22:5; no lamp or sunlight is needed and there is no night.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-rev-052-d78512ad455858db",
+    "reviewer": "independent-revelation-052-review",
+    "status": "approved",
+    "reason": "The righteous continue doing righteousness and the holy remain holy, 22:11.",
+    "duplicateCheck": "distinct"
+  }
+]

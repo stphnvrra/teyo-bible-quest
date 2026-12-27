@@ -1,0 +1,265 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-039-f0ce28e8b2b499b7",
+      "factId": "matt-039-f0ce28e8b2b499b7",
+      "reference": "Matthew 1:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT01.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy names both Perez and Zerah by Tamar, then continues the line through Perez.",
+      "type": "multiple_choice",
+      "question": "Which woman is named with Judah as mother of Perez and Zerah in the genealogy?",
+      "options": [
+        "Tamar",
+        "Rahab",
+        "Ruth",
+        "Mary"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-039-f0ce28e8b2b499b7",
+      "reviewer": "coordinator-matthew-039",
+      "status": "rejected",
+      "reason": "Repeats the existing Judah and Tamar relationship to Perez in Ruth 4:12.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the existing Judah and Tamar relationship to Perez in Ruth 4:12."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-039-fa2844576266f631",
+      "factId": "matt-039-fa2844576266f631",
+      "reference": "Matthew 2:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT02.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Matthew cites Jeremiah's picture of Rachel weeping and refusing comfort because her children are no more.",
+      "type": "multiple_choice",
+      "question": "Whom does the quotation from Jeremiah picture weeping for her children?",
+      "options": [
+        "Sarah",
+        "Hannah",
+        "Rachel",
+        "Elizabeth"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-matt-039-fa2844576266f631",
+      "reviewer": "coordinator-matthew-039",
+      "status": "rejected",
+      "reason": "Repeats the existing Jeremiah 31:15–17 question identifying Rachel.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the existing Jeremiah 31:15–17 question identifying Rachel."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-039-559a41a655056e3e",
+      "factId": "matt-039-559a41a655056e3e",
+      "reference": "Matthew 4:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT04.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The tempter cites the promise of angelic protection at the temple pinnacle, and Jesus answers that God must not be tested.",
+      "type": "multiple_choice",
+      "question": "What did the tempter quote about angels when urging Jesus to throw himself down?",
+      "options": [
+        "They would lead him to Galilee",
+        "They would bear him up so his foot would not strike a stone",
+        "They would bring him food from the temple",
+        "They would announce him to Herod"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-039-559a41a655056e3e",
+      "reviewer": "coordinator-matthew-039",
+      "status": "rejected",
+      "reason": "Repeats the existing Psalm 91:12 question about the foot striking a stone.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-4-5-7-0845ab01dc"
+      ]
+    },
+    "reason": "Repeats the existing Psalm 91:12 question about the foot striking a stone."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-039-ffb0ee6265c9420e",
+      "factId": "matt-039-ffb0ee6265c9420e",
+      "reference": "Matthew 5:37",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT05.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus follows his warnings about oaths with a call for straightforward yes and no.",
+      "type": "multiple_choice",
+      "question": "What plain speech does Jesus commend in place of elaborate oaths?",
+      "options": [
+        "Give a longer oath for every promise",
+        "Let every answer remain uncertain",
+        "Swear before witnesses for each reply",
+        "Let yes be yes and no be no"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-matt-039-ffb0ee6265c9420e",
+      "reviewer": "coordinator-matthew-039",
+      "status": "rejected",
+      "reason": "Repeats the straightforward yes and no teaching already covered in James 5:12.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the straightforward yes and no teaching already covered in James 5:12."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-039-465d6c32f981c977",
+      "factId": "matt-039-465d6c32f981c977",
+      "reference": "Matthew 7:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT07.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus connects the judgment and measure one uses with what will be applied in return.",
+      "type": "multiple_choice",
+      "question": "What does Jesus say about the measure people use when judging others?",
+      "options": [
+        "It will be measured back to them",
+        "It applies only to strangers",
+        "It will be kept by the judge",
+        "It will be made larger for the poor"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-039-465d6c32f981c977",
+      "reviewer": "coordinator-matthew-039",
+      "status": "rejected",
+      "reason": "The measure-returned teaching substantially overlaps the existing parallel Gospel material.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The measure-returned teaching substantially overlaps the existing parallel Gospel material."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-039-13d07313875e257f",
+      "factId": "matt-039-13d07313875e257f",
+      "reference": "Matthew 7:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT07.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus reasons from parents giving good gifts to their children to the greater generosity of the Father in heaven.",
+      "type": "multiple_choice",
+      "question": "What does Jesus say the heavenly Father gives to those who ask him?",
+      "options": [
+        "Only public honors",
+        "A written law",
+        "A place at the temple gate",
+        "Good things"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-matt-039-13d07313875e257f",
+      "reviewer": "coordinator-matthew-039",
+      "status": "rejected",
+      "reason": "The Father giving to those who ask substantially repeats the existing Luke 11:13 lesson.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The Father giving to those who ask substantially repeats the existing Luke 11:13 lesson."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-039-1b3915ead34eb7cc",
+      "factId": "matt-039-1b3915ead34eb7cc",
+      "reference": "Matthew 7:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT07.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus compares the hearer who does not act to a builder on sand whose house falls in the storm.",
+      "type": "true_false",
+      "question": "The foolish builder hears Jesus’ words but does not act on them.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-039-1b3915ead34eb7cc",
+      "reviewer": "coordinator-matthew-039",
+      "status": "rejected",
+      "reason": "The hearer and builder comparison is already assessed in the Luke 6:48–49 material.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-nt-matthew-7-24-27-acd9fa16b3"
+      ]
+    },
+    "reason": "The hearer and builder comparison is already assessed in the Luke 6:48–49 material."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-039-f8445771c4f750d7",
+      "factId": "matt-039-f8445771c4f750d7",
+      "reference": "Matthew 9:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT09.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus cites the saying about mercy and sacrifice as he explains his call to sinners to repent.",
+      "type": "multiple_choice",
+      "question": "What saying did Jesus tell the Pharisees to learn after they questioned his meal companions?",
+      "options": [
+        "I desire mercy, and not sacrifice",
+        "The laborer deserves his food",
+        "The first shall be last",
+        "The harvest is plentiful"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-039-f8445771c4f750d7",
+      "reviewer": "coordinator-matthew-039",
+      "status": "rejected",
+      "reason": "Repeats the mercy-over-sacrifice saying already tested in Hosea 6:6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-9-10-13-8eec556b7e"
+      ]
+    },
+    "reason": "Repeats the mercy-over-sacrifice saying already tested in Hosea 6:6."
+  }
+]

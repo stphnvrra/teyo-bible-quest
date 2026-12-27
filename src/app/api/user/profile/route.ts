@@ -3,9 +3,11 @@ import { z } from 'zod';
 import { createServerSupabaseClient, createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { validatePassword } from '@/lib/utils';
 import { gameError } from '@/lib/game/server';
+import { isValidProfileImageDataUrl } from '@/lib/profile-avatar';
 
 const updateSchema = z.object({
   displayName: z.string().trim().min(1).max(50).optional(),
+  avatarUrl: z.string().refine(isValidProfileImageDataUrl, 'Invalid profile picture. Use a JPEG, PNG or WebP under 1 MB.').nullable().optional(),
   currentPassword: z.string().min(1).optional(),
   newPassword: z.string().min(8).max(128).optional(),
 }).strict().refine(d => !d.newPassword || !!d.currentPassword, 'Current password required');
@@ -27,7 +29,7 @@ export async function PATCH(request: NextRequest) {
     const user = await requireAuth();
     const parsed = updateSchema.safeParse(await request.json().catch(() => null));
     if (!parsed.success) return invalid('Invalid profile data.');
-    const { displayName, currentPassword, newPassword } = parsed.data;
+    const { displayName, avatarUrl, currentPassword, newPassword } = parsed.data;
     if (newPassword) {
       if (!validatePassword(newPassword).valid) return invalid('New password does not meet the requirements.');
       if (!currentPassword || !await verifyPassword(user.email, currentPassword)) return invalid('Current password is incorrect.', 401);
@@ -35,8 +37,9 @@ export async function PATCH(request: NextRequest) {
       const { error } = await supabase.auth.updateUser({ password: newPassword });
       if (error) return invalid('Unable to change password.');
     }
-    const updates: { display_name?: string } = {};
+    const updates: { display_name?: string; avatar_url?: string | null } = {};
     if (displayName !== undefined) updates.display_name = displayName;
+    if (avatarUrl !== undefined) updates.avatar_url = avatarUrl;
     if (Object.keys(updates).length) {
       const supabase = await createServerSupabaseClient();
       const { error } = await supabase.from('profiles').update(updates).eq('id', user.id);

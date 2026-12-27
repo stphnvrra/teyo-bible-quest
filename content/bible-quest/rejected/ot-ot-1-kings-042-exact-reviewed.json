@@ -1,0 +1,37 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1kings-042-2c0d302214dad8f5",
+      "factId": "1kings-042-2c0d302214dad8f5",
+      "reference": "1 Kings 14:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI14.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "1 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account identifies Naamah the Ammonitess as Rehoboam’s mother.",
+      "type": "multiple_choice",
+      "question": "What was the name of Rehoboam’s mother?",
+      "options": [
+        "Naamah",
+        "Maacah",
+        "Bathsheba",
+        "Zeruah"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1kings-042-2c0d302214dad8f5",
+      "reviewer": "coordinator-exact-duplicate",
+      "status": "rejected",
+      "reason": "Exact question and answer already present in quiz-chronicles-007-7c7a539c9b2e99b6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-7c7a539c9b2e99b6"
+      ]
+    },
+    "reason": "Exact question and answer already present in quiz-chronicles-007-7c7a539c9b2e99b6."
+  }
+]

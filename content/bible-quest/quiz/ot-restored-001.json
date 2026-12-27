@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "quiz",
+    "id": "quiz-ot-2-chronicles-9-1-2-7391987e98",
+    "factId": "ot-quiz-2-chronicles-9-1-2-7391987e98",
+    "reference": "2 Chronicles 9:1-2",
+    "sourceUrl": "https://www.ebible.org/engwebp/2CH09.htm",
+    "book": "2 Chronicles",
+    "testament": "old",
+    "category": "Solomon’s reign",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The queen came to test Solomon with hard questions, accompanied by camels bearing spices, gold and precious stones.",
+    "type": "multiple_choice",
+    "question": "What did the queen of Sheba bring on her visit to Solomon?",
+    "options": [
+      "Grain, oil and wine",
+      "Cedar, silver and linen",
+      "Horses, shields and armor",
+      "Spices, gold and precious stones"
+    ],
+    "correctIndex": 3
+  }
+]

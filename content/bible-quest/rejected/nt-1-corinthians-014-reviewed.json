@@ -1,0 +1,1214 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-f1a6847c5431dba7",
+      "factId": "1cor-014-f1a6847c5431dba7",
+      "reference": "1 Corinthians 6:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO06.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He contrasts this with being joined to the Lord in one spirit.",
+      "type": "multiple_choice",
+      "question": "What phrase does Paul quote about two people becoming joined as one body?",
+      "options": [
+        "The two will walk apart",
+        "The two will rule the nations",
+        "The two will become one flesh",
+        "The two will become teachers"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1cor-014-f1a6847c5431dba7",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "The quoted “two become one flesh” relationship repeats the existing Mark 10:6-8 pair.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-58e603e372ef"
+      ]
+    },
+    "reason": "The quoted “two become one flesh” relationship repeats the existing Mark 10:6-8 pair."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-10e1be5a9e861a68",
+      "factId": "1cor-014-10e1be5a9e861a68",
+      "reference": "1 Corinthians 9:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO09.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He uses the law's instruction about the ox to explain the hope of workers.",
+      "type": "fill_blank",
+      "question": "Paul cites the law about an ____ treading grain.",
+      "options": [
+        "donkey",
+        "sheep",
+        "horse",
+        "ox"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1cor-014-10e1be5a9e861a68",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "The ox treading grain repeats the existing Deuteronomy 25:4 pair about the ox and muzzling.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-law-3ec9bbd165d21f"
+      ]
+    },
+    "reason": "The ox treading grain repeats the existing Deuteronomy 25:4 pair about the ox and muzzling."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-2a6ef2f9b3ea2377",
+      "factId": "1cor-014-2a6ef2f9b3ea2377",
+      "reference": "1 Corinthians 10:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO10.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He calls them examples written for the readers’ admonition.",
+      "type": "true_false",
+      "question": "Paul says the wilderness events were written only to record the rulers’ taxes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-2a6ef2f9b3ea2377",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "The invented claim about recording rulers’ taxes has no connection to the passage’s stated purpose of admonition.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented claim about recording rulers’ taxes has no connection to the passage’s stated purpose of admonition."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-e79c50470a7ec394",
+      "factId": "1cor-014-e79c50470a7ec394",
+      "reference": "1 Corinthians 10:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO10.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He asks whether the cup shares in Christ’s blood and the bread in Christ’s body.",
+      "type": "true_false",
+      "question": "Paul connects the cup of blessing with sharing in the priests’ authority.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-e79c50470a7ec394",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "The claim about priests’ authority is unrelated to the passage’s contrast concerning sharing Christ’s blood and body.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The claim about priests’ authority is unrelated to the passage’s contrast concerning sharing Christ’s blood and body."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-b98d34cb691e23a9",
+      "factId": "1cor-014-b98d34cb691e23a9",
+      "reference": "1 Corinthians 11:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO11.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He describes it as her glory and says it is given to her for a covering.",
+      "type": "true_false",
+      "question": "Paul calls a woman’s long hair a reason for her to leave.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-b98d34cb691e23a9",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "The claim that long hair is a reason to leave is invented and unrelated to the passage’s image of glory and covering.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The claim that long hair is a reason to leave is invented and unrelated to the passage’s image of glory and covering."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-dfb3165805649643",
+      "factId": "1cor-014-dfb3165805649643",
+      "reference": "1 Corinthians 11:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO11.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He concludes this portion of his discussion before turning to the supper.",
+      "type": "multiple_choice",
+      "question": "What does Paul say God's assemblies do not have in the case of contentious argument?",
+      "options": [
+        "Any shared tradition",
+        "Such a custom",
+        "Any gathering for worship",
+        "Any teaching on prayer"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-dfb3165805649643",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "“Such a custom” is an unclear answer without identifying the custom; the passage’s referent is debated.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "“Such a custom” is an unclear answer without identifying the custom; the passage’s referent is debated."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-67449ef770808221",
+      "factId": "1cor-014-67449ef770808221",
+      "reference": "1 Corinthians 12:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO12.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul recalls their former experience before explaining how the Spirit directs confession.",
+      "type": "true_false",
+      "question": "Before their conversion, the Corinthians were led toward ____ idols.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-67449ef770808221",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-b74eed17b2d2b70d",
+      "factId": "1cor-014-b74eed17b2d2b70d",
+      "reference": "1 Corinthians 12:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO12.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul places varieties of service alongside varieties of gifts.",
+      "type": "true_false",
+      "question": "Varieties of service are connected with the same ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-b74eed17b2d2b70d",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-81edf6c334c94fd6",
+      "factId": "1cor-014-81edf6c334c94fd6",
+      "reference": "1 Corinthians 12:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO12.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He continues by listing other gifts in the following verse.",
+      "type": "true_false",
+      "question": "Paul names gifts of ____ alongside faith given by the same Spirit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-81edf6c334c94fd6",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-af5a23924861e93b",
+      "factId": "1cor-014-af5a23924861e93b",
+      "reference": "1 Corinthians 12:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO12.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He also names prophecy and different kinds of languages in the list.",
+      "type": "true_false",
+      "question": "Paul lists discerning of ____ among the Spirit’s gifts.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-af5a23924861e93b",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-9a6241242183ee1f",
+      "factId": "1cor-014-9a6241242183ee1f",
+      "reference": "1 Corinthians 12:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO12.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the ear remains part of the body regardless of its comparison with the eye.",
+      "type": "true_false",
+      "question": "The ear's imagined objection is that it is not an ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-9a6241242183ee1f",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-03eaeb451f874d98",
+      "factId": "1cor-014-03eaeb451f874d98",
+      "reference": "1 Corinthians 12:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO12.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He pairs shared suffering with shared rejoicing when a member is honored.",
+      "type": "true_false",
+      "question": "Paul says that when one member suffers, the other members ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-03eaeb451f874d98",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-95db026ba69a8728",
+      "factId": "1cor-014-95db026ba69a8728",
+      "reference": "1 Corinthians 12:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO12.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He then names different roles God has appointed in the assembly.",
+      "type": "true_false",
+      "question": "Paul calls the Corinthians the body of Christ and individually ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-95db026ba69a8728",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-83ea771bfeba3d45",
+      "factId": "1cor-014-83ea771bfeba3d45",
+      "reference": "1 Corinthians 13:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO13.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He includes prophecy and faith capable of moving mountains in the same comparison.",
+      "type": "true_false",
+      "question": "Paul says that even extraordinary knowledge without love leaves him ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-83ea771bfeba3d45",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-851e91d22627f0c4",
+      "factId": "1cor-014-851e91d22627f0c4",
+      "reference": "1 Corinthians 13:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO13.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The four expressions close his description of love's conduct.",
+      "type": "true_false",
+      "question": "Paul says love bears, believes, hopes and ____ all things.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-851e91d22627f0c4",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-1f7c5f4923c16378",
+      "factId": "1cor-014-1f7c5f4923c16378",
+      "reference": "1 Corinthians 13:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO13.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He contrasts present dim sight in a mirror with seeing face to face.",
+      "type": "true_false",
+      "question": "Paul compares present sight to seeing face to face.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-1f7c5f4923c16378",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "“Compares present sight to seeing face to face” can mean either contrasts or equates them. The passage contrasts present dim sight with future face-to-face sight.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "“Compares present sight to seeing face to face” can mean either contrasts or equates them. The passage contrasts present dim sight with future face-to-face sight."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-60fd7e3d24b585b7",
+      "factId": "1cor-014-60fd7e3d24b585b7",
+      "reference": "1 Corinthians 13:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO13.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He names love as the greatest of the three.",
+      "type": "true_false",
+      "question": "Besides love, which two things does Paul say remain?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-60fd7e3d24b585b7",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-0c365b7bac76ec9e",
+      "factId": "1cor-014-0c365b7bac76ec9e",
+      "reference": "1 Corinthians 14:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He singles out prophecy in his instruction about gifts.",
+      "type": "true_false",
+      "question": "What does Paul urge readers to follow while also desiring spiritual gifts?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-0c365b7bac76ec9e",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-cde6149eb206149f",
+      "factId": "1cor-014-cde6149eb206149f",
+      "reference": "1 Corinthians 14:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He describes the speaker as speaking mysteries in the Spirit.",
+      "type": "true_false",
+      "question": "Paul says the person speaking in another language speaks to God because ____ understands.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-cde6149eb206149f",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-536fc177ddbfde5f",
+      "factId": "1cor-014-536fc177ddbfde5f",
+      "reference": "1 Corinthians 14:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He places this desire alongside following love and seeking spiritual gifts.",
+      "type": "true_false",
+      "question": "Paul especially urges readers to desire the gift of ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-536fc177ddbfde5f",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-f87e2932961d451f",
+      "factId": "1cor-014-f87e2932961d451f",
+      "reference": "1 Corinthians 14:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image emphasizes that listeners need to know what is being said.",
+      "type": "true_false",
+      "question": "Paul says speaking without understandable words is like speaking into the ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-f87e2932961d451f",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-342ce9237fb37f58",
+      "factId": "1cor-014-342ce9237fb37f58",
+      "reference": "1 Corinthians 14:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He next advises the speaker in another language to pray for interpretation.",
+      "type": "true_false",
+      "question": "Where does Paul direct the Corinthians' zeal for spiritual gifts?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-342ce9237fb37f58",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-b829cb328c2185a4",
+      "factId": "1cor-014-b829cb328c2185a4",
+      "reference": "1 Corinthians 14:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Interpretation enables others to understand what is spoken.",
+      "type": "true_false",
+      "question": "Paul urges the person speaking in another language to pray that he may ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-b829cb328c2185a4",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-6adcd6787268d7ac",
+      "factId": "1cor-014-6adcd6787268d7ac",
+      "reference": "1 Corinthians 14:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He makes the same distinction when describing singing.",
+      "type": "true_false",
+      "question": "Paul says he will pray both with the spirit and with the ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-6adcd6787268d7ac",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-9d01c640d293a45d",
+      "factId": "1cor-014-9d01c640d293a45d",
+      "reference": "1 Corinthians 14:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "His next verse explains his preference for intelligible words in the assembly.",
+      "type": "true_false",
+      "question": "How does Paul compare his speaking in other languages with that of the Corinthians?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-9d01c640d293a45d",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-cf5371501ec141ac",
+      "factId": "1cor-014-cf5371501ec141ac",
+      "reference": "1 Corinthians 14:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The quotation mentions strange languages and the people's refusal to listen even then.",
+      "type": "true_false",
+      "question": "In Paul's quotation of the law, God speaks through the lips of ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-cf5371501ec141ac",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-1900f1845271f49a",
+      "factId": "1cor-014-1900f1845271f49a",
+      "reference": "1 Corinthians 14:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He also lists a psalm, revelation, another language and interpretation.",
+      "type": "true_false",
+      "question": "Which does Paul name among contributions people might bring to the gathering?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-1900f1845271f49a",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-adfe9043b24950a1",
+      "factId": "1cor-014-adfe9043b24950a1",
+      "reference": "1 Corinthians 14:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction is part of his account of orderly participation.",
+      "type": "true_false",
+      "question": "Paul says the prophets can speak one by one so all may learn and be ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-adfe9043b24950a1",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-c02fc9546f491597",
+      "factId": "1cor-014-c02fc9546f491597",
+      "reference": "1 Corinthians 14:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The description supports Paul's concern for order in the assemblies.",
+      "type": "true_false",
+      "question": "God is described as a God of ____ rather than confusion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-c02fc9546f491597",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-ceb934cb94e2e48e",
+      "factId": "1cor-014-ceb934cb94e2e48e",
+      "reference": "1 Corinthians 14:37",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO14.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul addresses those who regard themselves as prophetic or spiritual.",
+      "type": "true_false",
+      "question": "What should a person who considers himself a prophet recognize about Paul's writing?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-ceb934cb94e2e48e",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-33c00b4589587421",
+      "factId": "1cor-014-33c00b4589587421",
+      "reference": "1 Corinthians 15:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul places his own experience last in his list of appearances.",
+      "type": "true_false",
+      "question": "Paul compares the timing of Christ's appearance to him with that of a child born at the wrong ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-33c00b4589587421",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-e87c2689d7f935ae",
+      "factId": "1cor-014-e87c2689d7f935ae",
+      "reference": "1 Corinthians 15:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He says he persecuted God’s assembly.",
+      "type": "true_false",
+      "question": "Paul connects his sense of unworthiness as an apostle with leaving Corinth early.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-e87c2689d7f935ae",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "Leaving Corinth early is an invented reason. The passage explicitly attributes unworthiness to persecuting the assembly.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Leaving Corinth early is an invented reason. The passage explicitly attributes unworthiness to persecuting the assembly."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-756d518a03b50f3b",
+      "factId": "1cor-014-756d518a03b50f3b",
+      "reference": "1 Corinthians 15:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He attributes his labor to the grace of God that was with him.",
+      "type": "true_false",
+      "question": "Paul says God's grace toward him was not ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-756d518a03b50f3b",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-cde55e7c4e89a6d3",
+      "factId": "1cor-014-cde55e7c4e89a6d3",
+      "reference": "1 Corinthians 15:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He then describes an order in which those belonging to Christ are raised.",
+      "type": "true_false",
+      "question": "Paul contrasts dying in Adam with being made alive in ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-cde55e7c4e89a6d3",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-c90181651c8b5e1a",
+      "factId": "1cor-014-c90181651c8b5e1a",
+      "reference": "1 Corinthians 15:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He describes the Son being subjected so that God may be all in all.",
+      "type": "true_false",
+      "question": "Paul says the final purpose is that each apostle may rule separately.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-c90181651c8b5e1a",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "The invented claim about apostles ruling separately does not test the passage’s statement that God may be all in all.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented claim about apostles ruling separately does not test the passage’s statement that God may be all in all."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-a8834f8652f5e1cb",
+      "factId": "1cor-014-a8834f8652f5e1cb",
+      "reference": "1 Corinthians 15:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He invokes his boasting in the Corinthians in Christ while making this statement.",
+      "type": "true_false",
+      "question": "Paul describes his daily peril with the expression that he dies ____.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-a8834f8652f5e1cb",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-fee9bac6e779b082",
+      "factId": "1cor-014-fee9bac6e779b082",
+      "reference": "1 Corinthians 15:40",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He follows this distinction with the differing glory of the sun, moon and stars.",
+      "type": "true_false",
+      "question": "Paul says the glory of celestial bodies differs from that of ____ bodies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-fee9bac6e779b082",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-e90108e6e3da4855",
+      "factId": "1cor-014-e90108e6e3da4855",
+      "reference": "1 Corinthians 15:49",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO15.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He develops the contrast between the man of dust and the heavenly man.",
+      "type": "true_false",
+      "question": "After bearing the image of the earthly, whose image does Paul urge believers to bear?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-e90108e6e3da4855",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This is a fill-in or open question presented with True/False options. There is no complete proposition to assess or answer to select."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-54f740bf52d498f8",
+      "factId": "1cor-014-54f740bf52d498f8",
+      "reference": "1 Corinthians 16:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO16.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He says he may stay with them or even winter with them.",
+      "type": "true_false",
+      "question": "Paul considers spending the summer with the Corinthians.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-54f740bf52d498f8",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "The passage says Paul may stay or winter with the Corinthians. It does not rule out spending the summer there, so the false claim is not established.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage says Paul may stay or winter with the Corinthians. It does not rule out spending the summer there, so the false claim is not established."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1cor-014-22f7f5e17743a4ae",
+      "factId": "1cor-014-22f7f5e17743a4ae",
+      "reference": "1 Corinthians 16:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CO16.htm",
+      "book": "1 Corinthians",
+      "testament": "new",
+      "category": "First Corinthians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He asks that Timothy be with them without fear because he does the Lord’s work.",
+      "type": "true_false",
+      "question": "Paul says Timothy should be received with a public contest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1cor-014-22f7f5e17743a4ae",
+      "reviewer": "independent-1cor-014-review",
+      "status": "rejected",
+      "reason": "The invented public contest has no connection to the instruction to receive Timothy without fear.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented public contest has no connection to the instruction to receive Timothy without fear."
+  }
+]

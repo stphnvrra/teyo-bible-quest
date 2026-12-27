@@ -1,0 +1,84 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ecclesiastes-016-acf3f48fe7112713",
+      "factId": "ecclesiastes-016-acf3f48fe7112713",
+      "reference": "Ecclesiastes 4:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC04.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom and reflection",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "left": "The labor driven by rivalry",
+      "right": "Described as the envy of a neighbor",
+      "explanation": "The observation connects skilled labor and achievement with rivalry between neighbors."
+    },
+    "review": {
+      "id": "pair-ecclesiastes-016-acf3f48fe7112713",
+      "reviewer": "independent-ecclesiastes-016-review",
+      "status": "rejected",
+      "reason": "Ecclesiastes 4:4 describes labor and achievement as the envy of a neighbor. The left side claims rivalry drives the labor, a causal reading not clearly stated in WEBP.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Ecclesiastes 4:4 describes labor and achievement as the envy of a neighbor. The left side claims rivalry drives the labor, a causal reading not clearly stated in WEBP."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ecclesiastes-016-06cd8ea92f9e95fb",
+      "factId": "ecclesiastes-016-06cd8ea92f9e95fb",
+      "reference": "Ecclesiastes 7:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC07.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom and reflection",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Wisdom with an inheritance",
+      "right": "Good for those who see the sun",
+      "explanation": "The passage compares wisdom with an inheritance and calls wisdom a defense."
+    },
+    "review": {
+      "id": "pair-ecclesiastes-016-06cd8ea92f9e95fb",
+      "reviewer": "independent-ecclesiastes-016-review",
+      "status": "rejected",
+      "reason": "Ecclesiastes 7:11 compares wisdom with an inheritance and says it is more excellent for those who see the sun. The right side omits the comparison and is too vague to identify the relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Ecclesiastes 7:11 compares wisdom with an inheritance and says it is more excellent for those who see the sun. The right side omits the comparison and is too vague to identify the relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ecclesiastes-016-6b5f12d759fe59f9",
+      "factId": "ecclesiastes-016-6b5f12d759fe59f9",
+      "reference": "Ecclesiastes 12:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC12.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom and reflection",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "The conclusion of the matter",
+      "right": "Fear God and keep his commandments",
+      "explanation": "The closing summary joins fearing God and keeping his commandments, with judgment of every work."
+    },
+    "review": {
+      "id": "pair-ecclesiastes-016-6b5f12d759fe59f9",
+      "reviewer": "independent-ecclesiastes-016-review",
+      "status": "rejected",
+      "reason": "The conclusion repeats the legacy question and answer on Ecclesiastes 12:13-14.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:verses.json:2b7eb6bb-03e5-4909-a8bf-64783d4162ea",
+        "legacy:verses.json:5e8452d0-3a27-46cc-9901-d3763fae7eeb",
+        "legacy:verses.json:46db47ca-2977-410e-8cab-5fddd754c445",
+        "legacy:verses.json:afc133fc-7d17-41be-a849-fa5346f04b72",
+        "legacy:verses.json:6ab2ad39-09b4-429a-b8ca-db6337e4a954"
+      ]
+    },
+    "reason": "The conclusion repeats the legacy question and answer on Ecclesiastes 12:13-14."
+  }
+]

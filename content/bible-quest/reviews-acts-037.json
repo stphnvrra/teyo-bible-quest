@@ -1,0 +1,749 @@
+[
+  {
+    "id": "quiz-acts-037-741cb6222f3a39ac",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:5: Paul says he had not known Ananias was the high priest, then cites the instruction about a ruler. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-23-1-5-20d2a644e9"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-d7ce8b4640a2ffc5",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:8: The narrator explains the division in the council by contrasting the Sadducees and Pharisees on resurrection, angels and spirits. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-7b9429d6f361f8b4"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-5ca5192ce3d66954",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:9: The scribes said they found no evil in Paul and raised the possibility that a spirit or angel had spoken to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-c35e5eb158cdd944",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:11: The Lord stood by Paul at night and linked his testimony in Jerusalem with the coming testimony in Rome.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-64aa897f9aea0265",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:17-18: Paul called a centurion and asked him to take the young man to the commanding officer because he had something to tell him. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-acts-23-12-22-eb8360762b"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-c2226fdd12e24fc2",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:19: The officer took the young man by the hand and went aside to ask what he wanted to report. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-acts-23-12-22-eb8360762b"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-788f5c4140248bfe",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:28-29: The letter distinguishes accusations about Jewish law from charges deserving death or imprisonment.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-93e8a47e4d583e7e",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:30: The officer says he sent Paul to Felix and charged the accusers to bring their case before the governor.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-069c4a4a86330e86",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:35: After learning Paul's province, Felix said he would hear him when the accusers arrived and ordered him kept in Herod's palace. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-ad25046ac07b2682"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-b95dfb13e14151ab",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:35: Felix ordered Paul kept in Herod's palace until the accusers could be heard. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-ad25046ac07b2682"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-f38f7f58365cddf8",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:2-4: Tertullus begins by praising the peace and prosperity he attributes to Felix before presenting the accusation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-3e85d5f8888c1abd",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:5: Tertullus calls Paul a ringleader of the Nazarenes as part of his accusation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-6a0981aba798b452",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:6: The accusation includes an alleged attempt to profane the temple; Paul later says he was found purified there.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-b45c1a3853a1c526",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:10: Paul acknowledges Felix's long experience judging the nation before answering the charges.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-f3fbe435e7674a9a",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:12: Paul says his accusers did not find him disputing or gathering a crowd in any of those places. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-91b2904400c7dda7"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-445b9e3d632c1c7c",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:14: Paul acknowledges the Way and says he believes what accords with the law and is written in the prophets. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-d2d94aaaa71ea051",
+      "pair-nt-acts-24-14-16-38b9b9c2d3",
+      "pair-acts-013-a49ff9e5b0ca1589"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-cf43240781dc006b",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:18: Paul distinguishes his purification in the temple from the disturbance alleged against him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-49e609ebed63d932",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:19: Paul says the Jews from Asia who found him in the temple should have appeared before Felix to make any accusation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-f48869d58a1ef5f9",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:20: Paul invites those present to say what injustice they found when he stood before the council.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-e4932d61f670fa44",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:27: The account says two years passed and Felix left Paul in bonds because he wanted to gain favor with the Jews. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-5c0eb6621c618e74",
+      "pair-nt-acts-24-22-27-398a785faf",
+      "pair-acts-013-9102b72f2b819787"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-2c87421b7d58f0f9",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 25:2-5: Festus said Paul would remain in custody at Caesarea and invited the leaders to go down with him to present charges. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-762c93bb76a6a623"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-2c0d79d278574804",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 25:9: Festus asked whether Paul would go to Jerusalem to be judged there, and the account connects the proposal with his desire for favor. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-25-8-12-2cc92a2ae4"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-10f4a013bb291fd5",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 25:10: Paul says Caesar's judgment seat was where he ought to be tried and denies having wronged the Jews. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-25-8-12-2cc92a2ae4"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-01050cc193a17d2d",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 25:23: The account describes Agrippa and Bernice arriving with pomp alongside commanding officers and prominent men of the city.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-52ebf747216c81c6",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 25:25: Festus tells the hearing that he found nothing worthy of death, but Paul had appealed to the emperor. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-ccbe5e61b2900b3b"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-8534791f6b54b244",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:3: Paul asks Agrippa to hear him patiently because the king is expert in Jewish customs and questions.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-13f7ced1d23cea65",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:6-7: Paul says the hope of God's promise is the very matter for which he stands accused, and describes the tribes serving earnestly.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-0b83568a0bc22569",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:8: Paul challenges the hearers to explain why they regard God's raising the dead as incredible.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-201ca1540487e59c",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:9: Paul says he once believed he ought to do many things contrary to the name of Jesus of Nazareth.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-0ae7f176a6bb7956",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:12: Paul introduces the Damascus account by saying he traveled with authority and commission from the chief priests. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-2a84fee60fe4fd20"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-e6e32d1ffc6c92ff",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:14: In Paul's account before Agrippa, the voice addresses Saul in the Hebrew language. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-2a84fee60fe4fd20"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-4eacf67da729868b",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:18: The commission speaks of forgiveness of sins and an inheritance among those sanctified by faith in Jesus. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-daba2afa7dfc3f29"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-7909d03dc337a208",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:20: Paul names Damascus, Jerusalem, Judea and the Gentiles as recipients of his call to repentance and deeds consistent with it. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-26-19-23-345266b43a"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-13255c936516eed4",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:23: Paul connects the Christ's suffering and resurrection with proclaiming light to the people and to the Gentiles. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-26-19-23-345266b43a"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-b97985d138b514dc",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:26: Paul appeals to the public nature of the events, saying he is persuaded that they are not hidden from the king.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-ed9a90d464c8ff3b",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:27: Paul asks whether Agrippa believes the prophets and immediately says he knows that the king believes. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-957acb1c4c54d183"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-c0036276acadf415",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:29: Paul prays that all hearing him might become as he is, except for the bonds he is wearing. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-957acb1c4c54d183"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-82e2bd92fbd1d5aa",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:30: The king rose with the governor, Bernice and those seated with them before they withdrew to confer. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-d03b8ffad766efe9"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-595e35052a359037",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:3: The account describes Julius treating Paul kindly and allowing him to go to his friends at Sidon. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-ca38f28e28690669",
+      "pair-acts-013-68d02c6464e62441"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-5dfbd4e2aa4deee0",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:4: The contrary winds led them to sail under the shelter of Cyprus after leaving Sidon.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-d96530f79ee5f161",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:6: At Myra the centurion found a ship of Alexandria bound for Italy and transferred the party to it. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-4a3b74c0da29f716"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-75e8a3fa95fb65ec",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:7: The party sailed slowly for many days, reached opposite Cnidus with difficulty and then sheltered by Crete.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-06fe4ed9a19296de",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:9: The narrator says the voyage had become dangerous because the Fast had already passed. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-45df5e9b561a"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-2fe93c0629e2bc8f",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:10: Paul warns of injury and much loss involving the cargo, the ship and their lives. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-45df5e9b561a"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-e477294a4e5e4668",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:11: The centurion gave more heed to the master and owner than to Paul's warning. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-6e32c50614e9116d",
+      "pair-places-45df5e9b561a"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-2837e23e3512f03c",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:12: The harbor was not considered suitable for winter, so the majority hoped to reach Phoenix instead. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-6e32c50614e9116d",
+      "pair-places-45df5e9b561a"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-08fdcfd7e00a7204",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:13: When a gentle south wind began, they thought they could sail close along Crete toward their intended winter harbor. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-4ed03fb54f7e04be"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-3ff41186b8f4bfe6",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:20: Neither sun nor stars appeared for many days while the storm pressed on, and the travelers lost hope of being saved.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-adf9338a6d0b8289",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:23-24: Paul says the angel told him not to fear because he must stand before Caesar and God had granted him those sailing with him. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-8c2537d9675ea095"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-9c219bf227cc927c",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:25: Paul grounds his encouragement in belief that God's message would be fulfilled, while saying they must reach an island. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-8c2537d9675ea095"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-a1ac698333e9eb83",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:27: On the fourteenth night in the Adriatic, the sailors suspected near midnight that land was approaching. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-acts-27-27-29-075d650aea"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-7b721ada9c825de9",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:28: The sailors measured twenty fathoms and then fifteen a little later as they approached land. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-acts-27-27-29-075d650aea"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-90e33b0d9f0b1ab5",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:31: Paul warned the centurion and soldiers that they could not be saved unless the sailors stayed aboard.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-3104e3a987bcaa8f",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:33-34: After fourteen days of waiting and fasting, Paul urged the travelers to take food for their safety. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-27-33-38-0d0ea06d12"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-21f00016fccf160c",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:38: After eating enough, they lightened the ship by throwing the wheat into the sea. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-27-33-38-0d0ea06d12"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-dc34e6ee748ca7ac",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:39: They did not recognize the land, but saw a bay with a beach and decided to aim for it if possible. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-acts-27-39-44-4340ada2f7"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-b3ca7f6eb41ad432",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:41: The bow struck and remained immovable, while the stern began breaking up under the waves. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-acts-27-39-44-4340ada2f7"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-fce088dc98cb2287",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:3: Paul gathered sticks for the fire, and the account says the viper came out because of the heat. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-28-1-6-cb13a7d462"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-d53cd72d8dc12c06",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:4: The islanders first inferred that Paul was a murderer, thinking Justice had pursued him after the shipwreck. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-28-1-6-cb13a7d462"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-1438c7fb846af78f",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:6: After expecting swelling or sudden death, the islanders saw no harm and changed their opinion. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-28-1-6-cb13a7d462"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-f9f641b0aa131596",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:8: Publius's father was ill with fever and dysentery when Paul went in, prayed and laid hands on him. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-28-8-10-c5aa878952",
+      "quiz-nt-acts-28-7-10-e9dcd0fa97",
+      "pair-acts-013-d73c16ec0f07c29e"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-ea884522d1ebcc51",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:9: The account says others with diseases on the island came and were cured after the healing of Publius's father. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-28-8-10-c5aa878952",
+      "quiz-nt-acts-28-7-10-e9dcd0fa97"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-b5690b66c3e4982c",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:10: The islanders honored the travelers and put the things they needed aboard when they sailed. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-28-8-10-c5aa878952",
+      "quiz-nt-acts-28-7-10-e9dcd0fa97"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-5f67295093cb1146",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:15: The believers came as far as the Market of Appius and Three Taverns, and Paul thanked God and took courage. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-74c32e6dadab72a5"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-19c9e871a042b84d",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:17: Paul summoned the Jewish leaders in Rome and explained how he had been delivered from Jerusalem to the Romans. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-f164a263b922baee"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-e21c8baa1f4c0a70",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:18: Paul told the leaders that the Romans examined him and wanted to release him because there was no cause of death in him. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-f164a263b922baee"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-bc3f612cd8766dfa",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:19: Paul says he was constrained to appeal when the Jews spoke against release, not because he wished to accuse his nation. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-f164a263b922baee"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-6c01a6194d6ac14e",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:21: The leaders said they had received no letters about Paul and no unfavorable report from visiting brothers.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-142c31fa9be0f97c",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:22: The leaders said they wanted to hear his views because they knew the sect was spoken against everywhere.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-0b8c5e23b6f109d4",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:24: The account distinguishes those who believed Paul's words from those who disbelieved.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-6f291734d7fc22b8",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:26-27: Paul quotes Isaiah's description of a callous heart, dull ears and closed eyes to explain the listeners' lack of understanding. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-cef2000bccfbcfb4"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-ad118d7ab21d57ae",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:28: After the disagreement among his hearers, Paul says God's salvation is sent to the nations and that they will listen.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-4fb61cfe4f2dc56e",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:30-31: The book ends with Paul receiving visitors and teaching about God's Kingdom and the Lord Jesus Christ with boldness and without hindrance. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-724325ef4d6fc755"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-3198dacb6d19fa07",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 23:4: The bystanders challenged Paul for speaking against God's high priest, and Paul replied that he had not known who he was. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-23-1-5-20d2a644e9"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-fd1b15605bdff519",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:22: The narrator notes Felix's more exact knowledge of the Way before describing his decision to defer the case. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-cce78e5ecdca3b76",
+      "pair-nt-acts-24-22-27-398a785faf"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-58a5d8b9e6fa5ccd",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 24:24: Felix sent for Paul with Drusilla and heard him concerning faith in Christ Jesus. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-0224469a16e7430f",
+      "pair-nt-acts-24-22-27-398a785faf"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-b1ecad2c85c5884b",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 26:20: Paul describes the sequence of his proclamation as Damascus, Jerusalem, the country of Judea and the Gentiles. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-acts-26-19-23-345266b43a"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-2b5404e536b745b4",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:2: The party embarked in a ship of Adramyttium that was about to sail to places along the coast of Asia. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-ca38f28e28690669",
+      "pair-acts-013-e6d05203ce97c07a",
+      "pair-acts-013-68d02c6464e62441"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-8a98efec4410ef11",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:5: The account places the crossing off Cilicia and Pamphylia before the arrival at Myra in Lycia. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-4a3b74c0da29f716"
+    ]
+  },
+  {
+    "id": "quiz-acts-037-e5d0bb82246af886",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 27:18: The storm made the work severe, and the next day they began throwing things overboard.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-acts-037-468850dc4f65d352",
+    "reviewer": "coordinator-acts-037",
+    "status": "approved",
+    "reason": "WEBP Acts 28:17: When Paul called the Jewish leaders together in Rome, he said he had done nothing against the people or the customs of their fathers. Compared with related records; this asks for a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-f164a263b922baee"
+    ]
+  }
+]

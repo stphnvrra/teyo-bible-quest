@@ -1,0 +1,791 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-344e2dd473ebee7e",
+      "factId": "matt-051-344e2dd473ebee7e",
+      "reference": "Matthew 10:40-41",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT10.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next example similarly connects receiving a righteous person with a righteous person's reward.",
+      "type": "fill_blank",
+      "question": "Jesus said that receiving a prophet in the name of a prophet brings a ____'s reward.",
+      "options": [
+        "king",
+        "priest",
+        "teacher",
+        "prophet"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-matt-051-344e2dd473ebee7e",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The blank repeats “prophet” twice in the question, giving away the answer without testing the teaching.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank repeats “prophet” twice in the question, giving away the answer without testing the teaching."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-bb10e9d42db56bb1",
+      "factId": "matt-051-bb10e9d42db56bb1",
+      "reference": "Matthew 12:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT12.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The statement answers the accusation that his work was done by Beelzebul.",
+      "type": "multiple_choice",
+      "question": "Jesus said that casting out demons by the Spirit of God indicated what?",
+      "options": [
+        "God's Kingdom had come upon his hearers",
+        "The Sabbath had ended",
+        "The crowd had entered Jerusalem",
+        "The prophets had ceased speaking"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-051-bb10e9d42db56bb1",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "Luke 11:20 already tests the same conclusion that casting out demons by God indicates the Kingdom has come.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-464dc2767fe58132"
+      ]
+    },
+    "reason": "Luke 11:20 already tests the same conclusion that casting out demons by God indicates the Kingdom has come."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-907a48bedcb091b5",
+      "factId": "matt-051-907a48bedcb091b5",
+      "reference": "Matthew 12:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT12.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The saying describes the alternative to being with Jesus as being against him.",
+      "type": "fill_blank",
+      "question": "Jesus contrasted gathering with him with ____.",
+      "options": [
+        "asking",
+        "scattering",
+        "waiting",
+        "resting"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-907a48bedcb091b5",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The blank merely asks for the obvious opposite of gathering, without testing the substance of the saying.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank merely asks for the obvious opposite of gathering, without testing the substance of the saying."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-ef87bb716cf63c22",
+      "factId": "matt-051-ef87bb716cf63c22",
+      "reference": "Matthew 13:37",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus identifies the field as the world and the good seed as the children of the kingdom.",
+      "type": "fill_blank",
+      "question": "In Jesus' explanation of the weeds, the one who sows the good seed is the Son of ____.",
+      "options": [
+        "Joseph",
+        "Man",
+        "David",
+        "Abraham"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-ef87bb716cf63c22",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The familiar title “Son of Man” supplies a predictable blank; the item does not test the parable’s interpretation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The familiar title “Son of Man” supplies a predictable blank; the item does not test the parable’s interpretation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-3daeb0fd9906d359",
+      "factId": "matt-051-3daeb0fd9906d359",
+      "reference": "Matthew 13:39",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus also identifies the reapers as angels, connecting the harvest image with the end of the age.",
+      "type": "fill_blank",
+      "question": "In the explanation of the weeds, the harvest is the end of the ____.",
+      "options": [
+        "season",
+        "age",
+        "year",
+        "field"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-3daeb0fd9906d359",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The isolated final word makes the answer predictable. The interpretation of the harvest would make a stronger question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated final word makes the answer predictable. The interpretation of the harvest would make a stronger question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-6403109c5dc300d4",
+      "factId": "matt-051-6403109c5dc300d4",
+      "reference": "Matthew 14:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT14.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Matthew contrasts Herod's grief with the pressure of his oath in front of his guests.",
+      "type": "multiple_choice",
+      "question": "Why did Herod command that the girl's request be granted despite being grieved?",
+      "options": [
+        "Because John had asked him to do so",
+        "Because of his oaths and the guests at the table",
+        "Because Jesus had sent a message",
+        "Because the crowd had demanded it"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-6403109c5dc300d4",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "Mark 6:26 already tests the effect of Herod’s oaths and dinner guests on his response to the request.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-mark-020-81d1c389beca4464"
+      ]
+    },
+    "reason": "Mark 6:26 already tests the effect of Herod’s oaths and dinner guests on his response to the request."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-4ac8253d5152964c",
+      "factId": "matt-051-4ac8253d5152964c",
+      "reference": "Matthew 14:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT14.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The report precedes Jesus' withdrawal by boat to a deserted place.",
+      "type": "fill_blank",
+      "question": "After burying John, his disciples went and told ____.",
+      "options": [
+        "Jesus",
+        "Peter",
+        "Philip",
+        "Herod"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-051-4ac8253d5152964c",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The blank asks only who received the report after John’s burial, with unrelated names as distractors.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank asks only who received the report after John’s burial, with unrelated names as distractors."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-7c744aa13eb7149e",
+      "factId": "matt-051-7c744aa13eb7149e",
+      "reference": "Matthew 15:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT15.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus says this tradition made God's commandment void.",
+      "type": "multiple_choice",
+      "question": "How did the tradition Jesus criticized affect help for parents?",
+      "options": [
+        "Parents were required to make a gift before receiving help",
+        "A gift to God was counted as help already given to parents",
+        "Children had to give their parents all their property",
+        "A gift devoted to God could be used to excuse withholding help"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-matt-051-7c744aa13eb7149e",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The existing Corban question already tests how a gift devoted to God could prevent help for a parent.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-mark-020-a1e9e3690fb5af74"
+      ]
+    },
+    "reason": "The existing Corban question already tests how a gift devoted to God could prevent help for a parent."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-51330486fe6dd857",
+      "factId": "matt-051-51330486fe6dd857",
+      "reference": "Matthew 15:23-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT15.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Her short plea follows the disciples' request and Jesus' statement about his mission.",
+      "type": "fill_blank",
+      "question": "After the disciples asked Jesus to send her away, the woman came and said, “Lord, ____ me.”",
+      "options": [
+        "hear",
+        "help",
+        "forgive",
+        "teach"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-51330486fe6dd857",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The short plea makes “help” readily guessable from the sentence and gives little context to assess.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The short plea makes “help” readily guessable from the sentence and gives little context to assess."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-8650b9d1b2b1eb6c",
+      "factId": "matt-051-8650b9d1b2b1eb6c",
+      "reference": "Matthew 15:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT15.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The crowd had been with Jesus for three days and had nothing to eat.",
+      "type": "multiple_choice",
+      "question": "Why did Jesus say he did not want to send the crowd away fasting?",
+      "options": [
+        "They needed to hear the law first",
+        "They might faint on the way",
+        "They were waiting for the Sabbath",
+        "They had already hired no boats"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-8650b9d1b2b1eb6c",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "Mark 8:2–3 already tests that the crowd might faint on the way. The final distractor is also incoherent.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-mark-020-dc66fd9b3b7c1fba"
+      ]
+    },
+    "reason": "Mark 8:2–3 already tests that the crowd might faint on the way. The final distractor is also incoherent."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-4380cbd0165828d1",
+      "factId": "matt-051-4380cbd0165828d1",
+      "reference": "Matthew 15:35-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT15.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus gave thanks, broke the food and gave it to the disciples for distribution.",
+      "type": "multiple_choice",
+      "question": "Where did Jesus tell the crowd to sit before he distributed the food?",
+      "options": [
+        "On the ground",
+        "In the boats",
+        "On the synagogue benches",
+        "Along the seashore"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-051-4380cbd0165828d1",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The location “on the ground” is an incidental detail with implausible alternatives and little educational value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The location “on the ground” is an incidental detail with implausible alternatives and little educational value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-94be3d3fbe16b067",
+      "factId": "matt-051-94be3d3fbe16b067",
+      "reference": "Matthew 16:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT16.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus rebukes Peter for being a stumbling block in that moment.",
+      "type": "multiple_choice",
+      "question": "What did Jesus say Peter was setting his mind on when Peter objected to the coming suffering?",
+      "options": [
+        "The words of the prophets",
+        "The needs of the crowds",
+        "The things of men",
+        "The things of God"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-matt-051-94be3d3fbe16b067",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The same Matthew 16:23 learning objective is already tested by the existing fill-in about the things of men.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-7a08f04c886038ce"
+      ]
+    },
+    "reason": "The same Matthew 16:23 learning objective is already tested by the existing fill-in about the things of men."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-e755af3f50ba07ae",
+      "factId": "matt-051-e755af3f50ba07ae",
+      "reference": "Matthew 17:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT17.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus answered their question about the scribes' expectation that Elijah must come first.",
+      "type": "multiple_choice",
+      "question": "Whom did the disciples understand Jesus to mean when he spoke of Elijah having already come?",
+      "options": [
+        "Jeremiah",
+        "Peter",
+        "John the Baptizer",
+        "Moses"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-matt-051-e755af3f50ba07ae",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "Matthew 11:14 already tests the identification of John with the coming Elijah.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-ddb86b74d1749392"
+      ]
+    },
+    "reason": "Matthew 11:14 already tests the identification of John with the coming Elijah."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-049bf781eebf3031",
+      "factId": "matt-051-049bf781eebf3031",
+      "reference": "Matthew 17:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT17.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus followed the answer with the comparison of faith to a mustard seed.",
+      "type": "multiple_choice",
+      "question": "How did Jesus answer the disciples' private question about their inability to help the boy?",
+      "options": [
+        "Because of their unbelief",
+        "Because they had come too late",
+        "Because the father had not asked them",
+        "Because they had been sent elsewhere"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-051-049bf781eebf3031",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The existing Matthew 17:19–20 item already tests that unbelief, not great faith, was the reason for the disciples’ difficulty.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-a64aaaad1c4d08c1"
+      ]
+    },
+    "reason": "The existing Matthew 17:19–20 item already tests that unbelief, not great faith, was the reason for the disciples’ difficulty."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-eb76a63315e825b8",
+      "factId": "matt-051-eb76a63315e825b8",
+      "reference": "Matthew 18:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT18.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next verse describes Jesus' presence among those gathered in his name.",
+      "type": "fill_blank",
+      "question": "Jesus spoke of two agreeing on earth about what they would ____ from his Father.",
+      "options": [
+        "ask",
+        "hide",
+        "give",
+        "teach"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-051-eb76a63315e825b8",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The blank asks for the predictable verb “ask” and does not test the teaching about agreement.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank asks for the predictable verb “ask” and does not test the teaching about agreement."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-b9a1936f50dfa5f0",
+      "factId": "matt-051-b9a1936f50dfa5f0",
+      "reference": "Matthew 19:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT19.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The reply leads into Jesus' instruction about keeping the commandments.",
+      "type": "multiple_choice",
+      "question": "What did Jesus say about goodness when the man called him good teacher?",
+      "options": [
+        "Only prophets are good",
+        "One is good, namely God",
+        "All teachers are good",
+        "Goodness belongs to the wealthy"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-b9a1936f50dfa5f0",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "Luke 18:18–19 already tests the exchange prompted by calling Jesus good; this repeats the immediate response and its point about goodness.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-cd349dcc86c11e25"
+      ]
+    },
+    "reason": "Luke 18:18–19 already tests the exchange prompted by calling Jesus good; this repeats the immediate response and its point about goodness."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-e72589a32024c204",
+      "factId": "matt-051-e72589a32024c204",
+      "reference": "Matthew 19:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT19.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise is placed in the regeneration, when the Son of Man sits on his throne of glory.",
+      "type": "fill_blank",
+      "question": "Jesus said the followers would sit on twelve thrones, judging the twelve ____ of Israel.",
+      "options": [
+        "families",
+        "tribes",
+        "districts",
+        "cities"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-e72589a32024c204",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The blank is the conventional phrase “twelve tribes of Israel,” so it can be answered without understanding the promised role.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank is the conventional phrase “twelve tribes of Israel,” so it can be answered without understanding the promised role."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-e5f8801f5b9e357a",
+      "factId": "matt-051-e5f8801f5b9e357a",
+      "reference": "Matthew 24:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He explains that many will come in his name claiming to be the Christ.",
+      "type": "multiple_choice",
+      "question": "What first warning did Jesus give when the disciples asked about the end of the age?",
+      "options": [
+        "Count the days until the next feast",
+        "Return to the temple buildings",
+        "Be careful that no one leads you astray",
+        "Ask the city rulers for a date"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-matt-051-e5f8801f5b9e357a",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "Luke 21:8 already tests Jesus’ warning against being led astray by people claiming to come in his name.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-d1835de755115325"
+      ]
+    },
+    "reason": "Luke 21:8 already tests Jesus’ warning against being led astray by people claiming to come in his name."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-45ec7c793e0a3467",
+      "factId": "matt-051-45ec7c793e0a3467",
+      "reference": "Matthew 24:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The tribes of the earth are described as mourning when they see him coming on the clouds.",
+      "type": "fill_blank",
+      "question": "Jesus said the sign of the Son of Man would appear in the ____.",
+      "options": [
+        "temple",
+        "wilderness",
+        "sky",
+        "sea"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-matt-051-45ec7c793e0a3467",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The isolated location of the sign is easy to infer from the choices and leaves the substance of the passage untested.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated location of the sign is easy to infer from the choices and leaves the substance of the passage untested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-39496c62595b356d",
+      "factId": "matt-051-39496c62595b356d",
+      "reference": "Matthew 24:47",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The reward follows the servant's provision of food to the household at the proper time.",
+      "type": "fill_blank",
+      "question": "The lord in the faithful-servant illustration would set the faithful servant over ____ that he had.",
+      "options": [
+        "none",
+        "half",
+        "all",
+        "a few"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-matt-051-39496c62595b356d",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The word “all” is predictable from the phrasing and the alternatives do not assess the faithful servant’s reward meaningfully.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The word “all” is predictable from the phrasing and the alternatives do not assess the faithful servant’s reward meaningfully."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-d5bc64318fd13503",
+      "factId": "matt-051-d5bc64318fd13503",
+      "reference": "Matthew 25:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT25.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus follows the closed-door scene with the instruction to watch.",
+      "type": "fill_blank",
+      "question": "When the late bridesmaids asked to enter, the bridegroom answered that he did not ____ them.",
+      "options": [
+        "know",
+        "see",
+        "invite",
+        "hear"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-051-d5bc64318fd13503",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The conventional phrase “I don’t know you” makes the missing word predictable without understanding the parable.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The conventional phrase “I don’t know you” makes the missing word predictable without understanding the parable."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-db6ff9d60fca3fe5",
+      "factId": "matt-051-db6ff9d60fca3fe5",
+      "reference": "Matthew 25:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT25.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The servants then reported what they had gained or how they had handled the money.",
+      "type": "true_false",
+      "question": "The master returned immediately and did not settle accounts with his servants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-db6ff9d60fca3fe5",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The statement combines two independent reversals of the verse, making a false response easy without knowing the account.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The statement combines two independent reversals of the verse, making a false response easy without knowing the account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-5ebbc4cea20c60d8",
+      "factId": "matt-051-5ebbc4cea20c60d8",
+      "reference": "Matthew 25:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT25.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The order follows his rebuke of the servant who had hidden the money.",
+      "type": "true_false",
+      "question": "The master ordered that the talent be given to the servant who had received two talents.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-5ebbc4cea20c60d8",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The arbitrary substitution of two talents for ten offers little learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The arbitrary substitution of two talents for ten offers little learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-051-d8905747f7a1f611",
+      "factId": "matt-051-d8905747f7a1f611",
+      "reference": "Matthew 28:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT28.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Their departure follows the angel's instruction to tell the disciples quickly.",
+      "type": "true_false",
+      "question": "The women left the tomb slowly and did not bring word to the disciples.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-051-d8905747f7a1f611",
+      "reviewer": "independent-matthew-051-review",
+      "status": "rejected",
+      "reason": "The double reversal of the women’s hurried report makes the statement trivially false.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The double reversal of the women’s hurried report makes the statement trivially false."
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-6a30ec39100be441",
+      "factId": "john-013-6a30ec39100be441",
+      "reference": "John 14:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN14.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Philip later asked Jesus to show them the Father.",
+      "type": "multiple_choice",
+      "question": "What did Jesus say knowing him would also mean?",
+      "options": [
+        "Knowing his Father",
+        "Knowing every prophet",
+        "Knowing the next feast's date",
+        "Knowing the temple officials"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-john-013-6a30ec39100be441",
+      "reviewer": "author-screen-john-013",
+      "status": "rejected",
+      "reason": "Repeated knowledge-of-the-Father question already represented by quiz-john-013-f89c73e106922707.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeated knowledge-of-the-Father question already represented by quiz-john-013-f89c73e106922707."
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-047-94d304ebd9c047e7",
+      "factId": "genesis-047-94d304ebd9c047e7",
+      "reference": "Genesis 47:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN47.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joseph selected five of his brothers to present to Pharaoh when the family came to Egypt.",
+      "type": "multiple_choice",
+      "question": "How many of his brothers did Joseph present to Pharaoh on this occasion?",
+      "options": [
+        "Five",
+        "Seven",
+        "Ten",
+        "Twelve"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-047-94d304ebd9c047e7",
+      "reviewer": "independent-genesis-047-review",
+      "status": "rejected",
+      "reason": "The isolated count of five brothers adds little to understanding the audience with Pharaoh. The options are only arbitrary numbers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated count of five brothers adds little to understanding the audience with Pharaoh. The options are only arbitrary numbers."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-047-decc0933cbd4b8a8",
+      "factId": "genesis-047-decc0933cbd4b8a8",
+      "reference": "Genesis 5:21-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN5.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy says Enoch walked with God and was no more because God took him.",
+      "type": "multiple_choice",
+      "question": "What is distinctive about the account of Enoch's departure?",
+      "options": [
+        "He built an altar at Beersheba",
+        "He was buried beside Adam",
+        "He walked with God, and God took him",
+        "He settled in the land of Nod"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-047-decc0933cbd4b8a8",
+      "reviewer": "independent-genesis-047-review",
+      "status": "rejected",
+      "reason": "The existing quiz already tests the same statement about Enoch walking with God and being taken by God.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-genesis-009-f310c579d43c3967"
+      ]
+    },
+    "reason": "The existing quiz already tests the same statement about Enoch walking with God and being taken by God."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-047-781cdaa65bdc6455",
+      "factId": "genesis-047-781cdaa65bdc6455",
+      "reference": "Genesis 5:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN5.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Lamech connected Noah with comfort from the painful work of cultivating the ground.",
+      "type": "fill_blank",
+      "question": "Lamech hoped Noah would bring ____ from the toil of the ground.",
+      "options": [
+        "comfort",
+        "wealth",
+        "shelter",
+        "victory"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-047-781cdaa65bdc6455",
+      "reviewer": "independent-genesis-047-review",
+      "status": "rejected",
+      "reason": "The existing quiz already asks what Lamech hoped Noah would bring from the toil of the ground.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-genesis-009-616929eebd7b2416-r1"
+      ]
+    },
+    "reason": "The existing quiz already asks what Lamech hoped Noah would bring from the toil of the ground."
+  }
+]

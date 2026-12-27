@@ -1,0 +1,2804 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-be8a19abaf7dd0a3",
+      "factId": "mark-020-be8a19abaf7dd0a3",
+      "reference": "Mark 1:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK01.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark describes John's preaching together with the people's confession.",
+      "type": "fill_blank",
+      "question": "John's baptism in the wilderness was associated with ____ for forgiveness of sins.",
+      "options": [
+        "pilgrimage",
+        "silence",
+        "repentance",
+        "citizenship"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-be8a19abaf7dd0a3",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "John's baptism of repentance for forgiveness repeats Luke 3:3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-0026c8a9cdc1baf6"
+      ]
+    },
+    "reason": "John's baptism of repentance for forgiveness repeats Luke 3:3."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-925d895deae70be3",
+      "factId": "mark-020-925d895deae70be3",
+      "reference": "Mark 1:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK01.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark describes the Spirit descending like a dove.",
+      "type": "true_false",
+      "question": "Jesus saw an angel descending like a dove at his baptism.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-925d895deae70be3",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The correction identifies the descending Spirit rather than an angel, the same baptism image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-3-16-17-1fc7cd51b6"
+      ]
+    },
+    "reason": "The correction identifies the descending Spirit rather than an angel, the same baptism image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-299cacf8eda77dea",
+      "factId": "mark-020-299cacf8eda77dea",
+      "reference": "Mark 1:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK01.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark identifies Zebedee as the father of James and John.",
+      "type": "multiple_choice",
+      "question": "Who remained in the boat with the hired servants when James and John followed Jesus?",
+      "options": [
+        "Zebedee",
+        "Andrew",
+        "Simon",
+        "Levi"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-299cacf8eda77dea",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Zebedee in the boat with his sons repeats Matthew 4:21-22.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-matthew-4-21-22-6bfec251d3"
+      ]
+    },
+    "reason": "Zebedee in the boat with his sons repeats Matthew 4:21-22."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-592f288f637aaee3",
+      "factId": "mark-020-592f288f637aaee3",
+      "reference": "Mark 1:36-38",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK01.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He connects the journey with the reason he had come out.",
+      "type": "fill_blank",
+      "question": "Jesus said he should go to the next towns to ____ there also.",
+      "options": [
+        "rest",
+        "preach",
+        "fish",
+        "trade"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-592f288f637aaee3",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Going elsewhere to preach repeats the purpose asked in Luke 4:43-44.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-8b49ae7021b5398e"
+      ]
+    },
+    "reason": "Going elsewhere to preach repeats the purpose asked in Luke 4:43-44."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-8f427c22841ba894",
+      "factId": "mark-020-8f427c22841ba894",
+      "reference": "Mark 2:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK02.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He explains his mission as calling sinners to repentance.",
+      "type": "true_false",
+      "question": "Jesus compared his mission to a physician needed by the sick.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-8f427c22841ba894",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The physician comparison repeats Matthew's physician image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-9-10-13-8eec556b7e"
+      ]
+    },
+    "reason": "The physician comparison repeats Matthew's physician image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-b48f26b0adb80933",
+      "factId": "mark-020-b48f26b0adb80933",
+      "reference": "Mark 2:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK02.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The example answers the question about plucking grain on the Sabbath.",
+      "type": "true_false",
+      "question": "Jesus cited David's eating the show bread when he was hungry.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-b48f26b0adb80933",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "David eating the show bread when hungry repeats Matthew 12:1-4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-ea822674586e1bfb"
+      ]
+    },
+    "reason": "David eating the show bread when hungry repeats Matthew 12:1-4."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-15f2e987fd4be890",
+      "factId": "mark-020-15f2e987fd4be890",
+      "reference": "Mark 2:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK02.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark's account names Abiathar.",
+      "type": "true_false",
+      "question": "Mark names Aaron as the high priest in Jesus' show-bread example.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-15f2e987fd4be890",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "An arbitrary substitution of Aaron for Abiathar tests a misleading name in a historically difficult passage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An arbitrary substitution of Aaron for Abiathar tests a misleading name in a historically difficult passage."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-89896563328d1b7f",
+      "factId": "mark-020-89896563328d1b7f",
+      "reference": "Mark 3:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK03.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark says they watched to see whether he would heal on the Sabbath.",
+      "type": "true_false",
+      "question": "Some watched Jesus to see whether they could accuse him of healing on the Sabbath.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-89896563328d1b7f",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The observers watching for a Sabbath healing repeats Luke 6:7.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-db7a4f1b93f2bfc5"
+      ]
+    },
+    "reason": "The observers watching for a Sabbath healing repeats Luke 6:7."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-acb107534cc21873",
+      "factId": "mark-020-acb107534cc21873",
+      "reference": "Mark 3:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK03.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The appointment joins being with Jesus and being sent to preach.",
+      "type": "fill_blank",
+      "question": "Jesus appointed the twelve first that they might be ____ him.",
+      "options": [
+        "without",
+        "before",
+        "above",
+        "with"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-acb107534cc21873",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The missing preposition tests grammar rather than the purpose of appointing the twelve.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The missing preposition tests grammar rather than the purpose of appointing the twelve."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-40fd3907af6e05cf",
+      "factId": "mark-020-40fd3907af6e05cf",
+      "reference": "Mark 3:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK03.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The crowd gathered again after the list of the twelve.",
+      "type": "fill_blank",
+      "question": "The crowd at the house was so large they could not even eat ____.",
+      "options": [
+        "fruit",
+        "fish",
+        "meat",
+        "bread"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-40fd3907af6e05cf",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The literal word bread obscures the point that the crowd prevented the household from eating.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The literal word bread obscures the point that the crowd prevented the household from eating."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-8a13af400919147c",
+      "factId": "mark-020-8a13af400919147c",
+      "reference": "Mark 3:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK03.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "His friends said he was insane.",
+      "type": "true_false",
+      "question": "Jesus' friends said he was a priest when they went out to him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-8a13af400919147c",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The invented priest claim supplies an implausible false statement with little learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented priest claim supplies an implausible false statement with little learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-d4be9dc46a994b3e",
+      "factId": "mark-020-d4be9dc46a994b3e",
+      "reference": "Mark 3:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK03.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "They were outside and sent for him while a crowd sat around him.",
+      "type": "true_false",
+      "question": "Jesus' mother and brothers were sitting inside the circle around him when they called him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-d4be9dc46a994b3e",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The correction that Jesus' family was outside repeats Luke 8:19-21.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-9d9ed76dc4d4cf8e"
+      ]
+    },
+    "reason": "The correction that Jesus' family was outside repeats Luke 8:19-21."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-0a28dd25f343b824",
+      "factId": "mark-020-0a28dd25f343b824",
+      "reference": "Mark 4:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus later explains the seed as the word.",
+      "type": "fill_blank",
+      "question": "The seed that fell by the road was eaten by ____.",
+      "options": [
+        "birds",
+        "sheep",
+        "fish",
+        "locusts"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-0a28dd25f343b824",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Birds eating seed beside the road repeats the same parable detail.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-ba446edd8215"
+      ]
+    },
+    "reason": "Birds eating seed beside the road repeats the same parable detail."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-64b711ada9bc2a41",
+      "factId": "mark-020-64b711ada9bc2a41",
+      "reference": "Mark 4:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The different yields describe fruitful growth.",
+      "type": "fill_blank",
+      "question": "The good ground yielded thirty, sixty and ____ times as much.",
+      "options": [
+        "ninety",
+        "a hundred",
+        "twenty",
+        "forty"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-64b711ada9bc2a41",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The three yields of good soil repeat Matthew 13:8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-7c4d30c00cff"
+      ]
+    },
+    "reason": "The three yields of good soil repeat Matthew 13:8."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-903347de660d48a2",
+      "factId": "mark-020-903347de660d48a2",
+      "reference": "Mark 4:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Those around Jesus with the twelve asked him when he was alone.",
+      "type": "fill_blank",
+      "question": "Those around Jesus asked him about the parables when he was ____.",
+      "options": [
+        "praying",
+        "alone",
+        "traveling",
+        "teaching"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-903347de660d48a2",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The isolated word alone gives little insight into the disciples' private question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated word alone gives little insight into the disciples' private question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-8c3b4fc314471a0b",
+      "factId": "mark-020-8c3b4fc314471a0b",
+      "reference": "Mark 4:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He contrasts this with the use of parables for those outside.",
+      "type": "true_false",
+      "question": "Jesus told the smaller group that the mystery of God's Kingdom had been given to them.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-8c3b4fc314471a0b",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The disciples receiving the kingdom mysteries repeats Luke 8:10.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-b67d37829f77ebfd"
+      ]
+    },
+    "reason": "The disciples receiving the kingdom mysteries repeats Luke 8:10."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-04dfeeafd353a5d4",
+      "factId": "mark-020-04dfeeafd353a5d4",
+      "reference": "Mark 4:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The different soils illustrate different responses to hearing.",
+      "type": "fill_blank",
+      "question": "In the explanation of the sower, the farmer sows the ____.",
+      "options": [
+        "kingdom",
+        "word",
+        "grain",
+        "harvest"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-04dfeeafd353a5d4",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The seed representing the word repeats the existing sower interpretation.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:b2d500c3-5b71-4699-afa0-21d17bfb3c5c"
+      ]
+    },
+    "reason": "The seed representing the word repeats the existing sower interpretation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-d4f30790cf53fa1e",
+      "factId": "mark-020-d4f30790cf53fa1e",
+      "reference": "Mark 4:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The explanation distinguishes hearing from keeping the word.",
+      "type": "fill_blank",
+      "question": "Jesus said ____ takes away the word sown by the road.",
+      "options": [
+        "a servant",
+        "Satan",
+        "the farmer",
+        "the crowd"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-d4f30790cf53fa1e",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Satan taking the word from the roadside hearers repeats the evil one snatching the word.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-a01791324dff"
+      ]
+    },
+    "reason": "Satan taking the word from the roadside hearers repeats the evil one snatching the word."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-d43c5947e75d4edc",
+      "factId": "mark-020-d43c5947e75d4edc",
+      "reference": "Mark 4:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They initially received the word with joy.",
+      "type": "fill_blank",
+      "question": "The rocky-ground hearers initially received the word with ____.",
+      "options": [
+        "joy",
+        "anger",
+        "doubt",
+        "silence"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-d43c5947e75d4edc",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The rocky-ground hearers receiving the word with joy repeats Luke 8:13.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-d395e3917ba01c3d"
+      ]
+    },
+    "reason": "The rocky-ground hearers receiving the word with joy repeats Luke 8:13."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-6039fada67bdebdb",
+      "factId": "mark-020-6039fada67bdebdb",
+      "reference": "Mark 4:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus describes their varied fruitfulness with the yields from the parable.",
+      "type": "fill_blank",
+      "question": "The good-ground hearers hear, accept and bear ____.",
+      "options": [
+        "seed",
+        "witness",
+        "grief",
+        "fruit"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-6039fada67bdebdb",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Good soil hearers bearing fruit repeats the existing interpretation of good soil.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:bible-learning.json:9fd4dea8-0b33-4054-b6bf-2257bdafce37"
+      ]
+    },
+    "reason": "Good soil hearers bearing fruit repeats the existing interpretation of good soil."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-e550395ed17d5868",
+      "factId": "mark-020-e550395ed17d5868",
+      "reference": "Mark 4:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The statement follows the image of the lamp and its proper place.",
+      "type": "fill_blank",
+      "question": "Jesus says what is hidden is meant to be made ____.",
+      "options": [
+        "known",
+        "greater",
+        "older",
+        "smaller"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-e550395ed17d5868",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Hidden things being made known repeats Luke 8:17.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-95ef4400cb704a40"
+      ]
+    },
+    "reason": "Hidden things being made known repeats Luke 8:17."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-55c4a91fd73d10c5",
+      "factId": "mark-020-55c4a91fd73d10c5",
+      "reference": "Mark 4:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He follows this appeal with a warning to pay attention to what is heard.",
+      "type": "fill_blank",
+      "question": "Jesus calls anyone who has ears to ____.",
+      "options": [
+        "hear",
+        "answer",
+        "travel",
+        "rest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-55c4a91fd73d10c5",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The blank merely completes the stock phrase about having ears to hear.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank merely completes the stock phrase about having ears to hear."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-b8bec554984dff7f",
+      "factId": "mark-020-b8bec554984dff7f",
+      "reference": "Mark 4:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He contrasts this with the one who does not have.",
+      "type": "multiple_choice",
+      "question": "What does Jesus say will happen to the one who has in his teaching about hearing?",
+      "options": [
+        "Nothing more can be received",
+        "The gift will be hidden",
+        "More will be given",
+        "Everything will remain unchanged"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-b8bec554984dff7f",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The prompt omits what the person has, so the question is incomplete.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt omits what the person has, so the question is incomplete."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-b2a4c1c3b2c90e5b",
+      "factId": "mark-020-b2a4c1c3b2c90e5b",
+      "reference": "Mark 4:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark contrasts public parables with private explanations to the disciples.",
+      "type": "true_false",
+      "question": "Mark says Jesus spoke in parables as the people were able to hear.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-b2a4c1c3b2c90e5b",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The statement about speaking as people could hear is too general to test a clear distinction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The statement about speaking as people could hear is too general to test a clear distinction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-441e14e231fdea8f",
+      "factId": "mark-020-441e14e231fdea8f",
+      "reference": "Mark 5:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark places the encounter on the other side of the sea in the country of the Gadarenes.",
+      "type": "fill_blank",
+      "question": "The man with an unclean spirit came to meet Jesus from the ____.",
+      "options": [
+        "market",
+        "city",
+        "tombs",
+        "fields"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-441e14e231fdea8f",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The man living among the tombs repeats Luke 8:26-27.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-e531be198fc8180a"
+      ]
+    },
+    "reason": "The man living among the tombs repeats Luke 8:26-27."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-625667823a6d0214",
+      "factId": "mark-020-625667823a6d0214",
+      "reference": "Mark 5:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The title occurs in the account of the man among the tombs.",
+      "type": "multiple_choice",
+      "question": "What title did the spirit use for Jesus in this encounter?",
+      "options": [
+        "Son of Zebedee",
+        "Teacher of the law",
+        "Son of the Most High God",
+        "King of Galilee"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-625667823a6d0214",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The title Son of the Most High God repeats Luke 8:28.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-bb0bc4972e62be95"
+      ]
+    },
+    "reason": "The title Son of the Most High God repeats Luke 8:28."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-2d9e5f598763ec6a",
+      "factId": "mark-020-2d9e5f598763ec6a",
+      "reference": "Mark 5:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark explains the name in the speaker's own words.",
+      "type": "fill_blank",
+      "question": "The speaker explained the name Legion by saying they were ____.",
+      "options": [
+        "afraid",
+        "traveling",
+        "many",
+        "lost"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-2d9e5f598763ec6a",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The explanation that the speaker was many repeats the existing Legion naming detail.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-2ad30e6e974ee9d4"
+      ]
+    },
+    "reason": "The explanation that the speaker was many repeats the existing Legion naming detail."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-b2589d07e0b687cc",
+      "factId": "mark-020-b2589d07e0b687cc",
+      "reference": "Mark 5:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people saw him sitting, clothed and in his right mind.",
+      "type": "fill_blank",
+      "question": "The people found the restored man sitting, clothed and in his right ____.",
+      "options": [
+        "mind",
+        "house",
+        "place",
+        "company"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-b2589d07e0b687cc",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The restored man sitting clothed and in his right mind repeats Luke 8:35.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-33480762c588ab52"
+      ]
+    },
+    "reason": "The restored man sitting clothed and in his right mind repeats Luke 8:35."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-5dea4baa1371f39a",
+      "factId": "mark-020-5dea4baa1371f39a",
+      "reference": "Mark 5:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus went with Jairus while a crowd pressed around him.",
+      "type": "fill_blank",
+      "question": "Jairus asked Jesus to lay hands on his daughter so she might ____.",
+      "options": [
+        "speak",
+        "sleep",
+        "live",
+        "travel"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-5dea4baa1371f39a",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Jairus asking Jesus to lay a hand on his daughter repeats the ruler's request.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-9-18-26-1f513c4666"
+      ]
+    },
+    "reason": "Jairus asking Jesus to lay a hand on his daughter repeats the ruler's request."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-26eecb01df53a90b",
+      "factId": "mark-020-26eecb01df53a90b",
+      "reference": "Mark 5:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "She had spent all she had and had grown worse.",
+      "type": "fill_blank",
+      "question": "The woman had suffered from her illness for ____ years.",
+      "options": [
+        "ten",
+        "twenty",
+        "twelve",
+        "seven"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-26eecb01df53a90b",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The woman's twelve years of bleeding repeats Matthew 9:18-22.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-matthew-9-18-22-8cf1771c3f"
+      ]
+    },
+    "reason": "The woman's twelve years of bleeding repeats Matthew 9:18-22."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-a828901fbb687dcf",
+      "factId": "mark-020-a828901fbb687dcf",
+      "reference": "Mark 5:35-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told Jairus not to be afraid, but to believe.",
+      "type": "fill_blank",
+      "question": "Jesus told Jairus not to be afraid, but only to ____.",
+      "options": [
+        "believe",
+        "wait",
+        "travel",
+        "listen"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-a828901fbb687dcf",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The instruction to Jairus to believe rather than give up repeats Luke 8:49-50.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-a7c475421d232000"
+      ]
+    },
+    "reason": "The instruction to Jairus to believe rather than give up repeats Luke 8:49-50."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-a7961e1f41f4e761",
+      "factId": "mark-020-a7961e1f41f4e761",
+      "reference": "Mark 5:37",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark specifies that John was James's brother.",
+      "type": "multiple_choice",
+      "question": "Which three disciples accompanied Jesus to Jairus's house?",
+      "options": [
+        "Matthew, Thomas and Philip",
+        "Peter, Andrew and Matthew",
+        "Peter, James and John",
+        "Andrew, Philip and Thomas"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-a7961e1f41f4e761",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Peter, James and John accompanying Jesus repeats Luke 8:51.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-a61c17892a9ffbb5"
+      ]
+    },
+    "reason": "Peter, James and John accompanying Jesus repeats Luke 8:51."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-842d33ae5ad271b6",
+      "factId": "mark-020-842d33ae5ad271b6",
+      "reference": "Mark 5:39-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus then took the child's parents and his companions into the room.",
+      "type": "fill_blank",
+      "question": "When Jesus said the child was asleep, the people ____ him.",
+      "options": [
+        "praised",
+        "thanked",
+        "followed",
+        "ridiculed"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-842d33ae5ad271b6",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The mourners ridiculing Jesus' statement about sleep repeats Luke 8:53.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-dd157020c8b86ad1"
+      ]
+    },
+    "reason": "The mourners ridiculing Jesus' statement about sleep repeats Luke 8:53."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-9d60ef058a544416",
+      "factId": "mark-020-9d60ef058a544416",
+      "reference": "Mark 5:43",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He also strictly ordered them that no one should know what had happened.",
+      "type": "fill_blank",
+      "question": "Jesus told those present to give the girl something to ____.",
+      "options": [
+        "eat",
+        "wear",
+        "read",
+        "carry"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-9d60ef058a544416",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The instruction to give the girl food repeats Luke 8:54-55.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-054ee4dc416970d5"
+      ]
+    },
+    "reason": "The instruction to give the girl food repeats Luke 8:54-55."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-7db23dbb24a2ea4e",
+      "factId": "mark-020-7db23dbb24a2ea4e",
+      "reference": "Mark 6:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK06.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Their familiarity with his family accompanies their offense at him.",
+      "type": "multiple_choice",
+      "question": "Which people did the hometown listeners name as Jesus' brothers?",
+      "options": [
+        "Philip, Thomas, Matthew and Simon",
+        "Joseph, Benjamin, Judah and Levi",
+        "James, Joses, Judah and Simon",
+        "Peter, Andrew, James and John"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-7db23dbb24a2ea4e",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The names of Jesus' brothers in his hometown repeat Matthew 13:55-56.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-736856b13220"
+      ]
+    },
+    "reason": "The names of Jesus' brothers in his hometown repeat Matthew 13:55-56."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-95a5d573021e0646",
+      "factId": "mark-020-95a5d573021e0646",
+      "reference": "Mark 6:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK06.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark says he healed a few sick people and continued teaching in the villages.",
+      "type": "fill_blank",
+      "question": "Jesus marveled at the ____ of the people in his hometown.",
+      "options": [
+        "generosity",
+        "wisdom",
+        "patience",
+        "unbelief"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-95a5d573021e0646",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Hometown unbelief as the reason for the reaction repeats Matthew 13:57-58.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-328b8f44669c"
+      ]
+    },
+    "reason": "Hometown unbelief as the reason for the reaction repeats Matthew 13:57-58."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-89e46b788b32660c",
+      "factId": "mark-020-89e46b788b32660c",
+      "reference": "Mark 6:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK06.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He told them to take no bread, wallet or money.",
+      "type": "fill_blank",
+      "question": "The twelve could take a ____ but no bread, wallet or money on their journey.",
+      "options": [
+        "staff",
+        "boat",
+        "horse",
+        "tent"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-89e46b788b32660c",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The journey provisions instruction repeats the existing question about what the twelve should take.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-1b55ae2c1c4be64d"
+      ]
+    },
+    "reason": "The journey provisions instruction repeats the existing question about what the twelve should take."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-ad995feca334725a",
+      "factId": "mark-020-ad995feca334725a",
+      "reference": "Mark 6:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK06.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The instruction concerns their lodging while visiting a place.",
+      "type": "fill_blank",
+      "question": "The disciples were to remain in the house they entered until they ____ the place.",
+      "options": [
+        "entered",
+        "visited",
+        "governed",
+        "departed"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-ad995feca334725a",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Staying in the entered house until departure repeats Luke 9:4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-8128d6d6c5393146"
+      ]
+    },
+    "reason": "Staying in the entered house until departure repeats Luke 9:4."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-1ac23c9929d60808",
+      "factId": "mark-020-1ac23c9929d60808",
+      "reference": "Mark 6:38",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK06.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus had sent them to see what food was available.",
+      "type": "fill_blank",
+      "question": "The disciples reported five loaves and ____ fish.",
+      "options": [
+        "five",
+        "seven",
+        "two",
+        "three"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-1ac23c9929d60808",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Five loaves and two fish repeats the existing feeding account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:events.json:7197c00e-749d-401d-9562-4e874ec319c2"
+      ]
+    },
+    "reason": "Five loaves and two fish repeats the existing feeding account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-7ec4a393d23a1ca9",
+      "factId": "mark-020-7ec4a393d23a1ca9",
+      "reference": "Mark 6:40",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK06.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark describes the people sitting in ranks before the food was distributed.",
+      "type": "fill_blank",
+      "question": "The crowd sat in ranks by hundreds and ____.",
+      "options": [
+        "fifties",
+        "tens",
+        "twenties",
+        "thirties"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-7ec4a393d23a1ca9",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The groups of fifty repeat Luke 9:14.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-b63db14277a98da1"
+      ]
+    },
+    "reason": "The groups of fifty repeat Luke 9:14."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-bb1b18467be44f59",
+      "factId": "mark-020-bb1b18467be44f59",
+      "reference": "Mark 7:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark explains the question in terms of the tradition of the elders.",
+      "type": "multiple_choice",
+      "question": "What did the visiting Pharisees and scribes notice about some disciples eating bread?",
+      "options": [
+        "They had no bread",
+        "Their hands were unwashed",
+        "Their bread was unleavened",
+        "They ate outside"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-bb1b18467be44f59",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The disciples eating with unwashed hands repeats Matthew 15:1-2.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-eb175bd2597e5f22"
+      ]
+    },
+    "reason": "The disciples eating with unwashed hands repeats Matthew 15:1-2."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-fd5f1a874104604f",
+      "factId": "mark-020-fd5f1a874104604f",
+      "reference": "Mark 7:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus connects the quotation to teaching human commandments as doctrine.",
+      "type": "multiple_choice",
+      "question": "In the Isaiah quotation, how do the people honor God while their heart is far away?",
+      "options": [
+        "With their silence",
+        "With their lips",
+        "With their harvest",
+        "With their travels"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-fd5f1a874104604f",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The contrast between honoring with lips and a distant heart repeats the existing Isaiah quotation question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-37098b6591b90b13"
+      ]
+    },
+    "reason": "The contrast between honoring with lips and a distant heart repeats the existing Isaiah quotation question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-c70007682d1dc723",
+      "factId": "mark-020-c70007682d1dc723",
+      "reference": "Mark 7:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He contrasts the command with a practice that could prevent helping parents.",
+      "type": "fill_blank",
+      "question": "Jesus cited Moses' command to honor father and ____.",
+      "options": [
+        "mother",
+        "brother",
+        "sister",
+        "neighbor"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-c70007682d1dc723",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The command to honor father and mother repeats Matthew 15:3-6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-0e8bc7e5b3edeb09"
+      ]
+    },
+    "reason": "The command to honor father and mother repeats Matthew 15:3-6."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-9c66968d3d1c42c7",
+      "factId": "mark-020-9c66968d3d1c42c7",
+      "reference": "Mark 7:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He distinguishes what enters a person from what proceeds out.",
+      "type": "fill_blank",
+      "question": "Jesus called the crowd to hear and ____.",
+      "options": [
+        "reply",
+        "wait",
+        "understand",
+        "depart"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-9c66968d3d1c42c7",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The blank completes a generic phrase without testing the teaching about defilement.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank completes a generic phrase without testing the teaching about defilement."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-ff8640a6fa50d667",
+      "factId": "mark-020-ff8640a6fa50d667",
+      "reference": "Mark 7:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The explanation contrasts the stomach and the heart.",
+      "type": "fill_blank",
+      "question": "The disciples asked about the saying privately in a ____.",
+      "options": [
+        "field",
+        "synagogue",
+        "house",
+        "boat"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-ff8640a6fa50d667",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The setting in a house is incidental and the choices do little to test the teaching.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The setting in a house is incidental and the choices do little to test the teaching."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-c635782fe0c0bc21",
+      "factId": "mark-020-c635782fe0c0bc21",
+      "reference": "Mark 7:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "His list includes attitudes and actions that defile a person.",
+      "type": "fill_blank",
+      "question": "Jesus lists ____ among the evils that come from within.",
+      "options": [
+        "hunger",
+        "thirst",
+        "fatigue",
+        "pride"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-c635782fe0c0bc21",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Pride is selected arbitrarily from a long list, with distractors that are plainly unrelated.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Pride is selected arbitrarily from a long list, with distractors that are plainly unrelated."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-19bbfb822337c7ab",
+      "factId": "mark-020-19bbfb822337c7ab",
+      "reference": "Mark 7:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus did not want anyone to know, but he could not escape notice.",
+      "type": "fill_blank",
+      "question": "The woman spoke of dogs eating the children's ____ under the table.",
+      "options": [
+        "fruit",
+        "crumbs",
+        "loaves",
+        "fish"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-19bbfb822337c7ab",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The dogs eating crumbs repeats Matthew 15:26-27.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-cc752e7591fd5326"
+      ]
+    },
+    "reason": "The dogs eating crumbs repeats Matthew 15:26-27."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-9c09a1358a9dc004",
+      "factId": "mark-020-9c09a1358a9dc004",
+      "reference": "Mark 7:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He told her to go home, where she found the child on the bed.",
+      "type": "fill_blank",
+      "question": "Jesus linked his answer about the daughter to the woman's ____.",
+      "options": [
+        "journey",
+        "family",
+        "wealth",
+        "reply"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-9c09a1358a9dc004",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The answer reply restates the premise without identifying the woman's response.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer reply restates the premise without identifying the woman's response."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-d1b152fe152c0a48",
+      "factId": "mark-020-d1b152fe152c0a48",
+      "reference": "Mark 7:32-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark describes the encounter away from the multitude.",
+      "type": "fill_blank",
+      "question": "Jesus took the man with hearing and speech difficulties ____ from the crowd.",
+      "options": [
+        "inside",
+        "through",
+        "back",
+        "aside"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-d1b152fe152c0a48",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The missing word aside tests an incidental direction rather than the private encounter.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The missing word aside tests an incidental direction rather than the private encounter."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-a04c41c81541fbec",
+      "factId": "mark-020-a04c41c81541fbec",
+      "reference": "Mark 8:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK08.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus sighed deeply and declined to give that generation a sign.",
+      "type": "fill_blank",
+      "question": "The Pharisees sought a sign from ____ to test Jesus.",
+      "options": [
+        "heaven",
+        "Jerusalem",
+        "the sea",
+        "the temple"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-a04c41c81541fbec",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The leaders testing Jesus with a sign from heaven repeats Luke 11:16.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-909d620c4f05190b"
+      ]
+    },
+    "reason": "The leaders testing Jesus with a sign from heaven repeats Luke 11:16."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-56c6eb4aedcd6b75",
+      "factId": "mark-020-56c6eb4aedcd6b75",
+      "reference": "Mark 8:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK08.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark describes the man's sight returning in stages after Jesus took him outside the village.",
+      "type": "fill_blank",
+      "question": "Jesus took the blind man ____ the village before healing him.",
+      "options": [
+        "near",
+        "through",
+        "outside",
+        "inside"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-56c6eb4aedcd6b75",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The direction outside is an incidental blank with little learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The direction outside is an incidental blank with little learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-59b6e8787d0c35fc",
+      "factId": "mark-020-59b6e8787d0c35fc",
+      "reference": "Mark 8:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK08.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus rebuked Peter after turning toward the disciples.",
+      "type": "fill_blank",
+      "question": "Jesus said Peter had in mind the things of people rather than the things of ____.",
+      "options": [
+        "the disciples",
+        "the rulers",
+        "God",
+        "the prophets"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-59b6e8787d0c35fc",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Peter setting his mind on human rather than divine things repeats Matthew 16:23.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-7a08f04c886038ce"
+      ]
+    },
+    "reason": "Peter setting his mind on human rather than divine things repeats Matthew 16:23."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-ea53be8d6216806c",
+      "factId": "mark-020-ea53be8d6216806c",
+      "reference": "Mark 9:30-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK09.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "His teaching concerned the Son of Man's coming suffering and rising.",
+      "type": "fill_blank",
+      "question": "Jesus wanted the journey through Galilee quiet while he taught his ____.",
+      "options": [
+        "hosts",
+        "disciples",
+        "critics",
+        "relatives"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-ea53be8d6216806c",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The answer disciples is obvious from the sentence and misses the content of the private teaching.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer disciples is obvious from the sentence and misses the content of the private teaching."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-f466d1a54d9c3449",
+      "factId": "mark-020-f466d1a54d9c3449",
+      "reference": "Mark 10:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He grounds the answer in God's power.",
+      "type": "fill_blank",
+      "question": "Jesus said what is impossible with people is possible with ____.",
+      "options": [
+        "the priests",
+        "the rulers",
+        "God",
+        "the disciples"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-f466d1a54d9c3449",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "What is impossible with people being possible with God repeats Luke 18:26-27.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-da8f52fd081ccda1"
+      ]
+    },
+    "reason": "What is impossible with people being possible with God repeats Luke 18:26-27."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-01ba4e29bc624ad9",
+      "factId": "mark-020-01ba4e29bc624ad9",
+      "reference": "Mark 10:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark describes amazement and fear among those following him.",
+      "type": "fill_blank",
+      "question": "Jesus was walking ____ the group going up to Jerusalem.",
+      "options": [
+        "away from",
+        "apart from",
+        "ahead of",
+        "behind"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-01ba4e29bc624ad9",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The phrase ahead of is an incidental spatial blank.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The phrase ahead of is an incidental spatial blank."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-4a21ea7004c88aba",
+      "factId": "mark-020-4a21ea7004c88aba",
+      "reference": "Mark 11:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK11.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told them the donkey would be sent back.",
+      "type": "true_false",
+      "question": "If questioned about the young donkey, the disciples were to say that the Lord needed him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-4a21ea7004c88aba",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The answer to the question about the donkey repeats Luke 19:30-31.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-cbccad7c087cf14b"
+      ]
+    },
+    "reason": "The answer to the question about the donkey repeats Luke 19:30-31."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-f64d792821133e02",
+      "factId": "mark-020-f64d792821133e02",
+      "reference": "Mark 11:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK11.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They found it tied at a door outside in the street.",
+      "type": "true_false",
+      "question": "The young donkey was tied inside the temple.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-f64d792821133e02",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The invented location inside the temple makes the false statement implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented location inside the temple makes the false statement implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-f790699bdf05d67f",
+      "factId": "mark-020-f790699bdf05d67f",
+      "reference": "Mark 11:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK11.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark places the cries among those going ahead and following Jesus.",
+      "type": "fill_blank",
+      "question": "The crowd called out ____ while blessing the coming kingdom of David.",
+      "options": [
+        "Hosanna",
+        "Maranatha",
+        "Amen",
+        "Hallelujah"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-f790699bdf05d67f",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The crowd's Hosanna cry repeats Matthew 21:8-9.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-95d5e04abb2d127a"
+      ]
+    },
+    "reason": "The crowd's Hosanna cry repeats Matthew 21:8-9."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-3d19c66bbceb4056",
+      "factId": "mark-020-3d19c66bbceb4056",
+      "reference": "Mark 11:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK11.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He contrasts that calling with making the house a den of robbers.",
+      "type": "fill_blank",
+      "question": "Jesus called God's house a house of prayer for all ____.",
+      "options": [
+        "priests",
+        "families",
+        "teachers",
+        "nations"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-3d19c66bbceb4056",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The house of prayer description repeats Luke 19:45-46.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-772ed8b230e72cd5"
+      ]
+    },
+    "reason": "The house of prayer description repeats Luke 19:45-46."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-99a4ca61e39dbb89",
+      "factId": "mark-020-99a4ca61e39dbb89",
+      "reference": "Mark 12:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK12.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He also put a hedge around the vineyard and dug a winepress pit.",
+      "type": "fill_blank",
+      "question": "The vineyard owner built a ____ as well as digging a winepress pit.",
+      "options": [
+        "tower",
+        "gate",
+        "house",
+        "bridge"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-99a4ca61e39dbb89",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The vineyard's tower repeats the existing pair about its preparations.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-3dd999433819"
+      ]
+    },
+    "reason": "The vineyard's tower repeats the existing pair about its preparations."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-c2806c47954a635b",
+      "factId": "mark-020-c2806c47954a635b",
+      "reference": "Mark 12:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK12.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The servants were sent at the season for receiving the fruit.",
+      "type": "fill_blank",
+      "question": "The owner sent a servant to receive his share of the vineyard's ____.",
+      "options": [
+        "fruit",
+        "land",
+        "workers",
+        "tools"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-c2806c47954a635b",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The servant collecting the vineyard owner's fruit repeats Luke 20:9-10.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-fa1f979eeb134aa0"
+      ]
+    },
+    "reason": "The servant collecting the vineyard owner's fruit repeats Luke 20:9-10."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-86885e3e376fc404",
+      "factId": "mark-020-86885e3e376fc404",
+      "reference": "Mark 12:20-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK12.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They ask whose wife the woman will be in the resurrection.",
+      "type": "fill_blank",
+      "question": "The Sadducees' hypothetical question involved ____ brothers.",
+      "options": [
+        "seven",
+        "three",
+        "four",
+        "twelve"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-86885e3e376fc404",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The seven brothers in the Sadducees' question repeats Luke 20:28-33.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-a6aca2fd2d29d49d"
+      ]
+    },
+    "reason": "The seven brothers in the Sadducees' question repeats Luke 20:28-33."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-df41e47c305cd6d7",
+      "factId": "mark-020-df41e47c305cd6d7",
+      "reference": "Mark 12:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK12.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He quotes God identifying himself as the God of Abraham, Isaac and Jacob.",
+      "type": "fill_blank",
+      "question": "Jesus cited God's words to Moses at the ____ when answering the resurrection question.",
+      "options": [
+        "sea",
+        "mountain",
+        "river",
+        "bush"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-df41e47c305cd6d7",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The bush in Jesus' resurrection argument repeats Luke 20:37-38.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-05589d527c9e5183"
+      ]
+    },
+    "reason": "The bush in Jesus' resurrection argument repeats Luke 20:37-38."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-616192e87675cb31",
+      "factId": "mark-020-616192e87675cb31",
+      "reference": "Mark 12:35-37",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK12.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He cites David's words spoken in the Holy Spirit.",
+      "type": "true_false",
+      "question": "Jesus asked how the Christ could be David's son when David called him Lord.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-616192e87675cb31",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "David calling Christ Lord repeats Matthew 22:41-46.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-24ba2cc556b934dd"
+      ]
+    },
+    "reason": "David calling Christ Lord repeats Matthew 22:41-46."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-fe55d883b39ed437",
+      "factId": "mark-020-fe55d883b39ed437",
+      "reference": "Mark 12:38-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK12.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "His warning also concerns their treatment of widows and pretended long prayers.",
+      "type": "true_false",
+      "question": "Jesus said some scribes enjoyed greetings in marketplaces and prominent seats.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-fe55d883b39ed437",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Scribes seeking prominent places repeats the existing Luke 20:46-47 question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-7b8f8c246eb906c4"
+      ]
+    },
+    "reason": "Scribes seeking prominent places repeats the existing Luke 20:46-47 question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-0eb4890501bdbbdb",
+      "factId": "mark-020-0eb4890501bdbbdb",
+      "reference": "Mark 13:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus answered that the great buildings would be thrown down.",
+      "type": "true_false",
+      "question": "A disciple's admiration of the temple buildings prompted Jesus' prediction about them.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-0eb4890501bdbbdb",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The statement does not specify the prediction, leaving the learning objective unclear.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The statement does not specify the prediction, leaving the learning objective unclear."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-143e837a21052945",
+      "factId": "mark-020-143e837a21052945",
+      "reference": "Mark 13:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He warns that such claims will lead many astray.",
+      "type": "true_false",
+      "question": "Jesus warned that some would come in his name claiming, 'I am he.'",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-143e837a21052945",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The warning about people coming in Jesus' name repeats Luke 21:8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-d1835de755115325"
+      ]
+    },
+    "reason": "The warning about people coming in Jesus' name repeats Luke 21:8."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-69eb310e6ad5cab3",
+      "factId": "mark-020-69eb310e6ad5cab3",
+      "reference": "Mark 13:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus says these troubles are the beginning of birth pains, and the end is not yet.",
+      "type": "true_false",
+      "question": "Jesus said reports of wars meant the end had already come.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-69eb310e6ad5cab3",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Wars not marking the immediate end repeats Luke 21:9.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-a60757799965e071"
+      ]
+    },
+    "reason": "Wars not marking the immediate end repeats Luke 21:9."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-429545b2d2c01695",
+      "factId": "mark-020-429545b2d2c01695",
+      "reference": "Mark 13:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He also speaks of being delivered to councils.",
+      "type": "true_false",
+      "question": "Jesus said the disciples might stand before rulers and kings as a testimony.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-429545b2d2c01695",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Standing before rulers as testimony repeats Luke 21:12-13.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-luke-012-57346c886e594cd1"
+      ]
+    },
+    "reason": "Standing before rulers as testimony repeats Luke 21:12-13."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-33ebcfccacef433e",
+      "factId": "mark-020-33ebcfccacef433e",
+      "reference": "Mark 13:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The statement comes in his teaching about coming troubles.",
+      "type": "true_false",
+      "question": "Jesus said the Good News must first be preached to all nations.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-33ebcfccacef433e",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The Good News preached to all nations before the end repeats Matthew 24:14.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-2fb6f49100c3"
+      ]
+    },
+    "reason": "The Good News preached to all nations before the end repeats Matthew 24:14."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-5ac4468341e2fe38",
+      "factId": "mark-020-5ac4468341e2fe38",
+      "reference": "Mark 13:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The warning refers to the abomination of desolation.",
+      "type": "true_false",
+      "question": "Jesus told those in Judea to flee to the mountains when they saw the stated sign.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-5ac4468341e2fe38",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Fleeing to the mountains repeats Matthew 24:15-20.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-586b439bab03b20c"
+      ]
+    },
+    "reason": "Fleeing to the mountains repeats Matthew 24:15-20."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-221300d5b21444e1",
+      "factId": "mark-020-221300d5b21444e1",
+      "reference": "Mark 13:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The instruction follows his warning to flee from Judea.",
+      "type": "fill_blank",
+      "question": "Jesus told listeners to pray that the flight would not be in ____.",
+      "options": [
+        "autumn",
+        "winter",
+        "summer",
+        "spring"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-mark-020-221300d5b21444e1",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Praying that the flight not be in winter repeats Matthew 24:20.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-gospels-35170c2d8844"
+      ]
+    },
+    "reason": "Praying that the flight not be in winter repeats Matthew 24:20."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-da46840a66a4cbeb",
+      "factId": "mark-020-da46840a66a4cbeb",
+      "reference": "Mark 13:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus uses the seasonal change to illustrate recognizing nearness.",
+      "type": "true_false",
+      "question": "The fig tree's tender branch and leaves signal that summer is near.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-da46840a66a4cbeb",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The fig tree indicating summer's nearness repeats Matthew 24:32-35.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-matthew-24-32-35-a5dcae4736"
+      ]
+    },
+    "reason": "The fig tree indicating summer's nearness repeats Matthew 24:32-35."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-2eb2e3e8bf0406a3",
+      "factId": "mark-020-2eb2e3e8bf0406a3",
+      "reference": "Mark 13:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He follows this statement with a call to watch and pray.",
+      "type": "true_false",
+      "question": "Jesus said only the Father knows the day or hour.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-2eb2e3e8bf0406a3",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Only the Father knowing the day and hour repeats Matthew 24:36.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-5907e68ccfe8efaf"
+      ]
+    },
+    "reason": "Only the Father knowing the day and hour repeats Matthew 24:36."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-1dd9d4db0f004ef5",
+      "factId": "mark-020-1dd9d4db0f004ef5",
+      "reference": "Mark 13:35-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning is that the owner may find them asleep.",
+      "type": "true_false",
+      "question": "The householder's return is described as uncertain in timing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-1dd9d4db0f004ef5",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The vague statement about uncertain timing does not test the warning to watch.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The vague statement about uncertain timing does not test the warning to watch."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-87a5c047016290cf",
+      "factId": "mark-020-87a5c047016290cf",
+      "reference": "Mark 14:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK14.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They said it could have been sold and the proceeds given to the poor.",
+      "type": "fill_blank",
+      "question": "Some valued the ointment at more than three hundred ____.",
+      "options": [
+        "shekels",
+        "talents",
+        "drachmas",
+        "denarii"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-87a5c047016290cf",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The ointment's valuation at three hundred denarii repeats John 12:5.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-john-013-4b690222fdebd07b"
+      ]
+    },
+    "reason": "The ointment's valuation at three hundred denarii repeats John 12:5."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-c859169a93a25f11",
+      "factId": "mark-020-c859169a93a25f11",
+      "reference": "Mark 14:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK14.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark says Judas then sought a convenient opportunity.",
+      "type": "fill_blank",
+      "question": "The chief priests promised Judas ____ when he approached them.",
+      "options": [
+        "land",
+        "food",
+        "clothing",
+        "money"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-c859169a93a25f11",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The payment promised Judas repeats Matthew's question about his payment.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-matthew-26-14-16-bae4b65ef9"
+      ]
+    },
+    "reason": "The payment promised Judas repeats Matthew's question about his payment."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-95dd94f0cf5fd7be",
+      "factId": "mark-020-95dd94f0cf5fd7be",
+      "reference": "Mark 15:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK15.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark gives this observation during the prisoner-release discussion.",
+      "type": "fill_blank",
+      "question": "Pilate perceived that ____ lay behind the chief priests' action.",
+      "options": [
+        "fear",
+        "hunger",
+        "grief",
+        "envy"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-95dd94f0cf5fd7be",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The leaders' envy behind handing Jesus over repeats Matthew 27:15-18.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-446b25cffbb18eb0"
+      ]
+    },
+    "reason": "The leaders' envy behind handing Jesus over repeats Matthew 27:15-18."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-bca9d50f3e403f36",
+      "factId": "mark-020-bca9d50f3e403f36",
+      "reference": "Mark 15:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK15.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark uses the name for the place to which Jesus was brought.",
+      "type": "fill_blank",
+      "question": "Mark translates Golgotha as the place of a ____.",
+      "options": [
+        "garden",
+        "hill",
+        "gate",
+        "skull"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-bca9d50f3e403f36",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "Golgotha as the place of a skull repeats the name-and-meaning relationship in John 19:17-18.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-4021f9bca0d20f33"
+      ]
+    },
+    "reason": "Golgotha as the place of a skull repeats the name-and-meaning relationship in John 19:17-18."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-a4bc5bca485541ec",
+      "factId": "mark-020-a4bc5bca485541ec",
+      "reference": "Mark 15:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK15.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mark records the inscription in his account of the crucifixion.",
+      "type": "multiple_choice",
+      "question": "What did the written accusation over Jesus say?",
+      "options": [
+        "The King of the Jews",
+        "The Teacher of Galilee",
+        "The Son of Zebedee",
+        "The Lord of the Sabbath"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-a4bc5bca485541ec",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The charge King of the Jews repeats Matthew 27:37.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:6f69e242-ed67-4fa6-87f3-6ecba5ac3cd7"
+      ]
+    },
+    "reason": "The charge King of the Jews repeats Matthew 27:37."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-3be15c279aebcb9a",
+      "factId": "mark-020-3be15c279aebcb9a",
+      "reference": "Mark 15:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK15.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus' loud cry follows at the ninth hour.",
+      "type": "fill_blank",
+      "question": "Mark places darkness over the land from the sixth to the ____ hour.",
+      "options": [
+        "third",
+        "tenth",
+        "twelfth",
+        "ninth"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-020-3be15c279aebcb9a",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The sixth-to-ninth-hour darkness repeats Matthew 27:45-46.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-52a7ebda71157a88"
+      ]
+    },
+    "reason": "The sixth-to-ninth-hour darkness repeats Matthew 27:45-46."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-337a165d58b0e72f",
+      "factId": "mark-020-337a165d58b0e72f",
+      "reference": "Mark 15:38",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK15.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The veil tore from top to bottom.",
+      "type": "fill_blank",
+      "question": "The temple veil tore from top to ____.",
+      "options": [
+        "side",
+        "center",
+        "bottom",
+        "middle"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-mark-020-337a165d58b0e72f",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The veil tearing from top to bottom repeats Matthew 27:51-53.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-27-51-53-270b05952d"
+      ]
+    },
+    "reason": "The veil tearing from top to bottom repeats Matthew 27:51-53."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-020-551355878f40f357",
+      "factId": "mark-020-551355878f40f357",
+      "reference": "Mark 16:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK16.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel of Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The disciples are told to preach the Good News.",
+      "type": "true_false",
+      "question": "In the longer ending, the commission extends to the whole creation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-mark-020-551355878f40f357",
+      "reviewer": "independent-mark-020-review",
+      "status": "rejected",
+      "reason": "The worldwide commission repeats the existing Great Commission item.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:0296e36a-8b65-40f7-a8ca-fe66fd1838fc"
+      ]
+    },
+    "reason": "The worldwide commission repeats the existing Great Commission item."
+  }
+]

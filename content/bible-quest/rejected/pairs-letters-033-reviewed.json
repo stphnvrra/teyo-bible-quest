@@ -1,0 +1,395 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-30b0635e8af95bdc",
+      "factId": "letters-033-30b0635e8af95bdc",
+      "reference": "1 Thessalonians 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH02.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul distinguishes the appeal from error, uncleanness and deceit.",
+      "left": "The charge Paul denies in his appeal",
+      "right": "Error, impurity or deception"
+    },
+    "review": {
+      "id": "pair-letters-033-30b0635e8af95bdc",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The explanation merely repeats the list of denied sources without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation merely repeats the list of denied sources without adding context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-6a9f835bb8dadd78",
+      "factId": "letters-033-6a9f835bb8dadd78",
+      "reference": "1 Thessalonians 2:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH02.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says they did not seek human glory, whether from the Thessalonians or others.",
+      "left": "The praise Paul says the team did not seek",
+      "right": "Glory from people"
+    },
+    "review": {
+      "id": "pair-letters-033-6a9f835bb8dadd78",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the answer and audience; the contrast with apostolic authority is omitted.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the answer and audience; the contrast with apostolic authority is omitted."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-9005c2559c488a48",
+      "factId": "letters-033-9005c2559c488a48",
+      "reference": "1 Thessalonians 3:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH03.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul reminds the readers that he had told them affliction would come.",
+      "left": "The afflictions Paul says he had warned about",
+      "right": "Expected beforehand"
+    },
+    "review": {
+      "id": "pair-letters-033-9005c2559c488a48",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The explanation only restates that affliction was expected; it adds no context about the warning or its outcome.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only restates that affliction was expected; it adds no context about the warning or its outcome."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-465b6b41ed485003",
+      "factId": "letters-033-465b6b41ed485003",
+      "reference": "1 Thessalonians 3:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH03.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prayer asks for increasing love both within the community and toward all.",
+      "left": "The scope of the love Paul prays for",
+      "right": "One another and all people"
+    },
+    "review": {
+      "id": "pair-letters-033-465b6b41ed485003",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The explanation only repeats the scope of the prayer without adding the request for love to increase.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only repeats the scope of the prayer without adding the request for love to increase."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-d07d37a4dcaad1b9",
+      "factId": "letters-033-d07d37a4dcaad1b9",
+      "reference": "1 Thessalonians 4:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH04.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says they had been taught by God to love one another.",
+      "left": "The source of the readers' instruction in mutual love",
+      "right": "God taught them"
+    },
+    "review": {
+      "id": "pair-letters-033-d07d37a4dcaad1b9",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the answer without adding the context that Paul says no letter on brotherly love is needed.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the answer without adding the context that Paul says no letter on brotherly love is needed."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-2226878b67f83288",
+      "factId": "letters-033-2226878b67f83288",
+      "reference": "1 Thessalonians 4:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH04.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects a quiet life and personal work with proper conduct toward outsiders.",
+      "left": "The work encouraged in Paul's quiet-life instruction",
+      "right": "Work with your own hands"
+    },
+    "review": {
+      "id": "pair-letters-033-2226878b67f83288",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The existing quiz already asks what believers should do with their own hands.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-1-thessalonians-4-9-12-c1fdc6edb3"
+      ]
+    },
+    "reason": "The existing quiz already asks what believers should do with their own hands."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-b39340906a754121",
+      "factId": "letters-033-b39340906a754121",
+      "reference": "1 Thessalonians 5:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH05.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul solemnly asks that the letter be read to all the holy brothers.",
+      "left": "The letter's instruction about the whole community",
+      "right": "Have it read to all the brothers"
+    },
+    "review": {
+      "id": "pair-letters-033-b39340906a754121",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The explanation merely repeats the instruction and audience without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation merely repeats the instruction and audience without adding context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-06dcc999178c81ce",
+      "factId": "letters-033-06dcc999178c81ce",
+      "reference": "Philemon 1:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHM.htm",
+      "book": "Philemon",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul names Apphia as beloved alongside Philemon and Archippus.",
+      "left": "Apphia in Paul's opening greeting",
+      "right": "Addressed as beloved"
+    },
+    "review": {
+      "id": "pair-letters-033-06dcc999178c81ce",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The greeting label is repeated in the explanation without explaining its significance.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The greeting label is repeated in the explanation without explaining its significance."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-1704f76e4358f5ea",
+      "factId": "letters-033-1704f76e4358f5ea",
+      "reference": "Philemon 1:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHM.htm",
+      "book": "Philemon",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul uses the description fellow soldier for Archippus.",
+      "left": "Archippus in Paul's opening greeting",
+      "right": "A fellow soldier"
+    },
+    "review": {
+      "id": "pair-letters-033-1704f76e4358f5ea",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The explanation only repeats the description; the fellow-soldier image is left unexplained.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only repeats the description; the fellow-soldier image is left unexplained."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-4eef2877de72ece8",
+      "factId": "letters-033-4eef2877de72ece8",
+      "reference": "Philemon 1:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHM.htm",
+      "book": "Philemon",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul sends Onesimus back and asks Philemon to receive him as his own heart.",
+      "left": "Onesimus in Paul's expression of affection",
+      "right": "Called Paul's own heart"
+    },
+    "review": {
+      "id": "pair-letters-033-4eef2877de72ece8",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The existing quiz already asks what Paul calls Onesimus when asking Philemon to receive him.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-caf0017cd805d1"
+      ]
+    },
+    "reason": "The existing quiz already asks what Paul calls Onesimus when asking Philemon to receive him."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-369ef7569c6bbfe8",
+      "factId": "letters-033-369ef7569c6bbfe8",
+      "reference": "Philemon 1:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHM.htm",
+      "book": "Philemon",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says he writes the promise to repay with his own hand.",
+      "left": "The form of Paul's repayment promise",
+      "right": "Written with his own hand"
+    },
+    "review": {
+      "id": "pair-letters-033-369ef7569c6bbfe8",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The existing quiz already tests that Paul wrote his promise to repay in his own hand.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-b10b9bca975147"
+      ]
+    },
+    "reason": "The existing quiz already tests that Paul wrote his promise to repay in his own hand."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-44e0cc01d522493c",
+      "factId": "letters-033-44e0cc01d522493c",
+      "reference": "2 John 1:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2JN.htm",
+      "book": "2 John",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elder asks the readers to love one another and describes love in relation to the commandments.",
+      "left": "The command from the beginning in the elder's appeal",
+      "right": "Love one another"
+    },
+    "review": {
+      "id": "pair-letters-033-44e0cc01d522493c",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The existing quiz already asks which command is emphasized in 2 John 1:5–6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-2-john-1-5-6-66afb7550b"
+      ]
+    },
+    "reason": "The existing quiz already asks which command is emphasized in 2 John 1:5–6."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-5829783693677ffb",
+      "factId": "letters-033-5829783693677ffb",
+      "reference": "2 John 1:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2JN.htm",
+      "book": "2 John",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning looks toward receiving a full reward rather than losing the work already done.",
+      "left": "The reason for the elder's watchfulness warning",
+      "right": "Avoid losing what was accomplished"
+    },
+    "review": {
+      "id": "pair-letters-033-5829783693677ffb",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The existing quiz already covers the elder’s warning to watch so the reward is not lost.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-ee54f06e73515a"
+      ]
+    },
+    "reason": "The existing quiz already covers the elder’s warning to watch so the reward is not lost."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-ba0e4e4c64181359",
+      "factId": "letters-033-ba0e4e4c64181359",
+      "reference": "3 John 1:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/3JN.htm",
+      "book": "3 John",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elder reports that Diotrephes prevents others from welcoming the brothers and puts them out of the assembly.",
+      "left": "Those willing to receive the traveling brothers",
+      "right": "Diotrephes forbids them and expels them"
+    },
+    "review": {
+      "id": "pair-letters-033-ba0e4e4c64181359",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the answer without adding the contrast with Diotrephes’s own refusal to receive the brothers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the answer without adding the contrast with Diotrephes’s own refusal to receive the brothers."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-letters-033-88957e00b699d254",
+      "factId": "letters-033-88957e00b699d254",
+      "reference": "3 John 1:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/3JN.htm",
+      "book": "3 John",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elder hopes to see Gaius soon and speak in person.",
+      "left": "The elder's preferred way to finish the conversation with Gaius",
+      "right": "Speak face to face"
+    },
+    "review": {
+      "id": "pair-letters-033-88957e00b699d254",
+      "reviewer": "independent-letters-033-review",
+      "status": "rejected",
+      "reason": "The parallel closing in 2 John already tests the elder’s wish to speak face to face instead of writing.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-2jn-35067eb0fe8d"
+      ]
+    },
+    "reason": "The parallel closing in 2 John already tests the elder’s wish to speak face to face instead of writing."
+  }
+]

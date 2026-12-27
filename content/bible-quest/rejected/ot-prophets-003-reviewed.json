@@ -1,0 +1,1742 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-37d322b7ef5073d0",
+      "factId": "quiz-ot-prophets-37d322b7ef5073d0",
+      "reference": "Isaiah 24:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA24.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse links pollution to transgressing laws and breaking the everlasting covenant.",
+      "type": "fill_blank",
+      "question": "The earth is said to be polluted because ____.",
+      "options": [
+        "Its rulers moved away",
+        "Its inhabitants broke the laws and covenant",
+        "Its crops were left unharvested",
+        "Its rivers dried up"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-37d322b7ef5073d0",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the cause of the earth’s defilement.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-bfc0887f5cf0c9"
+      ]
+    },
+    "reason": "Repeats the cause of the earth’s defilement."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-a9fce38ac32bd800",
+      "factId": "quiz-ot-prophets-a9fce38ac32bd800",
+      "reference": "Isaiah 24:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA24.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage links fear, pit and snare in a sequence.",
+      "type": "fill_blank",
+      "question": "In the image, the person who climbs out of the pit ____.",
+      "options": [
+        "He is caught in the snare",
+        "He escapes the fear",
+        "He reaches safety",
+        "He finds a spring"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-a9fce38ac32bd800",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the outcome of escaping the pit.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-5ad052b11e558e"
+      ]
+    },
+    "reason": "Repeats the outcome of escaping the pit."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-96412d00b638f1c2",
+      "factId": "quiz-ot-prophets-96412d00b638f1c2",
+      "reference": "Isaiah 27:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA27.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prophecy names people coming from Assyria and Egypt.",
+      "type": "fill_blank",
+      "question": "The outcasts are pictured worshiping at Jerusalem after a great ____ is blown.",
+      "options": [
+        "trumpet",
+        "horn of oil",
+        "signal fire",
+        "bell"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-96412d00b638f1c2",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the trumpet’s role in gathering worshipers.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-1ebe50d0acf691"
+      ]
+    },
+    "reason": "Repeats the trumpet’s role in gathering worshipers."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-f7476d2074ab4d5c",
+      "factId": "quiz-ot-prophets-f7476d2074ab4d5c",
+      "reference": "Isaiah 29:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA29.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The uneducated reader separately says he cannot read.",
+      "type": "fill_blank",
+      "question": "The educated reader could not read the book because ____.",
+      "options": [
+        "It was sealed",
+        "It had been lost",
+        "It was written in Greek",
+        "It was too long"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-f7476d2074ab4d5c",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats why the learned reader cannot read the sealed book.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-5d87464646f816"
+      ]
+    },
+    "reason": "Repeats why the learned reader cannot read the sealed book."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-ce3876247f9a38c0",
+      "factId": "quiz-ot-prophets-ce3876247f9a38c0",
+      "reference": "Isaiah 31:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA31.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image describes protection and deliverance.",
+      "type": "fill_blank",
+      "question": "The LORD's protection of Jerusalem is compared to birds ____ .",
+      "options": [
+        "hovering",
+        "nesting",
+        "singing",
+        "fleeing"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-ce3876247f9a38c0",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the hovering-birds image of protection.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-1d2f288dfc56cc"
+      ]
+    },
+    "reason": "Repeats the hovering-birds image of protection."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-3ebcccf2053da7fd",
+      "factId": "quiz-ot-prophets-3ebcccf2053da7fd",
+      "reference": "Isaiah 32:5-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA32.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage says the noble continues in noble things.",
+      "type": "fill_blank",
+      "question": "In contrast to the fool, the noble person devises ____.",
+      "options": [
+        "Noble things",
+        "A fortified city",
+        "A harvest festival",
+        "A royal decree"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-3ebcccf2053da7fd",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "The prompt repeats the answer in “noble person” and “noble things,” so it offers little assessment.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt repeats the answer in “noble person” and “noble things,” so it offers little assessment."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-74f89b9b8f6c560b",
+      "factId": "quiz-ot-prophets-74f89b9b8f6c560b",
+      "reference": "Isaiah 41:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA41.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise also includes springs in valleys and pools in the wilderness.",
+      "type": "fill_blank",
+      "question": "On the bare heights the LORD promises to open ____.",
+      "options": [
+        "Grain stores",
+        "Treasuries",
+        "Rivers",
+        "City gates"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-prophets-74f89b9b8f6c560b",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the promise of rivers and springs.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-765b360ef30721"
+      ]
+    },
+    "reason": "Repeats the promise of rivers and springs."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-b2dd32c11c3a3f8d",
+      "factId": "quiz-ot-prophets-b2dd32c11c3a3f8d",
+      "reference": "Isaiah 44:14-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA44.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The contrast exposes the absurdity of worshiping the remaining wood.",
+      "type": "fill_blank",
+      "question": "In Isaiah's satire, the woodworker uses part of the wood to ____.",
+      "options": [
+        "build a ship",
+        "warm himself and bake bread",
+        "make a royal throne",
+        "store grain"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-b2dd32c11c3a3f8d",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the wood’s use for warmth and cooking.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-36a21d456f7079"
+      ]
+    },
+    "reason": "Repeats the wood’s use for warmth and cooking."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-6f1489ca842b226a",
+      "factId": "quiz-ot-prophets-6f1489ca842b226a",
+      "reference": "Isaiah 49:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA49.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image follows the question about a mother forgetting her child.",
+      "type": "fill_blank",
+      "question": "The LORD says he has engraved his people ____.",
+      "options": [
+        "On the palms of his hands",
+        "On the temple doors",
+        "On a scroll in heaven",
+        "On a stone at the gate"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-6f1489ca842b226a",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the image of the LORD engraving his people on his hands.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-c5be9d4691dd24"
+      ]
+    },
+    "reason": "Repeats the image of the LORD engraving his people on his hands."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-dee83ea8a69e783a",
+      "factId": "quiz-ot-prophets-dee83ea8a69e783a",
+      "reference": "Isaiah 51:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA51.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage also names Sarah and recalls that Abraham was called when alone.",
+      "type": "fill_blank",
+      "question": "The listeners are told to look to ____ as their father.",
+      "options": [
+        "Jacob",
+        "Moses",
+        "Isaac",
+        "Abraham"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-prophets-dee83ea8a69e783a",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats Abraham as the father in the rock-and-quarry image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-1b6f7b85ddc481"
+      ]
+    },
+    "reason": "Repeats Abraham as the father in the rock-and-quarry image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-bb081a6a835886a7",
+      "factId": "quiz-ot-prophets-bb081a6a835886a7",
+      "reference": "Isaiah 24:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA24.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse pairs social and economic counterparts, including creditor and debtor.",
+      "type": "fill_blank",
+      "question": "The description pairs the creditor with the ____.",
+      "options": [
+        "servant",
+        "priest",
+        "buyer",
+        "debtor"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-prophets-bb081a6a835886a7",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "This asks for an arbitrary counterpart in a long list, with little context for the relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This asks for an arbitrary counterpart in a long list, with little context for the relationship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-b5065ca579f226c5",
+      "factId": "quiz-ot-prophets-b5065ca579f226c5",
+      "reference": "Isaiah 29:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA29.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image challenges the thing formed claiming its maker lacks understanding.",
+      "type": "fill_blank",
+      "question": "Isaiah compares the reversal of maker and made to confusing a potter with ____.",
+      "options": [
+        "clay",
+        "a vessel",
+        "a kiln",
+        "a wheel"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-b5065ca579f226c5",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the potter and clay comparison in another item in this batch.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-c265cd1fd88e3d92"
+      ]
+    },
+    "reason": "Repeats the potter and clay comparison in another item in this batch."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-377fc7d08c76d8b4",
+      "factId": "quiz-ot-prophets-377fc7d08c76d8b4",
+      "reference": "Jeremiah 8:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER08.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The stork and other migrating birds are contrasted with the people who do not know the LORD's law.",
+      "type": "multiple_choice",
+      "question": "Which bird does Jeremiah say knows her appointed times in the sky?",
+      "options": [
+        "The eagle",
+        "The raven",
+        "The dove",
+        "The stork"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-prophets-377fc7d08c76d8b4",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Reuses the same migrating-birds comparison without adding a substantive objective.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-6ac56bc28816f3"
+      ]
+    },
+    "reason": "Reuses the same migrating-birds comparison without adding a substantive objective."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-71576b4b2983b021",
+      "factId": "quiz-ot-prophets-71576b4b2983b021",
+      "reference": "Jeremiah 2:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER02.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image contrasts broken cisterns with the spring of living waters.",
+      "type": "fill_blank",
+      "question": "Why were the people's self-made cisterns a poor substitute for living water? ____.",
+      "options": [
+        "They could not hold water",
+        "They were filled with grain",
+        "They had no stone walls",
+        "They were too deep"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-71576b4b2983b021",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the broken cisterns’ inability to hold water.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-6d6c92a31c2fa9"
+      ]
+    },
+    "reason": "Repeats the broken cisterns’ inability to hold water."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-6e112f78aa5f1471",
+      "factId": "quiz-ot-prophets-6e112f78aa5f1471",
+      "reference": "Jeremiah 3:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER03.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The shepherds are described as according to the LORD's heart.",
+      "type": "fill_blank",
+      "question": "The promised shepherds would feed the people with knowledge and ____.",
+      "options": [
+        "bread",
+        "strength",
+        "silver",
+        "understanding"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-prophets-6e112f78aa5f1471",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the shepherds’ feeding with knowledge.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-6a36f4ee6211f0"
+      ]
+    },
+    "reason": "Repeats the shepherds’ feeding with knowledge."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-daaad8f28595014e",
+      "factId": "quiz-ot-prophets-daaad8f28595014e",
+      "reference": "Jeremiah 7:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER07.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Children gathered wood, fathers kindled fire and women kneaded dough.",
+      "type": "fill_blank",
+      "question": "Families made ____ for the queen of the sky.",
+      "options": [
+        "Silver cups",
+        "Linen garments",
+        "Clay images",
+        "Cakes"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-prophets-daaad8f28595014e",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the cakes offered to the queen of heaven.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-65dd2e864122b3"
+      ]
+    },
+    "reason": "Repeats the cakes offered to the queen of heaven."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-2b0e53e6205bccb2",
+      "factId": "quiz-ot-prophets-2b0e53e6205bccb2",
+      "reference": "Hosea 11:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS11.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD recalls teaching Ephraim to walk and taking the people by their arms.",
+      "type": "multiple_choice",
+      "question": "What does the LORD say he taught Ephraim to do?",
+      "options": [
+        "Read the law",
+        "Walk",
+        "Cross the sea",
+        "Build altars"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-2b0e53e6205bccb2",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the teaching-Ephraim-to-walk image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-infra-hosea-8d4d2b372609"
+      ]
+    },
+    "reason": "Repeats the teaching-Ephraim-to-walk image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-588d7a8f8b9f98e0",
+      "factId": "quiz-ot-prophets-588d7a8f8b9f98e0",
+      "reference": "Jeremiah 10:3-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER10.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The images are made and decorated by craftsmen and cannot speak or walk.",
+      "type": "fill_blank",
+      "question": "The crafted idols must be carried because ____.",
+      "options": [
+        "They are meant to be hidden",
+        "They cannot move",
+        "They are too precious to touch",
+        "Their priests are forbidden to walk"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-588d7a8f8b9f98e0",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the need to carry the immobile idol.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-b1a4f65087bc33"
+      ]
+    },
+    "reason": "Repeats the need to carry the immobile idol."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-0b57091225a5fe9b",
+      "factId": "quiz-ot-prophets-0b57091225a5fe9b",
+      "reference": "Jeremiah 10:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER10.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeremiah asks for gentle correction lest the LORD reduce him to nothing.",
+      "type": "multiple_choice",
+      "question": "Why does Jeremiah ask for correction without anger?",
+      "options": [
+        "Lest he be reduced to nothing",
+        "Lest the temple be forgotten",
+        "Lest the harvest be gathered",
+        "Lest his words be written down"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-0b57091225a5fe9b",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats Jeremiah’s request for gentle correction in this batch.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-b77809216840c177"
+      ]
+    },
+    "reason": "Repeats Jeremiah’s request for gentle correction in this batch."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-45d1423bd0aa6e6e",
+      "factId": "quiz-ot-prophets-45d1423bd0aa6e6e",
+      "reference": "Jeremiah 11:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER11.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image calls it beautiful with goodly fruit before fire breaks the branches.",
+      "type": "multiple_choice",
+      "question": "What tree image had the LORD used for the people before its branches burned?",
+      "options": [
+        "A cedar of Lebanon",
+        "A green olive tree",
+        "A fig tree",
+        "A willow"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-45d1423bd0aa6e6e",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats identification of the green olive tree image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-e88b33f4149698"
+      ]
+    },
+    "reason": "Repeats identification of the green olive tree image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-07c2a5028dd716fd",
+      "factId": "quiz-ot-prophets-07c2a5028dd716fd",
+      "reference": "Jeremiah 15:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER15.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He compares the uncertainty to waters that fail.",
+      "type": "true_false",
+      "question": "Jeremiah compares the possibility of God's unreliability to a steady spring that never fails.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-07c2a5028dd716fd",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "The double-negative paraphrase makes the true/false judgment needlessly confusing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The double-negative paraphrase makes the true/false judgment needlessly confusing."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-4814a8714470af1d",
+      "factId": "quiz-ot-prophets-4814a8714470af1d",
+      "reference": "Jeremiah 22:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER22.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD recalls that the father did justice and righteousness and judged the cause of the poor.",
+      "type": "multiple_choice",
+      "question": "What did the LORD connect with knowing him in the example of the king's father?",
+      "options": [
+        "Building rooms of cedar",
+        "Collecting silver from merchants",
+        "Painting the palace red",
+        "Judging the cause of the poor and needy"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-prophets-4814a8714470af1d",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the connection between defending the poor and knowing the LORD.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-62e3ba563d44c4"
+      ]
+    },
+    "reason": "Repeats the connection between defending the poor and knowing the LORD."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-7cf9d83e00552499",
+      "factId": "quiz-ot-prophets-7cf9d83e00552499",
+      "reference": "Jeremiah 17:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER17.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The riches leave their owner in the midst of his days.",
+      "type": "fill_blank",
+      "question": "Unjustly acquired riches are compared to a partridge sitting on ____.",
+      "options": [
+        "eggs she did not lay",
+        "a nest without eggs",
+        "stones by a river",
+        "seed from a field"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-7cf9d83e00552499",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the partridge and unlaid eggs comparison.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-f49f0ecc8fe92b"
+      ]
+    },
+    "reason": "Repeats the partridge and unlaid eggs comparison."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-40cbedf1d9fd333d",
+      "factId": "quiz-ot-prophets-40cbedf1d9fd333d",
+      "reference": "Ezekiel 7:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK07.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The passage says precious metals could neither deliver nor satisfy them.",
+      "type": "true_false",
+      "question": "The passage says silver and gold could not deliver the people in the day of wrath.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-40cbedf1d9fd333d",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the inability of silver to deliver in the day of wrath.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-f2cc47b24efc78"
+      ]
+    },
+    "reason": "Repeats the inability of silver to deliver in the day of wrath."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-123b7aedfd199d74",
+      "factId": "quiz-ot-prophets-123b7aedfd199d74",
+      "reference": "Ezekiel 13:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK13.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The storm and hail would bring it down and expose its foundation.",
+      "type": "true_false",
+      "question": "The whitewashed wall would stand firm through the storm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-123b7aedfd199d74",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the collapse of the whitewashed wall in the storm.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-364d94dd56b09d"
+      ]
+    },
+    "reason": "Repeats the collapse of the whitewashed wall in the storm."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-7986a417ae68578d",
+      "factId": "quiz-ot-prophets-7986a417ae68578d",
+      "reference": "Ezekiel 15:2-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK15.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The passage asks whether even whole vine wood can serve for a useful work or peg.",
+      "type": "true_false",
+      "question": "The comparison says even whole vine wood is unsuitable for making a useful peg.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-7986a417ae68578d",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the vine wood’s unsuitability for useful objects.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-807dd9d00cdfbe"
+      ]
+    },
+    "reason": "Repeats the vine wood’s unsuitability for useful objects."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-64976fc12279c66b",
+      "factId": "quiz-ot-prophets-64976fc12279c66b",
+      "reference": "Isaiah 22:20-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA22.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD calls Eliakim son of Hilkiah and says he will lay the key on his shoulder.",
+      "type": "multiple_choice",
+      "question": "On whose shoulder would the key of David's house be laid?",
+      "options": [
+        "Ahaz's",
+        "Uriah's",
+        "Eliakim's",
+        "Shebna's"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-prophets-64976fc12279c66b",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the relationship between Eliakim and the key of David’s house.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-d7257120743e"
+      ]
+    },
+    "reason": "Repeats the relationship between Eliakim and the key of David’s house."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-433f319aeb49d0c7",
+      "factId": "quiz-ot-prophets-433f319aeb49d0c7",
+      "reference": "Ezekiel 19:5-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK19.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The nations spread a net and brought him in a cage.",
+      "type": "true_false",
+      "question": "The second captured lion was brought to the king of Babylon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-433f319aeb49d0c7",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the second cub’s capture and removal to the king of Babylon.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-26af967389ebf2"
+      ]
+    },
+    "reason": "Repeats the second cub’s capture and removal to the king of Babylon."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-3d76472bdb161476",
+      "factId": "quiz-ot-prophets-3d76472bdb161476",
+      "reference": "Ezekiel 22:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK22.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "They are accused of failing to distinguish holy from common and clean from unclean.",
+      "type": "true_false",
+      "question": "The priests had made a clear distinction between holy and common things.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-3d76472bdb161476",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the distinction between holy and common for the priests, already addressed in item 140.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-74633e4ba41cb9d0"
+      ]
+    },
+    "reason": "Repeats the distinction between holy and common for the priests, already addressed in item 140."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-d9bf1a0534d0ecac",
+      "factId": "quiz-ot-prophets-d9bf1a0534d0ecac",
+      "reference": "Ezekiel 26:3-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK26.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The city is pictured as bare rock amid the sea.",
+      "type": "fill_blank",
+      "question": "People would spread ____ where Tyre had stood.",
+      "options": [
+        "Wine skins",
+        "Fishing nets",
+        "Grain to dry",
+        "Royal tents"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-d9bf1a0534d0ecac",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the net-spreading image of Tyre.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-53b9c579ee06d1"
+      ]
+    },
+    "reason": "Repeats the net-spreading image of Tyre."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-2c269102f9ac0b17",
+      "factId": "quiz-ot-prophets-2c269102f9ac0b17",
+      "reference": "Ezekiel 28:2-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK28.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The prince claimed to be a god, but the LORD says he is a man.",
+      "type": "true_false",
+      "question": "The prince of Tyre is called a god by the LORD himself.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-2c269102f9ac0b17",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the prince’s claim to be a god.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-5ae98f180ea85e"
+      ]
+    },
+    "reason": "Repeats the prince’s claim to be a god."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-6e2234340f39c48b",
+      "factId": "quiz-ot-prophets-6e2234340f39c48b",
+      "reference": "Ezekiel 29:3-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK29.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle depicts Pharaoh as a great monster in the rivers.",
+      "type": "fill_blank",
+      "question": "Pharaoh claimed to have made ____ for himself.",
+      "options": [
+        "His river",
+        "The sanctuary",
+        "The pyramids",
+        "The Red Sea"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-6e2234340f39c48b",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats Pharaoh’s claim to have made his own river.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-a4f45086cb35a6"
+      ]
+    },
+    "reason": "Repeats Pharaoh’s claim to have made his own river."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-7d97d1a5b12b00cd",
+      "factId": "quiz-ot-prophets-7d97d1a5b12b00cd",
+      "reference": "Ezekiel 33:2-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK33.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The trumpet warned the people so they could heed the danger.",
+      "type": "fill_blank",
+      "question": "The watchman was to sound ____ when he saw the sword coming.",
+      "options": [
+        "A cymbal",
+        "A harp",
+        "A trumpet",
+        "A horn of oil"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-prophets-7d97d1a5b12b00cd",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the watchman’s trumpet warning.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-deb77c2b0023ec"
+      ]
+    },
+    "reason": "Repeats the watchman’s trumpet warning."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-bf7ad0d0d9c36fe5",
+      "factId": "quiz-ot-prophets-bf7ad0d0d9c36fe5",
+      "reference": "Ezekiel 24:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK24.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He was told to bind on his headdress and put his sandals on his feet.",
+      "type": "multiple_choice",
+      "question": "What was Ezekiel told to keep wearing when he was instructed not to mourn publicly?",
+      "options": [
+        "His headdress and sandals",
+        "A sackcloth robe",
+        "A royal crown",
+        "A priestly breastplate"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-bf7ad0d0d9c36fe5",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the instruction to keep sandals on during Ezekiel’s sign.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-coordinator-ezk-7ceab5a5f869"
+      ]
+    },
+    "reason": "Repeats the instruction to keep sandals on during Ezekiel’s sign."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-d52a18c7d6c8d7b9",
+      "factId": "quiz-ot-prophets-d52a18c7d6c8d7b9",
+      "reference": "Daniel 4:29-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN04.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He was walking in the royal palace when he spoke.",
+      "type": "true_false",
+      "question": "The king boasted about building Babylon at the end of twelve months.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-d52a18c7d6c8d7b9",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the account of Nebuchadnezzar’s boast covered by item 161 and the existing Daniel quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-7d08be130771817f"
+      ]
+    },
+    "reason": "Repeats the account of Nebuchadnezzar’s boast covered by item 161 and the existing Daniel quiz."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-6f8c419b93e50984",
+      "factId": "quiz-ot-prophets-6f8c419b93e50984",
+      "reference": "Daniel 5:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN05.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The king saw the hand writing on the plaster.",
+      "type": "true_false",
+      "question": "The writing appeared on a tablet at the city gate during Belshazzar's feast.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-6f8c419b93e50984",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the location of the writing in Belshazzar’s palace.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-coordinator-dan-6e26af766b4a"
+      ]
+    },
+    "reason": "Repeats the location of the writing in Belshazzar’s palace."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-ed86efd5d481b591",
+      "factId": "quiz-ot-prophets-ed86efd5d481b591",
+      "reference": "Jeremiah 32:13-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER32.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD says houses, fields and vineyards will again be bought in the land.",
+      "type": "multiple_choice",
+      "question": "What future did the preservation of the deeds signify?",
+      "options": [
+        "Jerusalem would never be rebuilt",
+        "The king would cease all trade",
+        "Fields and houses would be bought again",
+        "The land would produce no crops"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-prophets-ed86efd5d481b591",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the sign of future property purchases.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-jeremiah-32-15-653b11e13d"
+      ]
+    },
+    "reason": "Repeats the sign of future property purchases."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-6091c3b77e100428",
+      "factId": "quiz-ot-prophets-6091c3b77e100428",
+      "reference": "Daniel 7:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN07.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The second animal was raised on one side and had three ribs in its mouth.",
+      "type": "true_false",
+      "question": "The bear-like beast held three ribs between its teeth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-6091c3b77e100428",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the three ribs in the bear-like beast’s mouth.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-coordinator-dan-07af7af6d4e1"
+      ]
+    },
+    "reason": "Repeats the three ribs in the bear-like beast’s mouth."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-4e67a0179b6dd1d5",
+      "factId": "quiz-ot-prophets-4e67a0179b6dd1d5",
+      "reference": "Daniel 8:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN08.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "One horn was higher than the other and the higher came up last.",
+      "type": "true_false",
+      "question": "The two horns of the ram were equal in height.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-4e67a0179b6dd1d5",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the relative height of the ram’s horns covered by item 169.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-ea0d56c3f129a745"
+      ]
+    },
+    "reason": "Repeats the relative height of the ram’s horns covered by item 169."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-186a3f97b21a19d5",
+      "factId": "quiz-ot-prophets-186a3f97b21a19d5",
+      "reference": "Hosea 7:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS07.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next verse says strangers have consumed his strength without his realizing it.",
+      "type": "fill_blank",
+      "question": "Ephraim is compared to a pancake that has not been ____.",
+      "options": [
+        "cooled",
+        "sweetened",
+        "turned over",
+        "broken"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-prophets-186a3f97b21a19d5",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats Ephraim as the unturned cake.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-784ba185d7af72"
+      ]
+    },
+    "reason": "Repeats Ephraim as the unturned cake."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-3dfa96adf8a3fe45",
+      "factId": "quiz-ot-prophets-3dfa96adf8a3fe45",
+      "reference": "Joel 2:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOL02.htm",
+      "book": "Joel",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The appeal is to tear the heart and turn to the LORD.",
+      "type": "true_false",
+      "question": "Joel urges the people to tear their garments rather than their hearts.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-3dfa96adf8a3fe45",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the call to tear the heart rather than garments.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-infra-joel-fc171483fb74"
+      ]
+    },
+    "reason": "Repeats the call to tear the heart rather than garments."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-e7b72ea7fa0c33da",
+      "factId": "quiz-ot-prophets-e7b72ea7fa0c33da",
+      "reference": "Hosea 10:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS10.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hosea says Israel multiplied altars according to the abundance of its fruit.",
+      "type": "multiple_choice",
+      "question": "What did Israel multiply as its fruit increased?",
+      "options": [
+        "Its altars",
+        "Its wells",
+        "Its city gates",
+        "Its armies"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-e7b72ea7fa0c33da",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the multiplication of altars with Israel’s fruit.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-a07085e4ce2bee"
+      ]
+    },
+    "reason": "Repeats the multiplication of altars with Israel’s fruit."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-6000cfcda2bda9df",
+      "factId": "quiz-ot-prophets-6000cfcda2bda9df",
+      "reference": "Amos 4:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/AMO04.htm",
+      "book": "Amos",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The people of dry places went to another city for water and were not satisfied.",
+      "type": "true_false",
+      "question": "The passage describes rain falling on one city while another went without.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-6000cfcda2bda9df",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the uneven-rain comparison.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-6fde0feabbfb"
+      ]
+    },
+    "reason": "Repeats the uneven-rain comparison."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-8b6982f90c83278a",
+      "factId": "quiz-ot-prophets-8b6982f90c83278a",
+      "reference": "Nahum 1:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/NAM01.htm",
+      "book": "Nahum",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Judah is told to keep its feasts and perform its vows.",
+      "type": "multiple_choice",
+      "question": "What are the feet on the mountains said to bring?",
+      "options": [
+        "A harvest report",
+        "Good news of peace",
+        "A warning of famine",
+        "A royal decree"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-8b6982f90c83278a",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the herald bringing good news of peace in the parallel Isaiah passage.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-ece581be4e9a1e"
+      ]
+    },
+    "reason": "Repeats the herald bringing good news of peace in the parallel Isaiah passage."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-1d528f3c53ec1965",
+      "factId": "quiz-ot-prophets-1d528f3c53ec1965",
+      "reference": "Nahum 2:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/NAM02.htm",
+      "book": "Nahum",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image includes lions, lionesses and cubs with plentiful prey.",
+      "type": "multiple_choice",
+      "question": "What animal's den is used as an image of Nineveh's former strength?",
+      "options": [
+        "A lion's den",
+        "A wolf's lair",
+        "An eagle's nest",
+        "A bear's cave"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-1d528f3c53ec1965",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the lions’ den image of Nineveh’s power.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-a2a22a11b06481"
+      ]
+    },
+    "reason": "Repeats the lions’ den image of Nineveh’s power."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-b066502a8c0ec628",
+      "factId": "quiz-ot-prophets-b066502a8c0ec628",
+      "reference": "Nahum 3:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/NAM03.htm",
+      "book": "Nahum",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse also says to draw water and strengthen the fortresses and brick kiln.",
+      "type": "multiple_choice",
+      "question": "What material does the city hear to tread for the siege preparations?",
+      "options": [
+        "Oil",
+        "Mortar",
+        "Sand",
+        "Grain"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-b066502a8c0ec628",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "The question contains an unclear wording error (“city hear”); revise before use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question contains an unclear wording error (“city hear”); revise before use."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-c915bb24c507c33f",
+      "factId": "quiz-ot-prophets-c915bb24c507c33f",
+      "reference": "Habakkuk 3:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB03.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Habakkuk resolves to rejoice in the LORD even if crops and livestock fail.",
+      "type": "fill_blank",
+      "question": "Despite the failure of the fig tree and other produce, Habakkuk says he will ____ in the LORD.",
+      "options": [
+        "wait silently",
+        "rejoice",
+        "ask for a sign",
+        "hide"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-prophets-c915bb24c507c33f",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats rejoicing in the LORD despite crop failure.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-habakkuk-3-17-18-453e6f0de0"
+      ]
+    },
+    "reason": "Repeats rejoicing in the LORD despite crop failure."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-342723a22f0cb66c",
+      "factId": "quiz-ot-prophets-342723a22f0cb66c",
+      "reference": "Habakkuk 2:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB02.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse contrasts the righteous with the person whose soul is puffed up.",
+      "type": "fill_blank",
+      "question": "The righteous are said to live by their ____.",
+      "options": [
+        "wisdom",
+        "wealth",
+        "strength",
+        "faith"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-prophets-342723a22f0cb66c",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the familiar statement that the righteous live by faith.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:old-testament.json:2b79412a-02fe-4b3c-b39f-dd90da71771a"
+      ]
+    },
+    "reason": "Repeats the familiar statement that the righteous live by faith."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-8338e3b582f39e9b",
+      "factId": "quiz-ot-prophets-8338e3b582f39e9b",
+      "reference": "Habakkuk 2:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB02.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The image follows the warning against evil gain for a house.",
+      "type": "true_false",
+      "question": "The stone in the wall is pictured answering the beam in the woodwork.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-8338e3b582f39e9b",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the crying stones in the warning against unjust gain.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-c2ceca74780f18"
+      ]
+    },
+    "reason": "Repeats the crying stones in the warning against unjust gain."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-ddd698a07fa79316",
+      "factId": "quiz-ot-prophets-ddd698a07fa79316",
+      "reference": "Haggai 2:14-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAG02.htm",
+      "book": "Haggai",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Drought, locusts and frost",
+      "type": "multiple_choice",
+      "question": "Which three afflictions does the LORD say struck the work of their hands?",
+      "options": [
+        "Blight, mildew and hail",
+        "Famine, fire and flood"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-prophets-ddd698a07fa79316",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "The explanation lists drought, locusts and frost instead of the stated blight, mildew and hail. The multiple-choice item also has only two options.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation lists drought, locusts and frost instead of the stated blight, mildew and hail. The multiple-choice item also has only two options."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-prophets-bd55e383e6c6c91e",
+      "factId": "quiz-ot-prophets-bd55e383e6c6c91e",
+      "reference": "Malachi 2:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL02.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The question links common creation with the covenant of the fathers.",
+      "type": "multiple_choice",
+      "question": "What reason does Malachi give for treating betrayal of a brother seriously?",
+      "options": [
+        "The king appointed every brother",
+        "Each tribe has its own god",
+        "All priests share one father",
+        "One God created them all"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-prophets-bd55e383e6c6c91e",
+      "reviewer": "independent-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats common divine parentage as the reason against betrayal.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-635cc55a9a99bc"
+      ]
+    },
+    "reason": "Repeats common divine parentage as the reason against betrayal."
+  }
+]

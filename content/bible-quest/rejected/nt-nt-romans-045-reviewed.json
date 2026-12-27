@@ -1,0 +1,35 @@
+[
+  {
+    "item": {
+      "id": "quiz-rom-045-ffc482761f81b2c3",
+      "factId": "rom-045-ffc482761f81b2c3",
+      "reference": "Romans 9:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM09.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says neither child had yet done good or bad when the declaration was made, and relates the timing to God’s call.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the declaration about the elder and younger came after both children had done good or bad.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-rom-045-ffc482761f81b2c3",
+      "reviewer": "coordinator-romans-045",
+      "status": "rejected",
+      "reason": "Repeats the elder and younger declaration tested more directly in the related item.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-rom-045-bf928f8b84d3a656"
+      ]
+    },
+    "reason": "Repeats the elder and younger declaration tested more directly in the related item."
+  }
+]

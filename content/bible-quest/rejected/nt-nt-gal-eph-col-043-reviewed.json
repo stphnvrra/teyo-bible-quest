@@ -1,0 +1,1029 @@
+[
+  {
+    "item": {
+      "id": "quiz-gec-043-b5355909c3045540",
+      "factId": "gec-043-b5355909c3045540",
+      "reference": "Galatians 2:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL02.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Peter had eaten with Gentiles before certain people came from James.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Why did Peter separate himself from the Gentiles at the meal in Antioch?",
+      "options": [
+        "He had not heard Paul's message",
+        "He was called away to Jerusalem",
+        "He wanted to visit another assembly",
+        "He feared those of the circumcision"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-gec-043-b5355909c3045540",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "Repeats the existing account of Peter withdrawing when the people from James arrived.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-gal-611a975d01a4",
+        "pair-nt-galatians-2-11-14-dc98805419"
+      ]
+    },
+    "reason": "Repeats the existing account of Peter withdrawing when the people from James arrived."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-b7824b60db9c3ed7",
+      "factId": "gec-043-b7824b60db9c3ed7",
+      "reference": "Galatians 2:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL02.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says rebuilding what he had torn down would show him to be a lawbreaker, in his discussion of justification in Christ.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says rebuilding what he had destroyed would show him to be a law-_____.",
+      "options": [
+        "giver",
+        "teacher",
+        "keeper",
+        "breaker"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-gec-043-b7824b60db9c3ed7",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The isolated law-breaker word completion has little learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated law-breaker word completion has little learning value."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-09868620978cbdc7",
+      "factId": "gec-043-09868620978cbdc7",
+      "reference": "Galatians 3:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL03.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He places this description within his explanation of the law's role until the promised offspring came.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says the law was ordained through angels by the hand of a _____.",
+      "options": [
+        "king",
+        "mediator",
+        "prophet",
+        "priest"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-09868620978cbdc7",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The blank isolates a technical term from the law argument without testing its role.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-letters-164889255f706b"
+      ]
+    },
+    "reason": "The blank isolates a technical term from the law argument without testing its role."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-95a2c53a3ed75e29",
+      "factId": "gec-043-95a2c53a3ed75e29",
+      "reference": "Galatians 3:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL03.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul places this statement before his description of being baptized into Christ and clothed with him.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul calls believers children of God through _____ in Christ Jesus.",
+      "options": [
+        "learning",
+        "ancestry",
+        "faith",
+        "wealth"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-gec-043-95a2c53a3ed75e29",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The single-word blank gives too little context beyond familiar faith language.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-gal-33c6e802168b",
+        "pair-nt-galatians-3-26-29-be8eeadb3a",
+        "pair-letters-73038793d6178e"
+      ]
+    },
+    "reason": "The single-word blank gives too little context beyond familiar faith language."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-ef0dc8d2c4c280e6",
+      "factId": "gec-043-ef0dc8d2c4c280e6",
+      "reference": "Galatians 4:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL04.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "His concern follows his mention of their observance of days, months, seasons and years.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul fears that he may have _____ his labor for the Galatians.",
+      "options": [
+        "finished",
+        "wasted",
+        "forgotten",
+        "shared"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-ef0dc8d2c4c280e6",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The isolated word completion is not a distinct learning objective.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated word completion is not a distinct learning objective."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-e02fbc1d96fe935f",
+      "factId": "gec-043-e02fbc1d96fe935f",
+      "reference": "Galatians 4:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL04.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says they did not despise or reject him in the condition he describes.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "How does Paul say the Galatians received him despite his bodily condition?",
+      "options": [
+        "As a fellow traveler from Syria",
+        "As an angel of God, even as Christ Jesus",
+        "As a teacher sent by the rulers",
+        "As a messenger from Jerusalem"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-e02fbc1d96fe935f",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "Repeats the existing question about receiving Paul despite bodily weakness.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-gal-bad47230a768"
+      ]
+    },
+    "reason": "Repeats the existing question about receiving Paul despite bodily weakness."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-1157e191b82c69af",
+      "factId": "gec-043-1157e191b82c69af",
+      "reference": "Galatians 4:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL04.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He says it is good to be zealous in a good cause at all times.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says zeal in a good cause is appropriate only when he is present.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-1157e191b82c69af",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The simple reversal is too easily guessed without understanding the passage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The simple reversal is too easily guessed without understanding the passage."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-2cbf2e3f40c060fb",
+      "factId": "gec-043-2cbf2e3f40c060fb",
+      "reference": "Galatians 4:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL04.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the one born according to the flesh persecuted the one born according to the Spirit, and compares this with the present situation.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the one born according to the Spirit persecuted the one born according to the flesh.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-2cbf2e3f40c060fb",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The reversed statement repeats a nearby contrast and risks confusing the two descriptions.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The reversed statement repeats a nearby contrast and risks confusing the two descriptions."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-44334f7083d26ee8",
+      "factId": "gec-043-44334f7083d26ee8",
+      "reference": "Galatians 5:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL05.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "This statement precedes his call to walk by the Spirit in keeping with life by the Spirit.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says those who belong to Christ have crucified the flesh with its passions and desires.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-44334f7083d26ee8",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The statement repeats the immediately adjacent crucifixion image with little added context.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The statement repeats the immediately adjacent crucifixion image with little added context."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-3d9187bbdcef0000",
+      "factId": "gec-043-3d9187bbdcef0000",
+      "reference": "Galatians 6:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL06.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The blessing follows his emphasis on new creation rather than circumcision or uncircumcision.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul asks for peace and _____ on those who walk by this rule.",
+      "options": [
+        "wisdom",
+        "mercy",
+        "honor",
+        "wealth"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-3d9187bbdcef0000",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The isolated blessing word is a low-value blank.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated blessing word is a low-value blank."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-04c75e90ecc5c462",
+      "factId": "gec-043-04c75e90ecc5c462",
+      "reference": "Ephesians 1:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH01.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says those who had first hoped in Christ were to be for the praise of God’s glory.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says those who first hoped in Christ were to be for the praise of their own wisdom.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-04c75e90ecc5c462",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The invented contrast with personal wisdom makes the answer too obvious.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented contrast with personal wisdom makes the answer too obvious."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-6b994911f8965c97",
+      "factId": "gec-043-6b994911f8965c97",
+      "reference": "Ephesians 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH02.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul includes himself in the description, saying “we all” once lived among them according to bodily and mental desires.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul includes himself and others with his readers when describing a former life following bodily and mental desires.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-6b994911f8965c97",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The assertion repeats the broad former-life description without a focused learning task.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The assertion repeats the broad former-life description without a focused learning task."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-77ee907883593a4a",
+      "factId": "gec-043-77ee907883593a4a",
+      "reference": "Ephesians 3:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH03.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He refers to what he had written briefly when explaining his understanding of the mystery.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says the mystery was made known to him by _____.",
+      "options": [
+        "revelation",
+        "tradition",
+        "travel",
+        "debate"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-77ee907883593a4a",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The revelation blank gives little context about the content of the mystery.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-eph-9e7cca9cf639"
+      ]
+    },
+    "reason": "The revelation blank gives little context about the content of the mystery."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-230947c81f1536ea",
+      "factId": "gec-043-230947c81f1536ea",
+      "reference": "Ephesians 3:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH03.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says that by reading what he wrote briefly, the readers can perceive his understanding of the mystery of Christ.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the readers must visit him in person to perceive his understanding of the mystery.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-230947c81f1536ea",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The invented requirement to visit Paul makes an implausible true/false claim.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-eph-9e7cca9cf639"
+      ]
+    },
+    "reason": "The invented requirement to visit Paul makes an implausible true/false claim."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-6ae6875f88d416dd",
+      "factId": "gec-043-6ae6875f88d416dd",
+      "reference": "Ephesians 3:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH03.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "In this description Paul identifies God as the one who created all things through Jesus Christ.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul describes the mystery as having been hidden for ages in _____.",
+      "options": [
+        "the assembly",
+        "Jerusalem",
+        "God",
+        "the law"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-gec-043-6ae6875f88d416dd",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The answer God is too generic for this isolated blank.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer God is too generic for this isolated blank."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-b18330bfe74596b9",
+      "factId": "gec-043-b18330bfe74596b9",
+      "reference": "Ephesians 4:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH04.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul identifies the one who ascended with the one who first descended.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the one who ascended above the heavens did so that he might fill all things.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-b18330bfe74596b9",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The claim substantially repeats the existing descent and ascent statement.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-eph-dd92706c80f0"
+      ]
+    },
+    "reason": "The claim substantially repeats the existing descent and ascent statement."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-e8ebdd925bd43f35",
+      "factId": "gec-043-e8ebdd925bd43f35",
+      "reference": "Ephesians 4:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH04.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes people becoming callous and giving themselves to uncleanness with greediness.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says becoming callous led people to resist uncleanness and greed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-e8ebdd925bd43f35",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The invented reversal of the callousness description is too easy to guess.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-eph-ed6f65b22042"
+      ]
+    },
+    "reason": "The invented reversal of the callousness description is too easy to guess."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-63ce0662a1c479f8",
+      "factId": "gec-043-63ce0662a1c479f8",
+      "reference": "Ephesians 4:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH04.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says to be angry without sinning and adds that the sun should not go down on their anger.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul’s instruction allows anger while warning against sinning in it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-63ce0662a1c479f8",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The existing matching item already tests the anger and sunset instruction.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-ephesians-4-25-28-2e40b87c5e",
+        "pair-nt-2cor-gal-eph-040-7d0822c8f5bfa02b"
+      ]
+    },
+    "reason": "The existing matching item already tests the anger and sunset instruction."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-3ad5d815c14e9e03",
+      "factId": "gec-043-3ad5d815c14e9e03",
+      "reference": "Ephesians 4:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH04.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After saying not to let the sun go down on anger, Paul adds that readers should not give place to the devil.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "After warning against letting anger last past sunset, what does Paul tell readers not to give the devil?",
+      "options": [
+        "An offering",
+        "An answer",
+        "A place",
+        "A name"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-gec-043-3ad5d815c14e9e03",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The answer is an isolated idiom with limited educational value.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-ephesians-4-25-28-2e40b87c5e",
+        "pair-nt-2cor-gal-eph-040-7d0822c8f5bfa02b"
+      ]
+    },
+    "reason": "The answer is an isolated idiom with limited educational value."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-2c26647bd89ac0b3",
+      "factId": "gec-043-2c26647bd89ac0b3",
+      "reference": "Ephesians 4:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH04.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul tells readers to put away bitterness, wrath, anger, outcry, slander and malice, then calls them to kindness and forgiveness.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul urges readers to retain bitterness and slander when dealing with one another.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-2c26647bd89ac0b3",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The inverted instruction is too obvious and repeats the speech context.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-eph-97d2001d6146",
+        "pair-letters-f968e4e8ed1a89"
+      ]
+    },
+    "reason": "The inverted instruction is too obvious and repeats the speech context."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-23e71b9372c7fe9b",
+      "factId": "gec-043-23e71b9372c7fe9b",
+      "reference": "Ephesians 5:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH05.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes Christ’s loving self-giving as an offering and sacrifice to God for a sweet-smelling fragrance.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul describes Christ's self-giving as an offering and sacrifice of a sweet-smelling _____.",
+      "options": [
+        "fragrance",
+        "incense",
+        "song",
+        "oil"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-23e71b9372c7fe9b",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The single-word fragrance blank offers little context for the offering image.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The single-word fragrance blank offers little context for the offering image."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-3c76fce9e90b9033",
+      "factId": "gec-043-3c76fce9e90b9033",
+      "reference": "Ephesians 5:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH05.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He says God's wrath comes on the children of disobedience because of these things.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul warns readers not to be deceived by empty words in connection with the conduct he has just described.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-3c76fce9e90b9033",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The statement gives away its wording and does not test the conduct in context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The statement gives away its wording and does not test the conduct in context."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-89c64db3c70d5e7a",
+      "factId": "gec-043-89c64db3c70d5e7a",
+      "reference": "Ephesians 5:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH05.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the readers were once darkness but are now light in the Lord, so they should walk as children of light.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul contrasts the readers’ former darkness with their present light in the Lord.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-89c64db3c70d5e7a",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "Repeats the existing light and darkness contrast in Ephesians 5.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-eph-bdcc412db21f",
+        "pair-letters-59580bf4b36878"
+      ]
+    },
+    "reason": "Repeats the existing light and darkness contrast in Ephesians 5."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-f0ebeba489a5bd52",
+      "factId": "gec-043-f0ebeba489a5bd52",
+      "reference": "Ephesians 5:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH05.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The description appears in Paul's comparison involving marriage and the assembly.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul calls Christ the head of the assembly and the savior of the _____.",
+      "options": [
+        "nation",
+        "body",
+        "house",
+        "city"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-f0ebeba489a5bd52",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The body blank largely gives away the answer through the preceding phrase.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The body blank largely gives away the answer through the preceding phrase."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-ae96e4b7ce9f4345",
+      "factId": "gec-043-ae96e4b7ce9f4345",
+      "reference": "Ephesians 6:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH06.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He also calls for watchfulness and perseverance in requests for all the saints.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul urges prayer at all times in the _____.",
+      "options": [
+        "temple",
+        "assembly",
+        "law",
+        "Spirit"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-gec-043-ae96e4b7ce9f4345",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The generic prayer-in-the-Spirit blank adds little to existing prayer material.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-eph-56797aba4c27",
+        "pair-nt-2cor-gal-eph-040-2ca6938a21bb6a96"
+      ]
+    },
+    "reason": "The generic prayer-in-the-Spirit blank adds little to existing prayer material."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-67959f16056070fa",
+      "factId": "gec-043-67959f16056070fa",
+      "reference": "Ephesians 3:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH03.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The praise closes his prayer by extending glory across generations.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul gives glory in the assembly and in Christ Jesus to all generations.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-67959f16056070fa",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The broad praise statement has limited distinct learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The broad praise statement has limited distinct learning value."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-30fcf80e6f5c320f",
+      "factId": "gec-043-30fcf80e6f5c320f",
+      "reference": "Colossians 1:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He urges the Colossians to continue grounded in faith and not move away from the hope of that Good News.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says he became a servant of the Good News proclaimed in all creation under heaven.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-30fcf80e6f5c320f",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The statement combines two claims already represented in the existing Colossians material.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-4ac4bab6fc79d9",
+        "pair-nt-letters-041-3619e6cec8f95e2f"
+      ]
+    },
+    "reason": "The statement combines two claims already represented in the existing Colossians material."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-9042f9e9b094aa39",
+      "factId": "gec-043-9042f9e9b094aa39",
+      "reference": "Colossians 2:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He places their fullness in Christ alongside the statement that Christ is head over every principality and power.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says believers are made _____ in Christ.",
+      "options": [
+        "famous",
+        "wise",
+        "full",
+        "wealthy"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-gec-043-9042f9e9b094aa39",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The isolated full blank has little context or discriminating value.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-84631ae1518d5a"
+      ]
+    },
+    "reason": "The isolated full blank has little context or discriminating value."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-ae9aa17a9cafdab0",
+      "factId": "gec-043-ae9aa17a9cafdab0",
+      "reference": "Colossians 3:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects the instruction not to lie with putting off the old person and putting on the new, who is being renewed in knowledge.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul links his instruction not to lie to the fact that believers have put off the old person with its doings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-ae9aa17a9cafdab0",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "Repeats the existing old-person and doings material with only a broad true/false restatement.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-col-eb8f3035e72b"
+      ]
+    },
+    "reason": "Repeats the existing old-person and doings material with only a broad true/false restatement."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-141d587c613d9dca",
+      "factId": "gec-043-141d587c613d9dca",
+      "reference": "Colossians 4:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL04.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He describes Aristarchus, Mark and Justus as coworkers of the circumcision who had comforted him.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul mentions Jesus who is called ____ among his coworkers.",
+      "options": [
+        "Silas",
+        "Justus",
+        "Crispus",
+        "Apollos"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-gec-043-141d587c613d9dca",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The name-only blank adds little beyond the existing coworker relationships.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-colossians-4-10-11-951747e5d7",
+        "pair-colossians-025-1b6aa50f26318774",
+        "pair-nt-letters-041-32db655e39871eb0"
+      ]
+    },
+    "reason": "The name-only blank adds little beyond the existing coworker relationships."
+  },
+  {
+    "item": {
+      "id": "quiz-gec-043-d77e986dde435a5f",
+      "factId": "gec-043-d77e986dde435a5f",
+      "reference": "Colossians 4:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL04.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul calls Luke the beloved physician and names Demas alongside him.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Who sends greetings alongside Luke in Paul’s closing list?",
+      "options": [
+        "Demas",
+        "Onesimus",
+        "Epaphras",
+        "Tychicus"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-gec-043-d77e986dde435a5f",
+      "reviewer": "coordinator-gal-eph-col-043",
+      "status": "rejected",
+      "reason": "The greeting is split into a low-value name lookup alongside the existing Luke greeting.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-colossians-025-f4cecfe2f1e96ccc"
+      ]
+    },
+    "reason": "The greeting is split into a low-value name lookup alongside the existing Luke greeting."
+  }
+]

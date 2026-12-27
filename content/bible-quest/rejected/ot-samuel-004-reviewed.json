@@ -1,0 +1,717 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-6a2bb9619e4454fb",
+      "factId": "samuel-6a2bb9619e4454fb",
+      "reference": "1 Samuel 2:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA02.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hannah made Samuel a little robe and brought it when she came to the yearly sacrifice.",
+      "type": "multiple_choice",
+      "question": "What did Hannah bring Samuel each year?",
+      "options": [
+        "A silver cup",
+        "A little robe",
+        "A new harp",
+        "A shepherd's staff"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-6a2bb9619e4454fb",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the annual robe Hannah brought Samuel.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-bc67c3189b21"
+      ]
+    },
+    "reason": "Repeats the annual robe Hannah brought Samuel."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-f4d577b8a8025df7",
+      "factId": "samuel-f4d577b8a8025df7",
+      "reference": "1 Samuel 3:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA03.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The narrative notes the lamp had not yet gone out when Samuel lay down.",
+      "type": "multiple_choice",
+      "question": "What had not yet gone out when Samuel lay down near the ark?",
+      "options": [
+        "A fire on the altar was burning",
+        "A new throne was being set up",
+        "The morning sacrifice had ended",
+        "God's lamp"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-f4d577b8a8025df7",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats what had not gone out when Samuel was called.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2ab252adce23772b"
+      ]
+    },
+    "reason": "Repeats what had not gone out when Samuel was called."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-5558cf6bb52e3245",
+      "factId": "samuel-5558cf6bb52e3245",
+      "reference": "1 Samuel 3:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA03.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Eli instructed Samuel to listen for the LORD's voice.",
+      "type": "multiple_choice",
+      "question": "How did Eli tell Samuel to respond if called again?",
+      "options": [
+        "Speak, LORD, for your servant hears",
+        "Here I am, send me to Egypt",
+        "Let the king hear my petition",
+        "I will wait until morning"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-5558cf6bb52e3245",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats Eli’s instruction for Samuel’s response.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-1-samuel-3-5-9-a7b8685bed"
+      ]
+    },
+    "reason": "Repeats Eli’s instruction for Samuel’s response."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-ad05431a34f870e6",
+      "factId": "samuel-ad05431a34f870e6",
+      "reference": "1 Samuel 6:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA06.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The cows went straight toward Beth Shemesh without turning aside.",
+      "type": "multiple_choice",
+      "question": "Toward which town did the cows carry the ark?",
+      "options": [
+        "Kiriath Jearim",
+        "Ramah",
+        "Ashdod",
+        "Beth Shemesh"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-ad05431a34f870e6",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the destination of the ark’s cart.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-39a79be170de"
+      ]
+    },
+    "reason": "Repeats the destination of the ark’s cart."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-177ca83223167a05",
+      "factId": "samuel-177ca83223167a05",
+      "reference": "1 Samuel 8:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA08.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elders gathered and came to Samuel at Ramah.",
+      "type": "multiple_choice",
+      "question": "Where did the elders come to ask Samuel for a king?",
+      "options": [
+        "Ramah",
+        "Mizpah",
+        "Gilgal",
+        "Shiloh"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-177ca83223167a05",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats where the elders met Samuel to request a king.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-1-samuel-8-4-5-b62183268d"
+      ]
+    },
+    "reason": "Repeats where the elders met Samuel to request a king."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-4e8dd74a96bc3990",
+      "factId": "samuel-4e8dd74a96bc3990",
+      "reference": "1 Samuel 10:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA10.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Samuel wrote the regulations in a book and laid it before the LORD.",
+      "type": "multiple_choice",
+      "question": "What did Samuel do with the regulations of the kingdom?",
+      "options": [
+        "Carved them on Saul's shield",
+        "Read them only to the army",
+        "Sent them to the Philistines",
+        "Wrote them in a book and laid it before the LORD"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-4e8dd74a96bc3990",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-5a2350b56bad46bd",
+      "factId": "samuel-5a2350b56bad46bd",
+      "reference": "1 Samuel 11:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA11.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elders requested seven days to send messengers through Israel.",
+      "type": "multiple_choice",
+      "question": "How long did the elders of Jabesh ask for messengers to seek help?",
+      "options": [
+        "Forty days",
+        "Seven days",
+        "Three days",
+        "Ten days"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-5a2350b56bad46bd",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the seven-day request from the elders of Jabesh.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-c29117a0d2a7"
+      ]
+    },
+    "reason": "Repeats the seven-day request from the elders of Jabesh."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-b86ae8d1b7a2e2b8",
+      "factId": "samuel-b86ae8d1b7a2e2b8",
+      "reference": "1 Samuel 11:5-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA11.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Saul cut up a yoke of oxen and sent the pieces by messengers.",
+      "type": "multiple_choice",
+      "question": "What did Saul send through Israel as a warning to those who would not join him?",
+      "options": [
+        "A bag of silver",
+        "A bundle of grain",
+        "Pieces of a yoke of oxen",
+        "Fragments of a wooden sword"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-b86ae8d1b7a2e2b8",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-53a9c169c3f17f6a",
+      "factId": "samuel-53a9c169c3f17f6a",
+      "reference": "1 Samuel 12:2-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA12.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Samuel asked whether he had taken anyone's ox or donkey or otherwise defrauded the people.",
+      "type": "multiple_choice",
+      "question": "What did Samuel invite the people to identify if he had taken it unjustly?",
+      "options": [
+        "A crown or a robe",
+        "A sword or a shield",
+        "A field or a vineyard",
+        "An ox or a donkey"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-53a9c169c3f17f6a",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-aacae03d39748f6b",
+      "factId": "samuel-aacae03d39748f6b",
+      "reference": "1 Samuel 14:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA14.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jonathan told his young armor bearer to cross with him.",
+      "type": "multiple_choice",
+      "question": "Who went with Jonathan toward the Philistine garrison?",
+      "options": [
+        "Abner",
+        "Samuel",
+        "His armor bearer",
+        "Saul"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-aacae03d39748f6b",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-1-samuel-14-1-3-f927710026"
+      ]
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-9d0922b4ab9576a2",
+      "factId": "samuel-9d0922b4ab9576a2",
+      "reference": "1 Samuel 14:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA14.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The crags between the passes were called Bozez and Seneh.",
+      "type": "multiple_choice",
+      "question": "What were the names of the two rocky crags near the pass?",
+      "options": [
+        "Esek and Sitnah",
+        "Jachin and Boaz",
+        "Gog and Magog",
+        "Bozez and Seneh"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-9d0922b4ab9576a2",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the names of the two rocky crags.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-1-samuel-14-4-5-926f17d371"
+      ]
+    },
+    "reason": "Repeats the names of the two rocky crags."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-5c25b65fec46dfd1",
+      "factId": "samuel-5c25b65fec46dfd1",
+      "reference": "1 Samuel 14:28-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA14.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jonathan pointed to the honey he had tasted as evidence of the benefit of food.",
+      "type": "multiple_choice",
+      "question": "What did Jonathan say had brightened his eyes?",
+      "options": [
+        "A drink of wine",
+        "A piece of bread",
+        "A day of rest",
+        "A little honey"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-5c25b65fec46dfd1",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the preceding question about Jonathan’s eyes brightening after eating honey.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the preceding question about Jonathan’s eyes brightening after eating honey."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-fc8c3260804fe449",
+      "factId": "samuel-fc8c3260804fe449",
+      "reference": "1 Samuel 14:32-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA14.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Saul ordered a large stone and told the people to slaughter their animals there.",
+      "type": "multiple_choice",
+      "question": "What did Saul order brought to him when people ate meat with blood?",
+      "options": [
+        "A large stone",
+        "A bronze altar",
+        "A new sword",
+        "A tent curtain"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-fc8c3260804fe449",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-2565e84de0870801",
+      "factId": "samuel-2565e84de0870801",
+      "reference": "1 Samuel 15:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA15.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Samuel heard that Saul had erected a monument at Carmel.",
+      "type": "multiple_choice",
+      "question": "Where had Saul set up a monument for himself?",
+      "options": [
+        "Shiloh",
+        "Ramah",
+        "Bethel",
+        "Carmel"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-2565e84de0870801",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the location of Saul’s monument.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-3e6c234c33db"
+      ]
+    },
+    "reason": "Repeats the location of Saul’s monument."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-86b6f95bd101b11b",
+      "factId": "samuel-86b6f95bd101b11b",
+      "reference": "1 Samuel 15:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA15.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Saul grabbed the robe and Samuel compared the tear to the kingdom being torn from Saul.",
+      "type": "multiple_choice",
+      "question": "What tore when Saul tried to hold Samuel back?",
+      "options": [
+        "Saul's shield",
+        "The entrance curtain",
+        "The skirt of Samuel's robe",
+        "The altar covering"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-86b6f95bd101b11b",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-46d4f78bdfe9d647",
+      "factId": "samuel-46d4f78bdfe9d647",
+      "reference": "1 Samuel 18:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA18.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jonathan loved David as his own soul and made a covenant with him.",
+      "type": "multiple_choice",
+      "question": "Who made a covenant with David after speaking with Saul?",
+      "options": [
+        "Jonathan",
+        "Abner",
+        "Eliab",
+        "Samuel"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-46d4f78bdfe9d647",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the identification of Jonathan through his close relationship with David.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:characters.json:8034b3c6-6d66-4e54-9a2c-d20f4871fa43",
+        "legacy:characters.json:5e992035-3e47-448c-a2f0-c0964fdb149d",
+        "legacy:characters.json:622bab70-f600-47d3-861f-e39dfe1245fc",
+        "legacy:characters.json:48f80bf6-d562-42f3-b51b-d9dfbb958632",
+        "legacy:characters.json:928e433e-74b2-4608-acc6-c245bd495bed"
+      ]
+    },
+    "reason": "Repeats the identification of Jonathan through his close relationship with David."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-6524f79b03608782",
+      "factId": "samuel-6524f79b03608782",
+      "reference": "1 Samuel 18:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA18.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jonathan gave David the robe he was wearing and other personal equipment.",
+      "type": "multiple_choice",
+      "question": "What garment did Jonathan give David?",
+      "options": [
+        "His robe",
+        "A priest's ephod",
+        "A linen apron",
+        "A king's crown"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-6524f79b03608782",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the garment Jonathan gave David.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-ba093a03b7c1"
+      ]
+    },
+    "reason": "Repeats the garment Jonathan gave David."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-835bd656abea9e9b",
+      "factId": "samuel-835bd656abea9e9b",
+      "reference": "1 Samuel 20:41",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA20.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David bowed three times when he came out to meet Jonathan.",
+      "type": "multiple_choice",
+      "question": "How did David bow after the boy had gone?",
+      "options": [
+        "Seven times",
+        "Three times",
+        "Once",
+        "Twice"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-835bd656abea9e9b",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-073e23b8b2abd8d0",
+      "factId": "samuel-073e23b8b2abd8d0",
+      "reference": "1 Samuel 21:3-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA21.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ahimelech gave David the holy bread removed from before the LORD.",
+      "type": "multiple_choice",
+      "question": "What bread did the priest give David when no common bread was available?",
+      "options": [
+        "Barley cakes from the field",
+        "Bread from Saul's table",
+        "Holy bread",
+        "Unleavened travel cakes"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-073e23b8b2abd8d0",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the bread given to David at Nob.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-51b6abc8983f"
+      ]
+    },
+    "reason": "Repeats the bread given to David at Nob."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-abefb23110cca8e2",
+      "factId": "samuel-abefb23110cca8e2",
+      "reference": "1 Samuel 23:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA23.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David twice inquired of the LORD before going to save Keilah.",
+      "type": "multiple_choice",
+      "question": "What town did David inquire about rescuing?",
+      "options": [
+        "Ziph",
+        "Keilah",
+        "Gath",
+        "Nob"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-abefb23110cca8e2",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the identification of Keilah in the same rescue episode.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-791e75f6f44f"
+      ]
+    },
+    "reason": "Repeats the identification of Keilah in the same rescue episode."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-d8ab146b6397375e",
+      "factId": "samuel-d8ab146b6397375e",
+      "reference": "1 Samuel 29:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA29.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Samuel narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The princes recalled the song contrasting David's ten thousands with Saul's thousands.",
+      "type": "multiple_choice",
+      "question": "What did the princes recall people singing about David?",
+      "options": [
+        "His gifts to the elders of Judah",
+        "His ten thousands compared with Saul's thousands",
+        "His years of service at Shiloh",
+        "His journey with Samuel to Ramah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-d8ab146b6397375e",
+      "reviewer": "independent-samuel-004-review",
+      "status": "rejected",
+      "reason": "Repeats the earlier comparison in the song about David and Saul.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the earlier comparison in the song about David and Saul."
+  }
+]

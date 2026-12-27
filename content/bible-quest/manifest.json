@@ -1,0 +1,2709 @@
+{
+  "quizTarget": 10000,
+  "pairTarget": 10000,
+  "suggestedBatchSize": 250,
+  "quizGenerated": 9065,
+  "pairsGenerated": 6281,
+  "quizActive": 7584,
+  "pairsActive": 5306,
+  "quizApproved": 7584,
+  "pairsApproved": 5306,
+  "quizRejected": 1481,
+  "pairsRejected": 975,
+  "archivedRejections": 2456,
+  "archivedWithoutBatchAttribution": 380,
+  "semanticDuplicatesRemoved": 842,
+  "exactDuplicatesRemoved": 81,
+  "invalidReferenceCorrections": 1,
+  "invalidReferenceCorrectionsNote": "Counts recorded corrections only. Earlier corrections were not tracked separately; unsupported citations were archived for revision.",
+  "sourceLinkCorrections": 441,
+  "byBook": {
+    "1 Corinthians": 345,
+    "1 Peter": 108,
+    "1 Thessalonians": 71,
+    "2 Corinthians": 183,
+    "Acts": 552,
+    "Galatians": 102,
+    "Ephesians": 103,
+    "Colossians": 97,
+    "Matthew": 390,
+    "John": 437,
+    "Luke": 483,
+    "Mark": 280,
+    "Hebrews": 309,
+    "Romans": 290,
+    "Philippians": 101,
+    "2 Thessalonians": 48,
+    "1 Timothy": 78,
+    "2 Timothy": 87,
+    "Titus": 57,
+    "Philemon": 30,
+    "James": 91,
+    "2 Peter": 50,
+    "1 John": 80,
+    "2 John": 12,
+    "3 John": 12,
+    "Jude": 22,
+    "Revelation": 332,
+    "1 Chronicles": 281,
+    "1 Kings": 209,
+    "1 Samuel": 306,
+    "2 Chronicles": 344,
+    "2 Kings": 258,
+    "Joshua": 238,
+    "Judges": 276,
+    "Exodus": 407,
+    "Numbers": 243,
+    "Deuteronomy": 329,
+    "Ruth": 67,
+    "2 Samuel": 195,
+    "Esther": 108,
+    "Leviticus": 403,
+    "Ezra": 137,
+    "Nehemiah": 180,
+    "Job": 353,
+    "Isaiah": 607,
+    "Jeremiah": 494,
+    "Proverbs": 189,
+    "Ecclesiastes": 113,
+    "Haggai": 31,
+    "Micah": 73,
+    "Lamentations": 88,
+    "Joel": 39,
+    "Malachi": 48,
+    "Zephaniah": 55,
+    "Psalms": 668,
+    "Song of Solomon": 66,
+    "Habakkuk": 45,
+    "Hosea": 116,
+    "Jonah": 31,
+    "Genesis": 463,
+    "Daniel": 130,
+    "Ezekiel": 321,
+    "Amos": 78,
+    "Obadiah": 19,
+    "Nahum": 34,
+    "Zechariah": 98
+  },
+  "byDifficulty": {
+    "medium": 8524,
+    "easy": 2675,
+    "hard": 1691
+  },
+  "byType": {
+    "multiple_choice": 4635,
+    "true_false": 1392,
+    "fill_blank": 1557,
+    "pair": 5306
+  },
+  "failedProductionImports": 0,
+  "importedItems": 0,
+  "itemsReadyForExport": 12480,
+  "duplicateReviewRequired": [],
+  "reviewFiles": [
+    "reviews-1-chronicles-041.json",
+    "reviews-1-corinthians-014.json",
+    "reviews-1-kings-042.json",
+    "reviews-1-peter-021.json",
+    "reviews-1-samuel-033.json",
+    "reviews-1-thessalonians-033.json",
+    "reviews-2-chronicles-054.json",
+    "reviews-2-corinthians-054.json",
+    "reviews-2-kings-039.json",
+    "reviews-2-samuel-038.json",
+    "reviews-2cor-gal-eph-040.json",
+    "reviews-acts-013.json",
+    "reviews-acts-037.json",
+    "reviews-acts-050.json",
+    "reviews-chronicles-007.json",
+    "reviews-chronicles-016.json",
+    "reviews-chronicles-037.json",
+    "reviews-colossians-025.json",
+    "reviews-context-052.json",
+    "reviews-context-053.json",
+    "reviews-context-054.json",
+    "reviews-coordinator-nt-pairs.json",
+    "reviews-coordinator-ot-late.json",
+    "reviews-coordinator.json",
+    "reviews-corinthians-034.json",
+    "reviews-daniel-022.json",
+    "reviews-deuteronomy-038.json",
+    "reviews-ecclesiastes-016.json",
+    "reviews-exodus-015.json",
+    "reviews-exodus-042.json",
+    "reviews-ezekiel-021.json",
+    "reviews-ezekiel-037.json",
+    "reviews-ezra-020.json",
+    "reviews-final-qa.json",
+    "reviews-gal-eph-col-043.json",
+    "reviews-genesis-009.json",
+    "reviews-genesis-047.json",
+    "reviews-genesis-revised.json",
+    "reviews-gospel-pairs-review.json",
+    "reviews-hebrews-022.json",
+    "reviews-history-031.json",
+    "reviews-history-033.json",
+    "reviews-history-034.json",
+    "reviews-hosea-039.json",
+    "reviews-infrastructure-ot.json",
+    "reviews-infrastructure.json",
+    "reviews-isaiah-015.json",
+    "reviews-isaiah-049.json",
+    "reviews-jeremiah-016.json",
+    "reviews-jeremiah-041.json",
+    "reviews-job-010.json",
+    "reviews-job-045.json",
+    "reviews-john-013.json",
+    "reviews-joshua-judges-011.json",
+    "reviews-joshua-pairs-012.json",
+    "reviews-judges-051.json",
+    "reviews-lamentations-018.json",
+    "reviews-lamentations-029.json",
+    "reviews-law-010.json",
+    "reviews-letters-026.json",
+    "reviews-letters-033.json",
+    "reviews-letters-040.json",
+    "reviews-letters-pairs-004.json",
+    "reviews-leviticus-017.json",
+    "reviews-luke-012.json",
+    "reviews-luke-043.json",
+    "reviews-mark-020.json",
+    "reviews-mark-053.json",
+    "reviews-matthew-034.json",
+    "reviews-matthew-039.json",
+    "reviews-matthew-051.json",
+    "reviews-micah-027.json",
+    "reviews-minor-prophets-028.json",
+    "reviews-nehemiah-019.json",
+    "reviews-nt-acts-review.json",
+    "reviews-nt-gospels-003.json",
+    "reviews-nt-history.json",
+    "reviews-nt-letters-003.json",
+    "reviews-nt-letters-004.json",
+    "reviews-nt-letters-005.json",
+    "reviews-nt-letters-pairs-041.json",
+    "reviews-nt-letters-review.json",
+    "reviews-numbers-017.json",
+    "reviews-numbers-035.json",
+    "reviews-numbers-046.json",
+    "reviews-ot-law-history-review.json",
+    "reviews-ot-minor-prophets-005.json",
+    "reviews-ot-reviewer.json",
+    "reviews-ot-wisdom-review.json",
+    "reviews-pair-places-review.json",
+    "reviews-pairs-kings-014.json",
+    "reviews-pairs-places-006.json",
+    "reviews-pastoral-hebrews-044.json",
+    "reviews-philippians-023.json",
+    "reviews-prophets-pairs-008.json",
+    "reviews-prophets-pairs-review.json",
+    "reviews-prophets-quiz-003.json",
+    "reviews-proverbs-020.json",
+    "reviews-proverbs-026.json",
+    "reviews-proverbs-029.json",
+    "reviews-psalms-008.json",
+    "reviews-psalms-012.json",
+    "reviews-psalms-036.json",
+    "reviews-psalms-044.json",
+    "reviews-restoration-006.json",
+    "reviews-revelation-052.json",
+    "reviews-revelation-pairs-005.json",
+    "reviews-romans-045.json",
+    "reviews-ruth-esther-019.json",
+    "reviews-samuel-004.json",
+    "reviews-samuel-030.json",
+    "reviews-samuel-032.json",
+    "reviews-samuel-036.json",
+    "reviews-song-048.json",
+    "reviews-zechariah-023.json",
+    "reviews-zechariah-024.json",
+    "reviews-zephaniah-053.json"
+  ],
+  "batches": [
+    {
+      "batchId": "nt-nt-1-corinthians-014",
+      "file": "nt/nt-1-corinthians-014.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "First Corinthians"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 210,
+      "approved": 210,
+      "rejected": 40,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-1-peter-021",
+      "file": "nt/nt-1-peter-021.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "First Peter"
+      ],
+      "expected": null,
+      "generated": 57,
+      "active": 48,
+      "approved": 48,
+      "rejected": 9,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-1-thessalonians-033",
+      "file": "nt/nt-1-thessalonians-033.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "1 Thessalonians"
+      ],
+      "expected": null,
+      "generated": 20,
+      "active": 20,
+      "approved": 20,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-2-corinthians-054",
+      "file": "nt/nt-2-corinthians-054.json",
+      "owner": "new-testament-writer",
+      "categories": [
+        "2 Corinthians"
+      ],
+      "expected": 30,
+      "generated": 30,
+      "active": 30,
+      "approved": 30,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-acts-037",
+      "file": "nt/nt-acts-037.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Acts"
+      ],
+      "expected": null,
+      "generated": 81,
+      "active": 81,
+      "approved": 81,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-gal-eph-col-043",
+      "file": "nt/nt-gal-eph-col-043.json",
+      "owner": "new-testament-writer",
+      "categories": [
+        "Christian teaching"
+      ],
+      "expected": 100,
+      "generated": 69,
+      "active": 69,
+      "approved": 69,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-gospel-acts-002",
+      "file": "nt/nt-gospel-acts-002.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Early church and journeys",
+        "Gospel teachings and events"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 213,
+      "approved": 213,
+      "rejected": 37,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-gospels-003",
+      "file": "nt/nt-gospels-003.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel accounts"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 205,
+      "approved": 205,
+      "rejected": 45,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-hebrews-022",
+      "file": "nt/nt-hebrews-022.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Hebrews"
+      ],
+      "expected": null,
+      "generated": 130,
+      "active": 115,
+      "approved": 115,
+      "rejected": 15,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-john-013",
+      "file": "nt/nt-john-013.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel of John"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 241,
+      "approved": 241,
+      "rejected": 9,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-letters-002",
+      "file": "nt/nt-letters-002.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "General letters",
+        "Pauline letters"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 234,
+      "approved": 234,
+      "rejected": 16,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-letters-003",
+      "file": "nt/nt-letters-003.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Pauline letters"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 214,
+      "approved": 214,
+      "rejected": 36,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-letters-004",
+      "file": "nt/nt-letters-004.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "New Testament letters",
+        "Revelation"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 209,
+      "approved": 209,
+      "rejected": 41,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-letters-005",
+      "file": "nt/nt-letters-005.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "New Testament letters"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 194,
+      "approved": 194,
+      "rejected": 56,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-luke-012",
+      "file": "nt/nt-luke-012.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel of Luke"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 244,
+      "approved": 244,
+      "rejected": 6,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-mark-020",
+      "file": "nt/nt-mark-020.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel of Mark"
+      ],
+      "expected": null,
+      "generated": 194,
+      "active": 111,
+      "approved": 111,
+      "rejected": 83,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-mark-053",
+      "file": "nt/nt-mark-053.json",
+      "owner": "new-testament-writer",
+      "categories": [
+        "Mark"
+      ],
+      "expected": 39,
+      "generated": 38,
+      "active": 38,
+      "approved": 38,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-matthew-034",
+      "file": "nt/nt-matthew-034.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Matthew"
+      ],
+      "expected": null,
+      "generated": 23,
+      "active": 23,
+      "approved": 23,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-matthew-039",
+      "file": "nt/nt-matthew-039.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Matthew"
+      ],
+      "expected": null,
+      "generated": 83,
+      "active": 83,
+      "approved": 83,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-matthew-051",
+      "file": "nt/nt-matthew-051.json",
+      "owner": "new-testament-writer",
+      "categories": [
+        "Matthew"
+      ],
+      "expected": 92,
+      "generated": 92,
+      "active": 68,
+      "approved": 68,
+      "rejected": 24,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-pair-batch1",
+      "file": "nt/nt-pair-batch1.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 33,
+      "active": 33,
+      "approved": 33,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-pair-batch2",
+      "file": "nt/nt-pair-batch2.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Early church",
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 37,
+      "active": 37,
+      "approved": 37,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-pair-batch3",
+      "file": "nt/nt-pair-batch3.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching",
+        "Early church"
+      ],
+      "expected": null,
+      "generated": 28,
+      "active": 28,
+      "approved": 28,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-pair-batch4",
+      "file": "nt/nt-pair-batch4.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 38,
+      "active": 38,
+      "approved": 38,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-pair-batch5",
+      "file": "nt/nt-pair-batch5.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 37,
+      "active": 37,
+      "approved": 37,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-pair-batch6",
+      "file": "nt/nt-pair-batch6.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Early church",
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 40,
+      "active": 40,
+      "approved": 40,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-pair-batch7",
+      "file": "nt/nt-pair-batch7.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching",
+        "Early church"
+      ],
+      "expected": null,
+      "generated": 36,
+      "active": 36,
+      "approved": 36,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-philippians-023",
+      "file": "nt/nt-philippians-023.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Philippians"
+      ],
+      "expected": null,
+      "generated": 54,
+      "active": 49,
+      "approved": 49,
+      "rejected": 5,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-quiz-batch1",
+      "file": "nt/nt-quiz-batch1.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 32,
+      "active": 32,
+      "approved": 32,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-quiz-batch2",
+      "file": "nt/nt-quiz-batch2.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching",
+        "Early church",
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 35,
+      "active": 35,
+      "approved": 35,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-quiz-batch3",
+      "file": "nt/nt-quiz-batch3.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching",
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 38,
+      "active": 38,
+      "approved": 38,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-quiz-batch4",
+      "file": "nt/nt-quiz-batch4.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 18,
+      "active": 18,
+      "approved": 18,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-quiz-batch5",
+      "file": "nt/nt-quiz-batch5.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Early church",
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 32,
+      "active": 32,
+      "approved": 32,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-quiz-batch6",
+      "file": "nt/nt-quiz-batch6.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching",
+        "Early church"
+      ],
+      "expected": null,
+      "generated": 38,
+      "active": 38,
+      "approved": 38,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-quiz-batch7",
+      "file": "nt/nt-quiz-batch7.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching"
+      ],
+      "expected": null,
+      "generated": 12,
+      "active": 12,
+      "approved": 12,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-quiz-batch8",
+      "file": "nt/nt-quiz-batch8.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching",
+        "Early church",
+        "Gospel narratives"
+      ],
+      "expected": null,
+      "generated": 16,
+      "active": 16,
+      "approved": 16,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-revelation-052",
+      "file": "nt/nt-revelation-052.json",
+      "owner": "new-testament-writer",
+      "categories": [
+        "Revelation"
+      ],
+      "expected": 59,
+      "generated": 59,
+      "active": 37,
+      "approved": 37,
+      "rejected": 22,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "nt-nt-romans-045",
+      "file": "nt/nt-romans-045.json",
+      "owner": "new-testament-writer",
+      "categories": [
+        "Christian teaching"
+      ],
+      "expected": 105,
+      "generated": 104,
+      "active": 104,
+      "approved": 104,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-1-chronicles-041",
+      "file": "ot/ot-1-chronicles-041.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "1 Chronicles"
+      ],
+      "expected": null,
+      "generated": 53,
+      "active": 53,
+      "approved": 53,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-1-kings-042",
+      "file": "ot/ot-1-kings-042.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "1 Kings"
+      ],
+      "expected": null,
+      "generated": 27,
+      "active": 27,
+      "approved": 27,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-1-samuel-033",
+      "file": "ot/ot-1-samuel-033.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "1 Samuel"
+      ],
+      "expected": null,
+      "generated": 55,
+      "active": 55,
+      "approved": 55,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-2-chronicles-054",
+      "file": "ot/ot-2-chronicles-054.json",
+      "owner": "old-testament-writer",
+      "categories": [
+        "History"
+      ],
+      "expected": 29,
+      "generated": 29,
+      "active": 29,
+      "approved": 29,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-2-kings-039",
+      "file": "ot/ot-2-kings-039.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "2 Kings"
+      ],
+      "expected": null,
+      "generated": 75,
+      "active": 75,
+      "approved": 75,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch1",
+      "file": "ot/ot-batch1.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Covenant instruction",
+        "David and Saul",
+        "David’s reign",
+        "Elisha’s ministry",
+        "Esther and Mordecai",
+        "Jericho and the spies",
+        "Judah’s kings",
+        "Judges and deliverance",
+        "Ruth and Boaz",
+        "Solomon and the prophets",
+        "Wilderness and leadership",
+        "Wilderness journeys"
+      ],
+      "expected": null,
+      "generated": 61,
+      "active": 61,
+      "approved": 61,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch10",
+      "file": "ot/ot-batch10.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Entering the land",
+        "Israel asks for a king",
+        "Moses and the covenant",
+        "Samson’s beginnings",
+        "Solomon’s reign",
+        "Temple preparations",
+        "Wilderness journeys",
+        "Worship and atonement"
+      ],
+      "expected": null,
+      "generated": 22,
+      "active": 22,
+      "approved": 22,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch11",
+      "file": "ot/ot-batch11.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "David’s anointing",
+        "David’s reign",
+        "Elisha’s ministry",
+        "Esther and Mordecai",
+        "Rebuilding Jerusalem",
+        "Return from exile",
+        "Wisdom and suffering"
+      ],
+      "expected": null,
+      "generated": 23,
+      "active": 23,
+      "approved": 23,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch12",
+      "file": "ot/ot-batch12.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophetic messages",
+        "Wisdom and poetry"
+      ],
+      "expected": null,
+      "generated": 21,
+      "active": 21,
+      "approved": 21,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch13",
+      "file": "ot/ot-batch13.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Poetry of lament",
+        "Prophetic messages"
+      ],
+      "expected": null,
+      "generated": 13,
+      "active": 13,
+      "approved": 13,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch14",
+      "file": "ot/ot-batch14.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Covenant at Shechem",
+        "Nazirite vow and blessing",
+        "Prophetic hope",
+        "Sabbath and jubilee",
+        "Samson’s beginnings"
+      ],
+      "expected": null,
+      "generated": 15,
+      "active": 15,
+      "approved": 15,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch15",
+      "file": "ot/ot-batch15.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Covenant at Sinai",
+        "Exile and return",
+        "Prophetic instruction",
+        "Rebuilding Jerusalem",
+        "Return from exile",
+        "Worship calendar"
+      ],
+      "expected": null,
+      "generated": 21,
+      "active": 21,
+      "approved": 21,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch16",
+      "file": "ot/ot-batch16.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophetic messages",
+        "Wisdom and poetry"
+      ],
+      "expected": null,
+      "generated": 27,
+      "active": 27,
+      "approved": 27,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch17",
+      "file": "ot/ot-batch17.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Abraham’s visitors",
+        "Covenant instruction",
+        "Ruth and Boaz",
+        "Tabernacle craftsmanship",
+        "Wilderness journeys"
+      ],
+      "expected": null,
+      "generated": 27,
+      "active": 27,
+      "approved": 27,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch18",
+      "file": "ot/ot-batch18.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Covenant at Shechem",
+        "Joseph in Egypt",
+        "Prophetic hope",
+        "Prophetic instruction",
+        "Ruth and Boaz",
+        "Solomon’s reign",
+        "Wilderness leadership",
+        "Wisdom and suffering"
+      ],
+      "expected": null,
+      "generated": 26,
+      "active": 26,
+      "approved": 26,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch2",
+      "file": "ot/ot-batch2.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Biblical narrative"
+      ],
+      "expected": null,
+      "generated": 50,
+      "active": 50,
+      "approved": 50,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch3",
+      "file": "ot/ot-batch3.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Entering the land",
+        "Holiness and justice",
+        "Judges and deliverance",
+        "Samuel and Saul",
+        "Solomon’s reign",
+        "Wilderness and provision",
+        "Wilderness journeys"
+      ],
+      "expected": null,
+      "generated": 26,
+      "active": 26,
+      "approved": 26,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch4",
+      "file": "ot/ot-batch4.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophetic visions and messages",
+        "Wisdom and poetry"
+      ],
+      "expected": null,
+      "generated": 35,
+      "active": 35,
+      "approved": 35,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch5",
+      "file": "ot/ot-batch5.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Patriarchs",
+        "Prophets and kings",
+        "Reform under Josiah",
+        "Tabernacle craftsmanship"
+      ],
+      "expected": null,
+      "generated": 22,
+      "active": 22,
+      "approved": 22,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch6",
+      "file": "ot/ot-batch6.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Ark and worship",
+        "Covenant instruction",
+        "Exile in Babylon",
+        "Return from exile",
+        "Wisdom and suffering"
+      ],
+      "expected": null,
+      "generated": 25,
+      "active": 25,
+      "approved": 25,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch7",
+      "file": "ot/ot-batch7.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gideon",
+        "Jericho",
+        "Jonathan and Saul",
+        "Reform under Josiah",
+        "Ruth and Naomi",
+        "Wilderness journeys"
+      ],
+      "expected": null,
+      "generated": 24,
+      "active": 24,
+      "approved": 24,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch8",
+      "file": "ot/ot-batch8.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "David and Nathan",
+        "Elijah’s ministry",
+        "Elisha’s ministry",
+        "Exile in Babylon",
+        "Jonah’s mission",
+        "Prophetic messages"
+      ],
+      "expected": null,
+      "generated": 24,
+      "active": 24,
+      "approved": 24,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-batch9",
+      "file": "ot/ot-batch9.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Joseph in Egypt",
+        "Kings of Israel and Judah",
+        "Moses and the covenant",
+        "Prophetic messages",
+        "Wilderness journeys"
+      ],
+      "expected": null,
+      "generated": 17,
+      "active": 17,
+      "approved": 17,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-chronicles-007",
+      "file": "ot/ot-chronicles-007.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Judah in Chronicles"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 164,
+      "approved": 164,
+      "rejected": 86,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-daniel-022",
+      "file": "ot/ot-daniel-022.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Daniel and exile"
+      ],
+      "expected": null,
+      "generated": 61,
+      "active": 48,
+      "approved": 48,
+      "rejected": 13,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-deuteronomy-038",
+      "file": "ot/ot-deuteronomy-038.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Deuteronomy"
+      ],
+      "expected": null,
+      "generated": 100,
+      "active": 100,
+      "approved": 100,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-exodus-042",
+      "file": "ot/ot-exodus-042.json",
+      "owner": "old-testament-writer",
+      "categories": [
+        "Law"
+      ],
+      "expected": 112,
+      "generated": 98,
+      "active": 98,
+      "approved": 98,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-ezekiel-037",
+      "file": "ot/ot-ezekiel-037.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Ezekiel"
+      ],
+      "expected": null,
+      "generated": 63,
+      "active": 63,
+      "approved": 63,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-genesis-009-revised",
+      "file": "ot/ot-genesis-009-revised.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Patriarchs and origins"
+      ],
+      "expected": null,
+      "generated": 57,
+      "active": 57,
+      "approved": 57,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-genesis-009",
+      "file": "ot/ot-genesis-009.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Patriarchs and origins"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 168,
+      "approved": 168,
+      "rejected": 82,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-genesis-047",
+      "file": "ot/ot-genesis-047.json",
+      "owner": "old-testament-writer",
+      "categories": [
+        "History"
+      ],
+      "expected": 110,
+      "generated": 110,
+      "active": 107,
+      "approved": 107,
+      "rejected": 3,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-isaiah-015",
+      "file": "ot/ot-isaiah-015.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Isaiah"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 225,
+      "approved": 225,
+      "rejected": 25,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-isaiah-049",
+      "file": "ot/ot-isaiah-049.json",
+      "owner": "old-testament-writer",
+      "categories": [
+        "Prophecy"
+      ],
+      "expected": 89,
+      "generated": 89,
+      "active": 65,
+      "approved": 65,
+      "rejected": 24,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-jeremiah-016",
+      "file": "ot/ot-jeremiah-016.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Jeremiah"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 231,
+      "approved": 231,
+      "rejected": 19,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-job-010",
+      "file": "ot/ot-job-010.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Job"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 220,
+      "approved": 220,
+      "rejected": 30,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-job-045",
+      "file": "ot/ot-job-045.json",
+      "owner": "coordinator",
+      "categories": [
+        "Job"
+      ],
+      "expected": 50,
+      "generated": 50,
+      "active": 30,
+      "approved": 30,
+      "rejected": 20,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-joshua-judges-011",
+      "file": "ot/ot-joshua-judges-011.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Israel in the land"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 209,
+      "approved": 209,
+      "rejected": 41,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-judges-051",
+      "file": "ot/ot-judges-051.json",
+      "owner": "old-testament-writer",
+      "categories": [
+        "History"
+      ],
+      "expected": 58,
+      "generated": 58,
+      "active": 52,
+      "approved": 52,
+      "rejected": 6,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-lamentations-018",
+      "file": "ot/ot-lamentations-018.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Lamentations"
+      ],
+      "expected": null,
+      "generated": 59,
+      "active": 49,
+      "approved": 49,
+      "rejected": 10,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-lamentations-029",
+      "file": "ot/ot-lamentations-029.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Lamentations"
+      ],
+      "expected": null,
+      "generated": 27,
+      "active": 27,
+      "approved": 27,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-law-history-002",
+      "file": "ot/ot-law-history-002.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "History and leadership",
+        "Law and covenant"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 202,
+      "approved": 202,
+      "rejected": 48,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-leviticus-017",
+      "file": "ot/ot-leviticus-017.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Leviticus"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 228,
+      "approved": 228,
+      "rejected": 22,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-minor-prophets-005",
+      "file": "ot/ot-minor-prophets-005.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Minor Prophets"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 207,
+      "approved": 207,
+      "rejected": 43,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-minor-prophets-028",
+      "file": "ot/ot-minor-prophets-028.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Minor prophets"
+      ],
+      "expected": null,
+      "generated": 31,
+      "active": 31,
+      "approved": 31,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-numbers-017",
+      "file": "ot/ot-numbers-017.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Numbers"
+      ],
+      "expected": null,
+      "generated": 92,
+      "active": 84,
+      "approved": 84,
+      "rejected": 8,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-prophets-003",
+      "file": "ot/ot-prophets-003.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophets"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 199,
+      "approved": 199,
+      "rejected": 51,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-proverbs-026",
+      "file": "ot/ot-proverbs-026.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Proverbs and wisdom"
+      ],
+      "expected": null,
+      "generated": 50,
+      "active": 18,
+      "approved": 18,
+      "rejected": 32,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-proverbs-029",
+      "file": "ot/ot-proverbs-029.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Proverbs and wisdom"
+      ],
+      "expected": null,
+      "generated": 31,
+      "active": 9,
+      "approved": 9,
+      "rejected": 22,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-psalms-008",
+      "file": "ot/ot-psalms-008.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Psalms"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 240,
+      "approved": 240,
+      "rejected": 10,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-psalms-012",
+      "file": "ot/ot-psalms-012.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Psalms"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 231,
+      "approved": 231,
+      "rejected": 19,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-restoration-006",
+      "file": "ot/ot-restoration-006.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Return and restoration"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 195,
+      "approved": 195,
+      "rejected": 55,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-samuel-004",
+      "file": "ot/ot-samuel-004.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Samuel narrative"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 228,
+      "approved": 228,
+      "rejected": 22,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-samuel-032",
+      "file": "ot/ot-samuel-032.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "David narrative"
+      ],
+      "expected": null,
+      "generated": 29,
+      "active": 14,
+      "approved": 14,
+      "rejected": 15,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-samuel-036",
+      "file": "ot/ot-samuel-036.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "David narrative"
+      ],
+      "expected": null,
+      "generated": 17,
+      "active": 3,
+      "approved": 3,
+      "rejected": 14,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-wisdom-002",
+      "file": "ot/ot-wisdom-002.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Poetry",
+        "Wisdom"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 184,
+      "approved": 184,
+      "rejected": 66,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "ot-ot-zephaniah-053",
+      "file": "ot/ot-zephaniah-053.json",
+      "owner": "old-testament-writer",
+      "categories": [
+        "Prophecy"
+      ],
+      "expected": 10,
+      "generated": 9,
+      "active": 9,
+      "approved": 9,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-2-samuel-038",
+      "file": "pairs/pairs-2-samuel-038.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Israelite history"
+      ],
+      "expected": null,
+      "generated": 53,
+      "active": 41,
+      "approved": 41,
+      "rejected": 12,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-2cor-gal-eph-040",
+      "file": "pairs/pairs-2cor-gal-eph-040.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Apostolic letters"
+      ],
+      "expected": null,
+      "generated": 120,
+      "active": 112,
+      "approved": 112,
+      "rejected": 8,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-acts-013",
+      "file": "pairs/pairs-acts-013.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Acts and the early church"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 204,
+      "approved": 204,
+      "rejected": 46,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-acts-050",
+      "file": "pairs/pairs-acts-050.json",
+      "owner": "match-pairs-writer",
+      "categories": [
+        "Acts and the early church"
+      ],
+      "expected": 100,
+      "generated": 98,
+      "active": 98,
+      "approved": 98,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-chronicles-016",
+      "file": "pairs/pairs-chronicles-016.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Chronicles and temple service"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 193,
+      "approved": 193,
+      "rejected": 57,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-chronicles-037",
+      "file": "pairs/pairs-chronicles-037.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Biblical history"
+      ],
+      "expected": null,
+      "generated": 96,
+      "active": 96,
+      "approved": 96,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-colossians-025",
+      "file": "pairs/pairs-colossians-025.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Colossians and Christian living"
+      ],
+      "expected": null,
+      "generated": 46,
+      "active": 15,
+      "approved": 15,
+      "rejected": 31,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-context-052",
+      "file": "pairs/pairs-context-052.json",
+      "owner": "old-testament-writer",
+      "categories": [
+        "Biblical narratives"
+      ],
+      "expected": 60,
+      "generated": 59,
+      "active": 59,
+      "approved": 59,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-context-053",
+      "file": "pairs/pairs-context-053.json",
+      "owner": "match-pairs-writer",
+      "categories": [
+        "Letters of the early church",
+        "Prophets and lament"
+      ],
+      "expected": 39,
+      "generated": 37,
+      "active": 37,
+      "approved": 37,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-context-054",
+      "file": "pairs/pairs-context-054.json",
+      "owner": "match-pairs-writer",
+      "categories": [
+        "Prophets and lament"
+      ],
+      "expected": 34,
+      "generated": 33,
+      "active": 33,
+      "approved": 33,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-corinthians-034",
+      "file": "pairs/pairs-corinthians-034.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Apostolic letters"
+      ],
+      "expected": null,
+      "generated": 24,
+      "active": 16,
+      "approved": 16,
+      "rejected": 8,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-ecclesiastes-016",
+      "file": "pairs/pairs-ecclesiastes-016.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Wisdom and reflection"
+      ],
+      "expected": null,
+      "generated": 60,
+      "active": 57,
+      "approved": 57,
+      "rejected": 3,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-exodus-015",
+      "file": "pairs/pairs-exodus-015.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Exodus and the wilderness"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 215,
+      "approved": 215,
+      "rejected": 35,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-ezekiel-021",
+      "file": "pairs/pairs-ezekiel-021.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Ezekiel and restoration"
+      ],
+      "expected": null,
+      "generated": 83,
+      "active": 82,
+      "approved": 82,
+      "rejected": 1,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-ezra-020",
+      "file": "pairs/pairs-ezra-020.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Restoration"
+      ],
+      "expected": null,
+      "generated": 73,
+      "active": 21,
+      "approved": 21,
+      "rejected": 52,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-gospels-003",
+      "file": "pairs/pairs-gospels-003.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Gospel teaching and events"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 138,
+      "approved": 138,
+      "rejected": 112,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-history-001",
+      "file": "pairs/pairs-history-001.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Israelite history"
+      ],
+      "expected": null,
+      "generated": 26,
+      "active": 25,
+      "approved": 25,
+      "rejected": 1,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-history-002",
+      "file": "pairs/pairs-history-002.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Israelite history"
+      ],
+      "expected": null,
+      "generated": 29,
+      "active": 29,
+      "approved": 29,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-history-003",
+      "file": "pairs/pairs-history-003.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Israelite history"
+      ],
+      "expected": null,
+      "generated": 21,
+      "active": 21,
+      "approved": 21,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-history-004",
+      "file": "pairs/pairs-history-004.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Israelite history"
+      ],
+      "expected": null,
+      "generated": 13,
+      "active": 13,
+      "approved": 13,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-history-031",
+      "file": "pairs/pairs-history-031.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Biblical history"
+      ],
+      "expected": null,
+      "generated": 50,
+      "active": 50,
+      "approved": 50,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-history-033",
+      "file": "pairs/pairs-history-033.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Biblical history"
+      ],
+      "expected": null,
+      "generated": 61,
+      "active": 61,
+      "approved": 61,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-history-034",
+      "file": "pairs/pairs-history-034.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Biblical literature"
+      ],
+      "expected": null,
+      "generated": 44,
+      "active": 44,
+      "approved": 44,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-hosea-039",
+      "file": "pairs/pairs-hosea-039.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophets"
+      ],
+      "expected": null,
+      "generated": 47,
+      "active": 38,
+      "approved": 38,
+      "rejected": 9,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-jeremiah-041",
+      "file": "pairs/pairs-jeremiah-041.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophets"
+      ],
+      "expected": null,
+      "generated": 131,
+      "active": 122,
+      "approved": 122,
+      "rejected": 9,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-judges-012",
+      "file": "pairs/pairs-judges-012.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Israel in the land"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 189,
+      "approved": 189,
+      "rejected": 61,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-kings-014",
+      "file": "pairs/pairs-kings-014.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Kings of Israel and Judah"
+      ],
+      "expected": null,
+      "generated": 252,
+      "active": 168,
+      "approved": 168,
+      "rejected": 84,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-law-010",
+      "file": "pairs/pairs-law-010.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Law and covenant"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 248,
+      "approved": 248,
+      "rejected": 2,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-letters-004",
+      "file": "pairs/pairs-letters-004.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "New Testament letters"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 184,
+      "approved": 184,
+      "rejected": 66,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-letters-026",
+      "file": "pairs/pairs-letters-026.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "New Testament letters"
+      ],
+      "expected": null,
+      "generated": 59,
+      "active": 57,
+      "approved": 57,
+      "rejected": 2,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-letters-033",
+      "file": "pairs/pairs-letters-033.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Apostolic letters"
+      ],
+      "expected": null,
+      "generated": 26,
+      "active": 11,
+      "approved": 11,
+      "rejected": 15,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-letters-040",
+      "file": "pairs/pairs-letters-040.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching"
+      ],
+      "expected": null,
+      "generated": 101,
+      "active": 101,
+      "approved": 101,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-luke-043",
+      "file": "pairs/pairs-luke-043.json",
+      "owner": "coordinator",
+      "categories": [
+        "Gospel of Luke"
+      ],
+      "expected": 61,
+      "generated": 61,
+      "active": 19,
+      "approved": 19,
+      "rejected": 42,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-micah-027",
+      "file": "pairs/pairs-micah-027.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Micah and justice"
+      ],
+      "expected": null,
+      "generated": 38,
+      "active": 20,
+      "approved": 20,
+      "rejected": 18,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-nehemiah-019",
+      "file": "pairs/pairs-nehemiah-019.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Restoration"
+      ],
+      "expected": null,
+      "generated": 69,
+      "active": 58,
+      "approved": 58,
+      "rejected": 11,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-nt-letters-041",
+      "file": "pairs/pairs-nt-letters-041.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Christian teaching"
+      ],
+      "expected": null,
+      "generated": 109,
+      "active": 109,
+      "approved": 109,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-numbers-035",
+      "file": "pairs/pairs-numbers-035.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Wilderness camp and service"
+      ],
+      "expected": null,
+      "generated": 30,
+      "active": 28,
+      "approved": 28,
+      "rejected": 2,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-numbers-046",
+      "file": "pairs/pairs-numbers-046.json",
+      "owner": "coordinator",
+      "categories": [
+        "Numbers"
+      ],
+      "expected": 40,
+      "generated": 40,
+      "active": 26,
+      "approved": 26,
+      "rejected": 14,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-pastoral-hebrews-044",
+      "file": "pairs/pairs-pastoral-hebrews-044.json",
+      "owner": "match-pairs-writer",
+      "categories": [
+        "Christian teaching"
+      ],
+      "expected": 122,
+      "generated": 104,
+      "active": 104,
+      "approved": 104,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-places-002",
+      "file": "pairs/pairs-places-002.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Objects and biblical context",
+        "Parables and teachings",
+        "Places and events"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 243,
+      "approved": 243,
+      "rejected": 7,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-places-006",
+      "file": "pairs/pairs-places-006.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Places and events"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 214,
+      "approved": 214,
+      "rejected": 36,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-prophets-001",
+      "file": "pairs/pairs-prophets-001.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophetic passages"
+      ],
+      "expected": null,
+      "generated": 101,
+      "active": 101,
+      "approved": 101,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-prophets-003",
+      "file": "pairs/pairs-prophets-003.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophetic passages"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 240,
+      "approved": 240,
+      "rejected": 10,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-prophets-008",
+      "file": "pairs/pairs-prophets-008.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Prophetic passages"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 244,
+      "approved": 244,
+      "rejected": 6,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-proverbs-020",
+      "file": "pairs/pairs-proverbs-020.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Proverbs and wisdom"
+      ],
+      "expected": null,
+      "generated": 99,
+      "active": 98,
+      "approved": 98,
+      "rejected": 1,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-psalms-036",
+      "file": "pairs/pairs-psalms-036.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Biblical poetry"
+      ],
+      "expected": null,
+      "generated": 94,
+      "active": 94,
+      "approved": 94,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-psalms-044",
+      "file": "pairs/pairs-psalms-044.json",
+      "owner": "coordinator",
+      "categories": [
+        "Psalms"
+      ],
+      "expected": 67,
+      "generated": 67,
+      "active": 50,
+      "approved": 50,
+      "rejected": 17,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-revelation-005",
+      "file": "pairs/pairs-revelation-005.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Revelation"
+      ],
+      "expected": null,
+      "generated": 250,
+      "active": 234,
+      "approved": 234,
+      "rejected": 16,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-ruth-esther-019",
+      "file": "pairs/pairs-ruth-esther-019.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Esther and Jewish deliverance",
+        "Ruth and family loyalty"
+      ],
+      "expected": null,
+      "generated": 52,
+      "active": 51,
+      "approved": 51,
+      "rejected": 1,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-samuel-030",
+      "file": "pairs/pairs-samuel-030.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "David and Israel"
+      ],
+      "expected": null,
+      "generated": 42,
+      "active": 13,
+      "approved": 13,
+      "rejected": 29,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-song-048",
+      "file": "pairs/pairs-song-048.json",
+      "owner": "coordinator",
+      "categories": [
+        "Poetic imagery"
+      ],
+      "expected": 29,
+      "generated": 29,
+      "active": 26,
+      "approved": 26,
+      "rejected": 3,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-zechariah-023",
+      "file": "pairs/pairs-zechariah-023.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Zechariah and restoration"
+      ],
+      "expected": null,
+      "generated": 41,
+      "active": 33,
+      "approved": 33,
+      "rejected": 8,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "pairs-pairs-zechariah-024",
+      "file": "pairs/pairs-zechariah-024.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Zechariah and restoration"
+      ],
+      "expected": null,
+      "generated": 29,
+      "active": 24,
+      "approved": 24,
+      "rejected": 5,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "quiz-ezekiel-daniel-001",
+      "file": "quiz/ezekiel-daniel-001.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Daniel in Babylon and the visions",
+        "Ezekiel’s visions and signs"
+      ],
+      "expected": null,
+      "generated": 65,
+      "active": 59,
+      "approved": 59,
+      "rejected": 6,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    },
+    {
+      "batchId": "quiz-ot-restored-001",
+      "file": "quiz/ot-restored-001.json",
+      "owner": "historical-content-team",
+      "categories": [
+        "Solomon’s reign"
+      ],
+      "expected": null,
+      "generated": 1,
+      "active": 1,
+      "approved": 1,
+      "rejected": 0,
+      "pending": 0,
+      "status": "Approved",
+      "imported": 0
+    }
+  ],
+  "notes": [
+    "Counts cover new content only.",
+    "No production import has been run.",
+    "Fact IDs require editorial review for semantic equivalence."
+  ]
+}

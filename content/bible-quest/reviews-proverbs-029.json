@@ -1,0 +1,80 @@
+[
+  {
+    "id": "quiz-proverbs-029-7bdb9fba9f2604a0",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:6: The verse distinguishes fear of the LORD as the motive for departing from evil from mercy and truth in the preceding clause.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-029-db452ceba15b8c2a",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:19: The proverb contrasts lowliness with the poor and sharing plunder with the proud. The options are competing social descriptions.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-029-8266201a221d8a45",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:21: Pleasant lips promote instruction. Peace is a plausible effect of pleasant speech, but the verse names instruction.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-proverbs-026-918a1de73f228829"
+    ]
+  },
+  {
+    "id": "quiz-proverbs-029-91c25d451e67215b",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 16:32: The first clause ranks slowness to anger above might; the second compares self-rule with taking a city.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-proverbs-020-089a85af0f464214"
+    ]
+  },
+  {
+    "id": "quiz-proverbs-029-703fbbca464c0022",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 18:2: The fool delights in revealing his own opinion, contrasted with understanding. The options all describe things one might reveal.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-proverbs-020-88fd51fa2671fb0d"
+    ]
+  },
+  {
+    "id": "quiz-proverbs-029-2dec3279f9a3476f",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 18:12: Humility comes before honor, while pride comes before destruction. Wisdom, counsel and diligence are plausible virtues to distinguish.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-ot-proverbs-11-2-34916a981a"
+    ]
+  },
+  {
+    "id": "quiz-proverbs-029-31ed445d3c9826e5",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 20:22: The proverb counsels waiting for the LORD instead of repaying evil. Seeking counsel or a ruler's judgment are plausible alternative responses.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-029-ff67c440243544aa",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 22:1: The proverb values a good name above great riches. The other options are desirable things that make plausible comparisons.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-proverbs-029-99bc13a9f082b4d3",
+    "reviewer": "independent-proverbs-029-review",
+    "status": "approved",
+    "reason": "WEBP Proverbs 22:9: The generous person shares food with the poor. Counsel, a field and a garment are alternative forms of help that make the choice meaningful.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-proverbs-020-01eaa1347d07cda1"
+    ]
+  }
+]

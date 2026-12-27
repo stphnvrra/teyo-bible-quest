@@ -1,0 +1,1527 @@
+[
+  {
+    "item": {
+      "id": "pair-judges-9cfcac60c4b55c",
+      "factId": "judges-9cfcac60c4b55c",
+      "reference": "Joshua 4:21-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS04.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Joshua connected the memorial to both the Jordan crossing and the earlier drying of the Red Sea.",
+      "kind": "pair",
+      "left": "The children asking about the stones",
+      "right": "Were to hear about Israel’s dry crossing"
+    },
+    "review": {
+      "id": "pair-judges-9cfcac60c4b55c",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The memorial explanation repeats the existing question about the purpose of the Jordan stones.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The memorial explanation repeats the existing question about the purpose of the Jordan stones."
+  },
+  {
+    "item": {
+      "id": "pair-judges-389f6153612219",
+      "factId": "judges-389f6153612219",
+      "reference": "Joshua 6:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS06.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Joshua specified silver, gold and vessels of bronze and iron for the treasury.",
+      "kind": "pair",
+      "left": "The metals set apart at Jericho",
+      "right": "Went to the LORD’s treasury"
+    },
+    "review": {
+      "id": "pair-judges-389f6153612219",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The treasury disposition of the metals is already tested in the existing quiz bank.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The treasury disposition of the metals is already tested in the existing quiz bank."
+  },
+  {
+    "item": {
+      "id": "pair-judges-6eb94fa6ce3ddb",
+      "factId": "judges-6eb94fa6ce3ddb",
+      "reference": "Joshua 13:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage describes the region from the Shihor before Egypt to Ekron’s border.",
+      "kind": "pair",
+      "left": "The northern limit of the Philistine region described",
+      "right": "The border of Ekron"
+    },
+    "review": {
+      "id": "pair-judges-6eb94fa6ce3ddb",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-4a003f50f5a6da",
+      "factId": "judges-4a003f50f5a6da",
+      "reference": "Joshua 13:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The remaining territory includes Lebanon toward the sunrise and the area from Baal Gad to Hamath’s entrance.",
+      "kind": "pair",
+      "left": "The northern land description near Hermon",
+      "right": "Baal Gad to the entrance of Hamath"
+    },
+    "review": {
+      "id": "pair-judges-4a003f50f5a6da",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-3c7071107d1e7b",
+      "factId": "judges-3c7071107d1e7b",
+      "reference": "Joshua 13:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The eastern boundary description begins at Aroer on the Arnon and includes the plain of Medeba to Dibon.",
+      "kind": "pair",
+      "left": "The plain of Medeba in Reuben’s territory",
+      "right": "Extended to Dibon"
+    },
+    "review": {
+      "id": "pair-judges-3c7071107d1e7b",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-92b35d4b9ec054",
+      "factId": "judges-92b35d4b9ec054",
+      "reference": "Joshua 13:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list of Reuben’s towns includes Beth Peor, the slopes of Pisgah and Beth Jeshimoth.",
+      "kind": "pair",
+      "left": "Beth Peor in Reuben’s allotment",
+      "right": "Listed near the slopes of Pisgah"
+    },
+    "review": {
+      "id": "pair-judges-92b35d4b9ec054",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-c488e61757f276",
+      "factId": "judges-c488e61757f276",
+      "reference": "Joshua 13:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The valley list includes Beth Haram, Beth Nimrah, Succoth and Zaphon.",
+      "kind": "pair",
+      "left": "Succoth and Zaphon in the eastern allotments",
+      "right": "Listed among Gad’s valley towns"
+    },
+    "review": {
+      "id": "pair-judges-c488e61757f276",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-0d17b05d441da4",
+      "factId": "judges-0d17b05d441da4",
+      "reference": "Joshua 13:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage places half of Gilead and these former royal cities with half of Machir’s descendants.",
+      "kind": "pair",
+      "left": "Ashtaroth and Edrei in the allotment",
+      "right": "Assigned to the descendants of Machir"
+    },
+    "review": {
+      "id": "pair-judges-0d17b05d441da4",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-0931d2b28989cf",
+      "factId": "judges-0931d2b28989cf",
+      "reference": "Joshua 14:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS14.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The allotment was made by lot under the instruction given through Moses.",
+      "kind": "pair",
+      "left": "The leaders distributing the western inheritances",
+      "right": "Eleazar, Joshua and the heads of the fathers’ houses"
+    },
+    "review": {
+      "id": "pair-judges-0931d2b28989cf",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-872b4223746081",
+      "factId": "judges-872b4223746081",
+      "reference": "Joshua 15:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The description begins at the southern bay and follows a line through the wilderness region to the sea.",
+      "kind": "pair",
+      "left": "Judah’s southern border at the Salt Sea",
+      "right": "Ran toward the brook of Egypt and the sea"
+    },
+    "review": {
+      "id": "pair-judges-872b4223746081",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-c2e89e4ff6ac1e",
+      "factId": "judges-c2e89e4ff6ac1e",
+      "reference": "Joshua 15:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The boundary passes north of Beth Arabah and rises to the stone bearing Bohan’s name.",
+      "kind": "pair",
+      "left": "The stone of Bohan in Judah’s border",
+      "right": "Named Bohan as a son of Reuben"
+    },
+    "review": {
+      "id": "pair-judges-c2e89e4ff6ac1e",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-f0d33aee1fb3c0",
+      "factId": "judges-f0d33aee1fb3c0",
+      "reference": "Joshua 15:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The boundary description proceeds from Achor toward Debir and the waters of En Shemesh.",
+      "kind": "pair",
+      "left": "Judah’s border near the valley of Achor",
+      "right": "Passed toward Debir and En Shemesh"
+    },
+    "review": {
+      "id": "pair-judges-f0d33aee1fb3c0",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-7b74fbbc5007c6",
+      "factId": "judges-7b74fbbc5007c6",
+      "reference": "Joshua 15:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The boundary names the Jebusite city as Jerusalem and continues west toward the mountain by Hinnom.",
+      "kind": "pair",
+      "left": "The valley of the son of Hinnom in Judah’s border",
+      "right": "Ran beside the southern side of Jerusalem"
+    },
+    "review": {
+      "id": "pair-judges-7b74fbbc5007c6",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-d0f83dd95a830a",
+      "factId": "judges-d0f83dd95a830a",
+      "reference": "Joshua 15:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The line turns west from Baalah past Mount Jearim and then descends toward Beth Shemesh.",
+      "kind": "pair",
+      "left": "Mount Jearim in Judah’s boundary",
+      "right": "Also called Chesalon"
+    },
+    "review": {
+      "id": "pair-judges-d0f83dd95a830a",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-291a62fc72c023",
+      "factId": "judges-291a62fc72c023",
+      "reference": "Joshua 15:48-51",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The hill-country list preserves the alternate name of Debir among its eleven towns.",
+      "kind": "pair",
+      "left": "Kiriath Sannah in Judah’s hill country",
+      "right": "Identified as Debir"
+    },
+    "review": {
+      "id": "pair-judges-291a62fc72c023",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-cd3794ec2ba001",
+      "factId": "judges-cd3794ec2ba001",
+      "reference": "Joshua 15:61-62",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The wilderness group includes Beth Arabah, Middin, Secacah, Nibshan, the City of Salt and En Gedi.",
+      "kind": "pair",
+      "left": "En Gedi in Judah’s list",
+      "right": "Among the wilderness towns"
+    },
+    "review": {
+      "id": "pair-judges-cd3794ec2ba001",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-aa8c3dcf931595",
+      "factId": "judges-aa8c3dcf931595",
+      "reference": "Joshua 16:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS16.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The description begins at the Jordan by Jericho and continues toward Bethel and Luz.",
+      "kind": "pair",
+      "left": "Joseph’s boundary at Jericho",
+      "right": "Went up through the hill country toward Bethel"
+    },
+    "review": {
+      "id": "pair-judges-aa8c3dcf931595",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-bee61a56a98f09",
+      "factId": "judges-bee61a56a98f09",
+      "reference": "Joshua 16:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS16.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The western descent passes the Japhletites and Lower Beth Horon before reaching Gezer.",
+      "kind": "pair",
+      "left": "Lower Beth Horon in Joseph’s boundary",
+      "right": "The line continued toward Gezer and the sea"
+    },
+    "review": {
+      "id": "pair-judges-bee61a56a98f09",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-6649a0a1fd02be",
+      "factId": "judges-6649a0a1fd02be",
+      "reference": "Joshua 16:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS16.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The description of Ephraim’s inheritance begins its eastern line at Ataroth Addar to Upper Beth Horon.",
+      "kind": "pair",
+      "left": "Upper Beth Horon in Ephraim’s boundary",
+      "right": "Linked with Ataroth Addar"
+    },
+    "review": {
+      "id": "pair-judges-6649a0a1fd02be",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-a89f8879c34f11",
+      "factId": "judges-a89f8879c34f11",
+      "reference": "Joshua 16:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS16.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The boundary turns toward Taanath Shiloh, passes east of Janoah and descends toward Jericho.",
+      "kind": "pair",
+      "left": "Janoah in Ephraim’s boundary",
+      "right": "The line descended to Ataroth and Naarah"
+    },
+    "review": {
+      "id": "pair-judges-a89f8879c34f11",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-816149d7c9ae8c",
+      "factId": "judges-816149d7c9ae8c",
+      "reference": "Joshua 17:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS17.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The boundary runs from Asher to Michmethath, then turns toward the inhabitants of En Tappuah.",
+      "kind": "pair",
+      "left": "Michmethath in Manasseh’s boundary",
+      "right": "Located before Shechem"
+    },
+    "review": {
+      "id": "pair-judges-816149d7c9ae8c",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-0112d8a38c1971",
+      "factId": "judges-0112d8a38c1971",
+      "reference": "Joshua 17:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS17.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The boundary follows the brook toward the sea, with some Ephraimite cities within Manasseh.",
+      "kind": "pair",
+      "left": "The brook of Kanah between the tribes",
+      "right": "Ephraim lay south and Manasseh north"
+    },
+    "review": {
+      "id": "pair-judges-0112d8a38c1971",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-35af81a16511cb",
+      "factId": "judges-35af81a16511cb",
+      "reference": "Joshua 17:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS17.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Joshua told Ephraim and Manasseh that their strength would extend beyond a single lot.",
+      "kind": "pair",
+      "left": "Joshua’s second answer to Joseph’s descendants",
+      "right": "The forested hill country would also be theirs"
+    },
+    "review": {
+      "id": "pair-judges-35af81a16511cb",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-b9cde6f14ba950",
+      "factId": "judges-b9cde6f14ba950",
+      "reference": "Joshua 18:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The western boundary turned south from the mountain near Beth Horon and ended at this Judahite city.",
+      "kind": "pair",
+      "left": "Kiriath Baal on Benjamin’s western side",
+      "right": "Also called Kiriath Jearim"
+    },
+    "review": {
+      "id": "pair-judges-b9cde6f14ba950",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-8cc833864464d3",
+      "factId": "judges-8cc833864464d3",
+      "reference": "Joshua 18:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The boundary passed En Rogel before turning north toward En Shemesh and Geliloth.",
+      "kind": "pair",
+      "left": "En Shemesh in Benjamin’s southern boundary",
+      "right": "Followed by Geliloth opposite the ascent of Adummim"
+    },
+    "review": {
+      "id": "pair-judges-8cc833864464d3",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-070156c664ae43",
+      "factId": "judges-070156c664ae43",
+      "reference": "Joshua 18:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account identifies the Jordan as the eastern boundary and the bay at its southern end as part of the south.",
+      "kind": "pair",
+      "left": "Benjamin’s southern border at Beth Hoglah",
+      "right": "Ended at the northern bay of the Salt Sea"
+    },
+    "review": {
+      "id": "pair-judges-070156c664ae43",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-39ba9912e8bdae",
+      "factId": "judges-39ba9912e8bdae",
+      "reference": "Joshua 18:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list identifies the Jebusite as Jerusalem alongside Zelah, Eleph, Gibeath and Kiriath.",
+      "kind": "pair",
+      "left": "Jerusalem in Benjamin’s town list",
+      "right": "Named as the Jebusite"
+    },
+    "review": {
+      "id": "pair-judges-39ba9912e8bdae",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-e25290285d459d",
+      "factId": "judges-e25290285d459d",
+      "reference": "Joshua 19:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS19.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The line then continues through the valley of Iphtah El and reaches great Sidon.",
+      "kind": "pair",
+      "left": "Asher’s boundary toward sunrise",
+      "right": "Turned to Beth Dagon and reached Zebulun"
+    },
+    "review": {
+      "id": "pair-judges-e25290285d459d",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-7073b2943cc79e",
+      "factId": "judges-7073b2943cc79e",
+      "reference": "Joshua 19:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS19.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The line turns to Ramah and Tyre before reaching the sea near Achzib.",
+      "kind": "pair",
+      "left": "The fortified city of Tyre in Asher’s boundary",
+      "right": "Reached by way of Ramah"
+    },
+    "review": {
+      "id": "pair-judges-7073b2943cc79e",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-52beee85f79e70",
+      "factId": "judges-52beee85f79e70",
+      "reference": "Joshua 19:35-37",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS19.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The fortified-city list also includes Hazor, Kedesh, Edrei and En Hazor.",
+      "kind": "pair",
+      "left": "Chinnereth in Naphtali’s fortified towns",
+      "right": "Listed alongside Hammath and Rakkath"
+    },
+    "review": {
+      "id": "pair-judges-52beee85f79e70",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-18df29b6e37faf",
+      "factId": "judges-18df29b6e37faf",
+      "reference": "Joshua 19:40-42",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS19.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The seventh lot went to Dan, whose list begins with Zorah, Eshtaol and Irshemesh.",
+      "kind": "pair",
+      "left": "Zorah and Eshtaol in the allotments",
+      "right": "Listed for Dan"
+    },
+    "review": {
+      "id": "pair-judges-18df29b6e37faf",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-91d100701bd8ef",
+      "factId": "judges-91d100701bd8ef",
+      "reference": "Joshua 20:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS20.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The eastern list begins with Bezer and continues with Ramoth in Gilead and Golan in Bashan.",
+      "kind": "pair",
+      "left": "Bezer as a city of refuge",
+      "right": "In Reuben’s wilderness plain"
+    },
+    "review": {
+      "id": "pair-judges-91d100701bd8ef",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-80a64a967a6f5d",
+      "factId": "judges-80a64a967a6f5d",
+      "reference": "Joshua 21:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS21.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "These towns with their pasture lands appear in the priestly allotment from Judah and Simeon.",
+      "kind": "pair",
+      "left": "Jattir and Eshtemoa in the Levitical list",
+      "right": "Given to Aaron’s descendants"
+    },
+    "review": {
+      "id": "pair-judges-80a64a967a6f5d",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-7e806a8fa8f578",
+      "factId": "judges-7e806a8fa8f578",
+      "reference": "Joshua 21:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS21.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The four Benjaminite cities for Aaron’s descendants include Gibeon, Geba, Anathoth and Almon.",
+      "kind": "pair",
+      "left": "Anathoth in the priestly allotment",
+      "right": "Given from Benjamin"
+    },
+    "review": {
+      "id": "pair-judges-7e806a8fa8f578",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-542a4a6d3e4844",
+      "factId": "judges-542a4a6d3e4844",
+      "reference": "Joshua 21:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS21.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The Danite towns for the remaining Kohathites include Elteke, Gibbethon, Aijalon and Gath Rimmon.",
+      "kind": "pair",
+      "left": "Aijalon in the Levitical allotment",
+      "right": "Given from Dan"
+    },
+    "review": {
+      "id": "pair-judges-542a4a6d3e4844",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-015604d6f959af",
+      "factId": "judges-015604d6f959af",
+      "reference": "Joshua 21:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS21.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The four cities from Issachar include Kishion, Daberath, Jarmuth and En Gannim.",
+      "kind": "pair",
+      "left": "Daberath in the Gershonite allotment",
+      "right": "Given from Issachar"
+    },
+    "review": {
+      "id": "pair-judges-015604d6f959af",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-a1b36ce7067645",
+      "factId": "judges-a1b36ce7067645",
+      "reference": "Joshua 21:34-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS21.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Zebulun supplied Jokneam, Kartah, Dimnah and Nahalal with their pasture lands.",
+      "kind": "pair",
+      "left": "Jokneam in the Merarite allotment",
+      "right": "Given from Zebulun"
+    },
+    "review": {
+      "id": "pair-judges-a1b36ce7067645",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-b751ad839afad4",
+      "factId": "judges-b751ad839afad4",
+      "reference": "Judges 6:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG06.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account explains why Gideon acted at night with ten servants.",
+      "kind": "pair",
+      "left": "Gideon’s timing for the household task",
+      "right": "At night because he feared the townspeople"
+    },
+    "review": {
+      "id": "pair-judges-b751ad839afad4",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-b70ab9452d46bd",
+      "factId": "judges-b70ab9452d46bd",
+      "reference": "Judges 6:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG06.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joash’s reply gives the meaning of the name Jerub-Baal in the narrative.",
+      "kind": "pair",
+      "left": "Joash’s reply to the townspeople",
+      "right": "Let Baal contend for himself"
+    },
+    "review": {
+      "id": "pair-judges-b70ab9452d46bd",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-1baac61fa7793f",
+      "factId": "judges-1baac61fa7793f",
+      "reference": "Judges 11:37-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG11.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage describes the custom after Jephthah’s daughter asked for two months with her companions.",
+      "kind": "pair",
+      "left": "The daughters’ yearly custom in Jephthah’s account",
+      "right": "Four days honoring his daughter"
+    },
+    "review": {
+      "id": "pair-judges-1baac61fa7793f",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The wording “honoring” can imply a disputed interpretation of the annual custom; avoid this wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The wording “honoring” can imply a disputed interpretation of the annual custom; avoid this wording."
+  },
+  {
+    "item": {
+      "id": "pair-judges-1d3f1857932d16",
+      "factId": "judges-1d3f1857932d16",
+      "reference": "Ruth 3:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/RUT03.htm",
+      "book": "Ruth",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Naomi explained that Boaz would be winnowing barley there that night.",
+      "kind": "pair",
+      "left": "Naomi’s plan for Ruth to find rest",
+      "right": "Met Boaz at the barley threshing floor"
+    },
+    "review": {
+      "id": "pair-judges-1d3f1857932d16",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The pairing has an unclear grammatical relationship between the plan and the proposed meeting.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The pairing has an unclear grammatical relationship between the plan and the proposed meeting."
+  },
+  {
+    "item": {
+      "id": "pair-judges-4b30c7977b08a3",
+      "factId": "judges-4b30c7977b08a3",
+      "reference": "Ruth 4:18-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/RUT04.htm",
+      "book": "Ruth",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy begins with Perez and continues through Nahshon and Salmon toward Boaz.",
+      "kind": "pair",
+      "left": "The generations from Perez in the closing list",
+      "right": "Perez, Hezron, Ram and Amminadab"
+    },
+    "review": {
+      "id": "pair-judges-4b30c7977b08a3",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The list of names provides little context and creates an ambiguous matching prompt.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The list of names provides little context and creates an ambiguous matching prompt."
+  },
+  {
+    "item": {
+      "id": "pair-judges-4d7f50aaaeb011",
+      "factId": "judges-4d7f50aaaeb011",
+      "reference": "Joshua 24:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS24.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Joshua called the elders, heads, judges and officers together for the covenant address.",
+      "kind": "pair",
+      "left": "The assembly of Israel’s leaders",
+      "right": "Gathered at Shechem before God"
+    },
+    "review": {
+      "id": "pair-judges-4d7f50aaaeb011",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-108d0088365534",
+      "factId": "judges-108d0088365534",
+      "reference": "Joshua 2:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS02.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise to Rahab included keeping the mission secret.",
+      "kind": "pair",
+      "left": "The condition that could release the messengers from the oath",
+      "right": "Disclosure of their business"
+    },
+    "review": {
+      "id": "pair-judges-108d0088365534",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "Repeats the condition of secrecy in the earlier Rahab pledge item.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the condition of secrecy in the earlier Rahab pledge item."
+  },
+  {
+    "item": {
+      "id": "pair-judges-0bb9b5aec1fad0",
+      "factId": "judges-0bb9b5aec1fad0",
+      "reference": "Joshua 4:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS04.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joshua explained what the stones would recall when later generations asked about them.",
+      "kind": "pair",
+      "left": "The answer to children asking about the memorial",
+      "right": "The waters were cut off before the ark"
+    },
+    "review": {
+      "id": "pair-judges-0bb9b5aec1fad0",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The memorial explanation repeats the existing question about the purpose of the Jordan stones.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The memorial explanation repeats the existing question about the purpose of the Jordan stones."
+  },
+  {
+    "item": {
+      "id": "pair-judges-7bcd4e11945c3a",
+      "factId": "judges-7bcd4e11945c3a",
+      "reference": "Joshua 6:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS06.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account lists silver, gold and vessels of bronze and iron among the items placed in the treasury.",
+      "kind": "pair",
+      "left": "The metals from Jericho after the city fell",
+      "right": "Placed in the LORD’s treasury"
+    },
+    "review": {
+      "id": "pair-judges-7bcd4e11945c3a",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The treasury disposition of the metals is already tested in the existing quiz bank.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The treasury disposition of the metals is already tested in the existing quiz bank."
+  },
+  {
+    "item": {
+      "id": "pair-judges-37e6b792c7cedc",
+      "factId": "judges-37e6b792c7cedc",
+      "reference": "Joshua 9:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS09.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The princes said the people must be allowed to live because the leaders had sworn by the LORD.",
+      "kind": "pair",
+      "left": "The princes’ concern after discovering the deception",
+      "right": "Wrath might fall because of their oath"
+    },
+    "review": {
+      "id": "pair-judges-37e6b792c7cedc",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-ab1671b1f6a176",
+      "factId": "judges-ab1671b1f6a176",
+      "reference": "Joshua 15:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The border crosses the wilderness of Zin and passes south of Kadesh Barnea toward Hezron.",
+      "kind": "pair",
+      "left": "Kadesh Barnea in Judah’s southern boundary",
+      "right": "The line passed south of it"
+    },
+    "review": {
+      "id": "pair-judges-ab1671b1f6a176",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-262e39236bf528",
+      "factId": "judges-262e39236bf528",
+      "reference": "Joshua 15:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The line runs from the valley of Hinnom toward the spring and then the cities of Mount Ephron.",
+      "kind": "pair",
+      "left": "The waters of Nephtoah in Judah’s boundary",
+      "right": "Followed the mountain west of Hinnom"
+    },
+    "review": {
+      "id": "pair-judges-262e39236bf528",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-2e62be58c29c77",
+      "factId": "judges-2e62be58c29c77",
+      "reference": "Joshua 15:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The boundary reaches Jabneel and the sea, whose coast marks the western side.",
+      "kind": "pair",
+      "left": "Judah’s western border",
+      "right": "The shore of the Great Sea"
+    },
+    "review": {
+      "id": "pair-judges-2e62be58c29c77",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-15bd02bce31ef7",
+      "factId": "judges-15bd02bce31ef7",
+      "reference": "Joshua 15:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The total closes the southern list that includes Beersheba and Ziklag.",
+      "kind": "pair",
+      "left": "The southern town group in Judah",
+      "right": "Twenty-nine cities with villages"
+    },
+    "review": {
+      "id": "pair-judges-15bd02bce31ef7",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-e099e6c797aee1",
+      "factId": "judges-e099e6c797aee1",
+      "reference": "Joshua 15:36",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The total follows the list including Eshtaol, Zorah, Jarmuth and Azekah.",
+      "kind": "pair",
+      "left": "The first lowland group in Judah",
+      "right": "Fourteen cities with villages"
+    },
+    "review": {
+      "id": "pair-judges-e099e6c797aee1",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-a9c36c4fd5f13c",
+      "factId": "judges-a9c36c4fd5f13c",
+      "reference": "Joshua 16:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS16.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The description distinguishes these towns from the main boundary of Ephraim.",
+      "kind": "pair",
+      "left": "The Ephraimite towns inside Manasseh",
+      "right": "Included their surrounding villages"
+    },
+    "review": {
+      "id": "pair-judges-a9c36c4fd5f13c",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-f3c380b290c62b",
+      "factId": "judges-f3c380b290c62b",
+      "reference": "Joshua 17:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS17.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account names towns in Issachar and Asher and notes that their inhabitants remained.",
+      "kind": "pair",
+      "left": "Beth Shean and Ibleam in the northern allotments",
+      "right": "Listed for Manasseh within other territories"
+    },
+    "review": {
+      "id": "pair-judges-f3c380b290c62b",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-b08bbf648e39a4",
+      "factId": "judges-b08bbf648e39a4",
+      "reference": "Joshua 18:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joshua instructed the surveyors to divide the remaining land into seven parts.",
+      "kind": "pair",
+      "left": "Judah and Joseph during the Shiloh survey",
+      "right": "Already occupied their southern and northern borders"
+    },
+    "review": {
+      "id": "pair-judges-b08bbf648e39a4",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The passage says where Judah and Joseph shall live, rather than that they already occupied those borders.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage says where Judah and Joseph shall live, rather than that they already occupied those borders."
+  },
+  {
+    "item": {
+      "id": "pair-judges-cfd124dfb0e36e",
+      "factId": "judges-cfd124dfb0e36e",
+      "reference": "Joshua 19:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS19.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The description continues from Sarid toward Gath Hepher and turns north to Hannathon.",
+      "kind": "pair",
+      "left": "Gath Hepher in Zebulun’s boundary",
+      "right": "On the line east of Daberath and Japhia"
+    },
+    "review": {
+      "id": "pair-judges-cfd124dfb0e36e",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The reference does not support the specific relation to Daberath and Japhia in the prompt.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The reference does not support the specific relation to Daberath and Japhia in the prompt."
+  },
+  {
+    "item": {
+      "id": "pair-judges-587bc638562721",
+      "factId": "judges-587bc638562721",
+      "reference": "Joshua 19:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS19.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage names Tabor, Shahazumah and Beth Shemesh before the boundary ends at the Jordan.",
+      "kind": "pair",
+      "left": "Tabor in Issachar’s border",
+      "right": "Followed by the line reaching the Jordan"
+    },
+    "review": {
+      "id": "pair-judges-587bc638562721",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-02ff3bcde4369a",
+      "factId": "judges-02ff3bcde4369a",
+      "reference": "Joshua 21:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS21.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account includes the eastern half-tribe in Bashan with the other sources of the Gershonite cities.",
+      "kind": "pair",
+      "left": "The Gershonite allotment west and east",
+      "right": "From Issachar, Asher, Naphtali and half Manasseh"
+    },
+    "review": {
+      "id": "pair-judges-02ff3bcde4369a",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The boundary or town-list fragment is too dependent on neighboring list entries and repeats the same geography exercise."
+  },
+  {
+    "item": {
+      "id": "pair-judges-62e545c28e4571",
+      "factId": "judges-62e545c28e4571",
+      "reference": "Judges 5:13-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG05.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song names groups that came down and places Issachar’s princes with Deborah.",
+      "kind": "pair",
+      "left": "The tribes named in the song’s descent",
+      "right": "Ephraim, Benjamin, Machir, Zebulun and Issachar"
+    },
+    "review": {
+      "id": "pair-judges-62e545c28e4571",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The list of names provides little context and creates an ambiguous matching prompt.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The list of names provides little context and creates an ambiguous matching prompt."
+  },
+  {
+    "item": {
+      "id": "pair-judges-869d8b84a13151",
+      "factId": "judges-869d8b84a13151",
+      "reference": "Judges 7:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG07.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Gideon kept three hundred while the others went home, taking their food and trumpets.",
+      "kind": "pair",
+      "left": "The people dismissed after the water test",
+      "right": "Returned to their tents"
+    },
+    "review": {
+      "id": "pair-judges-869d8b84a13151",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  },
+  {
+    "item": {
+      "id": "pair-judges-80aa86a30abb2b",
+      "factId": "judges-80aa86a30abb2b",
+      "reference": "Judges 8:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG08.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people wanted Gideon and his descendants to rule, but he declined.",
+      "kind": "pair",
+      "left": "The succession offered to Gideon",
+      "right": "His son and grandson were included"
+    },
+    "review": {
+      "id": "pair-judges-80aa86a30abb2b",
+      "reviewer": "coordinator-joshua-judges-012-review",
+      "status": "rejected",
+      "reason": "The same learning objective is already represented in the existing bank or this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same learning objective is already represented in the existing bank or this batch."
+  }
+]

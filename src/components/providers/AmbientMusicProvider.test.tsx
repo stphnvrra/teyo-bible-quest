@@ -3,8 +3,11 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { AmbientMusicProvider, useAmbientMusic } from './AmbientMusicProvider';
 
 function VolumeControl() {
-  const { volume, setVolume } = useAmbientMusic();
-  return <input aria-label="Music volume" type="range" value={volume} min="0" max="1" step="0.1" onChange={event => setVolume(Number(event.target.value))} />;
+  const { playing, toggle, volume, setVolume } = useAmbientMusic();
+  return <>
+    <button type="button" onClick={toggle}>{playing ? 'Pause background music' : 'Play background music'}</button>
+    <input aria-label="Music volume" type="range" value={volume} min="0" max="1" step="0.1" onChange={event => setVolume(Number(event.target.value))} />
+  </>;
 }
 
 describe('ambient music', () => {
@@ -34,7 +37,7 @@ describe('ambient music', () => {
   });
 
   it('plays across the shared layout and remembers an explicit pause', () => {
-    render(<AmbientMusicProvider><main>Quiz</main></AmbientMusicProvider>);
+    render(<AmbientMusicProvider><main>Quiz</main><VolumeControl /></AmbientMusicProvider>);
     expect(screen.getByRole('button', { name: 'Pause background music' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Pause background music' }));
     expect(localStorage.getItem('bible-quest-ambient-music-enabled')).toBe('false');

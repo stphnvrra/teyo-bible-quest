@@ -1,0 +1,98 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-numbers-017-899d92c7cf4f4bee",
+      "factId": "numbers-017-899d92c7cf4f4bee",
+      "reference": "Numbers 13:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM13.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account places the children of Anak at Hebron.",
+      "type": "multiple_choice",
+      "question": "Which city did the explorers visit where Ahiman, Sheshai and Talmai were named?",
+      "options": [
+        "Kadesh",
+        "Hebron",
+        "Hazeroth",
+        "Heshbon"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-numbers-017-899d92c7cf4f4bee",
+      "reviewer": "author-screen-numbers-017",
+      "status": "rejected",
+      "reason": "Repeated Hebron visit already represented by pair-ot-numbers-13-22-19370a7b79.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeated Hebron visit already represented by pair-ot-numbers-13-22-19370a7b79."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-numbers-017-07f2257819278940",
+      "factId": "numbers-017-07f2257819278940",
+      "reference": "Numbers 21:18-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM21.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The route runs from Mattanah to Nahaliel, then Bamoth and the valley in Moab.",
+      "type": "multiple_choice",
+      "question": "Which place followed Nahaliel in the itinerary?",
+      "options": [
+        "Mattanah",
+        "Oboth",
+        "Bamoth",
+        "Zered"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-numbers-017-07f2257819278940",
+      "reviewer": "author-screen-numbers-017",
+      "status": "rejected",
+      "reason": "Isolated itinerary sequencing has limited learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Isolated itinerary sequencing has limited learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-numbers-017-bd31490c23c10e75",
+      "factId": "numbers-017-bd31490c23c10e75",
+      "reference": "Numbers 24:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM24.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Balaam saw Israel dwelling by tribes, and the Spirit of God came on him.",
+      "type": "multiple_choice",
+      "question": "How was Israel arranged when Balaam looked out before the oracle?",
+      "options": [
+        "In a single line of elders",
+        "According to their tribes",
+        "Around the king of Moab",
+        "In groups by occupation"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-numbers-017-bd31490c23c10e75",
+      "reviewer": "author-screen-numbers-017",
+      "status": "rejected",
+      "reason": "Repeated arrangement by tribes already represented by pair-places-77eba4119ab12e.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeated arrangement by tribes already represented by pair-places-77eba4119ab12e."
+  }
+]

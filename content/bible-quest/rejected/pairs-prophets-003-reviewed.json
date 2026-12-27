@@ -1,0 +1,252 @@
+[
+  {
+    "item": {
+      "id": "pair-prophets-3444e84cdb9640",
+      "factId": "prophets-3444e84cdb9640",
+      "reference": "Isaiah 10:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA10.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah uses the tool and its wielder to challenge the arrogance of Assyria.",
+      "kind": "pair",
+      "left": "An axe boasting against its user",
+      "right": "An image of misplaced pride"
+    },
+    "review": {
+      "id": "pair-prophets-3444e84cdb9640",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The answer is an overly broad interpretation of the image rather than a distinct relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer is an overly broad interpretation of the image rather than a distinct relationship."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-c9a9c7df7e28e5",
+      "factId": "prophets-c9a9c7df7e28e5",
+      "reference": "Isaiah 14:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA14.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The LORD declares Babylon will be swept with the broom of destruction.",
+      "kind": "pair",
+      "left": "Babylon in the sweeping image",
+      "right": "A possession for hedgehogs and pools"
+    },
+    "review": {
+      "id": "pair-prophets-c9a9c7df7e28e5",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The WEBP passage names a porcupine, not a hedgehog.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The WEBP passage names a porcupine, not a hedgehog."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-c2a7460fdda542",
+      "factId": "prophets-c2a7460fdda542",
+      "reference": "Isaiah 25:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA25.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah pictures the LORD removing the covering and swallowing up death forever.",
+      "kind": "pair",
+      "left": "The covering over all peoples",
+      "right": "Swallowed up along with death"
+    },
+    "review": {
+      "id": "pair-prophets-c2a7460fdda542",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The passage says death is swallowed up. The covering is removed in the preceding verse.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage says death is swallowed up. The covering is removed in the preceding verse."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-2d7c53cfa9351f",
+      "factId": "prophets-2d7c53cfa9351f",
+      "reference": "Isaiah 41:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA41.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The LORD promises to make Israel like a sharp threshing instrument.",
+      "kind": "pair",
+      "left": "The new sharp threshing instrument",
+      "right": "A picture of Israel's strength"
+    },
+    "review": {
+      "id": "pair-prophets-2d7c53cfa9351f",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The answer gives a general interpretation instead of a specific relationship in the passage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer gives a general interpretation instead of a specific relationship in the passage."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-72abab6a57f341",
+      "factId": "prophets-72abab6a57f341",
+      "reference": "Jeremiah 5:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER05.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeremiah says the people fail to acknowledge the LORD who gives seasonal rain and harvest.",
+      "kind": "pair",
+      "left": "The appointed weeks of harvest",
+      "right": "Given with the rains"
+    },
+    "review": {
+      "id": "pair-prophets-72abab6a57f341",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The verse separately mentions rain and harvest weeks without saying the weeks are given with rain.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The verse separately mentions rain and harvest weeks without saying the weeks are given with rain."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-8a1ee6b6456aba",
+      "factId": "prophets-8a1ee6b6456aba",
+      "reference": "Hosea 4:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS04.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD connects the people's destruction to rejecting knowledge and forgetting his law.",
+      "kind": "pair",
+      "left": "The people destroyed for lack of knowledge",
+      "right": "Rejected knowledge earlier"
+    },
+    "review": {
+      "id": "pair-prophets-8a1ee6b6456aba",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The passage addresses the rejection of knowledge in a priestly context; the pronoun in the pair is ambiguous.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage addresses the rejection of knowledge in a priestly context; the pronoun in the pair is ambiguous."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-75a0db016bca16",
+      "factId": "prophets-75a0db016bca16",
+      "reference": "Amos 2:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/AMO02.htm",
+      "book": "Amos",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Amos condemns Israel for selling the righteous and trampling the poor.",
+      "kind": "pair",
+      "left": "The righteous sold for silver",
+      "right": "An accusation against Israel"
+    },
+    "review": {
+      "id": "pair-prophets-75a0db016bca16",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The answer merely labels the passage as an accusation and does not identify a distinct learning fact.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer merely labels the passage as an accusation and does not identify a distinct learning fact."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-1c73cfaf16bd62",
+      "factId": "prophets-1c73cfaf16bd62",
+      "reference": "Micah 1:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC01.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Micah laments because the wound has come to Judah and reached Jerusalem.",
+      "kind": "pair",
+      "left": "Micah's mourning for the wound",
+      "right": "Reaches toward Jerusalem"
+    },
+    "review": {
+      "id": "pair-prophets-1c73cfaf16bd62",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The left describes mourning while the right describes the reach of the wound; the relationship is unclear.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The left describes mourning while the right describes the reach of the wound; the relationship is unclear."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-87ae8870167729",
+      "factId": "prophets-87ae8870167729",
+      "reference": "Isaiah 43:22-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA43.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah contrasts the people's lack of devotion with their burdening the LORD with sins.",
+      "kind": "pair",
+      "left": "Jacob in the LORD's complaint",
+      "right": "Weary of calling on him"
+    },
+    "review": {
+      "id": "pair-prophets-87ae8870167729",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The text says Jacob has not called on the LORD and Israel has been weary of him. The answer combines those distinct statements.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The text says Jacob has not called on the LORD and Israel has been weary of him. The answer combines those distinct statements."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-dbf135c7ed45f4",
+      "factId": "prophets-dbf135c7ed45f4",
+      "reference": "Isaiah 62:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA62.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah contrasts forsaken names with the LORD's delight in Zion.",
+      "kind": "pair",
+      "left": "Zion's new name in the oracle",
+      "right": "Given by the LORD"
+    },
+    "review": {
+      "id": "pair-prophets-dbf135c7ed45f4",
+      "reviewer": "independent-prophets-pairs-review",
+      "status": "rejected",
+      "reason": "The answer restates that a divine oracle supplies a name without identifying the name or its meaning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer restates that a divine oracle supplies a name without identifying the name or its meaning."
+  }
+]

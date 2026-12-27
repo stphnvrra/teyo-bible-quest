@@ -1,0 +1,1470 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-6d30f0e489f10278",
+      "factId": "ezra-020-6d30f0e489f10278",
+      "reference": "Ezra 1:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR01.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Prophet whose word is recalled at Cyrus's proclamation",
+      "right": "Jeremiah",
+      "explanation": "The opening says the LORD stirred Cyrus to fulfill the word spoken through Jeremiah."
+    },
+    "review": {
+      "id": "pair-ezra-020-6d30f0e489f10278",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Prophecy through Jeremiah at Cyrus’s proclamation.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-87d02446397eb5b3"
+      ]
+    },
+    "reason": "Prophecy through Jeremiah at Cyrus’s proclamation."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-5900c1893ce487fc",
+      "factId": "ezra-020-5900c1893ce487fc",
+      "reference": "Ezra 1:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR01.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Support requested for those returning to Jerusalem",
+      "right": "Silver, gold, goods and animals",
+      "explanation": "Cyrus called for neighbors to help travelers in addition to freewill offerings for God's house."
+    },
+    "review": {
+      "id": "pair-ezra-020-5900c1893ce487fc",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The materials requested by Cyrus.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-036d2bc8e02e7271"
+      ]
+    },
+    "reason": "The materials requested by Cyrus."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-9dce48c078f6e340",
+      "factId": "ezra-020-9dce48c078f6e340",
+      "reference": "Ezra 1:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR01.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Groups that rose to rebuild after Cyrus's proclamation",
+      "right": "Household heads of Judah and Benjamin, priests and Levites",
+      "explanation": "The account describes God stirring those who went up to build."
+    },
+    "review": {
+      "id": "pair-ezra-020-9dce48c078f6e340",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The groups stirred to return repeat the named Judah and Benjamin households in the existing Ezra 1:5 quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-9552c5c4ee564bbc"
+      ]
+    },
+    "reason": "The groups stirred to return repeat the named Judah and Benjamin households in the existing Ezra 1:5 quiz."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-566fcb22d58b08ae",
+      "factId": "ezra-020-566fcb22d58b08ae",
+      "reference": "Ezra 1:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR01.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Neighbors' response to the returning community",
+      "right": "They strengthened their hands with gifts",
+      "explanation": "The gifts included precious things and animals in addition to willing offerings."
+    },
+    "review": {
+      "id": "pair-ezra-020-566fcb22d58b08ae",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The neighbors’ gifts repeat the existing question about the requested support in Ezra 1:4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-036d2bc8e02e7271"
+      ]
+    },
+    "reason": "The neighbors’ gifts repeat the existing question about the requested support in Ezra 1:4."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-4a571e1ad4dfcdae",
+      "factId": "ezra-020-4a571e1ad4dfcdae",
+      "reference": "Ezra 1:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR01.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Treasurer who counted out the temple vessels",
+      "right": "Mithredath",
+      "explanation": "Cyrus had the vessels counted out to Sheshbazzar, prince of Judah."
+    },
+    "review": {
+      "id": "pair-ezra-020-4a571e1ad4dfcdae",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The treasurer who handed over the vessels.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-c5b07d4448e8"
+      ]
+    },
+    "reason": "The treasurer who handed over the vessels."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-0d10b0284ac0bce7",
+      "factId": "ezra-020-0d10b0284ac0bce7",
+      "reference": "Ezra 1:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR01.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Person who brought the vessels up from Babylon",
+      "right": "Sheshbazzar",
+      "explanation": "The record associates him with the return of the gold and silver vessels."
+    },
+    "review": {
+      "id": "pair-ezra-020-0d10b0284ac0bce7",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Sheshbazzar’s role in the return of the vessels repeats the existing vessel-transfer question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-c085bd0ce37a7ac2"
+      ]
+    },
+    "reason": "Sheshbazzar’s role in the return of the vessels repeats the existing vessel-transfer question."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-0eb544315a8d5235",
+      "factId": "ezra-020-0eb544315a8d5235",
+      "reference": "Ezra 3:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Month when the returnees gathered in Jerusalem",
+      "right": "The seventh month",
+      "explanation": "The people gathered together after settling in the cities."
+    },
+    "review": {
+      "id": "pair-ezra-020-0eb544315a8d5235",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The month when the returnees gathered.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-3bff656a2901d0e8"
+      ]
+    },
+    "reason": "The month when the returnees gathered."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-3c6947cfab77bd55",
+      "factId": "ezra-020-3c6947cfab77bd55",
+      "reference": "Ezra 3:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Leaders who rebuilt the altar",
+      "right": "Jeshua and Zerubbabel with their relatives",
+      "explanation": "They built the altar to offer burnt offerings according to the law of Moses."
+    },
+    "review": {
+      "id": "pair-ezra-020-3c6947cfab77bd55",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Jeshua and Zerubbabel’s rebuilding of the altar repeats the existing altar relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-3d64d547f47eb109"
+      ]
+    },
+    "reason": "Jeshua and Zerubbabel’s rebuilding of the altar repeats the existing altar relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-a44b4d0a8b4c2f10",
+      "factId": "ezra-020-a44b4d0a8b4c2f10",
+      "reference": "Ezra 3:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Festival observed after the altar was set up",
+      "right": "The feast of booths",
+      "explanation": "The people offered the daily burnt offerings required by the ordinance."
+    },
+    "review": {
+      "id": "pair-ezra-020-a44b4d0a8b4c2f10",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The feast observed after the altar was set up.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-94ce352cae3e82f9"
+      ]
+    },
+    "reason": "The feast observed after the altar was set up."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-d8190bf387d5c367",
+      "factId": "ezra-020-d8190bf387d5c367",
+      "reference": "Ezra 3:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Destination named for the cedar transport",
+      "right": "Joppa",
+      "explanation": "The cedar came from Lebanon by way of the sea under Cyrus's grant."
+    },
+    "review": {
+      "id": "pair-ezra-020-d8190bf387d5c367",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The destination Joppa is already given in the existing quiz on cedar transport from Lebanon to Joppa.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-43e4738d148cba3c"
+      ]
+    },
+    "reason": "The destination Joppa is already given in the existing quiz on cedar transport from Lebanon to Joppa."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-7c9db5149bd45704",
+      "factId": "ezra-020-7c9db5149bd45704",
+      "reference": "Ezra 3:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Age from which Levites oversaw the work",
+      "right": "Twenty years and older",
+      "explanation": "The appointment came in the second year after the return to God's house."
+    },
+    "review": {
+      "id": "pair-ezra-020-7c9db5149bd45704",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The Levites’ minimum age for overseeing the work.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ezra-3-8-c915ea9025",
+        "quiz-restoration-f64b7d4d7d85d22d"
+      ]
+    },
+    "reason": "The Levites’ minimum age for overseeing the work."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-b962111ad64262f9",
+      "factId": "ezra-020-b962111ad64262f9",
+      "reference": "Ezra 3:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Instruments used by the Levites at the foundation celebration",
+      "right": "Cymbals",
+      "explanation": "The priests stood with trumpets while the Levites of Asaph used cymbals."
+    },
+    "review": {
+      "id": "pair-ezra-020-b962111ad64262f9",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The Levites’ cymbals at the foundation celebration.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-b6b24cb2d14883b2"
+      ]
+    },
+    "reason": "The Levites’ cymbals at the foundation celebration."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-0a31919456796600",
+      "factId": "ezra-020-0a31919456796600",
+      "reference": "Ezra 3:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Why the foundation celebration sounded mixed",
+      "right": "Some older witnesses wept while others shouted for joy",
+      "explanation": "The older people had seen the first house, and the sounds carried far away."
+    },
+    "review": {
+      "id": "pair-ezra-020-0a31919456796600",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The mixed weeping and joyful shouts at the foundation.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ezra-3-12-13-b83d9981aa"
+      ]
+    },
+    "reason": "The mixed weeping and joyful shouts at the foundation."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-1900c6743f4c537f",
+      "factId": "ezra-020-1900c6743f4c537f",
+      "reference": "Ezra 4:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Basis the leaders gave for building without the adversaries",
+      "right": "Cyrus's command to them",
+      "explanation": "Zerubbabel, Jeshua and the household heads said they would build together."
+    },
+    "review": {
+      "id": "pair-ezra-020-1900c6743f4c537f",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The leaders’ refusal to build with the adversaries under Cyrus’s command.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-1bdc7a4b9613a49b",
+        "pair-places-e22de52b8e8d"
+      ]
+    },
+    "reason": "The leaders’ refusal to build with the adversaries under Cyrus’s command."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-aee1805d521a6752",
+      "factId": "ezra-020-aee1805d521a6752",
+      "reference": "Ezra 4:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Language of the letter to Artaxerxes",
+      "right": "Syrian",
+      "explanation": "The account describes the writing and delivery of the letter in that language."
+    },
+    "review": {
+      "id": "pair-ezra-020-aee1805d521a6752",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The language of the letter to Artaxerxes.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-4fe4be244a1bdd9d"
+      ]
+    },
+    "reason": "The language of the letter to Artaxerxes."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-6c67b1d9441c16dc",
+      "factId": "ezra-020-6c67b1d9441c16dc",
+      "reference": "Ezra 4:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Officials named as writers against Jerusalem",
+      "right": "Rehum and Shimshai",
+      "explanation": "Rehum was the chancellor and Shimshai the scribe."
+    },
+    "review": {
+      "id": "pair-ezra-020-6c67b1d9441c16dc",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The names Rehum and Shimshai repeat the existing Ezra 4:8 identification.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-f10d9071476c1980"
+      ]
+    },
+    "reason": "The names Rehum and Shimshai repeat the existing Ezra 4:8 identification."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-91aa169757e2e6ab",
+      "factId": "ezra-020-91aa169757e2e6ab",
+      "reference": "Ezra 4:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Revenue the letter said the rebuilt city would stop paying",
+      "right": "Tribute, custom and toll",
+      "explanation": "The writers argued that the loss would hurt the kings."
+    },
+    "review": {
+      "id": "pair-ezra-020-91aa169757e2e6ab",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The threatened loss of tribute, custom and toll.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-a333dda0c865af2e"
+      ]
+    },
+    "reason": "The threatened loss of tribute, custom and toll."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-431248edcb04037d",
+      "factId": "ezra-020-431248edcb04037d",
+      "reference": "Ezra 4:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Source the letter writers asked the king to search",
+      "right": "The book of the records of his fathers",
+      "explanation": "They claimed earlier rebellions could be found there."
+    },
+    "review": {
+      "id": "pair-ezra-020-431248edcb04037d",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The writers’ request to search the records of earlier kings.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-bf06cb4a3e02828c"
+      ]
+    },
+    "reason": "The writers’ request to search the records of earlier kings."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-2205f02d0f8e54e1",
+      "factId": "ezra-020-2205f02d0f8e54e1",
+      "reference": "Ezra 4:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Limit Artaxerxes set on the stop order",
+      "right": "Until he issued a further decree",
+      "explanation": "The reply ordered the city building to cease in the meantime."
+    },
+    "review": {
+      "id": "pair-ezra-020-2205f02d0f8e54e1",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The stop order lasting until another decree.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-0c42fcd91f9b75fa"
+      ]
+    },
+    "reason": "The stop order lasting until another decree."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-fdada662a297b251",
+      "factId": "ezra-020-fdada662a297b251",
+      "reference": "Ezra 4:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "When the temple work remained stopped until",
+      "right": "The second year of Darius",
+      "explanation": "The next account describes the prophets encouraging the people."
+    },
+    "review": {
+      "id": "pair-ezra-020-fdada662a297b251",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The work stopping until Darius’s second year.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-c004f42d99c035e4"
+      ]
+    },
+    "reason": "The work stopping until Darius’s second year."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-77d4b92cef917b2c",
+      "factId": "ezra-020-77d4b92cef917b2c",
+      "reference": "Ezra 5:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR05.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Prophets who spoke to the builders in Judah",
+      "right": "Haggai and Zechariah",
+      "explanation": "They spoke in the name of the God of Israel."
+    },
+    "review": {
+      "id": "pair-ezra-020-77d4b92cef917b2c",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Haggai and Zechariah encouraging the builders.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-f89bfe4786b0",
+        "quiz-ot-ezra-6-14-6df2a0ced1"
+      ]
+    },
+    "reason": "Haggai and Zechariah encouraging the builders."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-d8a73035bd63b48a",
+      "factId": "ezra-020-d8a73035bd63b48a",
+      "reference": "Ezra 5:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR05.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Questions Tattenai raised about the building",
+      "right": "Who authorized it and who was doing it",
+      "explanation": "The governor and his companions asked about the decree and the builders' names."
+    },
+    "review": {
+      "id": "pair-ezra-020-d8a73035bd63b48a",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Tattenai’s inquiry about authorization and the builders repeats the existing inquiry items.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-475be7621f02",
+        "pair-places-9b32aeacfb55a2",
+        "quiz-restoration-aa7ee7105c48afc3"
+      ]
+    },
+    "reason": "Tattenai’s inquiry about authorization and the builders repeats the existing inquiry items."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-b413478141bcbab1",
+      "factId": "ezra-020-b413478141bcbab1",
+      "reference": "Ezra 5:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR05.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Why the work was not stopped while the letter was pending",
+      "right": "Their God watched over the elders",
+      "explanation": "The account says they continued until an answer could come from Darius."
+    },
+    "review": {
+      "id": "pair-ezra-020-b413478141bcbab1",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The elders continuing work while awaiting Darius’s answer.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-539ec2b7e793d708"
+      ]
+    },
+    "reason": "The elders continuing work while awaiting Darius’s answer."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-095767fe632b7667",
+      "factId": "ezra-020-095767fe632b7667",
+      "reference": "Ezra 6:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Place where the record of Cyrus's decree was found",
+      "right": "Achmetha in Media",
+      "explanation": "The scroll was found in the palace there."
+    },
+    "review": {
+      "id": "pair-ezra-020-095767fe632b7667",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The scroll found at Achmetha.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-235f9087c030"
+      ]
+    },
+    "reason": "The scroll found at Achmetha."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-4fccac9c06930ed2",
+      "factId": "ezra-020-4fccac9c06930ed2",
+      "reference": "Ezra 6:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Dimensions in the decree for the house",
+      "right": "Sixty cubits high and sixty wide",
+      "explanation": "The decree called for firmly laid foundations."
+    },
+    "review": {
+      "id": "pair-ezra-020-4fccac9c06930ed2",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The decree’s sixty-cubit dimensions.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-3e2458a54c03908d"
+      ]
+    },
+    "reason": "The decree’s sixty-cubit dimensions."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-d33ae5db54fbf4ab",
+      "factId": "ezra-020-d33ae5db54fbf4ab",
+      "reference": "Ezra 6:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Building materials specified in the decree",
+      "right": "Three courses of great stones and one of timber",
+      "explanation": "The decree also assigned the expenses to the king's house."
+    },
+    "review": {
+      "id": "pair-ezra-020-d33ae5db54fbf4ab",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The three stone courses and one timber course.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-80e70104a7e3bc43"
+      ]
+    },
+    "reason": "The three stone courses and one timber course."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-0bc53a1454a30e5a",
+      "factId": "ezra-020-0bc53a1454a30e5a",
+      "reference": "Ezra 6:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Destination of the restored gold and silver vessels",
+      "right": "God's house in Jerusalem",
+      "explanation": "The decree required the vessels taken to Babylon to be returned to their places."
+    },
+    "review": {
+      "id": "pair-ezra-020-0bc53a1454a30e5a",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The return of the vessels to Jerusalem repeats the existing question about leaving them in Babylon.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-d56dc69143cab0f2"
+      ]
+    },
+    "reason": "The return of the vessels to Jerusalem repeats the existing question about leaving them in Babylon."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-40a946d9343b90c4",
+      "factId": "ezra-020-40a946d9343b90c4",
+      "reference": "Ezra 6:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Source of funds ordered for the builders",
+      "right": "The king's goods from tribute beyond the River",
+      "explanation": "Darius ordered prompt payment so the work would not be hindered."
+    },
+    "review": {
+      "id": "pair-ezra-020-40a946d9343b90c4",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The king’s tribute beyond the River funding the work.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-753d96146ec5e1fc"
+      ]
+    },
+    "reason": "The king’s tribute beyond the River funding the work."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-74a2c600e63d8f51",
+      "factId": "ezra-020-74a2c600e63d8f51",
+      "reference": "Ezra 6:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Prayer requested for the royal household",
+      "right": "For the life of the king and his sons",
+      "explanation": "The decree connects the supplies with offerings and prayer."
+    },
+    "review": {
+      "id": "pair-ezra-020-74a2c600e63d8f51",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The request for prayer for the king and his sons.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-b22bc367cb0f9098"
+      ]
+    },
+    "reason": "The request for prayer for the king and his sons."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-0d4609ec85b827e1",
+      "factId": "ezra-020-0d4609ec85b827e1",
+      "reference": "Ezra 6:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Completion date of the house in Darius's reign",
+      "right": "Third of Adar in his sixth year",
+      "explanation": "The account dates the completion before the dedication."
+    },
+    "review": {
+      "id": "pair-ezra-020-0d4609ec85b827e1",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The completion of the house in Darius’s sixth year and the month of Adar repeat the existing completion-date question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ezra-6-15-2ed58155eb"
+      ]
+    },
+    "reason": "The completion of the house in Darius’s sixth year and the month of Adar repeat the existing completion-date question."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-313c08666880ab15",
+      "factId": "ezra-020-313c08666880ab15",
+      "reference": "Ezra 6:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Basis for arranging priestly and Levitical service",
+      "right": "The book of Moses",
+      "explanation": "The people set priests in divisions and Levites in their courses."
+    },
+    "review": {
+      "id": "pair-ezra-020-313c08666880ab15",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The priestly and Levitical divisions organized according to the book of Moses.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-ezra-6-18-daa899a1cc",
+        "quiz-restoration-a5d88181fe5d64d4"
+      ]
+    },
+    "reason": "The priestly and Levitical divisions organized according to the book of Moses."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-aceaf1cc2947f0d2",
+      "factId": "ezra-020-aceaf1cc2947f0d2",
+      "reference": "Ezra 6:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Date of the Passover after the dedication",
+      "right": "Fourteenth day of the first month",
+      "explanation": "The priests and Levites had purified themselves together."
+    },
+    "review": {
+      "id": "pair-ezra-020-aceaf1cc2947f0d2",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The returned exiles keeping Passover on the fourteenth of the first month.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-4852604198a73295"
+      ]
+    },
+    "reason": "The returned exiles keeping Passover on the fourteenth of the first month."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-4c1699f850f0d45d",
+      "factId": "ezra-020-4c1699f850f0d45d",
+      "reference": "Ezra 7:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Ezra's skill described on leaving Babylon",
+      "right": "Scribe skilled in the law of Moses",
+      "explanation": "The king granted his requests, which Ezra credits to God's hand."
+    },
+    "review": {
+      "id": "pair-ezra-020-4c1699f850f0d45d",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Ezra’s skill as a scribe in the law of Moses.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ezra-7-6-973686c19f",
+        "quiz-restoration-3757a9a95fb7b8bb"
+      ]
+    },
+    "reason": "Ezra’s skill as a scribe in the law of Moses."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-1bfc805e07f68c31",
+      "factId": "ezra-020-1bfc805e07f68c31",
+      "reference": "Ezra 7:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Travel dates given for Ezra's journey",
+      "right": "First day of the first month to first day of the fifth",
+      "explanation": "Ezra began from Babylon and arrived at Jerusalem under God's good hand."
+    },
+    "review": {
+      "id": "pair-ezra-020-1bfc805e07f68c31",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Ezra’s arrival in the fifth month repeats the existing travel-date question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ezra-7-9-5894b7b9d9",
+        "quiz-restoration-ba80b9492ccd7e24"
+      ]
+    },
+    "reason": "Ezra’s arrival in the fifth month repeats the existing travel-date question."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-0479a514fa92b8f9",
+      "factId": "ezra-020-0479a514fa92b8f9",
+      "reference": "Ezra 7:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Ezra's three stated commitments to the law",
+      "right": "Study it, do it and teach it",
+      "explanation": "The account says Ezra set his heart to seek the law and teach its statutes in Israel."
+    },
+    "review": {
+      "id": "pair-ezra-020-0479a514fa92b8f9",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Ezra’s commitment to study, practice and teach the law.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-31c7db53f144",
+        "quiz-restoration-d188eb1e92290f97"
+      ]
+    },
+    "reason": "Ezra’s commitment to study, practice and teach the law."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-ead2f66cf71af8c3",
+      "factId": "ezra-020-ead2f66cf71af8c3",
+      "reference": "Ezra 7:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Who could choose to accompany Ezra",
+      "right": "Israelites, priests and Levites willing to go",
+      "explanation": "The king's decree allowed those who intended to go of their own free will."
+    },
+    "review": {
+      "id": "pair-ezra-020-ead2f66cf71af8c3",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The willing Israelites, priests and Levites authorized to go with Ezra.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-aca522a8812907a7"
+      ]
+    },
+    "reason": "The willing Israelites, priests and Levites authorized to go with Ezra."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-a144c9d8361c74b0",
+      "factId": "ezra-020-a144c9d8361c74b0",
+      "reference": "Ezra 7:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Use specified for the money entrusted to Ezra",
+      "right": "Buy offerings and present them in Jerusalem",
+      "explanation": "The letter names bulls, rams and lambs with meal and drink offerings."
+    },
+    "review": {
+      "id": "pair-ezra-020-a144c9d8361c74b0",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Buying the offerings with the money entrusted to Ezra.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-38a4dc19d9db230e"
+      ]
+    },
+    "reason": "Buying the offerings with the money entrusted to Ezra."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-45b27fa95897cf4a",
+      "factId": "ezra-020-45b27fa95897cf4a",
+      "reference": "Ezra 7:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "People exempted from tribute in the letter",
+      "right": "Those serving in the house of God",
+      "explanation": "The list includes priests, Levites, singers, gatekeepers and temple workers."
+    },
+    "review": {
+      "id": "pair-ezra-020-45b27fa95897cf4a",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The exemption of temple personnel from tribute, custom and toll.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-e4c4547961494e",
+        "quiz-restoration-4ab891dc218bf775"
+      ]
+    },
+    "reason": "The exemption of temple personnel from tribute, custom and toll."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-bde38a154af430a2",
+      "factId": "ezra-020-bde38a154af430a2",
+      "reference": "Ezra 8:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "What Ezra found missing at the Ahava camp",
+      "right": "Levites",
+      "explanation": "He reviewed the people and priests after three days at the river."
+    },
+    "review": {
+      "id": "pair-ezra-020-bde38a154af430a2",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The absence of Levites at the river Ahava.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-a8d1ef313fd1",
+        "pair-places-fbf4cef6fe19f6",
+        "quiz-restoration-4d62afef805a5749"
+      ]
+    },
+    "reason": "The absence of Levites at the river Ahava."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-90e16767bfba0894",
+      "factId": "ezra-020-90e16767bfba0894",
+      "reference": "Ezra 8:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Levite named among those brought to Ezra",
+      "right": "Sherebiah",
+      "explanation": "The account names him from the sons of Mahli with his sons and brothers."
+    },
+    "review": {
+      "id": "pair-ezra-020-90e16767bfba0894",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Sherebiah arriving with his sons and brothers.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-478a52958ee022a7"
+      ]
+    },
+    "reason": "Sherebiah arriving with his sons and brothers."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-722598e575423258",
+      "factId": "ezra-020-722598e575423258",
+      "reference": "Ezra 8:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Purpose of the fast at the river Ahava",
+      "right": "Seek a straight way for the travelers and their possessions",
+      "explanation": "Ezra proclaimed the fast to humble the group before God."
+    },
+    "review": {
+      "id": "pair-ezra-020-722598e575423258",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The purpose of the fast at Ahava was to seek a straight way.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-81c5071e1a24",
+        "quiz-restoration-79fae244f492c29f"
+      ]
+    },
+    "reason": "The purpose of the fast at Ahava was to seek a straight way."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-80e3376dc5fda276",
+      "factId": "ezra-020-80e3376dc5fda276",
+      "reference": "Ezra 8:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Why Ezra hesitated to ask the king for an escort",
+      "right": "He had told the king God was good to those who sought him",
+      "explanation": "Ezra explains the connection between his earlier words and the request he avoided."
+    },
+    "review": {
+      "id": "pair-ezra-020-80e3376dc5fda276",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Ezra’s reason for not requesting an escort.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-ezra-8-22-ed89f54310",
+        "quiz-restoration-45ab77d38b5265f1"
+      ]
+    },
+    "reason": "Ezra’s reason for not requesting an escort."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-8957aadf4afb191e",
+      "factId": "ezra-020-8957aadf4afb191e",
+      "reference": "Ezra 8:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "When the entrusted gifts were to be weighed again",
+      "right": "Before the leaders in Jerusalem",
+      "explanation": "Ezra told the custodians to watch the gifts until the weighing in God's house."
+    },
+    "review": {
+      "id": "pair-ezra-020-8957aadf4afb191e",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Ezra 8:29 names the people before whom the gifts were to be weighed, rather than the time. The prompt asks when and the answer gives an audience.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Ezra 8:29 names the people before whom the gifts were to be weighed, rather than the time. The prompt asks when and the answer gives an audience."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-1ea380ce2c507a16",
+      "factId": "ezra-020-1ea380ce2c507a16",
+      "reference": "Ezra 8:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Departure date from the river Ahava",
+      "right": "Twelfth day of the first month",
+      "explanation": "The account describes God's protection on the way to Jerusalem."
+    },
+    "review": {
+      "id": "pair-ezra-020-1ea380ce2c507a16",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The departure date from the river Ahava.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-bc06bffd4774"
+      ]
+    },
+    "reason": "The departure date from the river Ahava."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-4fa12799ddf6cd44",
+      "factId": "ezra-020-4fa12799ddf6cd44",
+      "reference": "Ezra 8:33-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "When the gifts were weighed in God's house",
+      "right": "On the fourth day after arrival",
+      "explanation": "The count and weight were written down at the time."
+    },
+    "review": {
+      "id": "pair-ezra-020-4fa12799ddf6cd44",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The fourth-day weighing of the treasure in Jerusalem.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-788d1ef35f37cd",
+        "quiz-restoration-2aa81cfada7a44cb"
+      ]
+    },
+    "reason": "The fourth-day weighing of the treasure in Jerusalem."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-058abd9faa3254a1",
+      "factId": "ezra-020-058abd9faa3254a1",
+      "reference": "Ezra 8:36",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Recipients of the king's commissions",
+      "right": "Local governors and governors beyond the River",
+      "explanation": "The officials then supported the people and God's house."
+    },
+    "review": {
+      "id": "pair-ezra-020-058abd9faa3254a1",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The recipients of the king’s commissions.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-6403767e87283278"
+      ]
+    },
+    "reason": "The recipients of the king’s commissions."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-9b13bdfc1a2bae94",
+      "factId": "ezra-020-9b13bdfc1a2bae94",
+      "reference": "Ezra 9:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR09.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Time when Ezra rose to pray after sitting distressed",
+      "right": "At the evening offering",
+      "explanation": "He knelt and spread out his hands to God."
+    },
+    "review": {
+      "id": "pair-ezra-020-9b13bdfc1a2bae94",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Ezra sitting distressed until the evening offering.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-e0dbe887d7aefd49"
+      ]
+    },
+    "reason": "Ezra sitting distressed until the evening offering."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-c9841123cdd4266d",
+      "factId": "ezra-020-c9841123cdd4266d",
+      "reference": "Ezra 9:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR09.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Image for the place granted to the remnant",
+      "right": "A stake in the holy place",
+      "explanation": "Ezra's prayer describes a little reviving even in bondage."
+    },
+    "review": {
+      "id": "pair-ezra-020-c9841123cdd4266d",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The image of a stake for the remnant.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-d99761f283796cbf"
+      ]
+    },
+    "reason": "The image of a stake for the remnant."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-dd96013c40e0c233",
+      "factId": "ezra-020-dd96013c40e0c233",
+      "reference": "Ezra 10:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR10.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Who gathered while Ezra confessed before God's house",
+      "right": "Men, women and children",
+      "explanation": "The assembly wept bitterly with Ezra."
+    },
+    "review": {
+      "id": "pair-ezra-020-dd96013c40e0c233",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The assembly of men, women and children as Ezra prayed and confessed.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-153a55f3dfe5a1d6"
+      ]
+    },
+    "reason": "The assembly of men, women and children as Ezra prayed and confessed."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-a7193d54689ba103",
+      "factId": "ezra-020-a7193d54689ba103",
+      "reference": "Ezra 10:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR10.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Speaker who proposed making a covenant after the report",
+      "right": "Shecaniah son of Jehiel",
+      "explanation": "He spoke of hope and proposed a covenant according to the law."
+    },
+    "review": {
+      "id": "pair-ezra-020-a7193d54689ba103",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "Shecaniah’s proposal to make a covenant.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-0b17d70a6ac991c5"
+      ]
+    },
+    "reason": "Shecaniah’s proposal to make a covenant."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-d4636fe33e704c68",
+      "factId": "ezra-020-d4636fe33e704c68",
+      "reference": "Ezra 10:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR10.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Room Ezra entered while mourning the trespass",
+      "right": "The room of Jehohanan son of Eliashib",
+      "explanation": "He went without bread and water there."
+    },
+    "review": {
+      "id": "pair-ezra-020-d4636fe33e704c68",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The room of Jehohanan son of Eliashib.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-89695326abf5df"
+      ]
+    },
+    "reason": "The room of Jehohanan son of Eliashib."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ezra-020-eba311425e392dee",
+      "factId": "ezra-020-eba311425e392dee",
+      "reference": "Ezra 10:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR10.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Conditions at the assembly in the public square",
+      "right": "Great rain and trembling",
+      "explanation": "The people gathered on the twentieth day of the ninth month."
+    },
+    "review": {
+      "id": "pair-ezra-020-eba311425e392dee",
+      "reviewer": "independent-ezra-020-review",
+      "status": "rejected",
+      "reason": "The heavy rain at the assembly.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-ca51257723e0dae0"
+      ]
+    },
+    "reason": "The heavy rain at the assembly."
+  }
+]

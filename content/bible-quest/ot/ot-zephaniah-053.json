@@ -1,0 +1,200 @@
+[
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-5f2fbc801f090413",
+    "factId": "zephaniah-053-5f2fbc801f090413",
+    "reference": "Zephaniah 1:3",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP01.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "explanation": "The warning names people, animals, birds of the sky and fish of the sea.",
+    "type": "multiple_choice",
+    "question": "Which sea creatures appear alongside birds in Zephaniah's sweeping judgment image?",
+    "options": [
+      "Dolphins",
+      "Fish",
+      "Crocodiles",
+      "Sea turtles"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-8de779f3690cbcfd",
+    "factId": "zephaniah-053-8de779f3690cbcfd",
+    "reference": "Zephaniah 1:15-16",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP01.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The day of wrath and darkness is also described as a day of trumpet and alarm against fortified cities.",
+    "type": "multiple_choice",
+    "question": "What sounds accompany the day of distress in Zephaniah's description?",
+    "options": [
+      "Harp and flute",
+      "Songs of harvest",
+      "The cries of merchants",
+      "Trumpet and alarm"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-5b7ea21274543e20",
+    "factId": "zephaniah-053-5b7ea21274543e20",
+    "reference": "Zephaniah 2:4",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP02.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The oracle distinguishes Ashdod's noonday expulsion from the desolation of Ashkelon and the rooting up of Ekron.",
+    "type": "multiple_choice",
+    "question": "Which city does Zephaniah say will be driven out at noonday?",
+    "options": [
+      "Ekron",
+      "Ashdod",
+      "Gaza",
+      "Ashkelon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-67a5099d9df61af6",
+    "factId": "zephaniah-053-67a5099d9df61af6",
+    "reference": "Zephaniah 2:14",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP02.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "easy",
+    "reviewStatus": "pending",
+    "explanation": "The picture of animals lodging in the capitals and calling through the windows underscores the city's desolation.",
+    "type": "multiple_choice",
+    "question": "What part of Nineveh becomes a lodging place for the pelican and porcupine?",
+    "options": [
+      "Its market stalls",
+      "Its capitals",
+      "Its vineyards",
+      "Its wells"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-53b18595824467cc",
+    "factId": "zephaniah-053-53b18595824467cc",
+    "reference": "Zephaniah 2:15",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP02.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "explanation": "The oracle contrasts Nineveh's self-assurance with its desolation and the response of passersby.",
+    "type": "multiple_choice",
+    "question": "What claim did the carefree city make in its heart?",
+    "options": [
+      "Our king will return at dawn",
+      "I am, and there is no one besides me",
+      "The LORD will restore our fields",
+      "Our gates belong to the shepherds"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-027811b09dedd677",
+    "factId": "zephaniah-053-027811b09dedd677",
+    "reference": "Zephaniah 3:4",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP03.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The priests are accused of profaning the sanctuary and doing violence to the law.",
+    "type": "multiple_choice",
+    "question": "What did the priests do to the law in Zephaniah's indictment?",
+    "options": [
+      "Teach it faithfully",
+      "Write it on tablets",
+      "Violence to it",
+      "Set it to music"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-baa641e934fd1c1f",
+    "factId": "zephaniah-053-baa641e934fd1c1f",
+    "reference": "Zephaniah 3:6",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP03.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "easy",
+    "reviewStatus": "pending",
+    "explanation": "The account describes desolate battlements, empty streets and destroyed cities.",
+    "type": "multiple_choice",
+    "question": "What became of the streets in the LORD's account of judgment on nations?",
+    "options": [
+      "They were paved with gold",
+      "They were restored at dawn",
+      "They were made waste",
+      "They were filled with worshipers"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-8cddb98adff950d1",
+    "factId": "zephaniah-053-8cddb98adff950d1",
+    "reference": "Zephaniah 3:8",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP03.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The call to wait is followed by the LORD's declaration that he will assemble kingdoms for judgment.",
+    "type": "multiple_choice",
+    "question": "What does the LORD say he has determined to gather?",
+    "options": [
+      "The nations and kingdoms",
+      "The flocks of Judah",
+      "The priests of Jerusalem",
+      "The merchants of Moab"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-zephaniah-053-3c5848b1a12fdcc6",
+    "factId": "zephaniah-053-3c5848b1a12fdcc6",
+    "reference": "Zephaniah 3:16",
+    "sourceUrl": "https://www.ebible.org/engwebp/ZEP03.htm",
+    "book": "Zephaniah",
+    "testament": "old",
+    "category": "Prophecy",
+    "difficulty": "easy",
+    "reviewStatus": "pending",
+    "explanation": "The message tells Jerusalem not to be afraid and not to let her hands be weak.",
+    "type": "multiple_choice",
+    "question": "What does the message tell Zion not to let become weak?",
+    "options": [
+      "Her hands",
+      "Her gates",
+      "Her walls",
+      "Her voice"
+    ],
+    "correctIndex": 0
+  }
+]

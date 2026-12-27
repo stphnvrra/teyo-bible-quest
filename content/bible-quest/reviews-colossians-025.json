@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pair-colossians-025-ad71a3f144d40755",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 1:9-10: The existing question asks what knowledge is sought. This asks what kind of life that knowledge should produce.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-4be2471eef130d"
+    ]
+  },
+  {
+    "id": "pair-colossians-025-3bda16f4f28af7c4",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 1:28-29: The existing statement identifies the teaching and admonishing. This asks for their goal of maturity in Christ.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-43ce52a7c4e0b6"
+    ]
+  },
+  {
+    "id": "pair-colossians-025-a6fe8a1f43cd7804",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 2:18-19: The existing statement warns against losing hold of the Head. This asks how the whole body is supplied and knit together.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-bd1096f5c806"
+    ]
+  },
+  {
+    "id": "pair-colossians-025-12922bdd79dce7af",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 3:5: Paul includes it among the earthly practices to put to death.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-colossians-025-f43462acc3e1441f",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 3:15: Paul connects this peace with being called in one body and being thankful.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-colossians-025-459c29bef9bd99b9",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 3:16: The existing question asks what should dwell richly. This asks which forms of song accompany teaching and admonition.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-colossians-3-16-0cd7fa6c69"
+    ]
+  },
+  {
+    "id": "pair-colossians-025-d937479af11016a7",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 3:17: Paul adds thanksgiving to God the Father through Jesus.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-colossians-025-3960ab3bd80a1e3a",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:1: Paul reminds masters that they also have a Master in heaven.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-colossians-025-b3ccdf4ff17f5d5c",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:2-4: The prior prayer concerns the word spreading. This passage specifically asks for an open door to speak the mystery.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-2-thessalonians-3-1-3-8718742bcd"
+    ]
+  },
+  {
+    "id": "pair-colossians-025-eee45868c35f143e",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:5: Paul addresses how believers conduct themselves toward those outside.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-colossians-025-1b6aa50f26318774",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:10-11: The prior item identifies the companion Barnabas wanted to take. This asks for Mark’s family relationship to Barnabas.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-acts-013-ee205ca4070eef55"
+    ]
+  },
+  {
+    "id": "pair-colossians-025-129564e776a8e7b1",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:12-13: Paul notes his zeal for Colossae, Laodicea and Hierapolis.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-colossians-025-f4cecfe2f1e96ccc",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:14: The prior item asks who wrote Luke and Acts. This asks how Paul describes Luke in his greeting.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "legacy:new-testament.json:acce00be-9d38-4f78-ad50-f038874aee6f"
+    ]
+  },
+  {
+    "id": "pair-colossians-025-1f143ba3c99686a0",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:15: Paul asks the Colossians to pass on his greetings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-colossians-025-21f8f65797fc976c",
+    "reviewer": "independent-colossians-025-review",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:16: Paul also directs that the Colossian letter be read in Laodicea.",
+    "duplicateCheck": "distinct"
+  }
+]

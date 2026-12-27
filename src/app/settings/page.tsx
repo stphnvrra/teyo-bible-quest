@@ -12,6 +12,7 @@ import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/Card';
 import { Alert } from '@/components/ui/Alert';
+import { ProfilePicture } from '@/components/profile/ProfilePicture';
 import { User, Lock, Shield, Trash2, Eye, EyeOff, Loader2, Volume2, LogOut, Download } from 'lucide-react';
 
 interface ProfileData {
@@ -248,7 +249,8 @@ export default function SettingsPage() {
 
           {/* Profile Tab */}
           {activeTab === 'profile' && (
-            <div className="animate-slide-up">
+            <div className="animate-slide-up space-y-5">
+              {userData && <ProfilePicture name={userData.profile.displayName || userData.profile.username} avatarUrl={userData.profile.avatarUrl} />}
               {error && <Alert variant="danger" className="mb-6">{error}</Alert>}
               {success && <Alert variant="success" className="mb-6">{success}</Alert>}
 

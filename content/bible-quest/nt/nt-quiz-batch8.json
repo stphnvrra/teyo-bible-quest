@@ -1,0 +1,322 @@
+[
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-hebrews-1-1-2-4831479b6d",
+    "factId": "quiz-nt-hebrews-1-1-2-4831479b6d",
+    "reference": "Hebrews 1:1-2",
+    "sourceUrl": "https://www.ebible.org/engwebp/HEB01.htm",
+    "book": "Hebrews",
+    "testament": "new",
+    "category": "Christian teaching",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Hebrews says God has spoken in these last days by his Son.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "The opening contrasts God's earlier speech through prophets with his speech by the Son in these last days."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-james-1-5-8-2266173c81",
+    "factId": "quiz-nt-james-1-5-8-2266173c81",
+    "reference": "James 1:5-8",
+    "sourceUrl": "https://www.ebible.org/engwebp/JAS01.htm",
+    "book": "James",
+    "testament": "new",
+    "category": "Christian teaching",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "James tells anyone lacking wisdom to ask God for it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "James encourages those who lack wisdom to ask God, who gives generously."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-1-john-2-15-17-d5c1f0d329",
+    "factId": "quiz-nt-1-john-2-15-17-d5c1f0d329",
+    "reference": "1 John 2:15-17",
+    "sourceUrl": "https://www.ebible.org/engwebp/1JN02.htm",
+    "book": "1 John",
+    "testament": "new",
+    "category": "Christian teaching",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "John says the world and its desires are passing away.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "John contrasts the passing world and its desires with the enduring life of the one who does God's will."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-acts-18-24-28-1d4aa78801",
+    "factId": "quiz-nt-acts-18-24-28-1d4aa78801",
+    "reference": "Acts 18:24-28",
+    "sourceUrl": "https://www.ebible.org/engwebp/ACT18.htm",
+    "book": "Acts",
+    "testament": "new",
+    "category": "Early church",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Acts describes Apollos as a native of Alexandria.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Luke says Apollos came to Ephesus and was an Alexandrian eloquent in the Scriptures."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-john-12-20-22-85d44bd509",
+    "factId": "quiz-nt-john-12-20-22-85d44bd509",
+    "reference": "John 12:20-22",
+    "sourceUrl": "https://www.ebible.org/engwebp/JHN12.htm",
+    "book": "John",
+    "testament": "new",
+    "category": "Gospel narratives",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "The Greeks who wanted to see Jesus first approached Philip.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "John says the Greeks approached Philip, who then spoke to Andrew."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-luke-19-1-10-eed2884a5b",
+    "factId": "quiz-nt-luke-19-1-10-eed2884a5b",
+    "reference": "Luke 19:1-10",
+    "sourceUrl": "https://www.ebible.org/engwebp/LUK19.htm",
+    "book": "Luke",
+    "testament": "new",
+    "category": "Gospel narratives",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Zacchaeus was described as a chief tax collector.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Luke calls Zacchaeus a chief tax collector and describes him as rich."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-mark-10-46-52-18bf80a525",
+    "factId": "quiz-nt-mark-10-46-52-18bf80a525",
+    "reference": "Mark 10:46-52",
+    "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+    "book": "Mark",
+    "testament": "new",
+    "category": "Gospel narratives",
+    "difficulty": "easy",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Bartimaeus threw away his cloak when Jesus called him.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mark says the blind beggar threw off his cloak, sprang up and came to Jesus."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-matthew-24-32-35-a5dcae4736",
+    "factId": "quiz-nt-matthew-24-32-35-a5dcae4736",
+    "reference": "Matthew 24:32-35",
+    "sourceUrl": "https://www.ebible.org/engwebp/MAT24.htm",
+    "book": "Matthew",
+    "testament": "new",
+    "category": "Gospel narratives",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Jesus used the budding fig tree as an example of recognizing that summer is near.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jesus describes tender branches and new leaves as signs that summer is near."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-romans-16-22-66067e41b3",
+    "factId": "quiz-nt-romans-16-22-66067e41b3",
+    "reference": "Romans 16:22",
+    "sourceUrl": "https://www.ebible.org/engwebp/ROM16.htm",
+    "book": "Romans",
+    "testament": "new",
+    "category": "Christian teaching",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "In Romans, Tertius identifies himself as the person who wrote the letter.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tertius sends his own greeting and identifies himself as the one who wrote the letter."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-revelation-4-8-e476f331e5",
+    "factId": "quiz-nt-revelation-4-8-e476f331e5",
+    "reference": "Revelation 4:8",
+    "sourceUrl": "https://www.ebible.org/engwebp/REV04.htm",
+    "book": "Revelation",
+    "testament": "new",
+    "category": "Christian teaching",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "The four living creatures in John's vision each had six wings.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "John describes each of the four living creatures as having six wings."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-acts-10-1-2-702d623e15",
+    "factId": "quiz-nt-acts-10-1-2-702d623e15",
+    "reference": "Acts 10:1-2",
+    "sourceUrl": "https://www.ebible.org/engwebp/ACT10.htm",
+    "book": "Acts",
+    "testament": "new",
+    "category": "Early church",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Cornelius belonged to the band called the Italian band.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Acts identifies Cornelius as a centurion of the Italian band in Caesarea."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-john-1-6-8-2fad9a2f92",
+    "factId": "quiz-nt-john-1-6-8-2fad9a2f92",
+    "reference": "John 1:6-8",
+    "sourceUrl": "https://www.ebible.org/engwebp/JHN01.htm",
+    "book": "John",
+    "testament": "new",
+    "category": "Gospel narratives",
+    "difficulty": "easy",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "John the Baptist is described as the light itself.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "explanation": "The opening of John says he came to testify about the light, and explicitly says he was not the light."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-philippians-1-3-5-9adc39f429",
+    "factId": "quiz-nt-philippians-1-3-5-9adc39f429",
+    "reference": "Philippians 1:3-5",
+    "sourceUrl": "https://www.ebible.org/engwebp/PHP01.htm",
+    "book": "Philippians",
+    "testament": "new",
+    "category": "Christian teaching",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Paul thanks God for the Philippians' fellowship in the good news.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paul connects his thanksgiving with the Philippians' fellowship in the good news from the first day."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-colossians-4-10-11-951747e5d7",
+    "factId": "quiz-nt-colossians-4-10-11-951747e5d7",
+    "reference": "Colossians 4:10-11",
+    "sourceUrl": "https://www.ebible.org/engwebp/COL04.htm",
+    "book": "Colossians",
+    "testament": "new",
+    "category": "Christian teaching",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Paul names Aristarchus among those sending greetings in Colossians.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paul names Aristarchus, Mark and Jesus called Justus among those sending greetings."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-hebrews-11-23-14b1591cab",
+    "factId": "quiz-nt-hebrews-11-23-14b1591cab",
+    "reference": "Hebrews 11:23",
+    "sourceUrl": "https://www.ebible.org/engwebp/HEB11.htm",
+    "book": "Hebrews",
+    "testament": "new",
+    "category": "Christian teaching",
+    "difficulty": "hard",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Moses' parents hid him for three months after his birth.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hebrews recalls that Moses was hidden for three months by his parents."
+  },
+  {
+    "kind": "quiz",
+    "id": "quiz-nt-acts-28-7-10-e9dcd0fa97",
+    "factId": "quiz-nt-acts-28-7-10-e9dcd0fa97",
+    "reference": "Acts 28:7-10",
+    "sourceUrl": "https://www.ebible.org/engwebp/ACT28.htm",
+    "book": "Acts",
+    "testament": "new",
+    "category": "Early church",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "type": "true_false",
+    "question": "Paul stayed with Publius on Malta for three days.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "explanation": "Acts says Publius welcomed the travelers and treated them kindly for three days."
+  }
+]

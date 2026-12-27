@@ -1,0 +1,494 @@
+[
+  {
+    "id": "quiz-1samuel-033-66f496f032f4bf02",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 2:27-30: The message recalled the priestly privileges given to Eli's family before rebuking him for honoring his sons above God. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-7f80ecfbf3bd8cea"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-302115a3c72ae821",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 2:35-36: The LORD promised a priest who would act according to his heart and mind, while the remnant of Eli's house would seek a place to serve.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-5bf560d1b05dc5f6",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 4:3-4: After the first defeat, the elders proposed bringing the ark from Shiloh so that it might save them from their enemies. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-18a50586b1ebb98b",
+      "pair-places-b173b8e2fae2"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-3ffb294e494c71b7",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 5:3-5: The narrative explains that priests and visitors to Dagon's house in Ashdod did not step on its threshold. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-a5ceddf359209d69",
+      "quiz-samuel-ba969ff3168d4f70",
+      "pair-history-ddf217eb41c7"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-69e425f1e9433dc0",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 5:7-11: The Ekronites cried out when the ark arrived, and the leaders urged its return amid a deadly panic in the city. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-15136329c15a1290"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-3b3ce871a3731168",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 6:5-6: The advisers recalled the Egyptians and Pharaoh hardening their hearts before the people were finally let go. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-3ac5fa8e240ac7f6"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-5ce8d5a0b4ec60fd",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 6:7-9: The advisers said a direct journey to Beth Shemesh would indicate the LORD's hand, while another route would lead them to call it chance. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-2f62b239711954c8"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-3621456de34e872f",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 6:19-21: Their question about standing before the holy God followed the judgment at Beth Shemesh and preceded their message to Kiriath Jearim. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-d7794056072889f8"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-f418274f6564a155",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 7:3-4: Samuel described wholehearted return as putting away the foreign gods and serving the LORD alone. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-468d647f2b3f3510"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-138fe94311bc1efd",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 7:5-6: At Mizpah the people poured out water, fasted and confessed their sin against the LORD while Samuel judged them. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-4335eb7341824eed"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-4bed364040d33196",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 7:14: The account describes restored cities and borders and also notes peace between Israel and the Amorites.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-83ca3b143a2d27eb",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 10:24-25: After presenting Saul to the people, Samuel explained the kingdom's regulations and recorded them before the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-976d95a9d67ebde1",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 10:26-27: The account contrasts those who went home with Saul and the men who questioned his ability to save them; Saul held his peace.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-89bcebf595e9612d",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 11:3-5: The elders wanted time to send messengers across Israel, saying they would surrender if no one came to save them. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-c29117a0d2a7"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-515afb1d5022d1fb",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 12:3-5: Samuel invited witnesses to name any theft, oppression or bribe, and the people said he had not defrauded or oppressed them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-9d45af61deb2a1e1",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 12:9-11: Samuel's review of Israel's history describes confession, a plea for deliverance and a promise to serve the LORD. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-9de67ef2fccdb3a0"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-8d77305f9911858b",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 12:14-15: Samuel spoke to the people and their king together, linking their well-being to hearing and serving the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-3742f8702f525717",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 12:16-19: Samuel called for thunder and rain at wheat harvest so the people would see the seriousness of their request for a king. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-76ea0a57a3b86a00",
+      "quiz-samuel-f3f7845dde78ce8a"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-9d197e951b043d2a",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 12:20-22: Samuel acknowledged their wrongdoing and urged them not to turn aside, saying the LORD would not forsake his people for his great name's sake.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-44682179c75cb8d0",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 12:21: Samuel warned that the things he called vain could neither benefit nor deliver the people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-828001010474d8e0",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 13:11-14: Samuel said the LORD had sought a man after his own heart because Saul had not kept the commandment. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-844231f82ca96b79"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-5382f01224ebd66b",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 18:12-16: David acted wisely and went out and came in before the people; the account says Israel and Judah loved him. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-d6f3ede3a7b05d01"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-d707ab6be4ffa5f3",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 19:4-7: Jonathan reminded Saul of David's service and innocence. Saul swore not to put David to death, and Jonathan brought David back. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-1f7c70a83d54708a"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-87c6da29a12fbecb",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 20:1-3: David argued that Saul knew of Jonathan's favor toward him and would hide his intentions to avoid grieving Jonathan.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-c9c63e3bee9e2d14",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 20:30-32: Saul appealed to Jonathan's future position, but Jonathan challenged him to say what David had done.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-80e12df493b91463",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 22:14-15: Ahimelech defended his help by pointing to David's faithful standing in Saul's household and denied knowing of the dispute. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-ad96ed9119be4e17"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-17b495cbdf99ee69",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 22:20-23: David acknowledged his part in the events after seeing Doeg at Nob and told Abiathar to stay with him, where he would be safe. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-bf3a635420820e5e"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-f2a5aeaefd74d97c",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 23:2-4: After the men said they were already afraid in Judah, David again sought the LORD's direction about Keilah. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-791e75f6f44f"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-a2584b328d0277b5",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 23:7-8: Saul interpreted David's entry into a town with gates and bars as an opportunity to besiege him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-9b7c3e258d582cb2",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 23:16-18: Jonathan said David would be king over Israel and that he would be next to him, then renewed their covenant before the LORD. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-9a0e2aaee72b9b47"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-b79171f97fdc31ba",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 23:20-23: Saul asked them to establish where David was and who had seen him, citing reports of David's cunning.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-503cf5c591f48bf0",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 27:1-4: David reasoned that Saul would despair of finding him in Israel; after hearing David had fled to Gath, Saul stopped looking for him. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-c49180539c938f28"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-df81ebca1daa7bc9",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 27:5-6: David asked to live in a country town, and Achish gave him Ziklag. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-17583a5cddd57e14"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-b7ecb54ed06d7e12",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 27:10-12: Achish believed David's account of his raids and concluded that David had made Israel hate him and would remain in his service.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-f93a4df5a15f9e0e",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 28:3-10: The woman referred to Saul's removal of mediums and wizards and feared the request might be a trap for her life. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-d82c24a51bd1c645",
+      "quiz-samuel-b98e17b72d01584f",
+      "pair-history-c35cf20cb3d0"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-0e87633979aef93e",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 28:15-18: Samuel linked the kingdom's transfer to David with Saul's earlier disobedience concerning Amalek.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-9182c3a8111fd977",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 28:20-23: Saul had no strength after hearing Samuel and going without food. The woman and his servants pressed him to eat before leaving. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-e793bc7d38cf53cd"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-d6dd809ea8ff5a35",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 30:4-6: The people wept over their losses, and their grief for their sons and daughters turned toward David; he strengthened himself in the LORD. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-c6dd2d3daa8e081f",
+      "quiz-samuel-e39b25c0633ea86a"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-f1f9126a9a4400f1",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 30:26-31: David sent gifts to elders and friends in Judah, including places where he and his men had stayed. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-b0ce309a159e2b82",
+      "quiz-samuel-8e85f0ce131ac2c1"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-894261859ec79538",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 31:7: The people beyond the valley and Jordan fled their cities when they saw the defeat, and the Philistines came to live in them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-f93adc9568d912bd",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 31:11-13: When the people of Jabesh heard what had been done to Saul, their valiant men went out at night and brought the remains back to Jabesh. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-c8052b8ccb888e60",
+      "pair-history-69d15c297dc0"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-03af9dd7f9a3e298",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 8:14-17: Samuel warned that the king would take the best land and give it to his servants, along with other demands on the people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-991f8fd934912dc3",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 9:5-6: Saul worried that Kish would stop worrying about the donkeys and become anxious for his son. His servant suggested consulting the man of God. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-b4c759c51a00a0fe",
+      "quiz-samuel-36e1c651f5349a04",
+      "pair-places-18fd38b9e328ef"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-43bc8810082da7ef",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 9:15-17: The LORD told Samuel that the man from Benjamin would lead the people and save them from the Philistines, for their cry had reached him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-544699653ae55959",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 9:20-21: Saul described Benjamin as a small tribe and his family as the least of its families when he questioned Samuel's words. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-fd6567869a550276"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-c5a763f749544ee6",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 14:24-30: Jonathan had not heard the oath. After tasting honey, he argued that allowing the people to eat would have helped them. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-35cd42f1571d62c9"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-9753d1b3c4df91e9",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 14:36-37: The priest urged them to draw near to God. Saul asked for counsel, but the account says he received no answer that day.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-66c996e818080b41",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 14:43-45: The people asked whether Jonathan should die after working with God to bring Israel this great victory, and they rescued him. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-01fe93f7c3bd477f"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-bf1dbbd79e3f2602",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 15:19-21: Saul said the people took the best of the sheep and cattle to sacrifice to the LORD at Gilgal.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-c51eb7dbd69be60d",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 15:24-25: Saul admitted that he had feared the people and obeyed their voice, then asked Samuel to pardon him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-ad7e4180b86122ca",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 16:16-18: The servant described David as skillful in playing, prudent in speech and accompanied by the LORD. The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-177e4d7399801789"
+    ]
+  },
+  {
+    "id": "quiz-1samuel-033-813f0a6d6770c36b",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 17:24-25: The soldiers described several rewards, including riches, the king's daughter and freedom for the man's father's house in Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-5abb0a3e8eab9e37",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 24:12-15: David appealed to the LORD to judge and plead his cause while saying that his own hand would not be against Saul.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-b8e65c8ca23c6e5d",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 25:28-31: Abigail spoke of the LORD's promised future for David and urged him to avoid the grief of shedding blood without cause or avenging himself.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1samuel-033-5b2502842df322ec",
+    "reviewer": "coordinator-1-samuel-033",
+    "status": "approved",
+    "reason": "WEBP 1 Samuel 26:18-19: David said those who drove him away from the LORD's inheritance were effectively saying, “Go, serve other gods!” The compared items test a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-samuel-e0a28112f5c60f7c"
+    ]
+  }
+]

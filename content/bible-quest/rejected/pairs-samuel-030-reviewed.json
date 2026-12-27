@@ -1,0 +1,811 @@
+[
+  {
+    "item": {
+      "id": "pair-samuel-030-a3afd165a6d729c7",
+      "factId": "samuel-030-a3afd165a6d729c7",
+      "reference": "2 Samuel 1:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA01.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The man came to David after Saul's death with signs of mourning.",
+      "kind": "pair",
+      "left": "The messenger arriving at Ziklag",
+      "right": "Torn clothes and earth on his head"
+    },
+    "review": {
+      "id": "pair-samuel-030-a3afd165a6d729c7",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing question already asks the messenger’s signs of mourning.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-52845efb51976d80"
+      ]
+    },
+    "reason": "The existing question already asks the messenger’s signs of mourning."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-b98eb3d63411ddad",
+      "factId": "samuel-030-b98eb3d63411ddad",
+      "reference": "2 Samuel 1:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA01.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They grieved for Saul, Jonathan and the people of Israel.",
+      "kind": "pair",
+      "left": "David and his men after the report",
+      "right": "Mourned and fasted until evening"
+    },
+    "review": {
+      "id": "pair-samuel-030-b98eb3d63411ddad",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing question already asks how long David and his men fasted.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-8dc199310388b8de"
+      ]
+    },
+    "reason": "The existing question already asks how long David and his men fasted."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-7739c69462d246cc",
+      "factId": "samuel-030-7739c69462d246cc",
+      "reference": "2 Samuel 1:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA01.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David says not to publish the news there lest the Philistine women rejoice.",
+      "kind": "pair",
+      "left": "The towns named in David's lament",
+      "right": "Gath and Ashkelon"
+    },
+    "review": {
+      "id": "pair-samuel-030-7739c69462d246cc",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing question already asks which cities David named.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-87b98e9d6d71f643"
+      ]
+    },
+    "reason": "The existing question already asks which cities David named."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-6581059b1d74fb26",
+      "factId": "samuel-030-6581059b1d74fb26",
+      "reference": "2 Samuel 1:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA01.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The lament expresses David's grief and remembers Jonathan's love.",
+      "kind": "pair",
+      "left": "David's address to Jonathan",
+      "right": "My brother"
+    },
+    "review": {
+      "id": "pair-samuel-030-6581059b1d74fb26",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "An isolated form of address gives little context for the lament’s account of Jonathan’s love.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated form of address gives little context for the lament’s account of Jonathan’s love."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-340745cb5c88e8ca",
+      "factId": "samuel-030-340745cb5c88e8ca",
+      "reference": "2 Samuel 2:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA02.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David first asked whether to go up and then where to go.",
+      "kind": "pair",
+      "left": "David's inquiry about a city of Judah",
+      "right": "The LORD directed him to Hebron"
+    },
+    "review": {
+      "id": "pair-samuel-030-340745cb5c88e8ca",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks where the LORD directed David.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-b48a67f079668d0a"
+      ]
+    },
+    "reason": "The existing item already asks where the LORD directed David."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-ddb08d27e9d607ec",
+      "factId": "samuel-030-ddb08d27e9d607ec",
+      "reference": "2 Samuel 2:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA02.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The men of Judah came to Hebron and anointed him.",
+      "kind": "pair",
+      "left": "David's first anointing in Hebron",
+      "right": "King over the house of Judah"
+    },
+    "review": {
+      "id": "pair-samuel-030-ddb08d27e9d607ec",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks over which house David was anointed.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-ab1f84804be17e0f"
+      ]
+    },
+    "reason": "The existing item already asks over which house David was anointed."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-e43775d1cec21e11",
+      "factId": "samuel-030-e43775d1cec21e11",
+      "reference": "2 Samuel 2:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA02.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David sent messengers to bless them for their kindness.",
+      "kind": "pair",
+      "left": "The men of Jabesh Gilead",
+      "right": "Praised by David for burying Saul"
+    },
+    "review": {
+      "id": "pair-samuel-030-e43775d1cec21e11",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks why David blessed the men of Jabesh Gilead.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-62198927b9dcb9a0"
+      ]
+    },
+    "reason": "The existing item already asks why David blessed the men of Jabesh Gilead."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-13e10641c79a16e9",
+      "factId": "samuel-030-13e10641c79a16e9",
+      "reference": "2 Samuel 2:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA02.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abner brought Saul's son there and made him king over Israel's northern territories.",
+      "kind": "pair",
+      "left": "Ishbosheth's installation by Abner",
+      "right": "At Mahanaim"
+    },
+    "review": {
+      "id": "pair-samuel-030-13e10641c79a16e9",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks where Abner took Ishbosheth before making him king.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-f6b9f18d035edff6"
+      ]
+    },
+    "reason": "The existing item already asks where Abner took Ishbosheth before making him king."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-eaa86a126578793b",
+      "factId": "samuel-030-eaa86a126578793b",
+      "reference": "2 Samuel 2:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA02.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse gives the length of his reign over Judah in Hebron.",
+      "kind": "pair",
+      "left": "David's reign in Hebron over Judah",
+      "right": "Seven years and six months"
+    },
+    "review": {
+      "id": "pair-samuel-030-eaa86a126578793b",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks the length of David’s reign in Hebron.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-59021475b5d3c6c6"
+      ]
+    },
+    "reason": "The existing item already asks the length of David’s reign in Hebron."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-377d10df40fec00f",
+      "factId": "samuel-030-377d10df40fec00f",
+      "reference": "2 Samuel 2:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA02.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The two groups sat on opposite sides of the pool.",
+      "kind": "pair",
+      "left": "Joab's meeting with Abner",
+      "right": "At the pool of Gibeon"
+    },
+    "review": {
+      "id": "pair-samuel-030-377d10df40fec00f",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks where the two groups met.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-2e0a26d34d96f8cb"
+      ]
+    },
+    "reason": "The existing item already asks where the two groups met."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-008b40199976bcd0",
+      "factId": "samuel-030-008b40199976bcd0",
+      "reference": "2 Samuel 2:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA02.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The narrative identifies the three brothers by name.",
+      "kind": "pair",
+      "left": "The sons of Zeruiah named together",
+      "right": "Joab, Abishai and Asahel"
+    },
+    "review": {
+      "id": "pair-samuel-030-008b40199976bcd0",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks the names of the three sons of Zeruiah.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-0834591a9a4c5e1c"
+      ]
+    },
+    "reason": "The existing item already asks the names of the three sons of Zeruiah."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-ea11a8b8b9d1639c",
+      "factId": "samuel-030-ea11a8b8b9d1639c",
+      "reference": "2 Samuel 3:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA03.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse identifies Maacah as the daughter of the king of Geshur.",
+      "kind": "pair",
+      "left": "Absalom's mother in the Hebron list",
+      "right": "Maacah, daughter of Talmai"
+    },
+    "review": {
+      "id": "pair-samuel-030-ea11a8b8b9d1639c",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks who Absalom’s mother was.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-f32fb667b88d3757"
+      ]
+    },
+    "reason": "The existing item already asks who Absalom’s mother was."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-0546b59da3527650",
+      "factId": "samuel-030-0546b59da3527650",
+      "reference": "2 Samuel 3:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA03.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David says Abner must bring Saul's daughter Michal before seeing him.",
+      "kind": "pair",
+      "left": "David's condition for an alliance with Abner",
+      "right": "Bring Michal to see David"
+    },
+    "review": {
+      "id": "pair-samuel-030-0546b59da3527650",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks David’s condition for meeting Abner.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-115477705f56310b"
+      ]
+    },
+    "reason": "The existing item already asks David’s condition for meeting Abner."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-364c17a46d90501a",
+      "factId": "samuel-030-364c17a46d90501a",
+      "reference": "2 Samuel 3:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA03.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Michal's husband followed weeping until Abner told him to return.",
+      "kind": "pair",
+      "left": "Paltiel's journey after Michal",
+      "right": "As far as Bahurim"
+    },
+    "review": {
+      "id": "pair-samuel-030-364c17a46d90501a",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing question already names the journey to Bahurim and asks who followed.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-f9ee340f81aea7fa"
+      ]
+    },
+    "reason": "The existing question already names the journey to Bahurim and asks who followed."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-eb163ea6cafe67b4",
+      "factId": "samuel-030-eb163ea6cafe67b4",
+      "reference": "2 Samuel 3:17-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA03.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abner spoke to the elders and also to the house of Benjamin.",
+      "kind": "pair",
+      "left": "Abner's appeal for David as king",
+      "right": "Addressed Israel's elders and Benjamin"
+    },
+    "review": {
+      "id": "pair-samuel-030-eb163ea6cafe67b4",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item asks whom Abner addressed after Israel’s elders.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-42feaf0927d49e23"
+      ]
+    },
+    "reason": "The existing item asks whom Abner addressed after Israel’s elders."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-43790b603b9627c4",
+      "factId": "samuel-030-43790b603b9627c4",
+      "reference": "2 Samuel 3:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA03.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abner came with twenty men before proposing to gather Israel for a covenant.",
+      "kind": "pair",
+      "left": "David's welcome for Abner in Hebron",
+      "right": "A feast for Abner and his men"
+    },
+    "review": {
+      "id": "pair-samuel-030-43790b603b9627c4",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item asks how David received Abner and his companions.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-5e289b45d5f9f8ad"
+      ]
+    },
+    "reason": "The existing item asks how David received Abner and his companions."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-1ec8a7d7d5cccebb",
+      "factId": "samuel-030-1ec8a7d7d5cccebb",
+      "reference": "2 Samuel 6:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA06.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account identifies them as sons of Abinadab.",
+      "kind": "pair",
+      "left": "Uzzah and Ahio in the ark procession",
+      "right": "Drove the new cart"
+    },
+    "review": {
+      "id": "pair-samuel-030-1ec8a7d7d5cccebb",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The parallel ark-transport item already identifies the new cart; this pairing adds little beyond the same transport detail.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-1-chronicles-13-7-9-a1ba4b6245"
+      ]
+    },
+    "reason": "The parallel ark-transport item already identifies the new cart; this pairing adds little beyond the same transport detail."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-780ce2cd378e6d0a",
+      "factId": "samuel-030-780ce2cd378e6d0a",
+      "reference": "2 Samuel 6:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA06.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD blessed Obed-Edom and his household during the stay.",
+      "kind": "pair",
+      "left": "The ark's stay at Obed-Edom's house",
+      "right": "Three months"
+    },
+    "review": {
+      "id": "pair-samuel-030-780ce2cd378e6d0a",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The parallel account already pairs the ark’s stay with three months at Obed-Edom’s house.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-e9d4a9a969b416"
+      ]
+    },
+    "reason": "The parallel account already pairs the ark’s stay with three months at Obed-Edom’s house."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-e63441fac640d61b",
+      "factId": "samuel-030-e63441fac640d61b",
+      "reference": "2 Samuel 6:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA06.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The ark was set in its place in the middle of the tent.",
+      "kind": "pair",
+      "left": "The place prepared for the ark in David's city",
+      "right": "The tent David pitched"
+    },
+    "review": {
+      "id": "pair-samuel-030-e63441fac640d61b",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks where David placed the ark.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-5a059d865aa6db29"
+      ]
+    },
+    "reason": "The existing item already asks where David placed the ark."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-c0cdc265894af94b",
+      "factId": "samuel-030-c0cdc265894af94b",
+      "reference": "2 Samuel 6:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA06.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says both men and women received portions.",
+      "kind": "pair",
+      "left": "The portions David gave the assembled people",
+      "right": "Bread, dates and raisins"
+    },
+    "review": {
+      "id": "pair-samuel-030-c0cdc265894af94b",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks which portions David distributed.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-d3ac385c1e38dfc4"
+      ]
+    },
+    "reason": "The existing item already asks which portions David distributed."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-3e02d547138a2fc1",
+      "factId": "samuel-030-3e02d547138a2fc1",
+      "reference": "2 Samuel 6:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA06.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David appealed to the LORD's choosing him to lead Israel.",
+      "kind": "pair",
+      "left": "David's answer to Michal's criticism",
+      "right": "He celebrated before the LORD"
+    },
+    "review": {
+      "id": "pair-samuel-030-3e02d547138a2fc1",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks how David explained his celebration to Michal.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-a4925c8ba513c85a"
+      ]
+    },
+    "reason": "The existing item already asks how David explained his celebration to Michal."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-ac301ec574927a0e",
+      "factId": "samuel-030-ac301ec574927a0e",
+      "reference": "2 Samuel 7:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA07.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David asks who he and his house are that God has brought him this far.",
+      "kind": "pair",
+      "left": "David's response to Nathan's message",
+      "right": "Sat before the LORD in prayer"
+    },
+    "review": {
+      "id": "pair-samuel-030-ac301ec574927a0e",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The parallel account already asks about David’s initial response to Nathan’s message.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-194131de9cd9583a"
+      ]
+    },
+    "reason": "The parallel account already asks about David’s initial response to Nathan’s message."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-2160a3cbc92b2158",
+      "factId": "samuel-030-2160a3cbc92b2158",
+      "reference": "2 Samuel 8:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA08.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list names officials serving under David.",
+      "kind": "pair",
+      "left": "Jehoshaphat son of Ahilud in David's administration",
+      "right": "Recorder"
+    },
+    "review": {
+      "id": "pair-samuel-030-2160a3cbc92b2158",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The prior pairing already associates Jehoshaphat son of Ahilud with the recorder’s office, though in Solomon’s court.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-kings-014-5387445b71e0c1d5"
+      ]
+    },
+    "reason": "The prior pairing already associates Jehoshaphat son of Ahilud with the recorder’s office, though in Solomon’s court."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-f2c7642e41cfd730",
+      "factId": "samuel-030-f2c7642e41cfd730",
+      "reference": "2 Samuel 8:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA08.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse identifies their priestly office.",
+      "kind": "pair",
+      "left": "Zadok and Ahimelech in David's administration",
+      "right": "Priests"
+    },
+    "review": {
+      "id": "pair-samuel-030-f2c7642e41cfd730",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The parallel pairing already names Zadok and Ahimelech as priestly leaders under David.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-509ff12db40ee30f"
+      ]
+    },
+    "reason": "The parallel pairing already names Zadok and Ahimelech as priestly leaders under David."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-9f25ab52d3a5815e",
+      "factId": "samuel-030-9f25ab52d3a5815e",
+      "reference": "2 Samuel 8:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA08.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list distinguishes the scribe from the priests and recorder.",
+      "kind": "pair",
+      "left": "Seraiah in David's administration",
+      "right": "Scribe"
+    },
+    "review": {
+      "id": "pair-samuel-030-9f25ab52d3a5815e",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The parallel pairing already asks for the scribe in David’s administration, using the Chronicles name Shavsha.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-fc2752df2078af91"
+      ]
+    },
+    "reason": "The parallel pairing already asks for the scribe in David’s administration, using the Chronicles name Shavsha."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-57ea84949f9e813f",
+      "factId": "samuel-030-57ea84949f9e813f",
+      "reference": "2 Samuel 9:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA09.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ziba told David where Jonathan's son was living.",
+      "kind": "pair",
+      "left": "Mephibosheth's residence before David summoned him",
+      "right": "Machir's house in Lo Debar"
+    },
+    "review": {
+      "id": "pair-samuel-030-57ea84949f9e813f",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks where David brought Mephibosheth from.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-samuel-9-4-5-0db6271957"
+      ]
+    },
+    "reason": "The existing item already asks where David brought Mephibosheth from."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-fa11ba0e74648370",
+      "factId": "samuel-030-fa11ba0e74648370",
+      "reference": "2 Samuel 9:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA09.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David assigned Ziba, his sons and servants to work the land.",
+      "kind": "pair",
+      "left": "Ziba's duty toward Mephibosheth's land",
+      "right": "Cultivate it and bring in the harvest"
+    },
+    "review": {
+      "id": "pair-samuel-030-fa11ba0e74648370",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The existing item already asks what David directed Ziba and his household to do.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-samuel-9-9-10-b398f19e92"
+      ]
+    },
+    "reason": "The existing item already asks what David directed Ziba and his household to do."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-44714265b89265e3",
+      "factId": "samuel-030-44714265b89265e3",
+      "reference": "2 Samuel 10:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA10.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David sent servants to comfort Hanun after his father's death.",
+      "kind": "pair",
+      "left": "David's reason for comforting Hanun",
+      "right": "Nahash had shown David kindness"
+    },
+    "review": {
+      "id": "pair-samuel-030-44714265b89265e3",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The parallel account already asks why David sent comforters to Hanun.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-ec2ad965ec218f83"
+      ]
+    },
+    "reason": "The parallel account already asks why David sent comforters to Hanun."
+  },
+  {
+    "item": {
+      "id": "pair-samuel-030-cc38b147cf1db694",
+      "factId": "samuel-030-cc38b147cf1db694",
+      "reference": "2 Samuel 10:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA10.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David and Israel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David told the ashamed men to wait there until their beards grew.",
+      "kind": "pair",
+      "left": "The returning envoys' temporary stop",
+      "right": "Jericho"
+    },
+    "review": {
+      "id": "pair-samuel-030-cc38b147cf1db694",
+      "reviewer": "independent-samuel-030-review",
+      "status": "rejected",
+      "reason": "The parallel account already asks where David told the envoys to wait.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-a6d4b1893d3d6f72"
+      ]
+    },
+    "reason": "The parallel account already asks where David told the envoys to wait."
+  }
+]

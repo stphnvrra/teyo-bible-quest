@@ -1,0 +1,1029 @@
+[
+  {
+    "item": {
+      "id": "quiz-proverbs-026-a3eea7c508deca71",
+      "factId": "proverbs-026-a3eea7c508deca71",
+      "reference": "Proverbs 16:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse pairs mercy and truth with atonement and fear of the LORD with departing from evil.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb associate with turning away from evil?",
+      "options": [
+        "A long journey",
+        "Fear of the LORD",
+        "Abundance of wealth",
+        "Public praise"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-a3eea7c508deca71",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Only the answer names a moral motive. The other choices do not plausibly explain turning from evil.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Only the answer names a moral motive. The other choices do not plausibly explain turning from evil."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-84ac7a05d4430206",
+      "factId": "proverbs-026-84ac7a05d4430206",
+      "reference": "Proverbs 16:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse also says understanding is to be chosen rather than silver.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb prefer to gold?",
+      "options": [
+        "Wisdom",
+        "Long life",
+        "A peaceful home",
+        "A good harvest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-84ac7a05d4430206",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Preferring wisdom to gold repeats the existing Proverbs 3:13-15 comparison with gold and silver.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-proverbs-3-13-15-77b4432bd3"
+      ]
+    },
+    "reason": "Preferring wisdom to gold repeats the existing Proverbs 3:13-15 comparison with gold and silver."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-7fcbcb4374b8c5a3",
+      "factId": "proverbs-026-7fcbcb4374b8c5a3",
+      "reference": "Proverbs 16:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb contrasts humility among the poor with sharing the proud's spoil.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Which life does the proverb prefer to sharing plunder with the proud?",
+      "options": [
+        "A life of travel",
+        "A lowly life with the poor",
+        "A wealthy life at court",
+        "A solitary life in the wilderness"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-7fcbcb4374b8c5a3",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The travel and wilderness alternatives do not compete with the proverb’s contrast between humility and proud plunder.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The travel and wilderness alternatives do not compete with the proverb’s contrast between humility and proud plunder."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-b8b9833677d4db90",
+      "factId": "proverbs-026-b8b9833677d4db90",
+      "reference": "Proverbs 16:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse calls the wise in heart prudent and connects pleasant speech with teaching.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb say pleasant lips promote?",
+      "options": [
+        "Instruction",
+        "Silence",
+        "Wealth",
+        "Victory"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-b8b9833677d4db90",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Wealth and victory are unrelated to what pleasant speech promotes, leaving instruction as an obvious choice.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Wealth and victory are unrelated to what pleasant speech promotes, leaving instruction as an obvious choice."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-c82df8b25225540a",
+      "factId": "proverbs-026-c82df8b25225540a",
+      "reference": "Proverbs 16:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse also values ruling one's spirit above taking a city.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Whom does the proverb rank above the mighty?",
+      "options": [
+        "One who is slow to anger",
+        "One who speaks quickly",
+        "One who has many servants",
+        "One who travels widely"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-c82df8b25225540a",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Travel and number of servants offer little competition with the obvious contrast between quick speech and slow anger.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Travel and number of servants offer little competition with the obvious contrast between quick speech and slow anger."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-8ed2b2551a5dbc92",
+      "factId": "proverbs-026-8ed2b2551a5dbc92",
+      "reference": "Proverbs 17:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO17.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb says a wise servant may rule over a son who causes shame and share in the inheritance.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Who may share the inheritance among brothers according to this proverb?",
+      "options": [
+        "A foolish guest",
+        "A traveling merchant",
+        "A wise servant",
+        "A wealthy stranger"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-8ed2b2551a5dbc92",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The guest, merchant and stranger have no connection with the household inheritance described in the proverb.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The guest, merchant and stranger have no connection with the household inheritance described in the proverb."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-11f9c2c56f3d6d70",
+      "factId": "proverbs-026-11f9c2c56f3d6d70",
+      "reference": "Proverbs 17:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO17.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse pairs a liar listening to mischief with an evildoer heeding wicked lips.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What kind of tongue does a liar give ear to in this proverb?",
+      "options": [
+        "A truthful tongue",
+        "A gentle teacher",
+        "A silent neighbor",
+        "A mischievous tongue"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-proverbs-026-11f9c2c56f3d6d70",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The options mix kinds of speech with people and silence, so the answer can be selected by form.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The options mix kinds of speech with people and silence, so the answer can be selected by form."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-6bedbd80f66fda7a",
+      "factId": "proverbs-026-6bedbd80f66fda7a",
+      "reference": "Proverbs 17:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO17.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb warns against reversing justice in either direction.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Which two judgments does the proverb call alike an abomination to the LORD?",
+      "options": [
+        "Rewarding the diligent and feeding the poor",
+        "Justifying the wicked and condemning the righteous",
+        "Correcting the wise and teaching the simple",
+        "Hearing both sides and seeking counsel"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-6bedbd80f66fda7a",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Only one option describes unjust judgments. The other choices explicitly describe good conduct.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Only one option describes unjust judgments. The other choices explicitly describe good conduct."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-c8367eccf55e5e71",
+      "factId": "proverbs-026-c8367eccf55e5e71",
+      "reference": "Proverbs 17:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO17.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb describes someone without understanding becoming collateral in a neighbor's presence.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What responsibility does the proverb associate with striking hands for a neighbor?",
+      "options": [
+        "Becoming collateral for the neighbor",
+        "Receiving an inheritance",
+        "Serving as a witness to a marriage",
+        "Entering the king's service"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-c8367eccf55e5e71",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Marriage, inheritance and royal service are implausible alternatives to becoming collateral in this setting.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Marriage, inheritance and royal service are implausible alternatives to becoming collateral in this setting."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-6c45217cc845b5c9",
+      "factId": "proverbs-026-6c45217cc845b5c9",
+      "reference": "Proverbs 17:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO17.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse also says a perverse heart does not find prosperity.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb say happens to one with a deceitful tongue?",
+      "options": [
+        "He falls into trouble",
+        "He gains knowledge",
+        "He receives honor",
+        "He becomes a counselor"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-6c45217cc845b5c9",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The choices other than trouble are uniformly favorable outcomes, making the answer obvious from the deceitful tongue.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The choices other than trouble are uniformly favorable outcomes, making the answer obvious from the deceitful tongue."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-1d9b84f73d94117b",
+      "factId": "proverbs-026-1d9b84f73d94117b",
+      "reference": "Proverbs 17:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO17.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb describes a secret bribe that bends the ways of justice.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Why does the wicked person receive a secret bribe in this proverb?",
+      "options": [
+        "To settle a fair debt",
+        "To support the poor",
+        "To repair a house",
+        "To pervert justice"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-proverbs-026-1d9b84f73d94117b",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Supporting the poor or repairing a house are implausible reasons for the wicked person to take a secret bribe.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Supporting the poor or repairing a house are implausible reasons for the wicked person to take a secret bribe."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-670354b9b8dcd001",
+      "factId": "proverbs-026-670354b9b8dcd001",
+      "reference": "Proverbs 17:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO17.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse also condemns flogging officials for their integrity.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb say is not good to do to the righteous?",
+      "options": [
+        "Seek their counsel",
+        "Punish them",
+        "Listen to them",
+        "Honor them"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-670354b9b8dcd001",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The other options are all favorable treatment of the righteous, so the negative answer is apparent without the verse.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The other options are all favorable treatment of the righteous, so the negative answer is apparent without the verse."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-100fed9f75049125",
+      "factId": "proverbs-026-100fed9f75049125",
+      "reference": "Proverbs 18:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse contrasts this with the fool's lack of delight in understanding.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does a fool delight in revealing according to the proverb?",
+      "options": [
+        "His own opinion",
+        "A neighbor's wisdom",
+        "A hidden treasure",
+        "The king's decree"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-100fed9f75049125",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "A hidden treasure and a king’s decree do not compete plausibly with a fool expressing an opinion.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A hidden treasure and a king’s decree do not compete plausibly with a fool expressing an opinion."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-c3f408b8d36da927",
+      "factId": "proverbs-026-c3f408b8d36da927",
+      "reference": "Proverbs 18:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse first compares the words of a person's mouth to deep waters.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb compare to a flowing brook?",
+      "options": [
+        "A whispered complaint",
+        "The fountain of wisdom",
+        "A king's favor",
+        "A person's wealth"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-c3f408b8d36da927",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The unrelated wealth and royal favor options leave the water image largely untested.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The unrelated wealth and royal favor options leave the water image largely untested."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-02555a61b7c9ae17",
+      "factId": "proverbs-026-02555a61b7c9ae17",
+      "reference": "Proverbs 18:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The comparison warns about negligence in one's work.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Whom does the proverb call a brother to a destroyer?",
+      "options": [
+        "A faithful counselor",
+        "A skilled worker",
+        "A person slack in work",
+        "A generous neighbor"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-02555a61b7c9ae17",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The positive worker and neighbor options make the contrast with a destroyer obvious without the proverb.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The positive worker and neighbor options make the contrast with a destroyer obvious without the proverb."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-b7c08b0cace89c42",
+      "factId": "proverbs-026-b7c08b0cace89c42",
+      "reference": "Proverbs 18:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse contrasts humility before honor with pride before destruction.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb place before honor?",
+      "options": [
+        "A long journey",
+        "Humility",
+        "Wealth",
+        "A public feast"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-b7c08b0cace89c42",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "A journey and feast do not meaningfully compete with humility before honor.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A journey and feast do not meaningfully compete with humility before honor."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-2cd70e5f3aede80d",
+      "factId": "proverbs-026-2cd70e5f3aede80d",
+      "reference": "Proverbs 18:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb pairs the discerning heart's acquisition of knowledge with the wise ear's search.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the ear of the wise seek?",
+      "options": [
+        "Knowledge",
+        "Praise",
+        "Riches",
+        "Comfort"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-2cd70e5f3aede80d",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Praise, riches and comfort are weak alternatives to knowledge for a wise person’s search.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Praise, riches and comfort are weak alternatives to knowledge for a wise person’s search."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-ae9a97be9ea0575b",
+      "factId": "proverbs-026-ae9a97be9ea0575b",
+      "reference": "Proverbs 18:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse describes a wife as a good thing and associates the finding with the LORD's favor.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "How does the proverb describe finding a wife?",
+      "options": [
+        "Receiving a field of grain",
+        "Finding a wise teacher",
+        "Finding a good thing and favor from the LORD",
+        "Gaining a public office"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-ae9a97be9ea0575b",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "A field, teacher and office do not plausibly explain the description of finding a wife.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A field, teacher and office do not plausibly explain the description of finding a wife."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-eb03c9ff4f14dc1e",
+      "factId": "proverbs-026-eb03c9ff4f14dc1e",
+      "reference": "Proverbs 18:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb contrasts the danger of many companions with a particularly steadfast friend.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What distinguishes the friend at the end of the proverb?",
+      "options": [
+        "He never speaks of trouble",
+        "He sticks closer than a brother",
+        "He has many servants",
+        "He lives near the king"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-eb03c9ff4f14dc1e",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Servants and residence near a king do not compete with the relational comparison being tested.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Servants and residence near a king do not compete with the relational comparison being tested."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-8cf5e9df3bc7d572",
+      "factId": "proverbs-026-8cf5e9df3bc7d572",
+      "reference": "Proverbs 19:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO19.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse also warns that haste can lead a person to miss the way.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb say is not good even when one has zeal?",
+      "options": [
+        "Being without knowledge",
+        "Having friends nearby",
+        "Receiving advice",
+        "Taking time to listen"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-8cf5e9df3bc7d572",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The distractors are favorable or unrelated actions, making the absence of knowledge obvious.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The distractors are favorable or unrelated actions, making the absence of knowledge obvious."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-f9f4a60b193a7a77",
+      "factId": "proverbs-026-f9f4a60b193a7a77",
+      "reference": "Proverbs 20:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO20.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse advises against keeping company with someone who opens their lips too widely.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does a tale-bearer reveal in this proverb?",
+      "options": [
+        "The king's decree",
+        "The day's weather",
+        "The harvest count",
+        "Secrets"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-proverbs-026-f9f4a60b193a7a77",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Weather and harvest counts are implausible things for a tale-bearer to reveal.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Weather and harvest counts are implausible things for a tale-bearer to reveal."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-0eb6e5c56b601bb5",
+      "factId": "proverbs-026-0eb6e5c56b601bb5",
+      "reference": "Proverbs 20:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO20.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb tells the reader to wait for the LORD, who will save.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What should a person do instead of promising to repay evil?",
+      "options": [
+        "Demand immediate payment",
+        "Pretend no harm occurred",
+        "Wait for the LORD",
+        "Seek a larger audience"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-0eb6e5c56b601bb5",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The alternatives about payment and an audience make the moral answer obvious without testing the proverb.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about payment and an audience make the moral answer obvious without testing the proverb."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-d877f4438fafdb60",
+      "factId": "proverbs-026-d877f4438fafdb60",
+      "reference": "Proverbs 21:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO21.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb connects ignoring the poor with the lack of response to one's own cry.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What happens to one who closes their ears to the poor's cry?",
+      "options": [
+        "Their own cry will not be heard",
+        "They gain a stronger hearing",
+        "They become wealthy",
+        "They are praised by neighbors"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-d877f4438fafdb60",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The choices about wealth and praise do not plausibly answer the reciprocal warning about crying out.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The choices about wealth and praise do not plausibly answer the reciprocal warning about crying out."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-a235bdd01ff68bca",
+      "factId": "proverbs-026-a235bdd01ff68bca",
+      "reference": "Proverbs 21:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO21.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb uses the city's apparent strength to picture the effectiveness of wisdom.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What can a wise person do to the city of the mighty in the proverb?",
+      "options": [
+        "Ask its king for wealth",
+        "Turn its streets into fields",
+        "Bring down the strength of its confidence",
+        "Make its walls taller"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-a235bdd01ff68bca",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Turning streets into fields or making walls taller are implausible alternatives to overcoming the city’s strength.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Turning streets into fields or making walls taller are implausible alternatives to overcoming the city’s strength."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-ff67c440243544aa",
+      "factId": "proverbs-026-ff67c440243544aa",
+      "reference": "Proverbs 22:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse also prefers loving favor to silver and gold.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb value above great riches?",
+      "options": [
+        "A long journey",
+        "A good name",
+        "A large field",
+        "A strong house"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-ff67c440243544aa",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "A journey, field and house are arbitrary alternatives to the value comparison about reputation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A journey, field and house are arbitrary alternatives to the value comparison about reputation."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-8d69e3e7d43d43b5",
+      "factId": "proverbs-026-8d69e3e7d43d43b5",
+      "reference": "Proverbs 22:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse grounds their commonality in the LORD being the maker of both.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What do the rich and poor have in common according to the proverb?",
+      "options": [
+        "They share the same possessions",
+        "They hold the same office",
+        "They have the same neighbors",
+        "The LORD made them both"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-proverbs-026-8d69e3e7d43d43b5",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The options about shared possessions, office and neighbors are implausible for a contrast between rich and poor.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The options about shared possessions, office and neighbors are implausible for a contrast between rich and poor."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-fbcd79b395f12165",
+      "factId": "proverbs-026-fbcd79b395f12165",
+      "reference": "Proverbs 22:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb connects early training with the child's later course.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What instruction does the proverb give concerning a child?",
+      "options": [
+        "Teach only the wealthy",
+        "Train the child in the way they should go",
+        "Wait until old age to teach",
+        "Leave the child without guidance"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-proverbs-026-fbcd79b395f12165",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The options about teaching only the wealthy, waiting until old age and withholding guidance are obvious reversals.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The options about teaching only the wealthy, waiting until old age and withholding guidance are obvious reversals."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-56e03499ffa2e438",
+      "factId": "proverbs-026-56e03499ffa2e438",
+      "reference": "Proverbs 22:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb calls the generous eye blessed because the person shares food.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the generous person share with the poor?",
+      "options": [
+        "A court appointment",
+        "A family name",
+        "Food",
+        "A royal title"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-56e03499ffa2e438",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Court appointments, family names and royal titles are implausible things to share with the poor.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Court appointments, family names and royal titles are implausible things to share with the poor."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-38594b1573be3ef1",
+      "factId": "proverbs-026-38594b1573be3ef1",
+      "reference": "Proverbs 22:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse says quarrels and insults stop as well.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the proverb say leaves when a mocker is driven out?",
+      "options": [
+        "Strife",
+        "Wisdom",
+        "Kindness",
+        "Generosity"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-proverbs-026-38594b1573be3ef1",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Wisdom, kindness and generosity are all favorable traits, making strife obvious when a mocker leaves.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Wisdom, kindness and generosity are all favorable traits, making strife obvious when a mocker leaves."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-7203edec9a45d2dc",
+      "factId": "proverbs-026-7203edec9a45d2dc",
+      "reference": "Proverbs 22:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb links purity of heart and gracious speech with the king's friendship.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Who is described as the king's friend?",
+      "options": [
+        "One who avoids all speech",
+        "One who gathers tribute",
+        "One who loves a pure heart and speaks gracefully",
+        "One who boasts of wealth"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-7203edec9a45d2dc",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Avoiding speech and gathering tribute do not meaningfully compete with gracious speech and purity of heart.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Avoiding speech and gathering tribute do not meaningfully compete with gracious speech and purity of heart."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-f6dab368d917f021",
+      "factId": "proverbs-026-f6dab368d917f021",
+      "reference": "Proverbs 22:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning says association may teach the angry person's ways and ensnare the learner.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Why does the instruction warn against keeping company with a hot-tempered person?",
+      "options": [
+        "One may forget a language",
+        "One may miss a feast",
+        "One may learn their ways",
+        "One may lose a field"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-f6dab368d917f021",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "Forgetting a language, missing a feast and losing a field do not plausibly explain the warning about hot temper.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Forgetting a language, missing a feast and losing a field do not plausibly explain the warning about hot temper."
+  },
+  {
+    "item": {
+      "id": "quiz-proverbs-026-face7832cab9e409",
+      "factId": "proverbs-026-face7832cab9e409",
+      "reference": "Proverbs 22:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb contrasts serving kings with standing before obscure people.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Whom will a person skilled in work serve according to the proverb?",
+      "options": [
+        "Only their relatives",
+        "Traveling merchants",
+        "Kings",
+        "Only obscure people"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-proverbs-026-face7832cab9e409",
+      "reviewer": "independent-proverbs-026-review",
+      "status": "rejected",
+      "reason": "The alternatives about relatives and merchants do little to test the contrast between kings and obscure people.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about relatives and merchants do little to test the contrast between kings and obscure people."
+  }
+]

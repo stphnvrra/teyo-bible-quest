@@ -1,0 +1,2028 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-ae83f1c2e965c9",
+      "factId": "quiz-wisdom-job-ae83f1c2e965c9",
+      "reference": "Job 4:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB04.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Eliphaz links sowing trouble to reaping it in his argument to Job.",
+      "type": "fill_blank",
+      "question": "In Eliphaz's farming image, those who sow trouble reap ____.",
+      "options": [
+        "the same",
+        "honor",
+        "a harvest of gold",
+        "peace"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-job-ae83f1c2e965c9",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The blank 'the same' tests a vague phrase rather than the agricultural comparison or its point."
+    },
+    "reason": "The blank 'the same' tests a vague phrase rather than the agricultural comparison or its point."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-5f516e4df17d0b",
+      "factId": "quiz-wisdom-job-5f516e4df17d0b",
+      "reference": "Job 8:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB08.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Bildad pairs papyrus with mire and rushes with water in his comparison.",
+      "type": "fill_blank",
+      "question": "Bildad asks whether papyrus can grow without ____.",
+      "options": [
+        "mire",
+        "sunshine",
+        "fruit",
+        "wind"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-job-5f516e4df17d0b",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer hinges on the uncommon translation word 'mire'; the substantive comparison is obscured."
+    },
+    "reason": "The answer hinges on the uncommon translation word 'mire'; the substantive comparison is obscured."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-285b73fd4c1f2b",
+      "factId": "quiz-wisdom-job-285b73fd4c1f2b",
+      "reference": "Job 28:20-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB28.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The personified Death and Destruction report only a rumor of wisdom.",
+      "type": "fill_blank",
+      "question": "In the poem, Death and Destruction say they have heard a ____ of wisdom.",
+      "options": [
+        "song",
+        "command",
+        "rumor",
+        "judgment"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-job-285b73fd4c1f2b",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer is a translation-dependent synonym ('rumor') with little independent learning value."
+    },
+    "reason": "The answer is a translation-dependent synonym ('rumor') with little independent learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-258972a753567c",
+      "factId": "quiz-wisdom-job-258972a753567c",
+      "reference": "Job 33:23-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB33.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Elihu describes an angel or interpreter showing a person what is right.",
+      "type": "fill_blank",
+      "question": "In Elihu's example, an angel is also called an ____.",
+      "options": [
+        "adversary",
+        "ambassador",
+        "artisan",
+        "interpreter"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-job-258972a753567c",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The blank asks for a synonym of angel rather than the role described in Elihu's speech."
+    },
+    "reason": "The blank asks for a synonym of angel rather than the role described in Elihu's speech."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-11e8fc851f141d",
+      "factId": "quiz-wisdom-job-11e8fc851f141d",
+      "reference": "Job 38:4-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB38.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The question uses the imagery of measuring and laying a foundation.",
+      "type": "fill_blank",
+      "question": "The LORD asks who stretched a ____ over the earth's foundations.",
+      "options": [
+        "rope for an anchor",
+        "curtain",
+        "line",
+        "bridge"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-job-11e8fc851f141d",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The bare word 'line' is too vague without testing the measuring/foundation image."
+    },
+    "reason": "The bare word 'line' is too vague without testing the measuring/foundation image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-6794da54622b23",
+      "factId": "quiz-wisdom-job-6794da54622b23",
+      "reference": "Job 39:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB39.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The questions concern the timing of births among wild animals.",
+      "type": "fill_blank",
+      "question": "The LORD asks whether Job knows when mountain goats ____.",
+      "options": [
+        "give birth",
+        "find water",
+        "shed their horns",
+        "migrate south"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-job-6794da54622b23",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The blank is answered by the ordinary meaning of the question; the explanation adds no context."
+    },
+    "reason": "The blank is answered by the ordinary meaning of the question; the explanation adds no context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-e758419731c625",
+      "factId": "quiz-wisdom-job-e758419731c625",
+      "reference": "Job 39:13-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB39.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The poem describes eggs left on the earth and warmed in dust.",
+      "type": "fill_blank",
+      "question": "The ostrich is pictured leaving her eggs on the ____.",
+      "options": [
+        "tree",
+        "roof",
+        "cliff",
+        "earth"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-job-e758419731c625",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer is a basic fact about ostrich eggs and the distractors make it obvious."
+    },
+    "reason": "The answer is a basic fact about ostrich eggs and the distractors make it obvious."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-42d5a6bfa00f7d",
+      "factId": "quiz-wisdom-job-42d5a6bfa00f7d",
+      "reference": "Job 39:19-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB39.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The horse's strength and mane feature in the divine questions.",
+      "type": "fill_blank",
+      "question": "The LORD asks who clothed the horse's neck with a quivering ____.",
+      "options": [
+        "mane",
+        "plume",
+        "robe",
+        "bridle"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-job-42d5a6bfa00f7d",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer 'mane' is obvious from the horse's neck; the explanation adds little."
+    },
+    "reason": "The answer 'mane' is obvious from the horse's neck; the explanation adds little."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-e3711dddf551a7",
+      "factId": "quiz-wisdom-job-e3711dddf551a7",
+      "reference": "Job 39:26-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB39.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The poem places the eagle's dwelling on a cliff and its stronghold high above.",
+      "type": "fill_blank",
+      "question": "The eagle is described as making its home on the ____.",
+      "options": [
+        "riverbank",
+        "open plain",
+        "cliff",
+        "forest floor"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-job-e3711dddf551a7",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The generic location 'cliff' is given away by the options and does not test the larger comparison."
+    },
+    "reason": "The generic location 'cliff' is given away by the options and does not test the larger comparison."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-3a7f448777ad0e",
+      "factId": "quiz-wisdom-job-3a7f448777ad0e",
+      "reference": "Job 40:19-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB40.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The description mentions lotus trees, reeds, marsh and willows.",
+      "type": "fill_blank",
+      "question": "Behemoth lies among lotus trees and in the cover of the ____.",
+      "options": [
+        "vineyard",
+        "olive grove",
+        "cedar",
+        "reed"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-job-3a7f448777ad0e",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The isolated word 'reed' is an arbitrary detail of a longer descriptive list."
+    },
+    "reason": "The isolated word 'reed' is an arbitrary detail of a longer descriptive list."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-job-9e4c2979f1cb61",
+      "factId": "quiz-wisdom-job-9e4c2979f1cb61",
+      "reference": "Job 41:1-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB41.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The opening questions about Leviathan mention a fish hook and a cord.",
+      "type": "fill_blank",
+      "question": "The LORD asks whether Job can draw Leviathan out with a fish ____.",
+      "options": [
+        "net",
+        "hook",
+        "trap",
+        "spear"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-job-9e4c2979f1cb61",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The generic 'fish hook' blank is trivial and the distractors do not test the passage's point."
+    },
+    "reason": "The generic 'fish hook' blank is trivial and the distractors do not test the passage's point."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-06ed8c965e8ac6",
+      "factId": "quiz-wisdom-song-06ed8c965e8ac6",
+      "reference": "Song of Solomon 1:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG01.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The poem distinguishes cedar beams from fir rafters.",
+      "type": "fill_blank",
+      "question": "In the house image, the beams are cedars and the rafters are ____.",
+      "options": [
+        "firs",
+        "figs",
+        "palms",
+        "olives"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-song-06ed8c965e8ac6",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer depends on a specific English tree name in a poetic list; it tests wording rather than the image."
+    },
+    "reason": "The answer depends on a specific English tree name in a poetic list; it tests wording rather than the image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-d8359ca50614f0",
+      "factId": "quiz-wisdom-song-d8359ca50614f0",
+      "reference": "Song of Solomon 3:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG03.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The search moves from the bed to the streets and squares of the city.",
+      "type": "fill_blank",
+      "question": "After failing to find the beloved in bed, the speaker seeks him in the city's streets and ____.",
+      "options": [
+        "vineyards",
+        "palaces",
+        "squares",
+        "fields"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-song-d8359ca50614f0",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The streets/squares completion tests an arbitrary wording detail rather than the search narrative."
+    },
+    "reason": "The streets/squares completion tests an arbitrary wording detail rather than the search narrative."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-ee0eff4c58f8ed",
+      "factId": "quiz-wisdom-song-ee0eff4c58f8ed",
+      "reference": "Song of Solomon 3:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG03.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The description places sixty mighty men around the carriage.",
+      "type": "fill_blank",
+      "question": "How many mighty men surround Solomon's carriage? ____",
+      "options": [
+        "Sixty",
+        "Seventy",
+        "One hundred",
+        "Twenty"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-song-ee0eff4c58f8ed",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The isolated count of guards is rote trivia without a meaningful learning objective."
+    },
+    "reason": "The isolated count of guards is rote trivia without a meaningful learning objective."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-481fb7a5d79331",
+      "factId": "quiz-wisdom-song-481fb7a5d79331",
+      "reference": "Song of Solomon 4:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG04.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The imagery pairs a locked garden and spring with a sealed fountain.",
+      "type": "fill_blank",
+      "question": "The bride is pictured as a locked garden and a sealed ____.",
+      "options": [
+        "gate",
+        "vineyard",
+        "fountain",
+        "room"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-song-481fb7a5d79331",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Duplicates the existing relationship on Song 4:12: the beloved as a locked garden and sealed spring.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicates the existing relationship on Song 4:12: the beloved as a locked garden and sealed spring."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-3502fa188ad0a7",
+      "factId": "quiz-wisdom-song-3502fa188ad0a7",
+      "reference": "Song of Solomon 4:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG04.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The list of fragrant plants includes calamus, cinnamon, myrrh and aloes.",
+      "type": "fill_blank",
+      "question": "The garden's plants include calamus and ____.",
+      "options": [
+        "wheat",
+        "cedar",
+        "barley",
+        "cinnamon"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-song-3502fa188ad0a7",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer is one ingredient in a long list; the distractors and explanation do not establish a useful learning objective."
+    },
+    "reason": "The answer is one ingredient in a long list; the distractors and explanation do not establish a useful learning objective."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-7e44bf4f7d6f95",
+      "factId": "quiz-wisdom-song-7e44bf4f7d6f95",
+      "reference": "Song of Solomon 5:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG05.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "She says she has removed her robe and washed her feet.",
+      "type": "fill_blank",
+      "question": "The speaker hesitates over putting her robe back on and soiling her ____.",
+      "options": [
+        "feet",
+        "hair",
+        "hands",
+        "clothes"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-song-7e44bf4f7d6f95",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer is obvious from the routine action of washing; the blank tests wording only."
+    },
+    "reason": "The answer is obvious from the routine action of washing; the blank tests wording only."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-7a8cb5f7a3909f",
+      "factId": "quiz-wisdom-song-7a8cb5f7a3909f",
+      "reference": "Song of Solomon 7:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG07.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The speaker suggests seeing whether vines have budded and pomegranates are flowering.",
+      "type": "fill_blank",
+      "question": "The invitation to visit the vineyards includes looking for flowers on the ____.",
+      "options": [
+        "olives",
+        "almonds",
+        "cedars",
+        "pomegranates"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-song-7a8cb5f7a3909f",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Repeats the vine and pomegranate flowering inspection already represented at Song 6:11.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the vine and pomegranate flowering inspection already represented at Song 6:11."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-83bdfa4c0fdaea",
+      "factId": "quiz-wisdom-song-83bdfa4c0fdaea",
+      "reference": "Song of Solomon 8:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG08.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The brothers contrast a silver turret on a wall with cedar boards for a door.",
+      "type": "fill_blank",
+      "question": "The brothers say that if their little sister is a door they will enclose her with boards of ____.",
+      "options": [
+        "acacia",
+        "cedar",
+        "olive",
+        "palm"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-song-83bdfa4c0fdaea",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The cedar completion tests an isolated material word in a figurative passage without explaining the figure."
+    },
+    "reason": "The cedar completion tests an isolated material word in a figurative passage without explaining the figure."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-9a31a31c0a7657",
+      "factId": "quiz-wisdom-song-9a31a31c0a7657",
+      "reference": "Song of Solomon 1:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG01.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The friends rejoice and say they will praise that love more than wine.",
+      "type": "true_false",
+      "question": "The friends say they will praise the beloved's love less than wine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-song-9a31a31c0a7657",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The false statement merely reverses 'more than wine' to 'less than wine' without testing the scene."
+    },
+    "reason": "The false statement merely reverses 'more than wine' to 'less than wine' without testing the scene."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-66c7a915e04675",
+      "factId": "quiz-wisdom-song-66c7a915e04675",
+      "reference": "Song of Solomon 1:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG01.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker calls the couch verdant, or green.",
+      "type": "true_false",
+      "question": "The speaker describes the shared couch as barren.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-song-66c7a915e04675",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The false statement substitutes 'barren' for 'verdant'; the contrast is a weak wording trap."
+    },
+    "reason": "The false statement substitutes 'barren' for 'verdant'; the contrast is a weak wording trap."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-57cb65727e0831",
+      "factId": "quiz-wisdom-song-57cb65727e0831",
+      "reference": "Song of Solomon 3:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG03.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The description says each man has a sword at his thigh because of fear at night.",
+      "type": "true_false",
+      "question": "The men guarding Solomon's carriage carry swords because of fear in the day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-song-57cb65727e0831",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The day/night reversal is a rote detail and the statement is otherwise copied from the verse."
+    },
+    "reason": "The day/night reversal is a rote detail and the statement is otherwise copied from the verse."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-017b7821083557",
+      "factId": "quiz-wisdom-song-017b7821083557",
+      "reference": "Song of Solomon 4:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG04.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The image describes two fawns, twins of a roe, feeding among lilies.",
+      "type": "true_false",
+      "question": "The speaker compares the beloved's two breasts to two lions browsing among lilies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-song-017b7821083557",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The lions/fawns substitution is an arbitrary wording trap rather than an explanation of the image."
+    },
+    "reason": "The lions/fawns substitution is an arbitrary wording trap rather than an explanation of the image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-088bb06269467c",
+      "factId": "quiz-wisdom-song-088bb06269467c",
+      "reference": "Song of Solomon 5:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG05.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "She asks them to tell him that she is faint with love.",
+      "type": "true_false",
+      "question": "The speaker asks the daughters of Jerusalem to tell the beloved that she is angry with him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-song-088bb06269467c",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The angry/faint substitution makes an artificial true-or-false trap with little contextual learning."
+    },
+    "reason": "The angry/faint substitution makes an artificial true-or-false trap with little contextual learning."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-song-d27774e04d8f2e",
+      "factId": "quiz-wisdom-song-d27774e04d8f2e",
+      "reference": "Song of Solomon 5:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG05.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The closing line identifies the beloved as both beloved and friend.",
+      "type": "true_false",
+      "question": "The speaker concludes the description by calling the beloved an enemy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-song-d27774e04d8f2e",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Calling the beloved an enemy is an implausible reversal of the closing description."
+    },
+    "reason": "Calling the beloved an enemy is an implausible reversal of the closing description."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-ce68cddde17332",
+      "factId": "quiz-wisdom-ps-ce68cddde17332",
+      "reference": "Psalms 27:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA27.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The single request includes seeing the LORD's beauty and inquiring in his temple.",
+      "type": "fill_blank",
+      "question": "The speaker asks to dwell in the LORD's house and inquire in his ____.",
+      "options": [
+        "field",
+        "court of kings",
+        "city gate",
+        "temple"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-ce68cddde17332",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The wording gives away 'temple' by restating the LORD's house; the blank tests a synonym."
+    },
+    "reason": "The wording gives away 'temple' by restating the LORD's house; the blank tests a synonym."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-8d3b2f24762227",
+      "factId": "quiz-wisdom-ps-8d3b2f24762227",
+      "reference": "Psalms 46:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA46.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker declares divine exaltation among the nations and on earth.",
+      "type": "fill_blank",
+      "question": "The command to be still is followed by the call to know that God is ____.",
+      "options": [
+        "God",
+        "a servant",
+        "a messenger",
+        "a king of Judah"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-8d3b2f24762227",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The word 'God' is given away in the question and answer choices; no substantive distinction is tested."
+    },
+    "reason": "The word 'God' is given away in the question and answer choices; no substantive distinction is tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-60548fcb0db946",
+      "factId": "quiz-wisdom-ps-60548fcb0db946",
+      "reference": "Psalms 51:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA51.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The request joins restored joy with being upheld by a willing spirit.",
+      "type": "fill_blank",
+      "question": "The speaker asks for the joy of God's salvation to be ____.",
+      "options": [
+        "sung by others",
+        "concealed",
+        "restored",
+        "measured"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-60548fcb0db946",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The isolated verb 'restored' is strongly cued by the question, with implausible distractors."
+    },
+    "reason": "The isolated verb 'restored' is strongly cued by the question, with implausible distractors."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-9b9bfe01f5154b",
+      "factId": "quiz-wisdom-ps-9b9bfe01f5154b",
+      "reference": "Psalms 51:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA51.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The closing prayer asks good for Zion and the building of Jerusalem's walls.",
+      "type": "fill_blank",
+      "question": "The prayer asks God to build the walls of ____.",
+      "options": [
+        "Jericho",
+        "Samaria",
+        "Hebron",
+        "Jerusalem"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-9b9bfe01f5154b",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The wall-building line is reduced to a city-name blank without its prayer context."
+    },
+    "reason": "The wall-building line is reduced to a city-name blank without its prayer context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-8d0e66ee7ce7db",
+      "factId": "quiz-wisdom-ps-8d0e66ee7ce7db",
+      "reference": "Psalms 90:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA90.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm contrasts God's enduring existence with the formation of earth and mountains.",
+      "type": "fill_blank",
+      "question": "Before the mountains were born, the psalm says God was God from everlasting to ____.",
+      "options": [
+        "the flood",
+        "everlasting",
+        "morning",
+        "the sea"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-8d0e66ee7ce7db",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The repeated phrase 'from everlasting to everlasting' gives away the answer."
+    },
+    "reason": "The repeated phrase 'from everlasting to everlasting' gives away the answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-2b522bfb58853f",
+      "factId": "quiz-wisdom-ps-2b522bfb58853f",
+      "reference": "Psalms 90:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA90.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse compares a thousand years to yesterday and to a watch in the night.",
+      "type": "fill_blank",
+      "question": "A thousand years in God's sight are compared to yesterday when it is ____ .",
+      "options": [
+        "forgotten",
+        "celebrated",
+        "dawning",
+        "past"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-2b522bfb58853f",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The blank tests the expected completion of 'yesterday when it is past' rather than the comparison."
+    },
+    "reason": "The blank tests the expected completion of 'yesterday when it is past' rather than the comparison."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-378f478e85d502",
+      "factId": "quiz-wisdom-ps-378f478e85d502",
+      "reference": "Psalms 90:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA90.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The short life of grass illustrates the brevity of human life.",
+      "type": "fill_blank",
+      "question": "The psalm compares people to grass that sprouts in the morning and withers by ____.",
+      "options": [
+        "noon",
+        "midnight",
+        "evening",
+        "winter"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-378f478e85d502",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Morning/evening is an obvious natural sequence; the question omits the point about human brevity."
+    },
+    "reason": "Morning/evening is an obvious natural sequence; the question omits the point about human brevity."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-234df83cde70b8",
+      "factId": "quiz-wisdom-ps-234df83cde70b8",
+      "reference": "Psalms 104:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA104.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm contrasts lions retreating at sunrise with people going out to work.",
+      "type": "fill_blank",
+      "question": "When the sun rises, the young lions lie down in their ____.",
+      "options": [
+        "caves",
+        "trees",
+        "fields",
+        "dens"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-234df83cde70b8",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The lion/den completion is obvious and omits the psalm's contrast with human labor."
+    },
+    "reason": "The lion/den completion is obvious and omits the psalm's contrast with human labor."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-d49b477136e055",
+      "factId": "quiz-wisdom-ps-d49b477136e055",
+      "reference": "Psalms 121:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA121.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The opening answers the question about help by naming the creator of heaven and earth.",
+      "type": "fill_blank",
+      "question": "The speaker's help comes from the LORD, maker of heaven and ____.",
+      "options": [
+        "earth",
+        "sea alone",
+        "the stars",
+        "Jerusalem"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-d49b477136e055",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The phrase 'heaven and earth' is a generic completion, with weak distractors."
+    },
+    "reason": "The phrase 'heaven and earth' is a generic completion, with weak distractors."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-86a3f544ada940",
+      "factId": "quiz-wisdom-ps-86a3f544ada940",
+      "reference": "Psalms 150:3-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA150.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list of instruments includes trumpet, harp, lyre, tambourine, strings, flute and cymbals.",
+      "type": "fill_blank",
+      "question": "The psalm calls for praise with harp and ____.",
+      "options": [
+        "horn alone",
+        "cymbals only",
+        "flute only",
+        "lyre"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-86a3f544ada940",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The instrument-list blank has several artificial alternatives and no meaningful distinction."
+    },
+    "reason": "The instrument-list blank has several artificial alternatives and no meaningful distinction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-c373034c37cd1e",
+      "factId": "quiz-wisdom-ps-c373034c37cd1e",
+      "reference": "Psalms 34:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA34.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The teacher calls children to listen and offers to teach them the fear of the LORD.",
+      "type": "true_false",
+      "question": "The teacher addresses children and offers to teach them the wisdom of kings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-c373034c37cd1e",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The fabricated 'wisdom of kings' contrast is a weak reversal of the instruction to fear the LORD."
+    },
+    "reason": "The fabricated 'wisdom of kings' contrast is a weak reversal of the instruction to fear the LORD."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-e5518d69ea98c4",
+      "factId": "quiz-wisdom-ps-e5518d69ea98c4",
+      "reference": "Psalms 46:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA46.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The nations rage and kingdoms move, but the LORD is with his people and is their refuge.",
+      "type": "true_false",
+      "question": "The psalm says the nations were quiet and the kingdoms remained unmoved.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-e5518d69ea98c4",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The quiet/unmoved reversal is too obvious and does not test the psalm's message."
+    },
+    "reason": "The quiet/unmoved reversal is too obvious and does not test the psalm's message."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-799cd12ff7e6ca",
+      "factId": "quiz-wisdom-ps-799cd12ff7e6ca",
+      "reference": "Psalms 63:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA63.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker says God’s loving kindness is better than life, giving reason for praise.",
+      "type": "true_false",
+      "question": "The speaker says God's loving kindness is better than wealth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-799cd12ff7e6ca",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Replacing 'life' with 'wealth' creates a wording trap without testing the psalm's reason for praise."
+    },
+    "reason": "Replacing 'life' with 'wealth' creates a wording trap without testing the psalm's reason for praise."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ps-bf1c50fd249783",
+      "factId": "quiz-wisdom-ps-bf1c50fd249783",
+      "reference": "Psalms 127:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA127.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Poetry",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The poem says he will not be disappointed when speaking with enemies at the gate.",
+      "type": "true_false",
+      "question": "The psalm says a man with a full quiver of children will be disappointed at the gate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ps-bf1c50fd249783",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The statement only reverses the explicit 'not disappointed' and tests the negation."
+    },
+    "reason": "The statement only reverses the explicit 'not disappointed' and tests the negation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-5f6b8898d8ea27",
+      "factId": "quiz-wisdom-prov-5f6b8898d8ea27",
+      "reference": "Proverbs 4:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO04.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The instruction is presented as wisdom passed from father to son.",
+      "type": "fill_blank",
+      "question": "The speaker recalls being taught by his own ____.",
+      "options": [
+        "priest",
+        "king",
+        "neighbor",
+        "father"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-5f6b8898d8ea27",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer 'father' is given away by the premise and the alternatives are weak."
+    },
+    "reason": "The answer 'father' is given away by the premise and the alternatives are weak."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-ae55e5cf381225",
+      "factId": "quiz-wisdom-prov-ae55e5cf381225",
+      "reference": "Proverbs 6:20-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO06.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage describes instruction accompanying waking, walking and sleeping.",
+      "type": "fill_blank",
+      "question": "Parental instruction is pictured as guiding a person when walking and speaking when he ____.",
+      "options": [
+        "travels",
+        "sings",
+        "harvests",
+        "awakens"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-ae55e5cf381225",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The walking/sleeping/waking sequence telegraphs the blank; the item tests a routine word."
+    },
+    "reason": "The walking/sleeping/waking sequence telegraphs the blank; the item tests a routine word."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-b84696cb4e6799",
+      "factId": "quiz-wisdom-prov-b84696cb4e6799",
+      "reference": "Proverbs 11:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO11.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb pairs generosity with abundance and refreshing others with being refreshed.",
+      "type": "fill_blank",
+      "question": "The generous person is pictured as being made ____.",
+      "options": [
+        "silent",
+        "rich",
+        "lonely",
+        "famous"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-b84696cb4e6799",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The WEBP says the generous soul is made 'fat'; 'rich' is an interpretation rather than the wording requested by the blank."
+    },
+    "reason": "The WEBP says the generous soul is made 'fat'; 'rich' is an interpretation rather than the wording requested by the blank."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-3151a54f4e2925",
+      "factId": "quiz-wisdom-prov-3151a54f4e2925",
+      "reference": "Proverbs 14:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO14.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The clean crib is contrasted with the increase produced by the strength of the ox.",
+      "type": "fill_blank",
+      "question": "The proverb says that where there are no oxen, the ____ is clean.",
+      "options": [
+        "stable door",
+        "crib",
+        "threshing floor",
+        "field"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-3151a54f4e2925",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The archaic 'crib' is a translation-specific term for the manger; the intended lesson is not tested."
+    },
+    "reason": "The archaic 'crib' is a translation-specific term for the manger; the intended lesson is not tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-a39bf866ea64de",
+      "factId": "quiz-wisdom-prov-a39bf866ea64de",
+      "reference": "Proverbs 15:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO15.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb contrasts the effect of gentle speech with a harsh word that stirs anger.",
+      "type": "fill_blank",
+      "question": "A gentle answer turns away ____.",
+      "options": [
+        "wisdom",
+        "wealth",
+        "sorrow",
+        "wrath"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-a39bf866ea64de",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Duplicates the legacy Proverbs 15:1 completion about a gentle answer turning away wrath.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicates the legacy Proverbs 15:1 completion about a gentle answer turning away wrath."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-0a2d8467f4fe1f",
+      "factId": "quiz-wisdom-prov-0a2d8467f4fe1f",
+      "reference": "Proverbs 16:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The paired lines warn about the outcome of pride and arrogance.",
+      "type": "fill_blank",
+      "question": "Pride goes before destruction, and a haughty spirit before a ____.",
+      "options": [
+        "feast",
+        "journey",
+        "victory",
+        "fall"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-0a2d8467f4fe1f",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Duplicates the legacy Proverbs 16:18 completion about pride preceding destruction or a fall.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicates the legacy Proverbs 16:18 completion about pride preceding destruction or a fall."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-dfd2b16848d734",
+      "factId": "quiz-wisdom-prov-dfd2b16848d734",
+      "reference": "Proverbs 27:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO27.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The proverb uses sharpening iron as an image for one person sharpening another.",
+      "type": "fill_blank",
+      "question": "Iron sharpens iron, and a friend sharpens the face of his ____.",
+      "options": [
+        "teacher",
+        "friend",
+        "father",
+        "enemy"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-dfd2b16848d734",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Duplicates the legacy Proverbs 27:17 question about iron sharpening iron and friendship.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicates the legacy Proverbs 27:17 question about iron sharpening iron and friendship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-54452ec117a6ea",
+      "factId": "quiz-wisdom-prov-54452ec117a6ea",
+      "reference": "Proverbs 30:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO30.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prayer asks for sufficient food, fearing both denial through abundance and theft through poverty.",
+      "type": "fill_blank",
+      "question": "Agur asks for neither poverty nor riches, but for the food that is ____ for him.",
+      "options": [
+        "royal",
+        "needful",
+        "rare",
+        "imported"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-54452ec117a6ea",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The archaic word 'needful' is the target rather than the prayer for sufficient provision."
+    },
+    "reason": "The archaic word 'needful' is the target rather than the prayer for sufficient provision."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-80b2e224eac88e",
+      "factId": "quiz-wisdom-prov-80b2e224eac88e",
+      "reference": "Proverbs 16:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Gray hair is called a crown of glory, associated with a life of righteousness.",
+      "type": "true_false",
+      "question": "Gray hair is described as a crown of shame.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-80b2e224eac88e",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The false statement replaces 'glory' with 'shame', a weak one-word reversal."
+    },
+    "reason": "The false statement replaces 'glory' with 'shame', a weak one-word reversal."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-prov-93a4602ff2ce7e",
+      "factId": "quiz-wisdom-prov-93a4602ff2ce7e",
+      "reference": "Proverbs 19:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO19.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The saying describes care for the poor as lending to the LORD, who will reward it.",
+      "type": "true_false",
+      "question": "The proverb compares showing pity to the poor with lending to the king.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-prov-93a4602ff2ce7e",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Substituting the king for the LORD makes a thin true-or-false trap about a moral teaching."
+    },
+    "reason": "Substituting the king for the LORD makes a thin true-or-false trap about a moral teaching."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-2462884f426b7b",
+      "factId": "quiz-wisdom-ec-2462884f426b7b",
+      "reference": "Ecclesiastes 1:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC01.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The poem describes the wind circling south and north and returning to its courses.",
+      "type": "fill_blank",
+      "question": "The wind is pictured turning south and then toward the ____.",
+      "options": [
+        "east",
+        "sunset",
+        "west",
+        "north"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-2462884f426b7b",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The wind's direction is a rote geographic detail, detached from the poem's cyclical point."
+    },
+    "reason": "The wind's direction is a rote geographic detail, detached from the poem's cyclical point."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-5424023118db3c",
+      "factId": "quiz-wisdom-ec-5424023118db3c",
+      "reference": "Ecclesiastes 2:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC02.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account includes houses, vineyards, gardens and pools to water the forest.",
+      "type": "fill_blank",
+      "question": "The Preacher made pools of water to irrigate the ____.",
+      "options": [
+        "city streets",
+        "vineyard walls",
+        "forest of trees",
+        "temple courts"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-5424023118db3c",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The awkward 'forest of trees' completion tests a phrase rather than the purpose of the pools."
+    },
+    "reason": "The awkward 'forest of trees' completion tests a phrase rather than the purpose of the pools."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-9a5925248d99c3",
+      "factId": "quiz-wisdom-ec-9a5925248d99c3",
+      "reference": "Ecclesiastes 2:24-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC02.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Preacher recognizes enjoyment as a gift from God's hand.",
+      "type": "fill_blank",
+      "question": "Enjoying food, drink and labor is described as coming from the hand of ____.",
+      "options": [
+        "the king",
+        "the worker",
+        "the land",
+        "God"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-9a5925248d99c3",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Repeats the established gift-of-God theme in Ecclesiastes 3:13, and the answer is given away by the phrase 'hand of'.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the established gift-of-God theme in Ecclesiastes 3:13, and the answer is given away by the phrase 'hand of'."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-acfd09b0364c8e",
+      "factId": "quiz-wisdom-ec-acfd09b0364c8e",
+      "reference": "Ecclesiastes 3:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC03.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse includes paired actions of casting and gathering stones and embracing and refraining.",
+      "type": "fill_blank",
+      "question": "The time to embrace is paired with a time to ____.",
+      "options": [
+        "refrain from embracing",
+        "gather stones",
+        "sew",
+        "seek"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-acfd09b0364c8e",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The blank merely completes the paired wording of the list without testing a meaningful contrast."
+    },
+    "reason": "The blank merely completes the paired wording of the list without testing a meaningful contrast."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-c77e7149dd5f68",
+      "factId": "quiz-wisdom-ec-c77e7149dd5f68",
+      "reference": "Ecclesiastes 4:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC04.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage considers rivalry behind toil and achievement.",
+      "type": "fill_blank",
+      "question": "The Preacher observes that skillful work can be driven by a neighbor's ____.",
+      "options": [
+        "fear of travel",
+        "envy",
+        "wisdom",
+        "kindness"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-c77e7149dd5f68",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The phrase 'a neighbor's envy' is ambiguous about whose envy drives the work; the explanation does not resolve the direction."
+    },
+    "reason": "The phrase 'a neighbor's envy' is ambiguous about whose envy drives the work; the explanation does not resolve the direction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-630acad1c791f3",
+      "factId": "quiz-wisdom-ec-630acad1c791f3",
+      "reference": "Ecclesiastes 4:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC04.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The comparison weighs quiet contentment against restless labor.",
+      "type": "fill_blank",
+      "question": "The Preacher prefers one handful with quietness to two handfuls of toil and chasing the ____.",
+      "options": [
+        "wind",
+        "sun",
+        "rain",
+        "harvest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-630acad1c791f3",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Repeats the 'chasing after wind' phrase as a bare blank, already tested in Ecclesiastes 2:11.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the 'chasing after wind' phrase as a bare blank, already tested in Ecclesiastes 2:11."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-cd34764813eb28",
+      "factId": "quiz-wisdom-ec-cd34764813eb28",
+      "reference": "Ecclesiastes 4:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC04.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The poem gives mutual help after a fall as a benefit of companionship.",
+      "type": "fill_blank",
+      "question": "Two are better than one in part because one can lift up his ____.",
+      "options": [
+        "fellow",
+        "child",
+        "servant",
+        "king"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-cd34764813eb28",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The vague word 'fellow' tests wording rather than the practical benefit of mutual support."
+    },
+    "reason": "The vague word 'fellow' tests wording rather than the practical benefit of mutual support."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-6895f5d70f7e6b",
+      "factId": "quiz-wisdom-ec-6895f5d70f7e6b",
+      "reference": "Ecclesiastes 5:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC05.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse warns against hasty speech before God.",
+      "type": "fill_blank",
+      "question": "The Preacher urges few words because God is in heaven and the speaker is on ____.",
+      "options": [
+        "a ship",
+        "a mountain",
+        "the throne",
+        "earth"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-6895f5d70f7e6b",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The routine heaven/earth contrast gives away the answer without testing the warning about speech."
+    },
+    "reason": "The routine heaven/earth contrast gives away the answer without testing the warning about speech."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-c0fee7310c190f",
+      "factId": "quiz-wisdom-ec-c0fee7310c190f",
+      "reference": "Ecclesiastes 5:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC05.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The contrast is with the rich person's abundance preventing sleep.",
+      "type": "fill_blank",
+      "question": "The laborer's sleep is described as sweet whether he eats little or ____.",
+      "options": [
+        "late",
+        "much",
+        "alone",
+        "nothing"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-c0fee7310c190f",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The obvious little/much pairing tests a generic antonym rather than the contrast in the passage."
+    },
+    "reason": "The obvious little/much pairing tests a generic antonym rather than the contrast in the passage."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-4403dc1075ff69",
+      "factId": "quiz-wisdom-ec-4403dc1075ff69",
+      "reference": "Ecclesiastes 5:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC05.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage compares departing life with the nakedness of coming from the womb.",
+      "type": "fill_blank",
+      "question": "The person who leaves life takes nothing for his labor in his ____.",
+      "options": [
+        "heart",
+        "name",
+        "hand",
+        "house"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-4403dc1075ff69",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The hand completion is cued by 'carry away' and does not test the comparison with birth."
+    },
+    "reason": "The hand completion is cued by 'carry away' and does not test the comparison with birth."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-ad0273ce1a8bc5",
+      "factId": "quiz-wisdom-ec-ad0273ce1a8bc5",
+      "reference": "Ecclesiastes 7:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC07.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The saying links patience with the better end of a matter and warns against hasty anger.",
+      "type": "fill_blank",
+      "question": "The patient in spirit is preferred to the ____ in spirit.",
+      "options": [
+        "poor",
+        "proud",
+        "young",
+        "quiet"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-ad0273ce1a8bc5",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The patient/proud blank relies on an obvious contrast and does not test the counsel about anger."
+    },
+    "reason": "The patient/proud blank relies on an obvious contrast and does not test the counsel about anger."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-162062e4381664",
+      "factId": "quiz-wisdom-ec-162062e4381664",
+      "reference": "Ecclesiastes 10:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC10.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The comparison illustrates how a little folly can outweigh wisdom and honor.",
+      "type": "fill_blank",
+      "question": "Dead flies spoil the scent of the perfumer's ____.",
+      "options": [
+        "wine",
+        "oil",
+        "water",
+        "honey"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-162062e4381664",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The answer 'oil' is cued by perfumery, with weak distractors and no test of the folly comparison."
+    },
+    "reason": "The answer 'oil' is cued by perfumery, with weak distractors and no test of the folly comparison."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-bbaa343ed1a270",
+      "factId": "quiz-wisdom-ec-bbaa343ed1a270",
+      "reference": "Ecclesiastes 10:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC10.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image contrasts brute effort with the success of skill.",
+      "type": "fill_blank",
+      "question": "A blunt ax requires more strength if its edge is not ____.",
+      "options": [
+        "sharpened",
+        "covered",
+        "heated",
+        "measured"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-bbaa343ed1a270",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The blunt/sharpened completion is obvious from the premise and omits the point about skill."
+    },
+    "reason": "The blunt/sharpened completion is obvious from the premise and omits the point about skill."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-a6307bf20035d0",
+      "factId": "quiz-wisdom-ec-a6307bf20035d0",
+      "reference": "Ecclesiastes 11:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC11.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The counsel reflects uncertainty about which effort will prosper.",
+      "type": "fill_blank",
+      "question": "The Preacher recommends sowing in the morning and not withholding the hand in the ____.",
+      "options": [
+        "evening",
+        "afternoon",
+        "winter",
+        "night"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-a6307bf20035d0",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The morning/evening pair gives away the blank; the question does not test uncertainty about results."
+    },
+    "reason": "The morning/evening pair gives away the blank; the question does not test uncertainty about results."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-298267e1421273",
+      "factId": "quiz-wisdom-ec-298267e1421273",
+      "reference": "Ecclesiastes 12:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC12.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The closing description says the wise Preacher taught and arranged proverbs.",
+      "type": "fill_blank",
+      "question": "The Preacher sought acceptable words and wrote words of ____.",
+      "options": [
+        "lament",
+        "truth",
+        "command alone",
+        "praise alone"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-298267e1421273",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The generic word 'truth' is an isolated quotation completion; the explanation does not explain its relation to teaching."
+    },
+    "reason": "The generic word 'truth' is an isolated quotation completion; the explanation does not explain its relation to teaching."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-f401502fa9f295",
+      "factId": "quiz-wisdom-ec-f401502fa9f295",
+      "reference": "Ecclesiastes 3:12-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC03.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage names eating, drinking and enjoyment of labor as God's gift.",
+      "type": "true_false",
+      "question": "The Preacher calls enjoying good in one's labor a gift of God.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-f401502fa9f295",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "Duplicates the active Ecclesiastes 3:13 relationship describing enjoyment of labor as God's gift.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicates the active Ecclesiastes 3:13 relationship describing enjoyment of labor as God's gift."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-wisdom-ec-6f39c6039e0413",
+      "factId": "quiz-wisdom-ec-6f39c6039e0413",
+      "reference": "Ecclesiastes 11:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC11.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The counsel to distribute portions is grounded in uncertainty about disaster.",
+      "type": "true_false",
+      "question": "The Preacher recommends giving a portion to just one person because coming trouble is known.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-wisdom-ec-6f39c6039e0413",
+      "reviewer": "independent-wisdom-review",
+      "status": "rejected",
+      "reason": "The statement changes both the number of portions and the uncertainty about trouble, making an artificial double-error trap."
+    },
+    "reason": "The statement changes both the number of portions and the uncertainty about trouble, making an artificial double-error trap."
+  }
+]

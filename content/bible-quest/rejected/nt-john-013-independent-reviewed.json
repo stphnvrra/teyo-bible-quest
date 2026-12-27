@@ -1,0 +1,272 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-a6e78a0e5b02f3cb",
+      "factId": "john-013-a6e78a0e5b02f3cb",
+      "reference": "John 3:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN03.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John says people loved the darkness rather than the light because their works were evil.",
+      "type": "true_false",
+      "question": "John says people loved the light more than the darkness because their works were evil.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-john-013-a6e78a0e5b02f3cb",
+      "reviewer": "coordinator-john-013-review",
+      "status": "rejected",
+      "reason": "Repeats the earlier light and evil works contrast as a reversed true/false statement.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-fbada33d4d3e5d23"
+      ]
+    },
+    "reason": "Repeats the earlier light and evil works contrast as a reversed true/false statement."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-7c63ae45d9bc47fc",
+      "factId": "john-013-7c63ae45d9bc47fc",
+      "reference": "John 4:38",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN04.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He explained the saying that one sows and another reaps.",
+      "type": "fill_blank",
+      "question": "Jesus said the disciples entered into ____.",
+      "options": [
+        "the labor of the temple priests",
+        "the labor of others",
+        "only their own labor",
+        "the labor of the city rulers"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-john-013-7c63ae45d9bc47fc",
+      "reviewer": "coordinator-john-013-review",
+      "status": "rejected",
+      "reason": "Repeats the existing sowing and reaping teaching without a sufficiently distinct task.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-6887316933362c01",
+        "quiz-nt-9a47e6dbaaf511a6",
+        "pair-gospels-f85b0c1ddf07"
+      ]
+    },
+    "reason": "Repeats the existing sowing and reaping teaching without a sufficiently distinct task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-acaf371c5366d651",
+      "factId": "john-013-acaf371c5366d651",
+      "reference": "John 9:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Some neighbors thought he was only someone who looked like the former beggar.",
+      "type": "multiple_choice",
+      "question": "How did the man respond when neighbors disagreed about his identity?",
+      "options": [
+        "I do not know him",
+        "I am he",
+        "Ask my parents",
+        "I am a prophet"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-john-013-acaf371c5366d651",
+      "reviewer": "coordinator-john-013-review",
+      "status": "rejected",
+      "reason": "Repeats the neighbors and healed man identity dispute already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-77e15296167a4f4a",
+        "pair-gospels-d6b44c90f3eb"
+      ]
+    },
+    "reason": "Repeats the neighbors and healed man identity dispute already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-1a4d47b25a0dacd3",
+      "factId": "john-013-1a4d47b25a0dacd3",
+      "reference": "John 9:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The man answered that he did not know where Jesus was. He had already told the neighbors how he received his sight.",
+      "type": "true_false",
+      "question": "The healed man told his neighbors that Jesus was in the temple.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-john-013-1a4d47b25a0dacd3",
+      "reviewer": "coordinator-john-013-review",
+      "status": "rejected",
+      "reason": "Invents a location for the healed man to deny and repeats the neighbor identity episode.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-77e15296167a4f4a"
+      ]
+    },
+    "reason": "Invents a location for the healed man to deny and repeats the neighbor identity episode."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-42bb0f927f2b89c4",
+      "factId": "john-013-42bb0f927f2b89c4",
+      "reference": "John 13:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN13.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Judas held the money box, which shaped their guesses.",
+      "type": "true_false",
+      "question": "Some at the table thought Jesus had told Judas to buy what was needed for the feast.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-john-013-42bb0f927f2b89c4",
+      "reviewer": "coordinator-john-013-review",
+      "status": "rejected",
+      "reason": "Repeats the earlier question about the table guests misunderstanding Judas.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-dae6e126f224ff7a"
+      ]
+    },
+    "reason": "Repeats the earlier question about the table guests misunderstanding Judas."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-2cbe179aafa8dd54",
+      "factId": "john-013-2cbe179aafa8dd54",
+      "reference": "John 18:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN18.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus said he had spoken openly in synagogues and the temple. He urged the high priest to ask those who had heard him.",
+      "type": "true_false",
+      "question": "Jesus said he had taught only in secret.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-john-013-2cbe179aafa8dd54",
+      "reviewer": "coordinator-john-013-review",
+      "status": "rejected",
+      "reason": "Rephrases the existing question about the public nature of Jesus teaching.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-4b425fd12122936e"
+      ]
+    },
+    "reason": "Rephrases the existing question about the public nature of Jesus teaching."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-b42883ca660c0a45",
+      "factId": "john-013-b42883ca660c0a45",
+      "reference": "John 20:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN20.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The disciples went back to their own homes. Mary remained outside the tomb weeping.",
+      "type": "true_false",
+      "question": "After visiting the tomb, the disciples went straight to the temple.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-john-013-b42883ca660c0a45",
+      "reviewer": "coordinator-john-013-review",
+      "status": "rejected",
+      "reason": "Uses an arbitrary false location for the disciples departure.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Uses an arbitrary false location for the disciples departure."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-john-013-cc39b7afa97c422c",
+      "factId": "john-013-cc39b7afa97c422c",
+      "reference": "John 21:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN21.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel of John",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "John says they knew it was the Lord, though none dared ask who he was.",
+      "type": "multiple_choice",
+      "question": "What did Jesus invite the disciples to eat on the shore?",
+      "options": [
+        "Supper",
+        "The Passover meal",
+        "A midday meal",
+        "Breakfast"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-john-013-cc39b7afa97c422c",
+      "reviewer": "coordinator-john-013-review",
+      "status": "rejected",
+      "reason": "The breakfast invitation adds little to the existing shore meal relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-john-21-9-14-0c8f694e57"
+      ]
+    },
+    "reason": "The breakfast invitation adds little to the existing shore meal relationship."
+  }
+]

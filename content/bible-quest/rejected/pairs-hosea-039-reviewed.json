@@ -1,0 +1,236 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-7a6182ed4f644d2c",
+      "factId": "hosea-039-7a6182ed4f644d2c",
+      "reference": "Hosea 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS02.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning pictures her made bare like a wilderness and a dry land.",
+      "left": "The dry landscape image in the warning to the mother",
+      "right": "A wilderness and a dry land"
+    },
+    "review": {
+      "id": "pair-hosea-039-7a6182ed4f644d2c",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The dry landscape answer repeats the clue without identifying the warning’s substantive point.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The dry landscape answer repeats the clue without identifying the warning’s substantive point."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-7a753f494717c692",
+      "factId": "hosea-039-7a753f494717c692",
+      "reference": "Hosea 2:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS02.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The restoration image says he would bring her into the wilderness and speak tenderly to her.",
+      "left": "The tone of the LORD’s speech in the wilderness",
+      "right": "Tenderly"
+    },
+    "review": {
+      "id": "pair-hosea-039-7a753f494717c692",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The single adverb gives little context or useful learning beyond the wording of the verse.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The single adverb gives little context or useful learning beyond the wording of the verse."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-b86685bb05ab14ee",
+      "factId": "hosea-039-b86685bb05ab14ee",
+      "reference": "Hosea 7:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS07.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The rebuke contrasts crying to the LORD with howling on their beds.",
+      "left": "Where the people howl instead of crying with their hearts",
+      "right": "On their beds"
+    },
+    "review": {
+      "id": "pair-hosea-039-b86685bb05ab14ee",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The location alone reduces the contrast between outward howling and an unresponsive heart to a trivial detail.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The location alone reduces the contrast between outward howling and an unresponsive heart to a trivial detail."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-277d0701d63290c2",
+      "factId": "hosea-039-277d0701d63290c2",
+      "reference": "Hosea 9:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS09.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD says their wickedness is in Gilgal and speaks of driving them from his house.",
+      "left": "The place named in the rebuke of their wickedness",
+      "right": "Gilgal"
+    },
+    "review": {
+      "id": "pair-hosea-039-277d0701d63290c2",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The isolated location gives little context for the rebuke and has limited learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated location gives little context for the rebuke and has limited learning value."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-8c2d41e5fe5e6084",
+      "factId": "hosea-039-8c2d41e5fe5e6084",
+      "reference": "Hosea 13:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS13.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD asks where the king and judges are to save the people in their cities.",
+      "left": "The question about the king the people requested",
+      "right": "Where is your king now?"
+    },
+    "review": {
+      "id": "pair-hosea-039-8c2d41e5fe5e6084",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The question and answer repeat the same rhetorical question without supplying its meaning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question and answer repeat the same rhetorical question without supplying its meaning."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-210ba13aae7e4963",
+      "factId": "hosea-039-210ba13aae7e4963",
+      "reference": "Hosea 13:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS13.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle pictures the east wind coming from the wilderness and the spring and fountain drying up.",
+      "left": "What happens to the spring in the east-wind warning",
+      "right": "It dries up"
+    },
+    "review": {
+      "id": "pair-hosea-039-210ba13aae7e4963",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The answer merely states that a spring dries in the wind, giving little insight into the oracle.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer merely states that a spring dries in the wind, giving little insight into the oracle."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-5029e841eed43bdd",
+      "factId": "hosea-039-5029e841eed43bdd",
+      "reference": "Hosea 14:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS14.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The LORD pictures Israel blossoming like the lily after he comes like dew.",
+      "left": "The flower in the promise of Israel’s blossoming",
+      "right": "The lily"
+    },
+    "review": {
+      "id": "pair-hosea-039-5029e841eed43bdd",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The isolated flower name fragments the same restoration simile into a low-value recall item.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-infra-hosea-d7006fe0de3f"
+      ]
+    },
+    "reason": "The isolated flower name fragments the same restoration simile into a low-value recall item."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-1e99d499621e0b54",
+      "factId": "hosea-039-1e99d499621e0b54",
+      "reference": "Hosea 14:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS14.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The restoration picture says the branches spread and beauty is like the olive tree.",
+      "left": "The tree used as an image of beauty",
+      "right": "The olive tree"
+    },
+    "review": {
+      "id": "pair-hosea-039-1e99d499621e0b54",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The isolated tree name fragments the same restoration simile into a low-value recall item.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-infra-hosea-d7006fe0de3f"
+      ]
+    },
+    "reason": "The isolated tree name fragments the same restoration simile into a low-value recall item."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-hosea-039-a1f63ba54529dc19",
+      "factId": "hosea-039-a1f63ba54529dc19",
+      "reference": "Hosea 14:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS14.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image says people will revive like grain and blossom like the vine.",
+      "left": "The crops in the image of revival beneath the shade",
+      "right": "Grain and vine"
+    },
+    "review": {
+      "id": "pair-hosea-039-a1f63ba54529dc19",
+      "reviewer": "independent-hosea-039-review",
+      "status": "rejected",
+      "reason": "The crop list fragments the same restoration simile; the passage is better studied as a whole image.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-c94081b34c34f2a1"
+      ]
+    },
+    "reason": "The crop list fragments the same restoration simile; the passage is better studied as a whole image."
+  }
+]

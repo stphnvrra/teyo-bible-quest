@@ -1,0 +1,808 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-matthew-2-11-cb77a2313b",
+      "factId": "quiz-nt-matthew-2-11-cb77a2313b",
+      "reference": "Matthew 2:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT02.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Which set of gifts did the visitors bring to Jesus?",
+      "options": [
+        "Silver, oil and incense",
+        "Gold, spices and linen",
+        "Wheat, wine and oil",
+        "Gold, frankincense and myrrh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Matthew describes the visitors opening their treasures and presenting these three gifts."
+    },
+    "review": {
+      "id": "quiz-nt-matthew-2-11-cb77a2313b",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy question asks which gifts the Magi brought; same answer.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-matthew-2-13-14-1b13b31dd0",
+      "factId": "quiz-nt-matthew-2-13-14-1b13b31dd0",
+      "reference": "Matthew 2:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT02.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Where did Joseph take the child and his mother to escape Herod?",
+      "options": [
+        "Syria",
+        "Crete",
+        "Cyprus",
+        "Egypt"
+      ],
+      "correctIndex": 3,
+      "explanation": "An angel warned Joseph in a dream, and he left for Egypt by night."
+    },
+    "review": {
+      "id": "quiz-nt-matthew-2-13-14-1b13b31dd0",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy question asks where Joseph took Mary and Jesus to escape Herod; same answer.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-matthew-3-4-5929100834",
+      "factId": "quiz-nt-matthew-3-4-5929100834",
+      "reference": "Matthew 3:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT03.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What food did John the Baptizer eat in the wilderness?",
+      "options": [
+        "Figs and olives",
+        "Locusts and wild honey",
+        "Bread and fish",
+        "Grapes and dates"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matthew describes John's food as locusts and wild honey."
+    },
+    "review": {
+      "id": "quiz-nt-matthew-3-4-5929100834",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy question asks what John ate; same answer.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-matthew-4-2-4-6794405610",
+      "factId": "quiz-nt-matthew-4-2-4-6794405610",
+      "reference": "Matthew 4:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT04.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What did the tempter suggest Jesus turn into bread?",
+      "options": [
+        "Water",
+        "Branches",
+        "Grain",
+        "Stones"
+      ],
+      "correctIndex": 3,
+      "explanation": "After Jesus fasted, the tempter challenged him to command stones to become bread."
+    },
+    "review": {
+      "id": "quiz-nt-matthew-4-2-4-6794405610",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy question asks the first temptation and answers turning stones to bread.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-matthew-5-14-16-1a46918d96",
+      "factId": "quiz-nt-matthew-5-14-16-1a46918d96",
+      "reference": "Matthew 5:14-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT05.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What did Jesus say a lamp is placed on to light a house?",
+      "options": [
+        "A basket",
+        "A bed",
+        "A stand",
+        "A table outside"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jesus contrasts hiding a lamp under a basket with placing it on a stand."
+    },
+    "review": {
+      "id": "quiz-nt-matthew-5-14-16-1a46918d96",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy question asks where a lamp should be placed; same answer.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-mark-2-14-91a951d076",
+      "factId": "quiz-nt-mark-2-14-91a951d076",
+      "reference": "Mark 2:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK02.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What was Levi son of Alphaeus doing when Jesus called him?",
+      "options": [
+        "Mending fishing nets",
+        "Sitting at the tax booth",
+        "Working in a vineyard",
+        "Reading in the synagogue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mark places Levi at the tax booth when Jesus called him."
+    },
+    "review": {
+      "id": "quiz-nt-mark-2-14-91a951d076",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Duplicates the matching question identifying Levi as a tax collector.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-luke-7-11-15-671f01ec8d",
+      "factId": "quiz-nt-luke-7-11-15-671f01ec8d",
+      "reference": "Luke 7:11-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK07.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Whose funeral procession did Jesus meet at Nain?",
+      "options": [
+        "A synagogue leader",
+        "A Roman soldier",
+        "A temple priest",
+        "A widow's only son"
+      ],
+      "correctIndex": 3,
+      "explanation": "Luke describes a widow grieving the death of her only son when Jesus met the procession."
+    },
+    "review": {
+      "id": "quiz-nt-luke-7-11-15-671f01ec8d",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy question asks who Jesus raised at Nain; same widow’s son.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-luke-19-1-4-a7cb408ebf",
+      "factId": "quiz-nt-luke-19-1-4-a7cb408ebf",
+      "reference": "Luke 19:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK19.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What tree did Zacchaeus climb to see Jesus?",
+      "options": [
+        "An olive tree",
+        "A cedar",
+        "A palm",
+        "A sycamore fig tree"
+      ],
+      "correctIndex": 3,
+      "explanation": "Luke says Zacchaeus climbed a sycamore fig tree because the crowd blocked his view."
+    },
+    "review": {
+      "id": "quiz-nt-luke-19-1-4-a7cb408ebf",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "WEBP names a sycamore tree. The more specific “sycamore fig tree” is not stated in this edition.",
+      "duplicateCheck": "distinct"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-john-13-4-8-ff2ae85f7a",
+      "factId": "quiz-nt-john-13-4-8-ff2ae85f7a",
+      "reference": "John 13:4-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN13.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What did Jesus begin doing after taking a towel and basin?",
+      "options": [
+        "Preparing a meal",
+        "Teaching from a scroll",
+        "Anointing the disciples' heads",
+        "Washing the disciples' feet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jesus poured water into a basin and began washing the disciples' feet."
+    },
+    "review": {
+      "id": "quiz-nt-john-13-4-8-ff2ae85f7a",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy question asks what Jesus washed at the Last Supper; same answer.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-acts-2-1-4-7044afad05",
+      "factId": "quiz-nt-acts-2-1-4-7044afad05",
+      "reference": "Acts 2:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT02.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What appeared over the gathered disciples at Pentecost?",
+      "options": [
+        "Tongues like fire",
+        "A cloud of smoke",
+        "A rainbow",
+        "A flock of birds"
+      ],
+      "correctIndex": 0,
+      "explanation": "Luke describes divided tongues like fire resting on the disciples."
+    },
+    "review": {
+      "id": "quiz-nt-acts-2-1-4-7044afad05",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy question asks what appeared on each person at Pentecost; same answer.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-acts-4-36-37-7465b11574",
+      "factId": "quiz-nt-acts-4-36-37-7465b11574",
+      "reference": "Acts 4:36-37",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT04.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What name did the apostles give Joseph, a Levite from Cyprus?",
+      "options": [
+        "Barnabas",
+        "Silas",
+        "Stephen",
+        "Philip"
+      ],
+      "correctIndex": 0,
+      "explanation": "Acts says the apostles called Joseph Barnabas, meaning son of encouragement."
+    },
+    "review": {
+      "id": "quiz-nt-acts-4-36-37-7465b11574",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "WEBP Acts 4:36 spells the Levite’s name Joses, while the question calls him Joseph. Align the name to the cited edition.",
+      "duplicateCheck": "distinct"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-galatians-5-22-23-7363d437ab",
+      "factId": "quiz-nt-galatians-5-22-23-7363d437ab",
+      "reference": "Galatians 5:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL05.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Which of these is named among the fruit of the Spirit?",
+      "options": [
+        "Envy",
+        "Jealousy",
+        "Divisions",
+        "Gentleness"
+      ],
+      "correctIndex": 3,
+      "explanation": "Paul lists gentleness with love, joy, peace and other qualities of the Spirit's fruit."
+    },
+    "review": {
+      "id": "quiz-nt-galatians-5-22-23-7363d437ab",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy already tests the fruit of the Spirit; this item asks for a single member of that same list.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-3-john-1-5-8-18711ad9cc",
+      "factId": "quiz-nt-3-john-1-5-8-18711ad9cc",
+      "reference": "3 John 1:5-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/3JN01.htm",
+      "book": "3 John",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What does the writer commend Gaius for doing?",
+      "options": [
+        "Showing hospitality to traveling brothers",
+        "Collecting temple taxes",
+        "Building a synagogue",
+        "Leading an army"
+      ],
+      "correctIndex": 0,
+      "explanation": "The writer praises Gaius for faithfully serving traveling brothers, including strangers."
+    },
+    "review": {
+      "id": "quiz-nt-3-john-1-5-8-18711ad9cc",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "The cited WEBP passage 3 John 1:5-8 does not name Gaius; include verse 1 to identify the addressee.",
+      "duplicateCheck": "distinct"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-matthew-13-44-8fce159c57",
+      "factId": "quiz-nt-matthew-13-44-8fce159c57",
+      "reference": "Matthew 13:44",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What did the finder of hidden treasure do before buying the field?",
+      "options": [
+        "Built a fence around it",
+        "Asked a king for help",
+        "Left the treasure in the open",
+        "Sold everything he had"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jesus describes the finder selling what he owned to buy the field."
+    },
+    "review": {
+      "id": "quiz-nt-matthew-13-44-8fce159c57",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy asks what the finder did with the hidden treasure; same action.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-matthew-28-1-7-611cab5d18",
+      "factId": "quiz-nt-matthew-28-1-7-611cab5d18",
+      "reference": "Matthew 28:1-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT28.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Who did Matthew name alongside the other Mary at the tomb?",
+      "options": [
+        "Mary of Bethany",
+        "Mary Magdalene",
+        "Mary the mother of Jesus",
+        "Elizabeth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matthew names Mary Magdalene and the other Mary as the women who visited the tomb."
+    },
+    "review": {
+      "id": "quiz-nt-matthew-28-1-7-611cab5d18",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy asks who first witnessed the resurrection, including Mary Magdalene and the other Mary.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-luke-6-27-31-16f2acc1b8",
+      "factId": "quiz-nt-luke-6-27-31-16f2acc1b8",
+      "reference": "Luke 6:27-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What did Jesus tell listeners to do for those who mistreat them?",
+      "options": [
+        "Avoid all contact",
+        "Ask for repayment",
+        "Pray for them",
+        "Forget their names"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jesus calls his listeners to love enemies and pray for those who mistreat them."
+    },
+    "review": {
+      "id": "quiz-nt-luke-6-27-31-16f2acc1b8",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Duplicates Matthew 5:44-45 quiz on praying for persecutors; same teaching.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-luke-8-22-25-07a5b67885",
+      "factId": "quiz-nt-luke-8-22-25-07a5b67885",
+      "reference": "Luke 8:22-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What were the disciples doing when a storm arose on the lake?",
+      "options": [
+        "Fishing alone at night",
+        "Walking beside the lake",
+        "Buying food in town",
+        "Sailing with Jesus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Luke describes Jesus and his disciples sailing when a storm arose."
+    },
+    "review": {
+      "id": "quiz-nt-luke-8-22-25-07a5b67885",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Generic sailing detail duplicates the storm scene and does not distinguish a useful learning fact.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-luke-8-26-39-e4b982f79c",
+      "factId": "quiz-nt-luke-8-26-39-e4b982f79c",
+      "reference": "Luke 8:26-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What did the healed man in the Gerasenes ask Jesus to let him do?",
+      "options": [
+        "Stay with him",
+        "Build a house on the hill",
+        "Become a fisherman",
+        "Lead the boat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jesus sent the man home to tell what God had done for him."
+    },
+    "review": {
+      "id": "quiz-nt-luke-8-26-39-e4b982f79c",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "WEBP Luke 8:26 identifies the country as the Gadarenes, whereas the question says Gerasenes. Align the location to this edition.",
+      "duplicateCheck": "distinct"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-luke-23-26-31-10d53eaf64",
+      "factId": "quiz-nt-luke-23-26-31-10d53eaf64",
+      "reference": "Luke 23:26-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK23.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Where was Simon who carried the cross from?",
+      "options": [
+        "Cyrene",
+        "Nazareth",
+        "Bethany",
+        "Jericho"
+      ],
+      "correctIndex": 0,
+      "explanation": "Luke identifies the man compelled to carry the cross as Simon of Cyrene."
+    },
+    "review": {
+      "id": "quiz-nt-luke-23-26-31-10d53eaf64",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Duplicates the Simon of Cyrene cross-carrying identification in Matthew 27:32 quiz.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-john-5-10-15-c4f81ee7ed",
+      "factId": "quiz-nt-john-5-10-15-c4f81ee7ed",
+      "reference": "John 5:10-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN05.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "On which day was the man at Bethesda healed?",
+      "options": [
+        "The Sabbath",
+        "The first day of Passover",
+        "The day of Pentecost",
+        "The day of preparation"
+      ],
+      "correctIndex": 0,
+      "explanation": "John notes that the healing took place on the Sabbath."
+    },
+    "review": {
+      "id": "quiz-nt-john-5-10-15-c4f81ee7ed",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "The healing itself is in John 5:9, outside the cited range 5:10-15. Include verse 9 to substantiate the day.",
+      "duplicateCheck": "distinct"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-john-13-34-35-e5d4fbaf13",
+      "factId": "quiz-nt-john-13-34-35-e5d4fbaf13",
+      "reference": "John 13:34-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN13.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What did Jesus say would identify his disciples to others?",
+      "options": [
+        "Their choice of clothing",
+        "Their love for one another",
+        "Their knowledge of languages",
+        "Their public offerings"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesus connects the recognition of his disciples with their love for one another."
+    },
+    "review": {
+      "id": "quiz-nt-john-13-34-35-e5d4fbaf13",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy asks the new commandment, which likewise identifies mutual love.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-john-14-26-05c54fe1f6",
+      "factId": "quiz-nt-john-14-26-05c54fe1f6",
+      "reference": "John 14:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN14.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Whom did Jesus say the Father would send to teach and remind the disciples?",
+      "options": [
+        "John the Baptizer",
+        "The Holy Spirit",
+        "Elijah",
+        "A temple priest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesus describes the Counselor, the Holy Spirit, as teaching and reminding them of his words."
+    },
+    "review": {
+      "id": "quiz-nt-john-14-26-05c54fe1f6",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy already tests the Holy Spirit being sent to teach and remind the disciples.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-philippians-3-12-14-d572f9bbf0",
+      "factId": "quiz-nt-philippians-3-12-14-d572f9bbf0",
+      "reference": "Philippians 3:12-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP03.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What image does Paul use for pressing toward his goal?",
+      "options": [
+        "A farmer counting sheep",
+        "A runner pursuing a prize",
+        "A soldier building a wall",
+        "A priest burning incense"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paul describes pressing on toward the goal for the prize of God's call."
+    },
+    "review": {
+      "id": "quiz-nt-philippians-3-12-14-d572f9bbf0",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Repeats the running-for-a-prize image already tested in 1 Corinthians 9:24-27 in this quiz batch.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-colossians-1-3-8-511bcab9a6",
+      "factId": "quiz-nt-colossians-1-3-8-511bcab9a6",
+      "reference": "Colossians 1:3-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Who does Paul say told him about the Colossians' love?",
+      "options": [
+        "Titus",
+        "Epaphras",
+        "Silas",
+        "Luke"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paul says the Colossians learned from Epaphras, who told them of their love in the Spirit."
+    },
+    "review": {
+      "id": "quiz-nt-colossians-1-3-8-511bcab9a6",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "The explanation reverses the direction of the report. Colossians 1:8 says Epaphras told Paul and companions about the Colossians’ love.",
+      "duplicateCheck": "distinct"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-james-2-14-17-b1c6757df9",
+      "factId": "quiz-nt-james-2-14-17-b1c6757df9",
+      "reference": "James 2:14-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS02.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What does James say about faith without works?",
+      "options": [
+        "It is complete",
+        "It is dead",
+        "It is hidden",
+        "It is a mystery"
+      ],
+      "correctIndex": 1,
+      "explanation": "James illustrates the claim with a person sending the needy away without providing necessities."
+    },
+    "review": {
+      "id": "quiz-nt-james-2-14-17-b1c6757df9",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "Legacy already asks what James says about faith and works; same answer.",
+      "duplicateCheck": "duplicate"
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-revelation-2-18-29-993502ede0",
+      "factId": "quiz-nt-revelation-2-18-29-993502ede0",
+      "reference": "Revelation 2:18-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV02.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What metalworking image is used for the eyes of the Son of God in the message to Thyatira?",
+      "options": [
+        "Polished bronze",
+        "Flaming fire",
+        "Silver coins",
+        "Gold rings"
+      ],
+      "correctIndex": 1,
+      "explanation": "The opening description compares his eyes to a flame of fire."
+    },
+    "review": {
+      "id": "quiz-nt-revelation-2-18-29-993502ede0",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "The question asks for a metalworking image for the eyes, but the answer is a flame of fire. Burnished brass describes the feet.",
+      "duplicateCheck": "distinct"
+    }
+  }
+]

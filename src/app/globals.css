@@ -623,6 +623,13 @@
   transition: background-color .18s ease, color .18s ease, transform .12s ease;
 }
 .ui-nav-link svg, .ui-bottom-link svg { flex-shrink: 0; }
+.ui-nav-avatar {
+  flex: none;
+  object-fit: cover;
+  padding: 2px;
+  background: #e8b43c;
+  clip-path: polygon(50% 0, 96% 15%, 96% 56%, 82% 80%, 50% 100%, 18% 80%, 4% 56%, 4% 15%);
+}
 .ui-nav-link:hover { background: #edf3fc; color: var(--color-brand-blue); }
 .ui-nav-link[aria-current="page"] {
   color: #164b95;
@@ -796,6 +803,7 @@ body {
   background-size: 220% 100%;
 }
 .quest-atmosphere { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+body:has([data-results-frame]) .quest-atmosphere { display: none; }
 .quest-atmosphere span {
   position: absolute; color: #c78a0e; opacity: .35; font-size: 15px;
   animation: quest-drift 7s ease-in-out infinite alternate;

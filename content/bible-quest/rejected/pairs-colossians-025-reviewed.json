@@ -1,0 +1,861 @@
+[
+  {
+    "item": {
+      "id": "pair-colossians-025-c9de1c21dd2c341f",
+      "factId": "colossians-025-c9de1c21dd2c341f",
+      "reference": "Colossians 1:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul opens the letter with Timothy, whom he calls a brother.",
+      "kind": "pair",
+      "left": "Paul's named companion in the greeting",
+      "right": "Timothy"
+    },
+    "review": {
+      "id": "pair-colossians-025-c9de1c21dd2c341f",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Timothy as Paul's named brother in the greeting repeats Colossians 1:1.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-0379ca59393fec"
+      ]
+    },
+    "reason": "Timothy as Paul's named brother in the greeting repeats Colossians 1:1."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-6b769e565473cb4a",
+      "factId": "colossians-025-6b769e565473cb4a",
+      "reference": "Colossians 1:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul links these with the hope laid up for them in the heavens.",
+      "kind": "pair",
+      "left": "The Colossians' faith and love in Paul's thanksgiving",
+      "right": "Faith in Christ and love for all the saints"
+    },
+    "review": {
+      "id": "pair-colossians-025-6b769e565473cb4a",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "The faith and love that prompted Paul's thanksgiving repeat Colossians 1:3-4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-4f5a910aa00414"
+      ]
+    },
+    "reason": "The faith and love that prompted Paul's thanksgiving repeat Colossians 1:3-4."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-a80f415797210868",
+      "factId": "colossians-025-a80f415797210868",
+      "reference": "Colossians 1:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul compares its effect among them with its growth throughout the world.",
+      "kind": "pair",
+      "left": "The Good News among the Colossians",
+      "right": "Bearing fruit and growing"
+    },
+    "review": {
+      "id": "pair-colossians-025-a80f415797210868",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "The Good News bearing fruit and growing repeats Colossians 1:6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-7083470dd217ed"
+      ]
+    },
+    "reason": "The Good News bearing fruit and growing repeats Colossians 1:6."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-80fd5aa504c7bbf7",
+      "factId": "colossians-025-80fd5aa504c7bbf7",
+      "reference": "Colossians 1:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Epaphras taught the Colossians and also told Paul of their love.",
+      "kind": "pair",
+      "left": "Epaphras's report to Paul",
+      "right": "Their love in the Spirit"
+    },
+    "review": {
+      "id": "pair-colossians-025-80fd5aa504c7bbf7",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Epaphras reporting their love in the Spirit repeats the existing report question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-635e21dcbb35c9"
+      ]
+    },
+    "reason": "Epaphras reporting their love in the Spirit repeats the existing report question."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-eff9aefb387a2fe6",
+      "factId": "colossians-025-eff9aefb387a2fe6",
+      "reference": "Colossians 1:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul joins this strengthening with thanksgiving to the Father.",
+      "kind": "pair",
+      "left": "Strength according to God's glorious might",
+      "right": "Endurance and perseverance with joy"
+    },
+    "review": {
+      "id": "pair-colossians-025-eff9aefb387a2fe6",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Strength for endurance and perseverance with joy repeats Colossians 1:11.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-24b75f8b8eb7f5"
+      ]
+    },
+    "reason": "Strength for endurance and perseverance with joy repeats Colossians 1:11."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-75b4ead97cc78a04",
+      "factId": "colossians-025-75b4ead97cc78a04",
+      "reference": "Colossians 1:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul thanks the Father for making believers fit to share in it.",
+      "kind": "pair",
+      "left": "The inheritance of the saints",
+      "right": "Described as being in light"
+    },
+    "review": {
+      "id": "pair-colossians-025-75b4ead97cc78a04",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "The saints in light repeats the existing question on their inheritance.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-593195f0c30076"
+      ]
+    },
+    "reason": "The saints in light repeats the existing question on their inheritance."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-dd9c38e2e9427b3b",
+      "factId": "colossians-025-dd9c38e2e9427b3b",
+      "reference": "Colossians 1:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse also calls him the firstborn of all creation.",
+      "kind": "pair",
+      "left": "Christ in Paul's description",
+      "right": "Image of the invisible God"
+    },
+    "review": {
+      "id": "pair-colossians-025-dd9c38e2e9427b3b",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Christ as image of the invisible God is already explicitly included in the existing Christ description.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:7886f8f4-905c-42da-8058-bc8463f2250e"
+      ]
+    },
+    "reason": "Christ as image of the invisible God is already explicitly included in the existing Christ description."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-d13535cc0427e479",
+      "factId": "colossians-025-d13535cc0427e479",
+      "reference": "Colossians 1:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says all things hold together in him.",
+      "kind": "pair",
+      "left": "All things in Paul's account of creation",
+      "right": "Created through and for Christ"
+    },
+    "review": {
+      "id": "pair-colossians-025-d13535cc0427e479",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Creation through and for Christ is already explicitly included in the existing Christ description.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:7886f8f4-905c-42da-8058-bc8463f2250e"
+      ]
+    },
+    "reason": "Creation through and for Christ is already explicitly included in the existing Christ description."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-61ced8ee6827e136",
+      "factId": "colossians-025-61ced8ee6827e136",
+      "reference": "Colossians 1:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul also calls him the beginning and firstborn from the dead.",
+      "kind": "pair",
+      "left": "Christ as head of the body",
+      "right": "The assembly"
+    },
+    "review": {
+      "id": "pair-colossians-025-61ced8ee6827e136",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Christ as head of the assembly repeats the existing statement about his headship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-col-4b6e6e857f9b"
+      ]
+    },
+    "reason": "Christ as head of the assembly repeats the existing statement about his headship."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-5ab5ff34ec7d163c",
+      "factId": "colossians-025-5ab5ff34ec7d163c",
+      "reference": "Colossians 1:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts this with reconciliation through Christ's death.",
+      "kind": "pair",
+      "left": "The Colossians' former condition",
+      "right": "Alienated and enemies in mind"
+    },
+    "review": {
+      "id": "pair-colossians-025-5ab5ff34ec7d163c",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "The Colossians’ former alienation in mind repeats Colossians 1:21-22.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-6f57738c10abf1"
+      ]
+    },
+    "reason": "The Colossians’ former alienation in mind repeats Colossians 1:21-22."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-c78267d37be6bcb3",
+      "factId": "colossians-025-c78267d37be6bcb3",
+      "reference": "Colossians 1:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul warns against moving away from its hope.",
+      "kind": "pair",
+      "left": "Continuing in the faith",
+      "right": "Grounded and steadfast in the Good News"
+    },
+    "review": {
+      "id": "pair-colossians-025-c78267d37be6bcb3",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Being grounded and steadfast in faith repeats Colossians 1:23.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-4ac4bab6fc79d9"
+      ]
+    },
+    "reason": "Being grounded and steadfast in faith repeats Colossians 1:23."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-7577de0e56870c0f",
+      "factId": "colossians-025-7577de0e56870c0f",
+      "reference": "Colossians 1:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul speaks of its riches among the Gentiles.",
+      "kind": "pair",
+      "left": "The mystery now revealed",
+      "right": "Christ in you, the hope of glory"
+    },
+    "review": {
+      "id": "pair-colossians-025-7577de0e56870c0f",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Christ in you, the hope of glory, repeats the existing mystery question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-col-b3790ffe5834"
+      ]
+    },
+    "reason": "Christ in you, the hope of glory, repeats the existing mystery question."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-6a129f8910fd56ff",
+      "factId": "colossians-025-6a129f8910fd56ff",
+      "reference": "Colossians 2:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul also desires their full assurance of understanding.",
+      "kind": "pair",
+      "left": "Paul's concern for believers he had not met",
+      "right": "Hearts encouraged and knit together in love"
+    },
+    "review": {
+      "id": "pair-colossians-025-6a129f8910fd56ff",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Hearts knit together in love repeats the existing Colossians 2:2 blank.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-a41658f5c9821a"
+      ]
+    },
+    "reason": "Hearts knit together in love repeats the existing Colossians 2:2 blank."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-5b6724b21ac5a02d",
+      "factId": "colossians-025-5b6724b21ac5a02d",
+      "reference": "Colossians 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects these treasures with knowing God's mystery in Christ.",
+      "kind": "pair",
+      "left": "The treasures of wisdom and knowledge",
+      "right": "Hidden in Christ"
+    },
+    "review": {
+      "id": "pair-colossians-025-5b6724b21ac5a02d",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "The treasures of wisdom hidden in Christ repeat Colossians 2:3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:be49af94-4b2b-4f51-b267-1cacc4432425"
+      ]
+    },
+    "reason": "The treasures of wisdom hidden in Christ repeat Colossians 2:3."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-ec280a0e0979591e",
+      "factId": "colossians-025-ec280a0e0979591e",
+      "reference": "Colossians 2:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul explains that he writes so no one will deceive them by persuasive words.",
+      "kind": "pair",
+      "left": "Persuasive speech in Paul's warning",
+      "right": "Can delude the hearers"
+    },
+    "review": {
+      "id": "pair-colossians-025-ec280a0e0979591e",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Persuasive speech deceiving readers repeats the warning in Colossians 2:4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-e54059eb98ea38"
+      ]
+    },
+    "reason": "Persuasive speech deceiving readers repeats the warning in Colossians 2:4."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-ef44fae06468c19f",
+      "factId": "colossians-025-ef44fae06468c19f",
+      "reference": "Colossians 2:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul also calls for being established in the faith as taught.",
+      "kind": "pair",
+      "left": "Walking in Christ after receiving him",
+      "right": "Rooted, built up and thankful"
+    },
+    "review": {
+      "id": "pair-colossians-025-ef44fae06468c19f",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Walking rooted and built up in Christ repeats Colossians 2:6-8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-col-9263ae24e7c3"
+      ]
+    },
+    "reason": "Walking rooted and built up in Christ repeats Colossians 2:6-8."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-3f1acbaa89a4b2ee",
+      "factId": "colossians-025-3f1acbaa89a4b2ee",
+      "reference": "Colossians 2:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says believers are made full in Christ.",
+      "kind": "pair",
+      "left": "The fullness of deity in Christ",
+      "right": "Dwells bodily"
+    },
+    "review": {
+      "id": "pair-colossians-025-3f1acbaa89a4b2ee",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "The fullness of deity dwelling bodily in Christ repeats Colossians 2:9.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-759ed7bcc5f660"
+      ]
+    },
+    "reason": "The fullness of deity dwelling bodily in Christ repeats Colossians 2:9."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-64be4bbe977b35da",
+      "factId": "colossians-025-64be4bbe977b35da",
+      "reference": "Colossians 2:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects its removal with forgiveness and being made alive.",
+      "kind": "pair",
+      "left": "The record of ordinances against believers",
+      "right": "Taken away and nailed to the cross"
+    },
+    "review": {
+      "id": "pair-colossians-025-64be4bbe977b35da",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Removing and nailing the record of debt to the cross repeats the existing Colossians 2:14 question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:3355c275-506b-4dc4-9412-b2e9b180d48b"
+      ]
+    },
+    "reason": "Removing and nailing the record of debt to the cross repeats the existing Colossians 2:14 question."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-4bbc2633309cedf2",
+      "factId": "colossians-025-4bbc2633309cedf2",
+      "reference": "Colossians 2:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts the shadow with the reality belonging to Christ.",
+      "kind": "pair",
+      "left": "Food, drink and calendar observances in Paul's image",
+      "right": "A shadow of things to come"
+    },
+    "review": {
+      "id": "pair-colossians-025-4bbc2633309cedf2",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Food and calendar observances as a shadow repeat Colossians 2:16-17.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-col-a63a43f35226"
+      ]
+    },
+    "reason": "Food and calendar observances as a shadow repeat Colossians 2:16-17."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-a134a2ec7072fa54",
+      "factId": "colossians-025-a134a2ec7072fa54",
+      "reference": "Colossians 2:20-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul questions submission to human precepts about things that perish with use.",
+      "kind": "pair",
+      "left": "Rules about handling and tasting",
+      "right": "Appear wise but lack power over indulgence"
+    },
+    "review": {
+      "id": "pair-colossians-025-a134a2ec7072fa54",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Human rules and bodily severity lacking power over indulgence repeat Colossians 2:23.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-61e54fa3324f53"
+      ]
+    },
+    "reason": "Human rules and bodily severity lacking power over indulgence repeat Colossians 2:23."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-96f0be5185993bb6",
+      "factId": "colossians-025-96f0be5185993bb6",
+      "reference": "Colossians 3:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul urges readers to set their minds on things above.",
+      "kind": "pair",
+      "left": "The things above in Paul's instruction",
+      "right": "Where Christ is seated at God's right hand"
+    },
+    "review": {
+      "id": "pair-colossians-025-96f0be5185993bb6",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Seeking things above where Christ is repeats the existing Colossians 3:1 question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:67ec8765-b812-412e-ad04-3aa947db0b6d"
+      ]
+    },
+    "reason": "Seeking things above where Christ is repeats the existing Colossians 3:1 question."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-cda121ea70cdac7d",
+      "factId": "colossians-025-cda121ea70cdac7d",
+      "reference": "Colossians 3:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says believers will be revealed with Christ in glory.",
+      "kind": "pair",
+      "left": "The believer's life in Paul's image",
+      "right": "Hidden with Christ in God"
+    },
+    "review": {
+      "id": "pair-colossians-025-cda121ea70cdac7d",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Life hidden with Christ in God repeats Colossians 3:3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-a2c318514745b2"
+      ]
+    },
+    "reason": "Life hidden with Christ in God repeats Colossians 3:3."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-96b8babec54f022f",
+      "factId": "colossians-025-96b8babec54f022f",
+      "reference": "Colossians 3:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul also tells the readers not to lie to one another.",
+      "kind": "pair",
+      "left": "Anger and slander in Paul's instruction",
+      "right": "Among the things to put away"
+    },
+    "review": {
+      "id": "pair-colossians-025-96b8babec54f022f",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "The answer merely says the items are among things to put away, without identifying a meaningful relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer merely says the items are among things to put away, without identifying a meaningful relationship."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-093b651df19bc63e",
+      "factId": "colossians-025-093b651df19bc63e",
+      "reference": "Colossians 3:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts putting on the new self with putting off the old.",
+      "kind": "pair",
+      "left": "The new self in Paul's image",
+      "right": "Renewed in knowledge after the Creator's image"
+    },
+    "review": {
+      "id": "pair-colossians-025-093b651df19bc63e",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Renewal in knowledge after the Creator’s image repeats Colossians 3:10.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-87aa93ba4d5e23"
+      ]
+    },
+    "reason": "Renewal in knowledge after the Creator’s image repeats Colossians 3:10."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-6546fea0920c4601",
+      "factId": "colossians-025-6546fea0920c4601",
+      "reference": "Colossians 3:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul lists compassion, kindness and humility among the qualities to put on.",
+      "kind": "pair",
+      "left": "Forgiving one another in Paul's instruction",
+      "right": "As the Lord forgave you"
+    },
+    "review": {
+      "id": "pair-colossians-025-6546fea0920c4601",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "The WEBP names Christ as the one who forgave; the answer substitutes the less precise title Lord.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The WEBP names Christ as the one who forgave; the answer substitutes the less precise title Lord."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-f09c674c3a91e5a1",
+      "factId": "colossians-025-f09c674c3a91e5a1",
+      "reference": "Colossians 3:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul places love above the other virtues named in the preceding verses.",
+      "kind": "pair",
+      "left": "Love in Paul's clothing image",
+      "right": "The bond of perfection"
+    },
+    "review": {
+      "id": "pair-colossians-025-f09c674c3a91e5a1",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Love binding the virtues together repeats Colossians 3:12-15.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-colossians-3-12-15-3f292bf8c5"
+      ]
+    },
+    "reason": "Love binding the virtues together repeats Colossians 3:12-15."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-5d8a6cbb62980ee3",
+      "factId": "colossians-025-5d8a6cbb62980ee3",
+      "reference": "Colossians 3:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The nearby instruction tells children to obey their parents.",
+      "kind": "pair",
+      "left": "Fathers in Paul's household instructions",
+      "right": "Do not provoke children to discouragement"
+    },
+    "review": {
+      "id": "pair-colossians-025-5d8a6cbb62980ee3",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Fathers not provoking children to discouragement repeats Colossians 3:21.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-col-e5eab317621e"
+      ]
+    },
+    "reason": "Fathers not provoking children to discouragement repeats Colossians 3:21."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-a458639a8dd4d754",
+      "factId": "colossians-025-a458639a8dd4d754",
+      "reference": "Colossians 3:22-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts wholehearted service with merely pleasing observers.",
+      "kind": "pair",
+      "left": "Service when a master is not watching",
+      "right": "Done sincerely as for the Lord"
+    },
+    "review": {
+      "id": "pair-colossians-025-a458639a8dd4d754",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Wholehearted service as to the Lord repeats Colossians 3:23-24.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-0e73cbca722788"
+      ]
+    },
+    "reason": "Wholehearted service as to the Lord repeats Colossians 3:23-24."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-3e327e56a3cd041f",
+      "factId": "colossians-025-3e327e56a3cd041f",
+      "reference": "Colossians 4:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL04.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul links such speech with knowing how to answer each person.",
+      "kind": "pair",
+      "left": "Speech in Paul's instruction",
+      "right": "Gracious and seasoned with salt"
+    },
+    "review": {
+      "id": "pair-colossians-025-3e327e56a3cd041f",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Speech seasoned with salt repeats Colossians 4:2-6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-col-6b8ef8f0e0ee"
+      ]
+    },
+    "reason": "Speech seasoned with salt repeats Colossians 4:2-6."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-316ca29ffa948acf",
+      "factId": "colossians-025-316ca29ffa948acf",
+      "reference": "Colossians 4:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL04.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul tells the readers to urge Archippus to take heed to his ministry.",
+      "kind": "pair",
+      "left": "Archippus's ministry",
+      "right": "To be fulfilled"
+    },
+    "review": {
+      "id": "pair-colossians-025-316ca29ffa948acf",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "“To be fulfilled” restates the imperative without identifying the ministry or a specific action.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "“To be fulfilled” restates the imperative without identifying the ministry or a specific action."
+  },
+  {
+    "item": {
+      "id": "pair-colossians-025-113231daa33e2237",
+      "factId": "colossians-025-113231daa33e2237",
+      "reference": "Colossians 4:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL04.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Colossians and Christian living",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul asks the readers to remember his chains.",
+      "kind": "pair",
+      "left": "Paul's closing greeting",
+      "right": "Written with his own hand"
+    },
+    "review": {
+      "id": "pair-colossians-025-113231daa33e2237",
+      "reviewer": "independent-colossians-025-review",
+      "status": "rejected",
+      "reason": "Paul writing the greeting in his own hand repeats the autograph detail in 2 Thessalonians 3:17.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-d4492fa8ed740c"
+      ]
+    },
+    "reason": "Paul writing the greeting in his own hand repeats the autograph detail in 2 Thessalonians 3:17."
+  }
+]

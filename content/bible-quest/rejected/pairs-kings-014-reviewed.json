@@ -1,0 +1,2265 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-84dced19d6d1873f",
+      "factId": "kings-014-84dced19d6d1873f",
+      "reference": "1 Kings 1:32-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI01.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David ordered Solomon to ride his mule to Gihon, where Zadok and Nathan would anoint him.",
+      "left": "Place where Solomon rode to be anointed",
+      "right": "Gihon"
+    },
+    "review": {
+      "id": "pair-kings-014-84dced19d6d1873f",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 1:32-35: The same relationship or learning objective is already covered by pair-history-f0be32ac9538.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-f0be32ac9538"
+      ]
+    },
+    "reason": "WEBP 1 Kings 1:32-35: The same relationship or learning objective is already covered by pair-history-f0be32ac9538."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-a0f2cc02ad66bdd3",
+      "factId": "kings-014-a0f2cc02ad66bdd3",
+      "reference": "1 Kings 2:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI02.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David urged Solomon to keep the instruction of the LORD as written in Moses' law.",
+      "left": "David's charge concerning the LORD's commands",
+      "right": "Walk in the LORD's ways"
+    },
+    "review": {
+      "id": "pair-kings-014-a0f2cc02ad66bdd3",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 2:1-4: The same relationship or learning objective is already covered by pair-history-9246044a5f18.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-9246044a5f18"
+      ]
+    },
+    "reason": "WEBP 1 Kings 2:1-4: The same relationship or learning objective is already covered by pair-history-9246044a5f18."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-59a07b48519592ce",
+      "factId": "kings-014-59a07b48519592ce",
+      "reference": "1 Kings 3:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI03.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God gave Solomon wisdom and also promised riches and honor, which he had not requested.",
+      "left": "Additional gifts promised to Solomon",
+      "right": "Riches and honor"
+    },
+    "review": {
+      "id": "pair-kings-014-59a07b48519592ce",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 3:10-13: The same relationship or learning objective is already covered by quiz-ot-1-kings-3-11-13-4cc66472b7.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-1-kings-3-11-13-4cc66472b7"
+      ]
+    },
+    "reason": "WEBP 1 Kings 3:10-13: The same relationship or learning objective is already covered by quiz-ot-1-kings-3-11-13-4cc66472b7."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-c1aa42b4f0212434",
+      "factId": "kings-014-c1aa42b4f0212434",
+      "reference": "1 Kings 3:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI03.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After the dream, Solomon stood before the covenant ark and made offerings.",
+      "left": "Solomon's offering place after waking",
+      "right": "Before the ark in Jerusalem"
+    },
+    "review": {
+      "id": "pair-kings-014-c1aa42b4f0212434",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 3:15: The same relationship or learning objective is already covered by pair-ot-1-kings-3-15-85970cc4c2.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-1-kings-3-15-85970cc4c2"
+      ]
+    },
+    "reason": "WEBP 1 Kings 3:15: The same relationship or learning objective is already covered by pair-ot-1-kings-3-15-85970cc4c2."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-8f2a6f2e976be4dc",
+      "factId": "kings-014-8f2a6f2e976be4dc",
+      "reference": "1 Kings 3:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI03.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The two women lived in the same house and each had borne a child.",
+      "left": "Number of women in Solomon's judgment",
+      "right": "Two"
+    },
+    "review": {
+      "id": "pair-kings-014-8f2a6f2e976be4dc",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 3:16-18: The same relationship or learning objective is already covered by legacy:ead28106-29fc-4a93-bd05-1056cf142e2b.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:ead28106-29fc-4a93-bd05-1056cf142e2b"
+      ]
+    },
+    "reason": "WEBP 1 Kings 3:16-18: The same relationship or learning objective is already covered by legacy:ead28106-29fc-4a93-bd05-1056cf142e2b."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-94c5115de90a4556",
+      "factId": "kings-014-94c5115de90a4556",
+      "reference": "1 Kings 4:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account gives 3,000 proverbs and 1,005 songs among Solomon's sayings.",
+      "left": "Solomon's proverbs and songs in the account",
+      "right": "Three thousand and one thousand five"
+    },
+    "review": {
+      "id": "pair-kings-014-94c5115de90a4556",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 4:32: The answer combines two different counts without labels, making the two quantities difficult to assign to proverbs and songs.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Kings 4:32: The answer combines two different counts without labels, making the two quantities difficult to assign to proverbs and songs."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-c3d25dc026ca7556",
+      "factId": "kings-014-c3d25dc026ca7556",
+      "reference": "1 Kings 4:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI04.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Solomon spoke of trees from the cedar to the hyssop, as well as creatures.",
+      "left": "Range of trees Solomon spoke about",
+      "right": "Cedar of Lebanon to wall hyssop"
+    },
+    "review": {
+      "id": "pair-kings-014-c3d25dc026ca7556",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 4:33: The same relationship or learning objective is already covered by pair-places-8d400cccf8e26c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-8d400cccf8e26c"
+      ]
+    },
+    "reason": "WEBP 1 Kings 4:33: The same relationship or learning objective is already covered by pair-places-8d400cccf8e26c."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-8cf328801c8aab01",
+      "factId": "kings-014-8cf328801c8aab01",
+      "reference": "1 Kings 5:8-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI05.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hiram proposed bringing timber to the sea and sending it in rafts to Solomon's chosen place.",
+      "left": "Hiram's method of sending the timber",
+      "right": "Rafts by sea"
+    },
+    "review": {
+      "id": "pair-kings-014-8cf328801c8aab01",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 5:8-10: The same relationship or learning objective is already covered by pair-places-022bba25b01e57.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-022bba25b01e57"
+      ]
+    },
+    "reason": "WEBP 1 Kings 5:8-10: The same relationship or learning objective is already covered by pair-places-022bba25b01e57."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-b65c364411c763f6",
+      "factId": "kings-014-b65c364411c763f6",
+      "reference": "1 Kings 5:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI05.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Solomon supplied wheat and oil each year under the agreement.",
+      "left": "Solomon's yearly payment to Hiram's household",
+      "right": "Wheat and pure oil"
+    },
+    "review": {
+      "id": "pair-kings-014-b65c364411c763f6",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 5:11: The same relationship or learning objective is already covered by pair-places-5b48b9388887a0.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-5b48b9388887a0"
+      ]
+    },
+    "reason": "WEBP 1 Kings 5:11: The same relationship or learning objective is already covered by pair-places-5b48b9388887a0."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-8743efd6d6cceab3",
+      "factId": "kings-014-8743efd6d6cceab3",
+      "reference": "1 Kings 5:8-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI05.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hiram provided the cedar and cypress timber Solomon requested for the house.",
+      "left": "Timber Hiram supplied",
+      "right": "Cedar and cypress"
+    },
+    "review": {
+      "id": "pair-kings-014-8743efd6d6cceab3",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 5:8-10: The same relationship or learning objective is already covered by pair-history-c0e79206e18c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-c0e79206e18c"
+      ]
+    },
+    "reason": "WEBP 1 Kings 5:8-10: The same relationship or learning objective is already covered by pair-history-c0e79206e18c."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-05702d5b58c8bb72",
+      "factId": "kings-014-05702d5b58c8bb72",
+      "reference": "1 Kings 6:37",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI06.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The foundation was laid in Solomon's fourth year, in Ziv.",
+      "left": "Beginning year and month of the temple",
+      "right": "Fourth year, month Ziv"
+    },
+    "review": {
+      "id": "pair-kings-014-05702d5b58c8bb72",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 6:37: The same relationship or learning objective is already covered by pair-history-1fe5ec9fadb3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-1fe5ec9fadb3"
+      ]
+    },
+    "reason": "WEBP 1 Kings 6:37: The same relationship or learning objective is already covered by pair-history-1fe5ec9fadb3."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-ee101253b9eda4b9",
+      "factId": "kings-014-ee101253b9eda4b9",
+      "reference": "1 Kings 6:15-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI06.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Cedar covered the interior walls, with carvings of buds and open flowers.",
+      "left": "Interior timber lining of the temple",
+      "right": "Cedar boards"
+    },
+    "review": {
+      "id": "pair-kings-014-ee101253b9eda4b9",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 6:15-18: The same relationship or learning objective is already covered by pair-places-e0ec1cce2d2985.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-e0ec1cce2d2985"
+      ]
+    },
+    "reason": "WEBP 1 Kings 6:15-18: The same relationship or learning objective is already covered by pair-places-e0ec1cce2d2985."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-9595f494c9cdc4d5",
+      "factId": "kings-014-9595f494c9cdc4d5",
+      "reference": "1 Kings 6:23-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI06.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Solomon made two cherubim of olive wood and overlaid them with gold.",
+      "left": "Material of the inner cherubim",
+      "right": "Olive wood overlaid with gold"
+    },
+    "review": {
+      "id": "pair-kings-014-9595f494c9cdc4d5",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 6:23-28: The same relationship or learning objective is already covered by pair-places-456b3975d6c8a2.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-456b3975d6c8a2"
+      ]
+    },
+    "reason": "WEBP 1 Kings 6:23-28: The same relationship or learning objective is already covered by pair-places-456b3975d6c8a2."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-58fab3a0d12f5a06",
+      "factId": "kings-014-58fab3a0d12f5a06",
+      "reference": "1 Kings 7:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The throne porch was where the king judged and was lined with cedar.",
+      "left": "Porch where Solomon judged",
+      "right": "Porch of judgment"
+    },
+    "review": {
+      "id": "pair-kings-014-58fab3a0d12f5a06",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 7:6-7: The answer repeats the question’s identifying words and offers little independent learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Kings 7:6-7: The answer repeats the question’s identifying words and offers little independent learning value."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-2c641531c1c6fcef",
+      "factId": "kings-014-2c641531c1c6fcef",
+      "reference": "1 Kings 7:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The sea's brim resembled the flower of a lily and the vessel held two thousand baths.",
+      "left": "Rim of the bronze sea",
+      "right": "Like a lily flower"
+    },
+    "review": {
+      "id": "pair-kings-014-2c641531c1c6fcef",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 7:26: The same relationship or learning objective is already covered by pair-places-af6785a4b21fdf.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-af6785a4b21fdf"
+      ]
+    },
+    "reason": "WEBP 1 Kings 7:26: The same relationship or learning objective is already covered by pair-places-af6785a4b21fdf."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-112449f4a9edfa06",
+      "factId": "kings-014-112449f4a9edfa06",
+      "reference": "1 Kings 7:45-46",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The casting was done in clay ground in the plain of the Jordan.",
+      "left": "Place Hiram's bronze vessels were cast",
+      "right": "Between Succoth and Zarethan"
+    },
+    "review": {
+      "id": "pair-kings-014-112449f4a9edfa06",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 7:45-46: The same relationship or learning objective is already covered by pair-places-db9e41b581a64e.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-db9e41b581a64e"
+      ]
+    },
+    "reason": "WEBP 1 Kings 7:45-46: The same relationship or learning objective is already covered by pair-places-db9e41b581a64e."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-4b2fbeeafdcc250f",
+      "factId": "kings-014-4b2fbeeafdcc250f",
+      "reference": "1 Kings 8:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Israel gathered at the feast in Ethanim, the seventh month.",
+      "left": "Month of the ark's assembly",
+      "right": "Ethanim"
+    },
+    "review": {
+      "id": "pair-kings-014-4b2fbeeafdcc250f",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 8:1-2: The same relationship or learning objective is already covered by pair-history-291801313df1.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-291801313df1"
+      ]
+    },
+    "reason": "WEBP 1 Kings 8:1-2: The same relationship or learning objective is already covered by pair-history-291801313df1."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-88d67d473c7719a4",
+      "factId": "kings-014-88d67d473c7719a4",
+      "reference": "1 Kings 8:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The ark contained the tablets Moses had placed there at Horeb.",
+      "left": "Objects found in the ark at dedication",
+      "right": "Two stone tablets"
+    },
+    "review": {
+      "id": "pair-kings-014-88d67d473c7719a4",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 8:8-9: The same relationship or learning objective is already covered by quiz-ot-3efe8e6cf89e7e31.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-3efe8e6cf89e7e31"
+      ]
+    },
+    "reason": "WEBP 1 Kings 8:8-9: The same relationship or learning objective is already covered by quiz-ot-3efe8e6cf89e7e31."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-a77cd9e345b459c9",
+      "factId": "kings-014-a77cd9e345b459c9",
+      "reference": "1 Kings 8:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD's glory filled the house so that the priests could not stand to serve.",
+      "left": "Effect of the cloud on temple service",
+      "right": "Priests could not stand to minister"
+    },
+    "review": {
+      "id": "pair-kings-014-a77cd9e345b459c9",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 8:10-11: The same relationship or learning objective is already covered by pair-places-00eb3df70da4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-00eb3df70da4"
+      ]
+    },
+    "reason": "WEBP 1 Kings 8:10-11: The same relationship or learning objective is already covered by pair-places-00eb3df70da4."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-4df52193120064a7",
+      "factId": "kings-014-4df52193120064a7",
+      "reference": "1 Kings 8:35-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Solomon prayed that when Israel turned and confessed, God would teach the right way and send rain.",
+      "left": "Solomon's request during drought",
+      "right": "Hear, forgive and send rain"
+    },
+    "review": {
+      "id": "pair-kings-014-4df52193120064a7",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 8:35-36: The same relationship or learning objective is already covered by quiz-ot-4a320ee176f60745.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-4a320ee176f60745"
+      ]
+    },
+    "reason": "WEBP 1 Kings 8:35-36: The same relationship or learning objective is already covered by quiz-ot-4a320ee176f60745."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-1cd82fc2af705cc3",
+      "factId": "kings-014-1cd82fc2af705cc3",
+      "reference": "1 Kings 8:41-43",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Solomon asked God to hear the foreigner so all peoples might know his name.",
+      "left": "Foreigner praying toward the temple",
+      "right": "Hear from heaven"
+    },
+    "review": {
+      "id": "pair-kings-014-1cd82fc2af705cc3",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 8:41-43: The same relationship or learning objective is already covered by pair-places-ac1054924e3d2d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-ac1054924e3d2d"
+      ]
+    },
+    "reason": "WEBP 1 Kings 8:41-43: The same relationship or learning objective is already covered by pair-places-ac1054924e3d2d."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-8691062ed5c2b1ae",
+      "factId": "kings-014-8691062ed5c2b1ae",
+      "reference": "1 Kings 8:46-50",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI08.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Solomon asked God to hear repentant exiles and grant them compassion before their captors.",
+      "left": "Prayer for exiles who turn back",
+      "right": "Forgiveness and compassion"
+    },
+    "review": {
+      "id": "pair-kings-014-8691062ed5c2b1ae",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 8:46-50: The same relationship or learning objective is already covered by quiz-ot-182a01b4fa6c53f2.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-182a01b4fa6c53f2"
+      ]
+    },
+    "reason": "WEBP 1 Kings 8:46-50: The same relationship or learning objective is already covered by quiz-ot-182a01b4fa6c53f2."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-ac0fc76c05922013",
+      "factId": "kings-014-ac0fc76c05922013",
+      "reference": "1 Kings 9:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI09.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hiram disliked the cities Solomon gave him and called the district the land of Cabul.",
+      "left": "Hiram's name for the unpleasing cities",
+      "right": "Cabul"
+    },
+    "review": {
+      "id": "pair-kings-014-ac0fc76c05922013",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 9:10-13: The same relationship or learning objective is already covered by pair-history-97dde59aa9b8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-97dde59aa9b8"
+      ]
+    },
+    "reason": "WEBP 1 Kings 9:10-13: The same relationship or learning objective is already covered by pair-history-97dde59aa9b8."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-cd33513520fea386",
+      "factId": "kings-014-cd33513520fea386",
+      "reference": "1 Kings 10:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI10.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The queen came to Jerusalem with hard questions, and Solomon answered them.",
+      "left": "Queen who tested Solomon",
+      "right": "Queen of Sheba"
+    },
+    "review": {
+      "id": "pair-kings-014-cd33513520fea386",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 10:1-3: The same relationship or learning objective is already covered by legacy:69d18cb5-f4d7-4363-8b35-6e0154dd2787.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:69d18cb5-f4d7-4363-8b35-6e0154dd2787"
+      ]
+    },
+    "reason": "WEBP 1 Kings 10:1-3: The same relationship or learning objective is already covered by legacy:69d18cb5-f4d7-4363-8b35-6e0154dd2787."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-1dc001f131ec9e89",
+      "factId": "kings-014-1dc001f131ec9e89",
+      "reference": "1 Kings 10:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI10.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Her caravan carried spices, much gold and precious stones to Jerusalem.",
+      "left": "Gifts brought by the queen of Sheba",
+      "right": "Spices, gold and precious stones"
+    },
+    "review": {
+      "id": "pair-kings-014-1dc001f131ec9e89",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 10:2: The same relationship or learning objective is already covered by quiz-ot-2-chronicles-9-1-2-7391987e98.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-chronicles-9-1-2-7391987e98"
+      ]
+    },
+    "reason": "WEBP 1 Kings 10:2: The same relationship or learning objective is already covered by quiz-ot-2-chronicles-9-1-2-7391987e98."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-5afe49d36eddac71",
+      "factId": "kings-014-5afe49d36eddac71",
+      "reference": "1 Kings 12:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI12.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Rehoboam went to Shechem, where the people gathered and called Jeroboam from Egypt.",
+      "left": "Place Israel gathered to make Rehoboam king",
+      "right": "Shechem"
+    },
+    "review": {
+      "id": "pair-kings-014-5afe49d36eddac71",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 12:1-3: The same relationship or learning objective is already covered by quiz-ot-1-kings-12-1-4-0367f931f4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-1-kings-12-1-4-0367f931f4"
+      ]
+    },
+    "reason": "WEBP 1 Kings 12:1-3: The same relationship or learning objective is already covered by quiz-ot-1-kings-12-1-4-0367f931f4."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-675868cd1867a992",
+      "factId": "kings-014-675868cd1867a992",
+      "reference": "1 Kings 12:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI12.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people asked Rehoboam to ease the hard service imposed by his father.",
+      "left": "Request made to Rehoboam by Israel",
+      "right": "Lighten the heavy yoke"
+    },
+    "review": {
+      "id": "pair-kings-014-675868cd1867a992",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 12:4: The same relationship or learning objective is already covered by pair-ot-1-kings-12-3-4-dee1a0288d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-1-kings-12-3-4-dee1a0288d"
+      ]
+    },
+    "reason": "WEBP 1 Kings 12:4: The same relationship or learning objective is already covered by pair-ot-1-kings-12-3-4-dee1a0288d."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-6d0fc1a7dc4fd26e",
+      "factId": "kings-014-6d0fc1a7dc4fd26e",
+      "reference": "1 Kings 12:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI12.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The older counselors said a servant's response would win the people's lasting service.",
+      "left": "Counsel Rehoboam received from the older men",
+      "right": "Serve the people and answer kindly"
+    },
+    "review": {
+      "id": "pair-kings-014-6d0fc1a7dc4fd26e",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 12:6-7: The same relationship or learning objective is already covered by pair-ot-1-kings-12-7-8524ba4b59.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-1-kings-12-7-8524ba4b59"
+      ]
+    },
+    "reason": "WEBP 1 Kings 12:6-7: The same relationship or learning objective is already covered by pair-ot-1-kings-12-7-8524ba4b59."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-147932e5a132e6ea",
+      "factId": "kings-014-147932e5a132e6ea",
+      "reference": "1 Kings 12:27-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI12.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeroboam feared the people would return to David's house through worship in Jerusalem.",
+      "left": "Locations of Jeroboam's two calves",
+      "right": "Bethel and Dan"
+    },
+    "review": {
+      "id": "pair-kings-014-147932e5a132e6ea",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 12:27-29: The same relationship or learning objective is already covered by pair-history-c110b4b5916d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-c110b4b5916d"
+      ]
+    },
+    "reason": "WEBP 1 Kings 12:27-29: The same relationship or learning objective is already covered by pair-history-c110b4b5916d."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-2b25324b25bfab71",
+      "factId": "kings-014-2b25324b25bfab71",
+      "reference": "1 Kings 12:31-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI12.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeroboam appointed a feast on the fifteenth day of the eighth month.",
+      "left": "Month of Jeroboam's new feast",
+      "right": "Eighth month"
+    },
+    "review": {
+      "id": "pair-kings-014-2b25324b25bfab71",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 12:31-33: The same relationship or learning objective is already covered by pair-places-298d3f8b1b876a.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-298d3f8b1b876a"
+      ]
+    },
+    "reason": "WEBP 1 Kings 12:31-33: The same relationship or learning objective is already covered by pair-places-298d3f8b1b876a."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-5cc94445b09475db",
+      "factId": "kings-014-5cc94445b09475db",
+      "reference": "1 Kings 13:11-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI13.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The old prophet heard from his sons about the man of God and pursued him.",
+      "left": "Prophet living in Bethel",
+      "right": "An old prophet"
+    },
+    "review": {
+      "id": "pair-kings-014-5cc94445b09475db",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 13:11-18: The answer merely supplies an age descriptor from the narrative, without identifying the prophet.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Kings 13:11-18: The answer merely supplies an age descriptor from the narrative, without identifying the prophet."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-30fb9a019252d579",
+      "factId": "kings-014-30fb9a019252d579",
+      "reference": "1 Kings 14:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI14.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account names Naamah as the mother of Rehoboam.",
+      "left": "Rehoboam's mother",
+      "right": "Naamah the Ammonitess"
+    },
+    "review": {
+      "id": "pair-kings-014-30fb9a019252d579",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 14:21: The same relationship or learning objective is already covered by quiz-chronicles-007-7c7a539c9b2e99b6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-7c7a539c9b2e99b6"
+      ]
+    },
+    "reason": "WEBP 1 Kings 14:21: The same relationship or learning objective is already covered by quiz-chronicles-007-7c7a539c9b2e99b6."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-4f3a0c3467167d3b",
+      "factId": "kings-014-4f3a0c3467167d3b",
+      "reference": "1 Kings 14:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI14.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Shishak took treasures from the LORD's house and the king's house.",
+      "left": "Egyptian king who came against Jerusalem in Rehoboam's fifth year",
+      "right": "Shishak"
+    },
+    "review": {
+      "id": "pair-kings-014-4f3a0c3467167d3b",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 14:25-26: The same relationship or learning objective is already covered by quiz-chronicles-007-cd5066de6ce3bb16.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-cd5066de6ce3bb16"
+      ]
+    },
+    "reason": "WEBP 1 Kings 14:25-26: The same relationship or learning objective is already covered by quiz-chronicles-007-cd5066de6ce3bb16."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-8eaac65e59ddb0e5",
+      "factId": "kings-014-8eaac65e59ddb0e5",
+      "reference": "1 Kings 17:2-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI17.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD directed Elijah to the brook Cherith, where he could drink while the ravens fed him.",
+      "left": "Brook where Elijah hid after announcing the drought",
+      "right": "Cherith"
+    },
+    "review": {
+      "id": "pair-kings-014-8eaac65e59ddb0e5",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 17:2-5: The same relationship or learning objective is already covered by pair-places-823529861dd3ba.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-823529861dd3ba"
+      ]
+    },
+    "reason": "WEBP 1 Kings 17:2-5: The same relationship or learning objective is already covered by pair-places-823529861dd3ba."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-f5d273b794534147",
+      "factId": "kings-014-f5d273b794534147",
+      "reference": "1 Kings 17:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI17.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ravens brought Elijah bread and meat morning and evening.",
+      "left": "Birds that brought Elijah food",
+      "right": "Ravens"
+    },
+    "review": {
+      "id": "pair-kings-014-f5d273b794534147",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 17:4-6: The same relationship or learning objective is already covered by quiz-ot-1-kings-17-3-6-82c2bae98a.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-1-kings-17-3-6-82c2bae98a"
+      ]
+    },
+    "reason": "WEBP 1 Kings 17:4-6: The same relationship or learning objective is already covered by quiz-ot-1-kings-17-3-6-82c2bae98a."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-6f32ffb9bddf1a7a",
+      "factId": "kings-014-6f32ffb9bddf1a7a",
+      "reference": "1 Kings 17:8-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI17.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD sent Elijah to the widow at Zarephath, which belonged to Sidon.",
+      "left": "Town where a widow sustained Elijah",
+      "right": "Zarephath"
+    },
+    "review": {
+      "id": "pair-kings-014-6f32ffb9bddf1a7a",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 17:8-10: The same relationship or learning objective is already covered by pair-ot-1-kings-17-7-9-15400a8966.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-1-kings-17-7-9-15400a8966"
+      ]
+    },
+    "reason": "WEBP 1 Kings 17:8-10: The same relationship or learning objective is already covered by pair-ot-1-kings-17-7-9-15400a8966."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-aba9c8ae3bf429da",
+      "factId": "kings-014-aba9c8ae3bf429da",
+      "reference": "1 Kings 17:12-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI17.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The widow's jar of meal and vessel of oil lasted through the drought as the LORD had spoken.",
+      "left": "Provisions that did not run out in the widow's house",
+      "right": "Meal and oil"
+    },
+    "review": {
+      "id": "pair-kings-014-aba9c8ae3bf429da",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 17:12-16: The same relationship or learning objective is already covered by pair-ot-1-kings-17-14-16-4b494c72ff.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-1-kings-17-14-16-4b494c72ff"
+      ]
+    },
+    "reason": "WEBP 1 Kings 17:12-16: The same relationship or learning objective is already covered by pair-ot-1-kings-17-14-16-4b494c72ff."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-594719a026c35cbb",
+      "factId": "kings-014-594719a026c35cbb",
+      "reference": "1 Kings 18:19-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI18.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elijah called Israel and the prophets of Baal to Mount Carmel.",
+      "left": "Mountain where Elijah gathered Israel",
+      "right": "Carmel"
+    },
+    "review": {
+      "id": "pair-kings-014-594719a026c35cbb",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 18:19-21: The same relationship or learning objective is already covered by legacy:dd631fdc-4aaa-415f-977e-c1717e11e4ef.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:dd631fdc-4aaa-415f-977e-c1717e11e4ef"
+      ]
+    },
+    "reason": "WEBP 1 Kings 18:19-21: The same relationship or learning objective is already covered by legacy:dd631fdc-4aaa-415f-977e-c1717e11e4ef."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-c3f83ff8185b4407",
+      "factId": "kings-014-c3f83ff8185b4407",
+      "reference": "1 Kings 18:30-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI18.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elijah used twelve stones corresponding to the tribes of Jacob's sons.",
+      "left": "Number of stones Elijah took for the altar",
+      "right": "Twelve"
+    },
+    "review": {
+      "id": "pair-kings-014-c3f83ff8185b4407",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 18:30-32: The same relationship or learning objective is already covered by quiz-ot-1-kings-18-31-32-2f282d9839.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-1-kings-18-31-32-2f282d9839"
+      ]
+    },
+    "reason": "WEBP 1 Kings 18:30-32: The same relationship or learning objective is already covered by quiz-ot-1-kings-18-31-32-2f282d9839."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-c530f765350f2e91",
+      "factId": "kings-014-c530f765350f2e91",
+      "reference": "1 Kings 19:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elijah left his servant at Beersheba and continued a day into the wilderness.",
+      "left": "Place Elijah left his servant on the way into the wilderness",
+      "right": "Beersheba"
+    },
+    "review": {
+      "id": "pair-kings-014-c530f765350f2e91",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 19:3-4: The same relationship or learning objective is already covered by quiz-ot-624079ff65c640b7.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-624079ff65c640b7"
+      ]
+    },
+    "reason": "WEBP 1 Kings 19:3-4: The same relationship or learning objective is already covered by quiz-ot-624079ff65c640b7."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-2d7dbca2cc1d88a0",
+      "factId": "kings-014-2d7dbca2cc1d88a0",
+      "reference": "1 Kings 19:5-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "An angel roused Elijah to eat the cake and drink the water.",
+      "left": "Food found beside Elijah under the tree",
+      "right": "A cake and a jar of water"
+    },
+    "review": {
+      "id": "pair-kings-014-2d7dbca2cc1d88a0",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 19:5-8: The same relationship or learning objective is already covered by pair-places-1abe702ac807.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-1abe702ac807"
+      ]
+    },
+    "reason": "WEBP 1 Kings 19:5-8: The same relationship or learning objective is already covered by pair-places-1abe702ac807."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-390ac319114b6723",
+      "factId": "kings-014-390ac319114b6723",
+      "reference": "1 Kings 19:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says the LORD was not in the wind, earthquake or fire, and Elijah heard a still small voice.",
+      "left": "What followed the fire at Horeb",
+      "right": "A still small voice"
+    },
+    "review": {
+      "id": "pair-kings-014-390ac319114b6723",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 19:11-13: The same relationship or learning objective is already covered by quiz-ot-1-kings-19-11-12-901bd8c560.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-1-kings-19-11-12-901bd8c560"
+      ]
+    },
+    "reason": "WEBP 1 Kings 19:11-13: The same relationship or learning objective is already covered by quiz-ot-1-kings-19-11-12-901bd8c560."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-a871f6f265930961",
+      "factId": "kings-014-a871f6f265930961",
+      "reference": "1 Kings 20:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI20.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ahab counted 232 young men of the provincial princes before mustering the rest of Israel.",
+      "left": "Number of young provincial officers mustered by Ahab",
+      "right": "232"
+    },
+    "review": {
+      "id": "pair-kings-014-a871f6f265930961",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 20:14-15: An isolated troop count is weak educational material and focuses on military mobilization.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Kings 20:14-15: An isolated troop count is weak educational material and focuses on military mobilization."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-fd3b994534346f7a",
+      "factId": "kings-014-fd3b994534346f7a",
+      "reference": "1 Kings 21:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI21.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Naboth refused to give away his fathers' inheritance, a vineyard beside Ahab's palace.",
+      "left": "Property Naboth refused to give Ahab",
+      "right": "His ancestral vineyard"
+    },
+    "review": {
+      "id": "pair-kings-014-fd3b994534346f7a",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 21:1-3: The same relationship or learning objective is already covered by pair-history-194a71e6781d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-194a71e6781d"
+      ]
+    },
+    "reason": "WEBP 1 Kings 21:1-3: The same relationship or learning objective is already covered by pair-history-194a71e6781d."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-090b5270744af694",
+      "factId": "kings-014-090b5270744af694",
+      "reference": "1 Kings 22:5-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI22.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After Jehoshaphat asked for a prophet of the LORD, Ahab named Micaiah.",
+      "left": "Prophet Jehoshaphat asked to consult",
+      "right": "Micaiah son of Imlah"
+    },
+    "review": {
+      "id": "pair-kings-014-090b5270744af694",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 22:5-9: The same relationship or learning objective is already covered by pair-history-09d426ec1f8b.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-09d426ec1f8b"
+      ]
+    },
+    "reason": "WEBP 1 Kings 22:5-9: The same relationship or learning objective is already covered by pair-history-09d426ec1f8b."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-9fda97c6527ae8b0",
+      "factId": "kings-014-9fda97c6527ae8b0",
+      "reference": "1 Kings 22:10-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI22.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Zedekiah made iron horns as part of his prophecy before the kings.",
+      "left": "Prophet who fashioned iron horns",
+      "right": "Zedekiah son of Chenaanah"
+    },
+    "review": {
+      "id": "pair-kings-014-9fda97c6527ae8b0",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 22:10-12: The pair centers on military imagery and contributes little to the learning objective.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Kings 22:10-12: The pair centers on military imagery and contributes little to the learning objective."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-114e54f9b507c03e",
+      "factId": "kings-014-114e54f9b507c03e",
+      "reference": "2 Kings 2:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI02.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha asked for a double portion of Elijah's spirit, and Elijah spoke of seeing him taken away.",
+      "left": "Elisha's request before Elijah was taken",
+      "right": "A double portion of his spirit"
+    },
+    "review": {
+      "id": "pair-kings-014-114e54f9b507c03e",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 2:9-10: The same relationship or learning objective is already covered by pair-history-e93d7c1cea47.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-e93d7c1cea47"
+      ]
+    },
+    "reason": "WEBP 2 Kings 2:9-10: The same relationship or learning objective is already covered by pair-history-e93d7c1cea47."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-060dd7c444dbdd5a",
+      "factId": "kings-014-060dd7c444dbdd5a",
+      "reference": "2 Kings 2:11-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI02.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha picked up the fallen mantle and used it at the Jordan.",
+      "left": "Object Elisha picked up after Elijah departed",
+      "right": "Elijah's mantle"
+    },
+    "review": {
+      "id": "pair-kings-014-060dd7c444dbdd5a",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 2:11-14: The same relationship or learning objective is already covered by pair-places-7de67f4a191979.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-7de67f4a191979"
+      ]
+    },
+    "reason": "WEBP 2 Kings 2:11-14: The same relationship or learning objective is already covered by pair-places-7de67f4a191979."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-d22f4f646a01b888",
+      "factId": "kings-014-d22f4f646a01b888",
+      "reference": "2 Kings 3:14-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI03.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha asked for a musician, and the LORD's hand came on him while the musician played.",
+      "left": "Instrument played before Elisha prophesied",
+      "right": "A musical instrument"
+    },
+    "review": {
+      "id": "pair-kings-014-d22f4f646a01b888",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 3:14-17: The same relationship or learning objective is already covered by pair-history-0da929eabce6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-0da929eabce6"
+      ]
+    },
+    "reason": "WEBP 2 Kings 3:14-17: The same relationship or learning objective is already covered by pair-history-0da929eabce6."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-50edbf6b53be8acc",
+      "factId": "kings-014-50edbf6b53be8acc",
+      "reference": "2 Kings 3:7-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI03.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoram chose the wilderness of Edom, and the armies later lacked water.",
+      "left": "Route chosen by the three kings",
+      "right": "The wilderness of Edom"
+    },
+    "review": {
+      "id": "pair-kings-014-50edbf6b53be8acc",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 3:7-10: The same relationship or learning objective is already covered by pair-places-f5bbaeccf94d89.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-f5bbaeccf94d89"
+      ]
+    },
+    "reason": "WEBP 2 Kings 3:7-10: The same relationship or learning objective is already covered by pair-places-f5bbaeccf94d89."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-0526d7c1b53cb64d",
+      "factId": "kings-014-0526d7c1b53cb64d",
+      "reference": "2 Kings 4:22-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI04.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The woman traveled to Mount Carmel and caught hold of Elisha's feet.",
+      "left": "Mountain where the Shunammite found Elisha",
+      "right": "Carmel"
+    },
+    "review": {
+      "id": "pair-kings-014-0526d7c1b53cb64d",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 4:22-27: The same relationship or learning objective is already covered by pair-places-8916244dab5d07.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-8916244dab5d07"
+      ]
+    },
+    "reason": "WEBP 2 Kings 4:22-27: The same relationship or learning objective is already covered by pair-places-8916244dab5d07."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-9b8a86ec40a5af99",
+      "factId": "kings-014-9b8a86ec40a5af99",
+      "reference": "2 Kings 5:9-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI05.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha's messenger instructed Naaman to wash seven times in the Jordan.",
+      "left": "River where Naaman was told to wash",
+      "right": "Jordan"
+    },
+    "review": {
+      "id": "pair-kings-014-9b8a86ec40a5af99",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 5:9-14: The same relationship or learning objective is already covered by legacy:54bba65e-80bd-4653-9090-2aef34127e5d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:54bba65e-80bd-4653-9090-2aef34127e5d"
+      ]
+    },
+    "reason": "WEBP 2 Kings 5:9-14: The same relationship or learning objective is already covered by legacy:54bba65e-80bd-4653-9090-2aef34127e5d."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-fb5dd49782839929",
+      "factId": "kings-014-fb5dd49782839929",
+      "reference": "2 Kings 5:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI05.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Naaman initially asked why he could not wash in the rivers of Damascus instead.",
+      "left": "Rivers of Damascus named by Naaman",
+      "right": "Abanah and Pharpar"
+    },
+    "review": {
+      "id": "pair-kings-014-fb5dd49782839929",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 5:11-12: The same relationship or learning objective is already covered by pair-ot-2-kings-5-12-3ab460cb46.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-2-kings-5-12-3ab460cb46"
+      ]
+    },
+    "reason": "WEBP 2 Kings 5:11-12: The same relationship or learning objective is already covered by pair-ot-2-kings-5-12-3ab460cb46."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-7ed8107d50201d69",
+      "factId": "kings-014-7ed8107d50201d69",
+      "reference": "2 Kings 5:15-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI05.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After his healing, Naaman asked for enough earth for two mules to carry.",
+      "left": "Gift of earth requested by Naaman",
+      "right": "Two mules' load"
+    },
+    "review": {
+      "id": "pair-kings-014-7ed8107d50201d69",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 5:15-18: The same relationship or learning objective is already covered by pair-places-bc4573b119fbf6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-bc4573b119fbf6"
+      ]
+    },
+    "reason": "WEBP 2 Kings 5:15-18: The same relationship or learning objective is already covered by pair-places-bc4573b119fbf6."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-abc430806d938202",
+      "factId": "kings-014-abc430806d938202",
+      "reference": "2 Kings 6:20-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI06.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha told the king to set food and water before the captives, who were then sent home.",
+      "left": "Hospitality offered to the Syrian captives in Samaria",
+      "right": "A great feast"
+    },
+    "review": {
+      "id": "pair-kings-014-abc430806d938202",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 6:20-23: The same relationship or learning objective is already covered by pair-places-630e72b48ba7d8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-630e72b48ba7d8"
+      ]
+    },
+    "reason": "WEBP 2 Kings 6:20-23: The same relationship or learning objective is already covered by pair-places-630e72b48ba7d8."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-6c36e99479006bca",
+      "factId": "kings-014-6c36e99479006bca",
+      "reference": "2 Kings 7:3-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI07.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Four men found the camp abandoned and told the gatekeepers of Samaria.",
+      "left": "People who first reported the deserted Syrian camp",
+      "right": "Four men with leprosy"
+    },
+    "review": {
+      "id": "pair-kings-014-6c36e99479006bca",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 7:3-10: The same relationship or learning objective is already covered by pair-places-0234ab9cd43aa6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-0234ab9cd43aa6"
+      ]
+    },
+    "reason": "WEBP 2 Kings 7:3-10: The same relationship or learning objective is already covered by pair-places-0234ab9cd43aa6."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-5baac46ef32f3fcd",
+      "factId": "kings-014-5baac46ef32f3fcd",
+      "reference": "2 Kings 9:1-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI09.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha sent one of the sons of the prophets to Ramoth Gilead to anoint Jehu.",
+      "left": "Young prophet's destination when sent to anoint Jehu",
+      "right": "Ramoth Gilead"
+    },
+    "review": {
+      "id": "pair-kings-014-5baac46ef32f3fcd",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 9:1-6: The same relationship or learning objective is already covered by pair-history-e87409809fd4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-e87409809fd4"
+      ]
+    },
+    "reason": "WEBP 2 Kings 9:1-6: The same relationship or learning objective is already covered by pair-history-e87409809fd4."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-529854ae69380efd",
+      "factId": "kings-014-529854ae69380efd",
+      "reference": "2 Kings 10:18-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI10.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehu told the keeper of the wardrobe to bring out robes for the worshipers.",
+      "left": "People given robes at the house of Baal",
+      "right": "Worshipers of Baal"
+    },
+    "review": {
+      "id": "pair-kings-014-529854ae69380efd",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 10:18-23: The left side already identifies the house of Baal and the answer simply repeats the worship affiliation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Kings 10:18-23: The left side already identifies the house of Baal and the answer simply repeats the worship affiliation."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-dca85ae2a05b40e4",
+      "factId": "kings-014-dca85ae2a05b40e4",
+      "reference": "2 Kings 10:28-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI10.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says Jehu retained the golden calves at Bethel and Dan.",
+      "left": "Calf shrines Jehu did not abandon",
+      "right": "Bethel and Dan"
+    },
+    "review": {
+      "id": "pair-kings-014-dca85ae2a05b40e4",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 10:28-31: The same relationship or learning objective is already covered by pair-history-c110b4b5916d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-c110b4b5916d"
+      ]
+    },
+    "reason": "WEBP 2 Kings 10:28-31: The same relationship or learning objective is already covered by pair-history-c110b4b5916d."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-8ab332abd6ae61d9",
+      "factId": "kings-014-8ab332abd6ae61d9",
+      "reference": "2 Kings 10:32-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI10.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account names Gilead and lands east of the Jordan among the territory affected by Hazael.",
+      "left": "Eastern region mentioned among Israel's losses",
+      "right": "Gilead"
+    },
+    "review": {
+      "id": "pair-kings-014-8ab332abd6ae61d9",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 10:32-33: The wording allows several regions named in the passage; Gilead is not uniquely determined.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Kings 10:32-33: The wording allows several regions named in the passage; Gilead is not uniquely determined."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-ac0cc921e48caf75",
+      "factId": "kings-014-ac0cc921e48caf75",
+      "reference": "2 Kings 12:8-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI12.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoiada bored a hole in a chest so contributions could be collected for repairs.",
+      "left": "Collection container Jehoiada placed by the altar",
+      "right": "A chest with a hole in its lid"
+    },
+    "review": {
+      "id": "pair-kings-014-ac0cc921e48caf75",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 12:8-10: The same relationship or learning objective is already covered by pair-history-58ffa2339c0c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-58ffa2339c0c"
+      ]
+    },
+    "reason": "WEBP 2 Kings 12:8-10: The same relationship or learning objective is already covered by pair-history-58ffa2339c0c."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-3292ae4fd063d049",
+      "factId": "kings-014-3292ae4fd063d049",
+      "reference": "2 Kings 12:11-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI12.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The repair funds paid workers and bought timber and cut stone.",
+      "left": "Materials bought for the temple repairs",
+      "right": "Timber and cut stone"
+    },
+    "review": {
+      "id": "pair-kings-014-3292ae4fd063d049",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 12:11-14: The same relationship or learning objective is already covered by quiz-ot-2b64eb4a57bc63ef.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2b64eb4a57bc63ef"
+      ]
+    },
+    "reason": "WEBP 2 Kings 12:11-14: The same relationship or learning objective is already covered by quiz-ot-2b64eb4a57bc63ef."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-a6efdf9ebe00eca1",
+      "factId": "kings-014-a6efdf9ebe00eca1",
+      "reference": "2 Kings 12:4-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI12.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoash initially asked the priests to receive money and repair the house, but the arrangement changed.",
+      "left": "Place the repair funds were first entrusted",
+      "right": "The priests"
+    },
+    "review": {
+      "id": "pair-kings-014-a6efdf9ebe00eca1",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 12:4-8: The left side asks for a place, but the answer is a group of people.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Kings 12:4-8: The left side asks for a place, but the answer is a group of people."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-6b01cfa6bea9eb6b",
+      "factId": "kings-014-6b01cfa6bea9eb6b",
+      "reference": "2 Kings 13:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI13.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The man came to life and stood on his feet when his body touched Elisha's bones.",
+      "left": "Place where a man revived on touching Elisha's bones",
+      "right": "Elisha's tomb"
+    },
+    "review": {
+      "id": "pair-kings-014-6b01cfa6bea9eb6b",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 13:20-21: The same relationship or learning objective is already covered by pair-history-a39c066c3988.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-a39c066c3988"
+      ]
+    },
+    "reason": "WEBP 2 Kings 13:20-21: The same relationship or learning objective is already covered by pair-history-a39c066c3988."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-b36f7c9a417d98cc",
+      "factId": "kings-014-b36f7c9a417d98cc",
+      "reference": "2 Kings 13:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI13.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoash recovered the cities his father had lost to Benhadad.",
+      "left": "Cities recovered by Jehoash from Benhadad",
+      "right": "Cities lost by his father Jehoahaz"
+    },
+    "review": {
+      "id": "pair-kings-014-b36f7c9a417d98cc",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 13:24-25: The answer restates the left side without identifying the cities or any specific recoverable fact.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Kings 13:24-25: The answer restates the left side without identifying the cities or any specific recoverable fact."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-ee60e0a2a59c609e",
+      "factId": "kings-014-ee60e0a2a59c609e",
+      "reference": "2 Kings 15:32-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI15.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account credits Jotham with building the upper gate of the LORD's house.",
+      "left": "Gate Jotham built at the LORD's house",
+      "right": "The upper gate"
+    },
+    "review": {
+      "id": "pair-kings-014-ee60e0a2a59c609e",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 15:32-35: The same relationship or learning objective is already covered by quiz-chronicles-007-cba168fbde6e33c7.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-cba168fbde6e33c7"
+      ]
+    },
+    "reason": "WEBP 2 Kings 15:32-35: The same relationship or learning objective is already covered by quiz-chronicles-007-cba168fbde6e33c7."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-8705b1455b854593",
+      "factId": "kings-014-8705b1455b854593",
+      "reference": "2 Kings 18:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI18.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah broke the bronze serpent, called Nehushtan, because Israelites had burned incense to it.",
+      "left": "Name given to the bronze serpent by Hezekiah",
+      "right": "Nehushtan"
+    },
+    "review": {
+      "id": "pair-kings-014-8705b1455b854593",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 18:4: The same relationship or learning objective is already covered by pair-history-54c622c053d3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-54c622c053d3"
+      ]
+    },
+    "reason": "WEBP 2 Kings 18:4: The same relationship or learning objective is already covered by pair-history-54c622c053d3."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-b651fbbc5932743e",
+      "factId": "kings-014-b651fbbc5932743e",
+      "reference": "2 Kings 19:14-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI19.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah took the letter to the LORD's house and spread it before him in prayer.",
+      "left": "Place Hezekiah spread the Assyrian letter",
+      "right": "Before the LORD in his house"
+    },
+    "review": {
+      "id": "pair-kings-014-b651fbbc5932743e",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 19:14-19: The same relationship or learning objective is already covered by pair-history-597ee76d8055.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-597ee76d8055"
+      ]
+    },
+    "reason": "WEBP 2 Kings 19:14-19: The same relationship or learning objective is already covered by pair-history-597ee76d8055."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-4841976373c6065d",
+      "factId": "kings-014-4841976373c6065d",
+      "reference": "2 Kings 20:8-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI20.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah chose for the shadow to go backward ten steps, and Isaiah cried to the LORD.",
+      "left": "Sign offered to Hezekiah by Isaiah",
+      "right": "A change in the shadow by ten steps"
+    },
+    "review": {
+      "id": "pair-kings-014-4841976373c6065d",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 20:8-11: The same relationship or learning objective is already covered by pair-history-4312e0af2997.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-4312e0af2997"
+      ]
+    },
+    "reason": "WEBP 2 Kings 20:8-11: The same relationship or learning objective is already covered by pair-history-4312e0af2997."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-aeca164eca3cdc21",
+      "factId": "kings-014-aeca164eca3cdc21",
+      "reference": "2 Kings 22:8-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hilkiah told Shaphan he had found the book of the law in the LORD's house.",
+      "left": "Priest who found the book of the law",
+      "right": "Hilkiah"
+    },
+    "review": {
+      "id": "pair-kings-014-aeca164eca3cdc21",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 22:8-10: The same relationship or learning objective is already covered by quiz-ot-2-kings-22-8-11-f642273645.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-kings-22-8-11-f642273645"
+      ]
+    },
+    "reason": "WEBP 2 Kings 22:8-10: The same relationship or learning objective is already covered by quiz-ot-2-kings-22-8-11-f642273645."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-2cf8d972a643721e",
+      "factId": "kings-014-2cf8d972a643721e",
+      "reference": "2 Kings 22:12-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Josiah's officials went to Huldah, who delivered the LORD's response.",
+      "left": "Prophetess consulted about the book",
+      "right": "Huldah"
+    },
+    "review": {
+      "id": "pair-kings-014-2cf8d972a643721e",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 22:12-20: The same relationship or learning objective is already covered by quiz-ot-2-kings-22-14-aa53e8213f.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-kings-22-14-aa53e8213f"
+      ]
+    },
+    "reason": "WEBP 2 Kings 22:12-20: The same relationship or learning objective is already covered by quiz-ot-2-kings-22-14-aa53e8213f."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-113fdb4d47490631",
+      "factId": "kings-014-113fdb4d47490631",
+      "reference": "2 Kings 23:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI23.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Josiah took the Asherah outside Jerusalem, burned it at Kidron and scattered its dust.",
+      "left": "Place Josiah burned the Asherah from the house",
+      "right": "The brook Kidron"
+    },
+    "review": {
+      "id": "pair-kings-014-113fdb4d47490631",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 23:4-6: The same relationship or learning objective is already covered by quiz-ot-9cc6d7bb20e19688.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-9cc6d7bb20e19688"
+      ]
+    },
+    "reason": "WEBP 2 Kings 23:4-6: The same relationship or learning objective is already covered by quiz-ot-9cc6d7bb20e19688."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-119b52744f663a7d",
+      "factId": "kings-014-119b52744f663a7d",
+      "reference": "2 Kings 23:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI23.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people kept Passover to the LORD in Jerusalem in Josiah's eighteenth year.",
+      "left": "Feast Josiah commanded after reading the covenant book",
+      "right": "Passover"
+    },
+    "review": {
+      "id": "pair-kings-014-119b52744f663a7d",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 23:21-23: The same relationship or learning objective is already covered by quiz-ot-0ce04f8d48d5da83.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-0ce04f8d48d5da83"
+      ]
+    },
+    "reason": "WEBP 2 Kings 23:21-23: The same relationship or learning objective is already covered by quiz-ot-0ce04f8d48d5da83."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-1b32b1660ad10bfc",
+      "factId": "kings-014-1b32b1660ad10bfc",
+      "reference": "2 Kings 23:30-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI23.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoahaz, Josiah's son, reigned three months before Pharaoh Necoh removed him.",
+      "left": "Length of Jehoahaz's reign in Jerusalem",
+      "right": "Three months"
+    },
+    "review": {
+      "id": "pair-kings-014-1b32b1660ad10bfc",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 23:30-33: The same relationship or learning objective is already covered by quiz-ot-bc4e0c7434dfa51e.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-bc4e0c7434dfa51e"
+      ]
+    },
+    "reason": "WEBP 2 Kings 23:30-33: The same relationship or learning objective is already covered by quiz-ot-bc4e0c7434dfa51e."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-d79a37711859b21f",
+      "factId": "kings-014-d79a37711859b21f",
+      "reference": "2 Kings 23:34-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI23.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoiakim taxed the land to meet Pharaoh's demand for silver and gold.",
+      "left": "Tax imposed by Jehoiakim to pay Pharaoh",
+      "right": "Silver and gold from the people of the land"
+    },
+    "review": {
+      "id": "pair-kings-014-d79a37711859b21f",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 23:34-35: The same relationship or learning objective is already covered by quiz-ot-5f50852f81f2bd41.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-5f50852f81f2bd41"
+      ]
+    },
+    "reason": "WEBP 2 Kings 23:34-35: The same relationship or learning objective is already covered by quiz-ot-5f50852f81f2bd41."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-ae7e949911e2fae5",
+      "factId": "kings-014-ae7e949911e2fae5",
+      "reference": "2 Kings 25:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI25.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The captain left some of the poorest people to work the vineyards and fields.",
+      "left": "Workers left to tend the land",
+      "right": "The poorest people"
+    },
+    "review": {
+      "id": "pair-kings-014-ae7e949911e2fae5",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 25:11-12: The same relationship or learning objective is already covered by pair-places-b3fa3d5229cf9b.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-b3fa3d5229cf9b"
+      ]
+    },
+    "reason": "WEBP 2 Kings 25:11-12: The same relationship or learning objective is already covered by pair-places-b3fa3d5229cf9b."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-3f6285b5496c4fad",
+      "factId": "kings-014-3f6285b5496c4fad",
+      "reference": "2 Kings 25:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI25.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The captains came to Gedaliah at Mizpah, where he urged them to dwell in the land.",
+      "left": "Place the captains met Gedaliah",
+      "right": "Mizpah"
+    },
+    "review": {
+      "id": "pair-kings-014-3f6285b5496c4fad",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 25:23-24: The same relationship or learning objective is already covered by pair-places-3470342b9797fb.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-3470342b9797fb"
+      ]
+    },
+    "reason": "WEBP 2 Kings 25:23-24: The same relationship or learning objective is already covered by pair-places-3470342b9797fb."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-7365bc1b9f083e5d",
+      "factId": "kings-014-7365bc1b9f083e5d",
+      "reference": "2 Kings 4:38-41",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI04.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha threw meal into the pot after the prophets complained about the wild gourds.",
+      "left": "Ingredient Elisha added to the harmful stew",
+      "right": "Meal"
+    },
+    "review": {
+      "id": "pair-kings-014-7365bc1b9f083e5d",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 4:38-41: The same relationship or learning objective is already covered by pair-places-b9b0409daf3e.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-b9b0409daf3e"
+      ]
+    },
+    "reason": "WEBP 2 Kings 4:38-41: The same relationship or learning objective is already covered by pair-places-b9b0409daf3e."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-597d83e385f21c1c",
+      "factId": "kings-014-597d83e385f21c1c",
+      "reference": "2 Kings 22:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The officials went to Huldah, who lived in Jerusalem's second quarter.",
+      "left": "Quarter of Jerusalem where Huldah lived",
+      "right": "The second quarter"
+    },
+    "review": {
+      "id": "pair-kings-014-597d83e385f21c1c",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Kings 22:14: The same relationship or learning objective is already covered by pair-ot-2-kings-22-14-0ed4a76196.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-2-kings-22-14-0ed4a76196"
+      ]
+    },
+    "reason": "WEBP 2 Kings 22:14: The same relationship or learning objective is already covered by pair-ot-2-kings-22-14-0ed4a76196."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-b0392cdb5609d736",
+      "factId": "kings-014-b0392cdb5609d736",
+      "reference": "1 Kings 7:37-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Solomon set five bases on each side of the house.",
+      "left": "Arrangement of the ten bronze bases by the house",
+      "right": "Five on each side"
+    },
+    "review": {
+      "id": "pair-kings-014-b0392cdb5609d736",
+      "reviewer": "independent-kings-pairs-014-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Kings 7:37-39: The same relationship or learning objective is already covered by pair-places-123192d93dec.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-123192d93dec"
+      ]
+    },
+    "reason": "WEBP 1 Kings 7:37-39: The same relationship or learning objective is already covered by pair-places-123192d93dec."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-30868de3c0de3fff",
+      "factId": "kings-014-30868de3c0de3fff",
+      "reference": "1 Kings 19:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD instructed Elijah to anoint Hazael over Syria and Jehu over Israel.",
+      "left": "Ruler Elijah was told to anoint over Syria",
+      "right": "Hazael"
+    },
+    "review": {
+      "id": "pair-kings-014-30868de3c0de3fff",
+      "reviewer": "coordinator-cross-check",
+      "status": "rejected",
+      "reason": "Existing quiz/pair already asks who Elijah was told to anoint over Syria.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Existing quiz/pair already asks who Elijah was told to anoint over Syria."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-22e089c2788e3732",
+      "factId": "kings-014-22e089c2788e3732",
+      "reference": "2 Kings 6:13-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI06.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha's servant saw the surrounding force at Dothan, and Elisha prayed for his eyes to be opened.",
+      "left": "Town where the Syrian force surrounded Elisha",
+      "right": "Dothan"
+    },
+    "review": {
+      "id": "pair-kings-014-22e089c2788e3732",
+      "reviewer": "coordinator-cross-check",
+      "status": "rejected",
+      "reason": "Duplicates pair-places-28c546f32aee2d, the location where Elisha and his servant were surrounded.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicates pair-places-28c546f32aee2d, the location where Elisha and his servant were surrounded."
+  }
+]

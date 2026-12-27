@@ -1,0 +1,1349 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-1d66dcbc7b134c1c",
+      "factId": "joshua-judges-011-1d66dcbc7b134c1c",
+      "reference": "Joshua 1:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS01.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joshua said the crossing would take place within three days, so the people needed provisions.",
+      "type": "multiple_choice",
+      "question": "What did Joshua tell the officers to have the people prepare?",
+      "options": [
+        "Boats for the sea",
+        "A new tabernacle",
+        "Food for the crossing",
+        "Stones for a city wall"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-1d66dcbc7b134c1c",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-4b9b7a4ee6dc116a: What did Joshua tell the officers to have the people prepare?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-4b9b7a4ee6dc116a"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-4b9b7a4ee6dc116a: What did Joshua tell the officers to have the people prepare?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-3b7628500c22a960",
+      "factId": "joshua-judges-011-3b7628500c22a960",
+      "reference": "Joshua 8:30-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS08.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joshua built the altar on Mount Ebal as commanded in the law of Moses, using uncut stones.",
+      "type": "multiple_choice",
+      "question": "Where did Joshua build an altar after the account of Ai?",
+      "options": [
+        "Mount Carmel",
+        "Mount Nebo",
+        "Mount Ebal",
+        "Mount Gerizim"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-3b7628500c22a960",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-places-fc09cb022f8f: Where did Joshua build an altar after the account of Ai?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-fc09cb022f8f"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-places-fc09cb022f8f: Where did Joshua build an altar after the account of Ai?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-1cd01bede30b4ff6",
+      "factId": "joshua-judges-011-1cd01bede30b4ff6",
+      "reference": "Joshua 8:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS08.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joshua wrote the law of Moses on the stones in the presence of the children of Israel.",
+      "type": "multiple_choice",
+      "question": "What did Joshua write on the stones?",
+      "options": [
+        "A copy of Moses' law",
+        "A list of city gates",
+        "The names of all kings",
+        "A harvest calendar"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-1cd01bede30b4ff6",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 8:32: The explanation repeats the answer without explaining the setting or purpose of the inscription.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 8:32: The explanation repeats the answer without explaining the setting or purpose of the inscription."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-405319a4657ed0c7",
+      "factId": "joshua-judges-011-405319a4657ed0c7",
+      "reference": "Joshua 8:33",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS08.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Half the assembly stood toward Gerizim and half toward Ebal, with the ark and Levitical priests between them.",
+      "type": "multiple_choice",
+      "question": "Which mountains faced the two halves of the assembly?",
+      "options": [
+        "Nebo and Pisgah",
+        "Gerizim and Ebal",
+        "Sinai and Horeb",
+        "Carmel and Tabor"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-405319a4657ed0c7",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-places-359ad9a7321400: Which mountains faced the two halves of the assembly?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-359ad9a7321400"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-places-359ad9a7321400: Which mountains faced the two halves of the assembly?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-f88d3ab3f264b287",
+      "factId": "joshua-judges-011-f88d3ab3f264b287",
+      "reference": "Joshua 8:34-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS08.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account explicitly includes women, little ones and foreigners among those present for the reading.",
+      "type": "multiple_choice",
+      "question": "Who was included when Joshua read the law to the assembly?",
+      "options": [
+        "Only the elders",
+        "Only the priests",
+        "Only those born in Judah",
+        "Women, children and foreigners as well as Israel"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-f88d3ab3f264b287",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 8:34-35: The explanation repeats the audience without explaining what Joshua read.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 8:34-35: The explanation repeats the audience without explaining what Joshua read."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-219d61967fb674f1",
+      "factId": "joshua-judges-011-219d61967fb674f1",
+      "reference": "Joshua 10:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS10.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse describes their return together to the camp at Gilgal.",
+      "type": "multiple_choice",
+      "question": "Where did Joshua and all Israel return to the camp?",
+      "options": [
+        "Gibeon",
+        "Bethel",
+        "Makkedah",
+        "Gilgal"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-219d61967fb674f1",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 10:15: The explanation repeats Gilgal without providing meaningful context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 10:15: The explanation repeats Gilgal without providing meaningful context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-5031191823aebe36",
+      "factId": "joshua-judges-011-5031191823aebe36",
+      "reference": "Joshua 11:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS11.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says Israel burned none of the cities standing on their mounds except Hazor.",
+      "type": "true_false",
+      "question": "Hazor was the exception among the cities on their mounds that Israel did not burn.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-5031191823aebe36",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 11:13: The explanation restates the true/false assertion without further context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 11:13: The explanation restates the true/false assertion without further context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-85b528ed590e1fbf",
+      "factId": "joshua-judges-011-85b528ed590e1fbf",
+      "reference": "Joshua 13:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD told Joshua that he was advanced in years but much land remained to be possessed.",
+      "type": "multiple_choice",
+      "question": "What did the LORD tell the aging Joshua remained to be done?",
+      "options": [
+        "All the land had been divided",
+        "The people must return to Egypt",
+        "The tribes must leave Canaan",
+        "Much land remained to be possessed"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-85b528ed590e1fbf",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 13:1: The explanation restates the answer without explaining Joshua’s situation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 13:1: The explanation restates the answer without explaining Joshua’s situation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-61f51d5df9df0412",
+      "factId": "joshua-judges-011-61f51d5df9df0412",
+      "reference": "Joshua 13:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The description of Reuben's inheritance ends by naming the bank of the Jordan as its border.",
+      "type": "multiple_choice",
+      "question": "What formed the border of Reuben's inheritance on the east?",
+      "options": [
+        "The shore of the great sea",
+        "Mount Hermon",
+        "The brook of Kanah",
+        "The bank of the Jordan"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-61f51d5df9df0412",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 13:23: The question incorrectly calls the Jordan the eastern border of Reuben. Joshua 13:23 names the Jordan bank as the border; Reuben’s territory is east of the river.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 13:23: The question incorrectly calls the Jordan the eastern border of Reuben. Joshua 13:23 names the Jordan bank as the border; Reuben’s territory is east of the river."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-363b5ee9ce833bbe",
+      "factId": "joshua-judges-011-363b5ee9ce833bbe",
+      "reference": "Joshua 13:29-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS13.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The half-tribe of Machir received half Gilead, Ashtaroth and Edrei according to their families.",
+      "type": "multiple_choice",
+      "question": "Which descendants of Manasseh received the listed part of Bashan?",
+      "options": [
+        "The children of Caleb",
+        "The children of Machir",
+        "The children of Ephraim",
+        "The sons of Korah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-363b5ee9ce833bbe",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 13:29-31: The explanation calls this the half-tribe of Machir. Joshua 13:31 describes half of the children of Machir within the half-tribe of Manasseh.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 13:29-31: The explanation calls this the half-tribe of Machir. Joshua 13:31 describes half of the children of Machir within the half-tribe of Manasseh."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-481bbb8bd4c11c62",
+      "factId": "joshua-judges-011-481bbb8bd4c11c62",
+      "reference": "Joshua 15:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The western border ran along the shore of the great sea, completing the description of Judah's borders.",
+      "type": "multiple_choice",
+      "question": "What formed Judah's western border?",
+      "options": [
+        "The brook of Kanah",
+        "The shore of the great sea",
+        "The river Jordan",
+        "The Salt Sea"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-481bbb8bd4c11c62",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 15:12: The explanation repeats the western border without adding substantive context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 15:12: The explanation repeats the western border without adding substantive context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-ae0a0128fd3645ae",
+      "factId": "joshua-judges-011-ae0a0128fd3645ae",
+      "reference": "Joshua 15:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS15.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Achsah asked for springs of water because she had been given land in the South. Caleb gave her the upper and lower springs.",
+      "type": "multiple_choice",
+      "question": "What did Achsah ask Caleb to give her besides the land in the South?",
+      "options": [
+        "A vineyard in Hebron",
+        "A herd of cattle",
+        "Springs of water",
+        "A city gate"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-ae0a0128fd3645ae",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-places-64483cf09fe7: What did Achsah ask Caleb to give her besides the land in the South?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-64483cf09fe7"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-places-64483cf09fe7: What did Achsah ask Caleb to give her besides the land in the South?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-a2fa568a637d1714",
+      "factId": "joshua-judges-011-a2fa568a637d1714",
+      "reference": "Joshua 18:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The congregation assembled at Shiloh and set up the Tent of Meeting there. Seven tribes still awaited their inheritance.",
+      "type": "multiple_choice",
+      "question": "Where did the congregation set up the Tent of Meeting?",
+      "options": [
+        "Hebron",
+        "Bethel",
+        "Shiloh",
+        "Shechem"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-a2fa568a637d1714",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-places-379c218b8c4879: Where did the congregation set up the Tent of Meeting?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-379c218b8c4879"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-places-379c218b8c4879: Where did the congregation set up the Tent of Meeting?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-782dca7949988680",
+      "factId": "joshua-judges-011-782dca7949988680",
+      "reference": "Joshua 18:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Benjamin's border lay between the children of Judah and the children of Joseph.",
+      "type": "multiple_choice",
+      "question": "Between which two tribal territories was Benjamin's lot?",
+      "options": [
+        "Gad and Reuben",
+        "Dan and Asher",
+        "Issachar and Zebulun",
+        "Judah and Joseph"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-782dca7949988680",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 18:11: The explanation repeats the two tribes named in the answer without further context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 18:11: The explanation repeats the two tribes named in the answer without further context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-bfd453784b929476",
+      "factId": "joshua-judges-011-bfd453784b929476",
+      "reference": "Joshua 18:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Jordan formed the eastern border of Benjamin's inheritance according to its families.",
+      "type": "multiple_choice",
+      "question": "What was Benjamin's eastern border?",
+      "options": [
+        "The Jordan",
+        "The great sea",
+        "The river Jabbok",
+        "The brook of Egypt"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-bfd453784b929476",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 18:20: The explanation repeats the border and adds only generic wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 18:20: The explanation repeats the border and adds only generic wording."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-9ac27a63e01be1c4",
+      "factId": "joshua-judges-011-9ac27a63e01be1c4",
+      "reference": "Joshua 18:25-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The list names the Jebusite, also called Jerusalem, alongside Zelah, Eleph, Gibeath and Kiriath.",
+      "type": "multiple_choice",
+      "question": "Which city in the second list of Benjamin's towns is also called Jerusalem?",
+      "options": [
+        "Ramah",
+        "Beeroth",
+        "The Jebusite",
+        "Gibeon"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-9ac27a63e01be1c4",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 18:25-28: The answer is a designation of the Jebusite, while the question asks for a city also called Jerusalem. The options mix city names and a people designation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 18:25-28: The answer is a designation of the Jebusite, while the question asks for a city also called Jerusalem. The options mix city names and a people designation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-314cdaa7f38a684f",
+      "factId": "joshua-judges-011-314cdaa7f38a684f",
+      "reference": "Joshua 20:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS20.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The cities were appointed both for the children of Israel and for the foreigner living among them.",
+      "type": "true_false",
+      "question": "The appointed refuge cities were also available to foreigners living among Israel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-314cdaa7f38a684f",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 20:9: The explanation repeats the true/false statement without explaining the purpose or process of refuge.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 20:9: The explanation repeats the true/false statement without explaining the purpose or process of refuge."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-64a72e2e512a9842",
+      "factId": "joshua-judges-011-64a72e2e512a9842",
+      "reference": "Joshua 21:36-37",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS21.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Merarites received four cities from Reuben, including Bezer, Jahaz, Kedemoth and Mephaath.",
+      "type": "multiple_choice",
+      "question": "Which Levite families received Bezer from Reuben?",
+      "options": [
+        "Kohath",
+        "Merari",
+        "Gershon",
+        "Aaron"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-64a72e2e512a9842",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 21:36-37: Joshua 21:36-37 lists towns from Reuben but does not identify Merari. The question needs a reference including 21:34.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 21:36-37: Joshua 21:36-37 lists towns from Reuben but does not identify Merari. The question needs a reference including 21:34."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-f75789e4ef0c55bf",
+      "factId": "joshua-judges-011-f75789e4ef0c55bf",
+      "reference": "Joshua 23:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS23.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joshua told Israel to hold fast to the LORD as they had done to that day.",
+      "type": "multiple_choice",
+      "question": "To whom were the people to hold fast?",
+      "options": [
+        "The neighboring kings",
+        "The LORD their God",
+        "Joshua personally",
+        "The priests of Jerusalem"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-f75789e4ef0c55bf",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 23:8: The explanation repeats the directive without explaining the surrounding appeal.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 23:8: The explanation repeats the directive without explaining the surrounding appeal."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-ca0fdbcbb60cb48f",
+      "factId": "joshua-judges-011-ca0fdbcbb60cb48f",
+      "reference": "Joshua 23:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS23.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joshua told Israel that all the good things the LORD had spoken concerning them had happened.",
+      "type": "multiple_choice",
+      "question": "What did Joshua say about the LORD's good promises?",
+      "options": [
+        "They ended at the Jordan",
+        "Not one had failed",
+        "They were all postponed",
+        "They applied only to Moses"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-ca0fdbcbb60cb48f",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 23:14: The explanation restates the answer without the context of Joshua’s warning about the covenant.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 23:14: The explanation restates the answer without the context of Joshua’s warning about the covenant."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-9c4006a60621613e",
+      "factId": "joshua-judges-011-9c4006a60621613e",
+      "reference": "Joshua 24:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS24.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joshua called the elders, heads, judges and officers to Shechem, where they presented themselves before God.",
+      "type": "multiple_choice",
+      "question": "Where did Joshua gather all the tribes for his final address?",
+      "options": [
+        "Shechem",
+        "Gilgal",
+        "Jericho",
+        "Bethlehem"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-9c4006a60621613e",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-ot-joshua-24-1-b0869e7171: Where did Joshua gather all the tribes for his final address?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-joshua-24-1-b0869e7171"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-ot-joshua-24-1-b0869e7171: Where did Joshua gather all the tribes for his final address?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-584cf739945a8c32",
+      "factId": "joshua-judges-011-584cf739945a8c32",
+      "reference": "Joshua 24:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS24.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speech describes towns and cultivated land the people had not built or planted themselves.",
+      "type": "multiple_choice",
+      "question": "What crops did the LORD say Israel ate without planting them?",
+      "options": [
+        "Vineyards and olive groves",
+        "Flax and reeds",
+        "Wheat and barley only",
+        "Figs and dates only"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-584cf739945a8c32",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 24:13: The question asks for crops, but the answer names vineyards and olive groves, which are cultivated sites. The passage describes eating from them.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 24:13: The question asks for crops, but the answer names vineyards and olive groves, which are cultivated sites. The passage describes eating from them."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-d4a8b58dadf9ceeb",
+      "factId": "joshua-judges-011-d4a8b58dadf9ceeb",
+      "reference": "Joshua 24:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS24.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Joshua urged the people to choose whom to serve and declared his own household's commitment to the LORD.",
+      "type": "multiple_choice",
+      "question": "Whom did Joshua say he and his house would serve?",
+      "options": [
+        "The LORD",
+        "The gods beyond the River",
+        "The gods of the Amorites",
+        "The king of Jerusalem"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-d4a8b58dadf9ceeb",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 24:14-15: The explanation does not state whom Joshua’s household would serve, and offers no clear context beyond the choice itself.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 24:14-15: The explanation does not state whom Joshua’s household would serve, and offers no clear context beyond the choice itself."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-c55b1e58bb965ba7",
+      "factId": "joshua-judges-011-c55b1e58bb965ba7",
+      "reference": "Joshua 24:29-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS24.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Joshua was buried at Timnathserah in his inheritance in the hill country of Ephraim.",
+      "type": "multiple_choice",
+      "question": "How old was Joshua when he died?",
+      "options": [
+        "Eighty-five",
+        "One hundred ten",
+        "Ninety",
+        "One hundred twenty"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-c55b1e58bb965ba7",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Joshua 24:29-30: The explanation discusses Joshua’s burial but does not give the age asked for or meaningful context for that age.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joshua 24:29-30: The explanation discusses Joshua’s burial but does not give the age asked for or meaningful context for that age."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-f345fdd7e6c40ad7",
+      "factId": "joshua-judges-011-f345fdd7e6c40ad7",
+      "reference": "Judges 1:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG01.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account says Ephraim did not drive out the Canaanites living in Gezer.",
+      "type": "multiple_choice",
+      "question": "In which city did Canaanites continue to live among Ephraim?",
+      "options": [
+        "Hebron",
+        "Jericho",
+        "Kedesh",
+        "Gezer"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-f345fdd7e6c40ad7",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 1:29: The explanation repeats the answer without adding context about Ephraim’s settlement.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 1:29: The explanation repeats the answer without adding context about Ephraim’s settlement."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-3e6a8f5f1670564d",
+      "factId": "joshua-judges-011-3e6a8f5f1670564d",
+      "reference": "Judges 2:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG02.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account describes Israel abandoning the LORD and serving Baal and the Ashtaroth.",
+      "type": "multiple_choice",
+      "question": "Which deities does the account say Israel served?",
+      "options": [
+        "Dagon and Molech",
+        "The sun and moon only",
+        "Baal and the Ashtaroth",
+        "Only the LORD"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-3e6a8f5f1670564d",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 2:13: The explanation simply repeats the deities named in the answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 2:13: The explanation simply repeats the deities named in the answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-cb346acdbc6c7612",
+      "factId": "joshua-judges-011-cb346acdbc6c7612",
+      "reference": "Judges 3:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG03.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account says the land had rest forty years, and Othniel son of Kenaz died.",
+      "type": "multiple_choice",
+      "question": "How long did the land rest after Othniel's time?",
+      "options": [
+        "Forty years",
+        "Eighty years",
+        "Twenty years",
+        "Seven years"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-cb346acdbc6c7612",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 3:11: Judges 3:11 places the forty years of rest before Othniel’s death. The question implies the rest followed his time.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 3:11: Judges 3:11 places the forty years of rest before Othniel’s death. The question implies the rest followed his time."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-a9675227d5c2aee7",
+      "factId": "joshua-judges-011-a9675227d5c2aee7",
+      "reference": "Judges 4:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG04.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Deborah called Barak son of Abinoam from Kedesh Naphtali and spoke of Mount Tabor.",
+      "type": "multiple_choice",
+      "question": "From where did Deborah summon Barak?",
+      "options": [
+        "Harosheth",
+        "Kedesh Naphtali",
+        "Shiloh",
+        "Ramah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-a9675227d5c2aee7",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 4:6: The phrase “From where did Deborah summon Barak?” is ambiguous about Deborah’s location versus Barak’s location. Judges 4:6 identifies Kedesh as the place Barak was called from.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 4:6: The phrase “From where did Deborah summon Barak?” is ambiguous about Deborah’s location versus Barak’s location. Judges 4:6 identifies Kedesh as the place Barak was called from."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-b31d7a66bb645b93",
+      "factId": "joshua-judges-011-b31d7a66bb645b93",
+      "reference": "Judges 5:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG05.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song begins with Deborah and Barak singing praise to the LORD.",
+      "type": "multiple_choice",
+      "question": "Who sang together after the events of Judges 4?",
+      "options": [
+        "Jael and Heber",
+        "Joshua and Caleb",
+        "Othniel and Ehud",
+        "Deborah and Barak"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-b31d7a66bb645b93",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 5:1-3: The explanation repeats who sang, without adding the song’s theme or occasion.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 5:1-3: The explanation repeats who sang, without adding the song’s theme or occasion."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-7b3530883482668e",
+      "factId": "joshua-judges-011-7b3530883482668e",
+      "reference": "Judges 5:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG05.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song places the kings at Taanach by the waters of Megiddo.",
+      "type": "multiple_choice",
+      "question": "Near what waters did the kings of Canaan fight in the song?",
+      "options": [
+        "The waters of Merom",
+        "The waters of Marah",
+        "The waters of Shiloah",
+        "The waters of Megiddo"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-7b3530883482668e",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 5:19: The explanation simply repeats the place named in the question and answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 5:19: The explanation simply repeats the place named in the question and answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-0a5b75faa1195017",
+      "factId": "joshua-judges-011-0a5b75faa1195017",
+      "reference": "Judges 5:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG05.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song names the river Kishon and calls it an ancient river.",
+      "type": "multiple_choice",
+      "question": "Which river is called the ancient river in the song?",
+      "options": [
+        "Nile",
+        "Kishon",
+        "Jordan",
+        "Jabbok"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-0a5b75faa1195017",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 5:21: The explanation repeats the river’s name and description without further context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 5:21: The explanation repeats the river’s name and description without further context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-631edeae6646745f",
+      "factId": "joshua-judges-011-631edeae6646745f",
+      "reference": "Judges 6:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG06.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The angel greeted Gideon with the words that the LORD was with him, calling him a mighty man of valor.",
+      "type": "multiple_choice",
+      "question": "How did the LORD's angel address Gideon?",
+      "options": [
+        "King of Israel",
+        "Father of Manasseh",
+        "Mighty man of valor",
+        "Priest of the LORD"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-631edeae6646745f",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 6:12: The explanation paraphrases the greeting without explaining Gideon’s circumstances.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 6:12: The explanation paraphrases the greeting without explaining Gideon’s circumstances."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-ee8409cc1d887f3e",
+      "factId": "joshua-judges-011-ee8409cc1d887f3e",
+      "reference": "Judges 6:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG06.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After the LORD told Gideon to have peace and not fear, Gideon named the altar The LORD is Peace.",
+      "type": "multiple_choice",
+      "question": "What did Gideon call the altar he built at Ophrah?",
+      "options": [
+        "The LORD is Peace",
+        "The LORD Will Provide",
+        "A Witness Between Us",
+        "The House of God"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-ee8409cc1d887f3e",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-ot-judges-6-24-27492447f9: What did Gideon call the altar he built at Ophrah?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-judges-6-24-27492447f9"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-ot-judges-6-24-27492447f9: What did Gideon call the altar he built at Ophrah?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-edd13cbfa9516850",
+      "factId": "joshua-judges-011-edd13cbfa9516850",
+      "reference": "Judges 6:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG06.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Gideon took ten servants and acted at night because he feared his father's household and the men of the city.",
+      "type": "multiple_choice",
+      "question": "When did Gideon carry out the instruction concerning his father's altar?",
+      "options": [
+        "At noon",
+        "At dawn in public",
+        "At the next new moon",
+        "At night"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-edd13cbfa9516850",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-judges-6-27-869128f4b3: When did Gideon carry out the instruction concerning his father's altar?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-judges-6-27-869128f4b3"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-judges-6-27-869128f4b3: When did Gideon carry out the instruction concerning his father's altar?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-1e419bb25d83eb8f",
+      "factId": "joshua-judges-011-1e419bb25d83eb8f",
+      "reference": "Judges 6:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG06.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The name recalled Joash's challenge that Baal should contend for himself if he was a god.",
+      "type": "multiple_choice",
+      "question": "What name did Joash give Gideon after challenging Baal's defenders?",
+      "options": [
+        "Mahanaim",
+        "Jotham",
+        "Abdon",
+        "Jerub-Baal"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-1e419bb25d83eb8f",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-ot-judges-6-31-32-726dd1f086: What name did Joash give Gideon after challenging Baal's defenders?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-judges-6-31-32-726dd1f086"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-ot-judges-6-31-32-726dd1f086: What name did Joash give Gideon after challenging Baal's defenders?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-c3286821358e0c60",
+      "factId": "joshua-judges-011-c3286821358e0c60",
+      "reference": "Judges 7:5-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG07.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Three hundred lapped, bringing their hands to their mouths. The LORD told Gideon he would save Israel by those men.",
+      "type": "multiple_choice",
+      "question": "How many men were retained after the water test?",
+      "options": [
+        "Three hundred",
+        "Ten thousand",
+        "Twenty-two thousand",
+        "Seven hundred"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-c3286821358e0c60",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-judges-7-6-7-754abaaca1: How many men were retained after the water test?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-judges-7-6-7-754abaaca1"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-judges-7-6-7-754abaaca1: How many men were retained after the water test?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-83432cee8b92c27a",
+      "factId": "joshua-judges-011-83432cee8b92c27a",
+      "reference": "Judges 11:40",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG11.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account says the daughters of Israel went yearly for four days to celebrate the daughter of Jephthah.",
+      "type": "multiple_choice",
+      "question": "How many days each year did Israel's daughters commemorate Jephthah's daughter?",
+      "options": [
+        "Ten",
+        "Four",
+        "Seven",
+        "Three"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-83432cee8b92c27a",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Judges 11:40: The explanation repeats the number of days without providing context for the commemoration.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Judges 11:40: The explanation repeats the number of days without providing context for the commemoration."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-5e93a946b7e52564",
+      "factId": "joshua-judges-011-5e93a946b7e52564",
+      "reference": "Ruth 1:3-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/RUT01.htm",
+      "book": "Ruth",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Mahlon and Chilion took wives in Moab named Orpah and Ruth. Naomi later lost both sons as well as her husband.",
+      "type": "multiple_choice",
+      "question": "What were the names of Naomi's daughters-in-law?",
+      "options": [
+        "Miriam and Deborah",
+        "Orpah and Ruth",
+        "Leah and Rachel",
+        "Mahlah and Tirzah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-5e93a946b7e52564",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-ot-ruth-1-4-eabf2c2d00: What were the names of Naomi's daughters-in-law?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-ruth-1-4-eabf2c2d00"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-ot-ruth-1-4-eabf2c2d00: What were the names of Naomi's daughters-in-law?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-b782cd3170b02415",
+      "factId": "joshua-judges-011-b782cd3170b02415",
+      "reference": "Ruth 1:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/RUT01.htm",
+      "book": "Ruth",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Naomi heard in Moab that the LORD had visited his people by giving them bread.",
+      "type": "multiple_choice",
+      "question": "What news led Naomi to return from Moab?",
+      "options": [
+        "Boaz had moved to Moab",
+        "The famine had reached Egypt",
+        "The LORD had given his people bread",
+        "A king had summoned her"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-b782cd3170b02415",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "WEBP Ruth 1:6: The explanation repeats the news without explaining Naomi’s return.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Ruth 1:6: The explanation repeats the news without explaining Naomi’s return."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-3e8dce70d33f707d",
+      "factId": "joshua-judges-011-3e8dce70d33f707d",
+      "reference": "Ruth 1:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/RUT01.htm",
+      "book": "Ruth",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account places their return at the beginning of barley harvest.",
+      "type": "multiple_choice",
+      "question": "At the beginning of which harvest did Naomi and Ruth reach Bethlehem?",
+      "options": [
+        "Wheat harvest",
+        "Grape harvest",
+        "Olive harvest",
+        "Barley harvest"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-3e8dce70d33f707d",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-ruth-1-22-69def872b4: At the beginning of which harvest did Naomi and Ruth reach Bethlehem?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ruth-1-22-69def872b4"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-ruth-1-22-69def872b4: At the beginning of which harvest did Naomi and Ruth reach Bethlehem?"
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-joshua-judges-011-bd53dc0e1e6db021",
+      "factId": "joshua-judges-011-bd53dc0e1e6db021",
+      "reference": "Ruth 2:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/RUT02.htm",
+      "book": "Ruth",
+      "testament": "old",
+      "category": "Israel in the land",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Boaz invited Ruth to eat bread and dip her morsel in vinegar. She also received parched grain and had some left over.",
+      "type": "multiple_choice",
+      "question": "What did Ruth dip her bread in at the meal with the reapers?",
+      "options": [
+        "Milk",
+        "Vinegar",
+        "Honey",
+        "Olive oil"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-joshua-judges-011-bd53dc0e1e6db021",
+      "reviewer": "independent-joshua-judges-011-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-ot-ruth-2-14-6dd5622e61: What did Ruth dip her bread in at the meal with the reapers?",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ruth-2-14-6dd5622e61"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-ot-ruth-2-14-6dd5622e61: What did Ruth dip her bread in at the meal with the reapers?"
+  }
+]

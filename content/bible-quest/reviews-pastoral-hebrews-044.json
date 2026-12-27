@@ -1,0 +1,841 @@
+[
+  {
+    "id": "pair-pastoral-hebrews-044-413fe69063e72f98",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item tests the warning against shame; this asks about the power for enduring hardship.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-56a8e2bad72bc5"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-4f448c468aefc79d",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks whether Paul was ashamed; this asks why he was not.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-f16a0648b82fd3"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-acbd4d43c556f4c6",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks what precedes living with Christ; this asks what follows endurance.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-4572f9b7a4fb18"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-e782dce5b63f511a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul charges Timothy to warn against disputes about words that do no good. (WEBP, 2 Timothy 2:14).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-656e35f6687e6d37",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul says their teaching was overthrowing the faith of some. (WEBP, 2 Timothy 2:17-18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-5f4e37bb7090674f",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks whether the foundation stands; this asks for the first inscription.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-5e1051b7c42231"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-43def0cd105d6ba4",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul sets this pursuit against youthful desires. (WEBP, 2 Timothy 2:22).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-3bd2cab734544bf4",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul presents gentle correction as a means through which God may grant repentance. (WEBP, 2 Timothy 2:25-26).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-92233c8f6e4d7458",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul compares their opposition with that of people corrupted in mind who oppose the truth. (WEBP, 2 Timothy 3:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-afa81243a0b28bdb",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul says their progress will be limited because their folly will be plain to all. (WEBP, 2 Timothy 3:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-d677619042bb3e26",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul recalls his experiences at Antioch, Iconium and Lystra before speaking of deliverance. (WEBP, 2 Timothy 3:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-3116028df59bb13e",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item concerns the locations of Paul\u2019s persecutions; this asks about the expectation for godly life.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-2ti-32a8dbaf437d"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-9c7d654b6cad79eb",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul contrasts their worsening course with Timothy's call to remain in what he learned. (WEBP, 2 Timothy 3:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-c78a24d9fa365e06",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul calls Timothy to remain in what he has learned and been assured of. (WEBP, 2 Timothy 3:14).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-f204d0b1063ca1c3",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier question lists Scripture\u2019s uses; this asks about the resulting equipment for good works.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "legacy:new-testament.json:5dc31cf8-5fd2-40e2-baa5-e0cda9fe6e57"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-92cacc4cbb1c8d3a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul places the charge before God and Christ in view of his appearing and kingdom. (WEBP, 2 Timothy 4:1).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-e6e0f91a009216a3",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul calls for patience and teaching in reproof, rebuke and exhortation. (WEBP, 2 Timothy 4:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-af1eacb1c0a2ff49",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks who shares in the crown; this asks who gives it.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-c23a1c2f44962f"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-df7273e0b14915b1",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair asks where Demas went; this asks why he left.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-d12fc2e008318b"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-355cb41fb50f5c12",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair identifies Luke\u2019s presence; this asks why Paul requested Mark.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-5e3957063e9fa2"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-a3015f89a9e02cb8",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul warns Timothy about Alexander the coppersmith. (WEBP, 2 Timothy 4:15).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-21798c83d8a71f74",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks who helped at the first defense; this asks how Paul prayed for those who left.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-1a27f410744963"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-0a58ff9e17d0dc3e",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair asks how the Lord helped Paul; this asks whom the proclamation was intended to reach.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-0643713dbc0cba"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-bd173e6eb8608247",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item concerns Trophimus at Miletus; this asks where Erastus remained.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-2ti-c98b6e2a04e4"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-db732cf5f49f0267",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul places this request near the closing greetings. (WEBP, 2 Timothy 4:21).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-4b1c63480b2788bb",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul describes his service in relation to the faith of God's chosen ones. (WEBP, Titus 1:1).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-d46405d65867f334",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul includes hospitality alongside being a lover of good and self-controlled. (WEBP, Titus 1:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-492ac8c4b5522471",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks about dishonest gain; this asks about the effect on households.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-4cf0cb92a1fa67"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-17c9b810c8115a2f",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair identifies the reason to reprove; this asks the desired outcome of reproof.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-026-250700518034c000"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-6805c2b36dddfc14",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks what the people are zealous for; this asks how Christ describes them.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-3f0c9ef3458ab5"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-7fb1b192e8b1e7d5",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair asks about the washing; this asks what appeared before the account of salvation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-22f02e45d595cb"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-b62ab549606cd7cf",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair identifies renewal by the Spirit; this asks through whom the Spirit is poured out.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-22f02e45d595cb"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-368e0cbc0960a7bd",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier question asks the hoped-for inheritance; this asks what precedes becoming heirs.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-0fbeaab1d8bd0a"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-232d2bbace4d0681",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul gives this reason for avoiding the person after a first and second warning. (WEBP, Titus 3:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-01fb17011b261019",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul asks Titus to come to Nicopolis after sending one of them. (WEBP, Titus 3:12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-1a6d09af8c632c1d",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul also addresses Apphia and the assembly meeting in Philemon's house. (WEBP, Philemon 1:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-0bb6da5ab96be526",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair identifies Onesimus as a beloved brother; this asks about the two settings in which he is a brother.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-f2624abe267c1b"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-58d4b5f64738de67",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks how God speaks in the last days; this asks about the earlier means.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-hebrews-1-1-2-4831479b6d"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-cbf82c55c7893691",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer places this appointment alongside the Son's role in creation. (WEBP, Hebrews 1:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-f1ab0eb2f4174df3",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item names the oil of gladness; this asks the reason given for the anointing.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-76c6bd738a5c"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-eb0d961321224a65",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer addresses readers as holy brothers sharing a heavenly calling. (WEBP, Hebrews 3:1).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-e3d453086899e801",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item contrasts Moses and Christ as servant and Son; this asks what Moses\u2019 service testified to.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-heb-43ebd886efde"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-429c8304bd298e4b",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The warning is addressed to the brothers before the appeal to encourage one another daily. (WEBP, Hebrews 3:12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-4a5686a22a6103e5",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer calls Jesus, the Son of God, the great high priest. (WEBP, Hebrews 4:14).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-f2a5741397adaac3",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair asks where to approach; this asks what help may be found there.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-hebrews-4-14-16-1008cf7e54"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-fd5e036907799e6d",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer goes on to say such a priest offers for his own sins as well as the people's. (WEBP, Hebrews 5:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-eef2951b3de8ae63",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer links this description with Christ being made perfect. (WEBP, Hebrews 5:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-f7a26ea867326437",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer also lists teachings about baptisms, laying on of hands, resurrection and eternal judgment. (WEBP, Hebrews 6:1-2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-426d8006aed5ff3f",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks what God will not forget; this specifies the service showing love for his name.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-6c89f3609962"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-66b0ee3c1abdb04c",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The appeal follows the assurance that God remembers their work of love. (WEBP, Hebrews 6:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-371b93967b8b553a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Melchizedek, king of Salem and priest of God Most High, met and blessed Abraham. (WEBP, Hebrews 7:1).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-3582f2abc3d0d3f7",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks whom Melchizedek resembles; this asks which ancestry details are absent from the description.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-heb-022-1ce863b546b6bd8a"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-de9ac17cbf08bd81",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer contrasts that limitation with a better hope through which people draw near to God. (WEBP, Hebrews 7:19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-82224f65d54fa30f",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item concerns the duration of Jesus\u2019 priesthood; this asks why earlier priests succeeded one another.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-heb-bf55bd4451a6"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-b5bbddee2052cfbc",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer says the word of the oath came after the law. (WEBP, Hebrews 7:28).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-9dad5eb03bf139e4",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The quotation also describes mercy toward unrighteousness. (WEBP, Hebrews 8:12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-5a54bb41f55b05d4",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair asks what cleansing enables; this asks what the conscience is cleansed from.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-6eccac3166a5ea"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-adc2a8757a641927",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer connects that death with Christ's mediation and the promised eternal inheritance. (WEBP, Hebrews 9:15).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-99967c6c4c4fbe67",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer qualifies the preceding statement by saying nearly everything is cleansed with blood. (WEBP, Hebrews 9:22).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-45663a4db41cbc30",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer distinguishes the earthly representations from the heavenly realities. (WEBP, Hebrews 9:23).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-7e4867ebcc60bb84",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer contrasts the earlier offerings with the declaration of coming to do God's will. (WEBP, Hebrews 10:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-7fabf88e88596bde",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer contrasts their repeated service with Christ sitting after one sacrifice. (WEBP, Hebrews 10:11).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-8cf3706f183b1c8e",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair asks the basis for entering the holy place; this asks about the cleansing images.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-f269055bdf6abf"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-e42d5567e944a32e",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer follows this appeal with counsel about gathering and mutual encouragement. (WEBP, Hebrews 10:24).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-04c2eb5e919b30e0",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks what is insulted; this asks how the covenant blood is treated.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-heb-022-a78d24d2a39df319"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-b9a625958ac2ed4e",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item identifies the speaker of the first declaration; this asks what the second declaration says.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-heb-022-f9fdbd3dc299e59a"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-a89fd0853a841ef5",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks where the better possession is; this asks why the readers accepted loss joyfully.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-d3fc745c222b"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-fd825f861dca5a1f",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer contrasts faith with shrinking back to destruction. (WEBP, Hebrews 10:39).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-52a2282785e80d71",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer describes faith as assurance of the former and proof of the latter. (WEBP, Hebrews 11:1).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-24e50672d5e502d9",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer says faith understands that the universe was framed by God's word. (WEBP, Hebrews 11:3).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-8e71c45fd9f7c759",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks how Abel still speaks; this asks what testimony he received.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-heb-022-5824c44853f04db0"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-eb02fe018372dc7b",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer says Noah prepared a ship for his household after being warned about unseen things. (WEBP, Hebrews 11:7).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-3639712ffa85147a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer describes them dwelling in tents in a land not their own. (WEBP, Hebrews 11:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-a41024a3b0fe8d5c",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer emphasizes the contrast between the one ancestor and the innumerable descendants. (WEBP, Hebrews 11:12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-b3a2b976a94f66bb",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item concerns Abraham\u2019s reasoning about resurrection; this asks the figurative outcome.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-heb-29e7c5e5787a"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-5b1f12dc5940959d",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer says they hid him for three months and were not afraid of the king's command. (WEBP, Hebrews 11:23).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-01f2320e9e8319c2",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer says the sprinkling kept the destroyer from touching them. (WEBP, Hebrews 11:28).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-8e85a823fb9ea906",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer contrasts this experience with others who declined release for a better resurrection. (WEBP, Hebrews 11:35).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-3d86a42e75e40176",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer presents Jesus' endurance and subsequent exaltation as the focus of the appeal. (WEBP, Hebrews 12:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-38f8f86e094e06c0",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer reasons from the respect given to earthly fathers who disciplined their children. (WEBP, Hebrews 12:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-1f8d3b284a27565a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item urges pursuit of peace and sanctification; this asks why sanctification is necessary.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-004-732b73484041"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-b643ef0f1bc7540f",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer contrasts that frightening scene with the heavenly Jerusalem. (WEBP, Hebrews 12:18-19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-5dc92f4ec52de363",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer includes them in the description of the heavenly gathering. (WEBP, Hebrews 12:23).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-569b878b00310621",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer pairs freedom from love of money with contentment and God's presence. (WEBP, Hebrews 13:5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-70c81426eabe57db",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer follows this with the example of sacrificial bodies taken outside the camp. (WEBP, Hebrews 13:10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-38bffee1ce518bd4",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair locates Jesus\u2019 suffering outside the gate; this asks what readers are urged to do.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-fe180bb9b697f5"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-375b85716bc852cf",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier item asks about leaders giving account; this asks about the attitude of their service.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-heb-022-f1a3c7d4a07dd8c5"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-b3d038909aebaf14",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The blessing speaks of the God of peace raising Jesus, the great shepherd of the sheep. (WEBP, Hebrews 13:20).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-95376d53ed773511",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The saying also connects endurance with reigning alongside Christ. (WEBP, 2 Timothy 2:12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-549ce1717220808a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul distinguishes vessels for honorable and dishonorable uses before urging purification. (WEBP, 2 Timothy 2:20).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-048a5a853650ba45",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul connects this pattern of life and teaching with the hardships Timothy knew. (WEBP, 2 Timothy 3:10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-4b31a52f545ead1a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul warns Timothy that Alexander greatly opposed their words. (WEBP, 2 Timothy 4:14).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-88e6987d58b92cde",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul warns that these teachers were upsetting households for dishonest gain. (WEBP, Titus 1:10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-d810d91e88bf0e58",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The earlier pair concerns fidelity without stealing; this asks about contradicting masters.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-026-a8d63d12cad6bc55"
+    ]
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-a91a5a87d8d0a1bb",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul pairs the reminder with readiness for every good work. (WEBP, Titus 3:1).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-1db4e33495fb6ef2",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "Paul calls these things good and profitable before warning against unprofitable disputes. (WEBP, Titus 3:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-7303a14f58de2f69",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer asks which angel ever received this declaration. (WEBP, Hebrews 1:5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-9c7de02711378be7",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The quotation also describes the scepter of his kingdom as upright. (WEBP, Hebrews 1:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-ff7e1ae540c5380e",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer uses this as the background to a warning about neglecting salvation. (WEBP, Hebrews 2:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-337283444215894a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer draws this conclusion after recalling those who disobeyed. (WEBP, Hebrews 3:19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-5fcb172edaed2ca1",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer uses the comparison to introduce the greater cleansing attributed to Christ's blood. (WEBP, Hebrews 9:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-b473526d5d069f59",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer makes this point after describing the yearly reminder of sins. (WEBP, Hebrews 10:4).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-6159fde6b0c9785a",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer connects this offering with the doing of God's will. (WEBP, Hebrews 10:10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-pastoral-hebrews-044-2bf9b3ef7d8f8535",
+    "reviewer": "independent-pastoral-hebrews-044-review",
+    "status": "approved",
+    "reason": "The writer says the benefit is sharing in God's holiness. (WEBP, Hebrews 12:10).",
+    "duplicateCheck": "distinct"
+  }
+]

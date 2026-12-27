@@ -1,0 +1,1785 @@
+[
+  {
+    "id": "quiz-leviticus-017-96d2eaaf122e277f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:1: The opening locates the LORD's speech to Moses at the Tent of Meeting.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-7d565e150f885378",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:2: The instruction introduces offerings from the herd and flock before describing particular cases.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-469522761c85ff44",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:3: The herd offering was to be brought to the entrance of the Tent of Meeting.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-0f6716ccbb445a17",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:4: The offering was accepted on the offerer's behalf to make atonement.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-a68c8cd388705611",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:7: The priests arranged wood on the fire before placing the portions on it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-de040a07ea31a6db",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:9: The washed portions were part of the whole offering burned on the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-14b41d04aceccfb6",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:10: The law specifies a male without defect for an offering from the flock.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-eb0fc91ac18ed974",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:16: The bird offering instructions designate the east side as the place of ashes.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-468b69be4f74"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-c2fe1d551c2166d1",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:17: The bird was opened by its wings and then burned on the altar.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-468b69be4f74"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-8c4f2195d7103378",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:3: The remainder is called a most holy part of the offerings made by fire.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-717a39299f3f5add",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:4: The law distinguishes cakes mixed with oil from wafers anointed with oil.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-cc3988b84c3b7b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-d219b3b4f4cc4930",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:5-6: The griddle offering was unleavened fine flour mixed with oil.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-cc3988b84c3b7b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-9c8121fd095e5a65",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:7-8: The offering prepared in the pan was presented to the priest for the altar.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-cc3988b84c3b7b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-b6c0cb4f02ac9796",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:11-12: They could be offered as firstfruits, but were not to rise as a pleasing aroma on the altar.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-cc483cdcfea5"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-6397f4d82b963dde",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:14: The fresh heads were parched and crushed before oil and frankincense were added.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-4db6034e16d6f609",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:16: The memorial combined part of the crushed grain and oil with all the frankincense.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-2e98bbb5bc4b3de6",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 3:1: Both male and female animals were allowed for the peace offering if without defect.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-29e6bee3346805f0",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 3:4: The passage names the kidneys with their fat and the covering of the liver.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-0ae0363d3ba44987",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 3:5: The portion was burned on the burnt offering on the wood and fire.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-dcaab0c74301b374",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 3:11: The priest burned the portion on the altar as an offering made by fire.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-b2af3b8816f2aa9b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 3:16-17: The closing instruction identifies all fat as the LORD's and forbids eating fat or blood.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-dd5c3a289bade3"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-bb6ed39051f04f5f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:2: The opening describes doing something prohibited without intending to do so.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-5bedf1bc0bb5b015",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:5-6: The priest sprinkled some before the LORD, in front of the sanctuary veil.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f2b8f5e036f57ed1",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:6: The instruction specifies seven times for the anointed priest's sin offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-54db7cca328f85df",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:7: Some blood went on the incense altar's horns, and the remainder to the altar base outside.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-4464c58f320db930",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:11-12: The designated clean place was where the ashes were poured out.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-0fdfb96b4ab06d5d",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:17-18: The remainder was poured at the base of the burnt-offering altar at the entrance.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-fc549ee5ff68b9d2",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:20-21: The priest made atonement for the assembly, and the rest of the bull was burned outside the camp.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-d763de5e3a0c882f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:25: The remaining blood was poured at the base of the burnt-offering altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-879ded87ce3f5f84",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:32: The next instructions describe the female lamb in place of the goat.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-4beb3155d67c53ef",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:6: The person brought a female from the flock, and the priest made atonement.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-1bc321eab9af0909",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:7-8: One bird was for sin and the other for a burnt offering, with the sin offering first.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-b77a6c104fb9"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-cf7b07ea34fcda7e",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:11: The flour was an alternative for a person unable to afford the birds.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-a8b14bac24a6c320",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:11: The instructions explicitly omit oil and frankincense because it is a sin offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-c13ec74cdf8f3324",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:12-13: The remainder belonged to the priest as in the meal offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-c68a26129d7afeb9",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:15: The instruction specifies valuation in silver according to the shekel of the sanctuary.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-bf5ec142f58f4b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-1eac3812c02f8a26",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:16: The restitution included an added fifth, and the priest made atonement with the ram.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-bf5ec142f58f4b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-847c770f0f9e1d95",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:17-18: The person was to bring a ram without defect for the trespass offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-1ec32b3b3d426a18",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:2-3: The law includes dishonesty concerning deposits, bargains and lost property.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f77f8e44e029c5db",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:4-5: The property was to be restored in full to the one it belonged to, with the added fifth.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-ec308bd70034a5"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-02bc0a7388899c60",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:11: The instruction distinguishes the ashes beside the altar from their later removal.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-43aa80ae8b540d"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-c6578f9914fc3b42",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:12: The wood maintained the fire that was not to go out.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-43aa80ae8b540d"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-fbc347c76b25cad7",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:16: They were to eat it without yeast in a holy place.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f9254a736c70dae3",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:20: The offering was one tenth of an ephah of fine flour, divided between morning and evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-67d2622cb7958533",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:21: The offering was brought in baked pieces.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-866b5e2243e37383",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:26: The law calls the offering most holy and locates its eating in a holy place.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-564ea9216fe24c43",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:28: An earthen vessel used to boil the offering was broken, while a bronze one was cleaned.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-edecdc1f24a3fe"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-be07103e58eb7db1",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:30: The rule distinguishes this offering from the sin offering eaten by the priest.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-439e0fefcd568b7c",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:7: The priest who made atonement with either offering was to have it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-8d2b61acf9feab03",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:8: The law assigns the skin to the priest who presents the burnt offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-217acd77bcb0a603",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:10: The instruction distinguishes this shared portion from the prepared offerings assigned to the offering priest.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-31c9f2f1ee6a18"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-2075452cb854842c",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:12-13: The thanksgiving offering included both the unleavened preparations and cakes of leavened bread.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-cf92515d0d0943d5",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:14: The heave offering belonged to the priest who sprinkled the peace-offering blood.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-de5076fe458f43dd",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:15: None of the thanksgiving offering was to be left until morning.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-9673986f76c7fd2e",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:16-17: Vow and freewill offerings could be eaten on the first and second days.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-cc913f3979201e0d",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:19: The instruction allows clean people to eat the meat that had not touched uncleanness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-2d5b3dde4d855e17",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:20-21: The rule also covers someone who touched an unclean thing and then ate the offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-909a714a0b495cea",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:26: The prohibition applies in all dwellings and is not limited to altar offerings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-9d7db05f40c25986",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:30: The breast was presented as a wave offering before the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-7ba5f4c55074435b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 8:6: The washing came before Moses dressed Aaron and his sons for their priestly service.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-5d96da88cd2d"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-29f224bc1fbc9ae1",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 8:8: Moses put the Urim and Thummim in the breastplate after fastening the ephod.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-5d96da88cd2d"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-899376ce6f7c04ba",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 8:11: The anointing also extended to the altar's vessels and the basin and its base.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-7acb8d07838a"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-4f970c3e354fa76b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 8:17: The bull's skin, meat and dung were burned outside the camp as Moses had been commanded.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-2a39b2f12e37d2a9",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 8:30: The sprinkling sanctified Aaron, his sons and the garments they wore.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-d77a395834240ffe",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 8:31: The bread in the consecration basket was also to be eaten there.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-4cb3ffbf49121066",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 8:32: The instruction disposed of the remainder after the priests' consecration meal.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-afdd5c7da1952dee",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 9:1: The eighth day followed the seven days of consecration and began with instructions for the offerings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-137b6f9742f75148",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 9:2: Aaron was also to bring a ram without defect for a burnt offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-84e410bddcfc9d09",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 9:7: Moses distinguished Aaron's own offerings from the offering he would present for the people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-6251d0dc4123279a",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 9:17: The meal offering was burned on the altar in addition to the morning burnt offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-a7a7cb86c13bd426",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 9:22: Aaron then came down from offering the sin, burnt and peace offerings.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-a36bb91c8ebd"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-d06b26064c59a7dc",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 9:23: After they came out and blessed the people, the LORD's glory appeared to everyone.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-a36bb91c8ebd"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-dde199e044593fe8",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 10:6: Moses allowed the wider house of Israel to mourn while the priests remained under their consecration duties.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-7a7c1d0d88e8d2e5",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 10:7: The instruction followed the deaths of Nadab and Abihu and emphasized the priests' consecrated responsibility.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f4f51d044a07ec86",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 10:10: The next instruction also charged them with teaching Israel the statutes given through Moses.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-aee229f9b740ace6",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 10:11: The teaching duty accompanies their responsibility to distinguish holy from common and clean from unclean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-a5f80a0ce455e772",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 10:14: These portions came from the people's peace offerings, unlike the most holy meal offering eaten beside the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-bfec86237355d629",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 11:32: The article remained unclean until evening and was then clean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-face41c5d41905b6",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 11:33: The contents of the vessel were also described as unclean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-c5ff895c2234140c",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 11:35: The law distinguishes these cooking structures from a spring or cistern.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-c120c50c56f2a506",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 11:39: The rule addresses an animal that died, even though its kind was permitted for food.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-8a5f8a297a62b7c0",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 11:40: The person was also unclean until evening, as was someone who carried the carcass.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-a5391f850cbf85ae",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 11:45: The appeal links Israel's call to holiness with the LORD bringing them out of Egypt to be their God.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-96e5c87f7032de8d",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 12:4: The text specifies thirty-three days of purification after the initial seven days.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-06a330e5e0074b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-a7322f91c7c72fd7",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 12:6: The prescribed offerings were a year-old lamb for a burnt offering and a bird for a sin offering.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-1262057918f8"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-6b180f067d10aa13",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:7-8: The priest was to examine the spread and pronounce the person unclean if it had spread.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-957c517bcebea8d7",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:10-11: The combination of white swelling, whitened hair and raw flesh led to an immediate unclean declaration.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-b271816bf20062da",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:16-17: The priest's examination determined whether the changed condition was pronounced clean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-82cfef7fb6b390ab",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:21-23: If the spot spread, the priest instead pronounced the person unclean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-0074c2c2ef46a1a4",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:26-28: The later examination distinguished a spreading condition from a stable, faded burn scar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-6c9e98c9557df472",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:32-33: The instruction called for shaving around the itch and another seven days of isolation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-24cf1e610b325444",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:34: The clean declaration followed an examination showing no spread or deeper appearance.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-c25705e4308659e1",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:37: The text describes the itch as arrested when black hair had grown in it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-7f22f0480f2f5b9b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:42-44: The priest examined the reddish-white swelling like the described condition on the skin.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-361b84427a1bcd8c",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:49-51: The priest was to isolate the marked article for seven days and examine whether the mark spread.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-e64277b2b30f9e4b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:55: The rule calls the unchanged mark mildewed whether it was on the inside or outside.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-d3be6cf71accd8aa",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:2-3: The priest first checked whether the condition had healed before directing the cleansing rite.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-efa677bce4edfd93",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:4: These materials were gathered after the priest examined the person outside the camp.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-c0e84c311cfe"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-e6c67279bbb99231",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:9: The person also washed their clothes and bathed before the eighth-day presentation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-f5b5cfac146cba"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-6b2c3d2eb01a2993",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:21-22: The reduced provision still included a male lamb, a log of oil and two birds the person could afford.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-6852c31d975d8142",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:35: The priest's inspection followed the owner's report.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-42a6323c26cb"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-9ab19cd8b38e6557",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:37-38: The streaks could be greenish or reddish and appeared deeper than the wall.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-42a6323c26cb"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-eeb3b01f9e55d54f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:40-42: The inside was scraped, and the old stones and scraped mortar were taken outside the city to an unclean place.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-42a6323c26cb"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-944d79f3f1496482",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:43-45: The stones, timber and mortar were carried to an unclean place outside the city.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-e5be01f4c170aab6",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:46-47: Anyone entering the house while it was shut was unclean until evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-8e07e5f07d83bde9",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:7: The instruction concerns contact with the person and gives both washing and a time limit.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-83b13e181885a918",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:9-10: The passage distinguishes touching things under him from carrying them, which also required washing.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-e5101ea89ec55f32",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:11: The person touched remained unclean until evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-3aa4bb4e3a169fe0",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:16-17: The text assigns uncleanness until evening to the affected articles after washing.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-362ed65fc6a3166c",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:18: The passage says both were unclean until evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-2c6f6a76ac79768b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:25-26: The law compares the prolonged discharge with the uncleanness during her period.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-77f39ea002bdfb0c",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:5: The goats were for a sin offering, and the ram was for a burnt offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-e1563e5129146ed6",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:16: The Tent stood among the people amid their uncleanness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-b93b7f4e6445ee0a",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:17: The restriction lasted until Aaron came out after making atonement for himself, his household and the assembly.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-c0127c5ee4aef4da",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:21-22: The goat was then sent by a prepared man into the wilderness to a solitary land.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-leviticus-16-20-22-1a8553ed4b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-54167d15acddda59",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:23: He then bathed in a holy place and put on his garments before coming out.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-c7551b0edfaab98b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:26: The washing followed his release of the scapegoat into the wilderness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f41143e64abb441f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:34: The passage calls it an enduring statute for Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-6a6102f70cd0feb8",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 17:7: The instruction is described as a lasting statute for their generations.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-d5e125f5aef22391",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 17:10-12: The reason given is that the life of the flesh is in the blood, which was given for atonement on the altar.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-a43d7056c44b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-ea07ac2041d17cfe",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 17:15-16: The law applied to native-born and foreign residents, and failure to wash carried guilt.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-1fda96feaf6d6040",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 18:18: The wording specifically describes taking a wife's sister to be a rival while the first is alive.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-80837acc4b54722a",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 18:21: The command also warns against profaning the name of God.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-86b2db84b260acdd",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 18:26: The warning describes the land as having been defiled by its former inhabitants.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f23f1124cd07ba3a",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 18:28-30: The image connects the warning to the preceding account of defilement in the land.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-bbba2d32533c12f2",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 19:13: The same verse says a hired worker's wages should not remain overnight until morning.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-14ee4c4f282e"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-20898aa1163e64d7",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 19:14: The verse also forbids placing a stumbling block before a blind person and calls for fear of God.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-leviticus-19-14-d74424757a"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-6aa6a5602eaf4c5a",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 19:19: The verse also places restrictions on cross-breeding animals and sowing a field with two kinds of seed.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-f513cc0021c9ac24"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-dd390ecd5f8551a5",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 19:24: The fourth-year fruit was holy, between the first three forbidden years and the fifth year's harvest.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-07625bc0b94109c5",
+      "quiz-ot-9a5c378e7bb96e1d"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-04a864ed86b4725a",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 19:26: The verse lists these as separate prohibitions within the chapter's holiness instructions.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-fb232d2cb24d67be",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 19:29: The warning addresses both the treatment of the daughter and the effect on the land.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-ee2ee5eebf80593c",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 19:33-34: The instruction also calls for loving the foreigner as oneself.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-5307bab60f996e18"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-492bb8400d5430ae",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 20:3-5: The passage also describes the act as defiling the sanctuary.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-718df9f49d043290",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 20:7-8: The declaration accompanies the command to keep and do the LORD's statutes.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-fd3301f9299f2898",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 21:5: The restriction is followed by the call for priests to be holy to their God.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-ac44eae390faae62",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 21:7: The passage also names a prostitute or a woman described as profane.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-bb7133b32a3c05"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-4b585414369662cd",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 21:12: The instruction follows the restriction on approaching a dead body even for a parent.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-85a5de7c0abcbc"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-73e6992f81b3a74d",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 22:4-7: The passage calls the holy food his bread and says the sun must go down before he eats it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-1230a6a93f1b6081",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 22:11: This contrasts with the restriction on a hired servant in the preceding verse.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-7c7c1b1849427b"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-d3be7cb67f08ee0f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 22:15-16: The warning says misuse could bring guilt on those eating the holy things.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-1e1a4333153a96ed",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 22:18-19: The instruction addresses offerings from the herd, sheep or goats, whether for a vow or free will.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-d8231f37922d70e6",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 22:25: The source of the animal did not remove the requirement concerning its condition.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-e13a3ecb3002c0a4",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 22:27: The newborn was to remain with its mother for seven days.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-c2700055002341b1",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 22:32-33: The LORD identifies himself as the one who brought them out to be their God.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-eba0ef7e5a4db458",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:3: The Sabbath was a holy convocation in all the people's dwellings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-96c4ae05c3360775",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:5: The feast of unleavened bread began on the fifteenth day of the same month.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-leviticus-23-5-6-51ff60be4a"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-a6b1d114092a1288",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:7-8: Offerings made by fire were to be presented to the LORD for all seven days.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-5691263c58031275",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:12-13: The accompanying meal offering was fine flour mixed with oil, and the drink offering was wine.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-8d7cb6d3f27fb61f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:13: Oil was mixed with the fine flour for the meal offering, while wine was used for the drink offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-019a21b60e68ebb2",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:17: The loaves were made of fine flour and baked with yeast.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-3e68cdf6008870"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-6bb63ffd54dae581",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:18: The lambs were a year old and without defect, and the offerings included meal and drink offerings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-3e550634ea675bbc",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:19-20: The bread and lambs were holy to the LORD for the priest.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f3bcb92630ec19b5",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:21: The day was proclaimed a holy convocation in all the dwellings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-03b23932555ea790",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:32: The instruction begins the observance on the ninth day at evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-11ca5322b32b0197",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:34-36: The first and eighth days were holy convocations without regular work.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-86055c2ac7ee4e2f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 24:3-4: The lamps stood on the pure gold lamp stand before the LORD.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-b63e34d3893bff"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-d4e608224c8dfe4e",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 24:6: Pure frankincense was placed on each row as a memorial portion.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-23c069d5287a"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-d8ccc9d9fadc7444",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 24:7: The cakes were set in order before the LORD each Sabbath.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-23c069d5287a"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-dafbbd40281414b7",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 24:8-9: The priests were to eat the most holy bread in a holy place.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-23c069d5287a"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-a7a1cd141160bc30",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 24:14: Moses was instructed to bring the man outside the camp.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-9cdfa207b9f150e0",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:3-4: The field was also to remain unsown during the Sabbath of the land.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-leviticus-25-3-4-7c42210c59"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-91c6816222d03c5b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:7: The Sabbath year's increase was described as food for the household, workers and resident foreigners too.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-067a58b5ad4605fc",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:11-12: The year was holy, and people were to eat its increase from the field.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-5d61bcebd107bcd5"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-6fd50d9ea8984d9e",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:22: The text says the old store would last until the ninth year's fruits came in.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-9a4768217f13abf7",
+      "pair-places-35583c9a903cf7"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-7fcb8879c7eff612",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:26-27: The seller's recovery of the property depended on accounting for the years since the sale.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-40889b5c8a454567",
+      "pair-places-3f3e6e5f6637"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-079c8601ce6aa38e",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:34: The preceding verses allow Levites to redeem houses in their cities at any time.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-0807b35cefd72b42"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-3de77e39a09adf31",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:53: The instruction also prohibits harsh rule over him in the sight of the Israelites.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-663e394f4a76b584",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:54: The passage gives Jubilee as the final release when the other means of redemption had not been used.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-542d651d5b5426f8",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:1: The prohibition concerns objects placed for worship, and is followed by the command to keep Sabbaths.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-66dd950a56a8f216",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:6: The promise of peace follows the conditions of walking in the LORD's statutes.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-e493cc0293c32236",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:9: The next verse pictures old stores being moved out to make room for new supplies.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-bcacd486a207a9"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-73e0caa33fc93ef7",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:13: The LORD identifies himself as the one who brought them out of Egypt.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-9ccc99fa7bdd4b80",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:14-15: The passage describes such rejection as breaking the covenant.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f3eef6520348f421",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:16: The warning describes sowing in vain as part of the consequences of disobedience.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-598cb6c5326ce931",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:21-22: The warning describes loss of children and livestock and a decline in population.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-a154307328c95e12",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:25: The warning says people would gather in cities and be delivered into the enemy's hand.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-4e5675c25f9611bf",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:30-31: The warning also names high places and incense altars.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-7801f58e2e4f6834",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:33: The following verses describe the desolate land enjoying its Sabbaths.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-e56aae15d6220e3f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:39: The next passage speaks of confessing both their own and their ancestors' iniquity.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-a97efa1261c5e175",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:42: The LORD also says he will remember the land.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-ece01399c5bd8f"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-f7af1054af511ea0",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 27:16: A homer of barley seed was valued at fifty shekels of silver in the stated schedule.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-3c20fb51ebe6e34c",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 27:18: The priest was to make an abatement from the valuation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-b96f923816197095",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 27:19-21: The passage compares it with a devoted field.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f7eaaa4bf1ec915b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 27:30-31: The tithe of seed or fruit was described as holy to the LORD.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-89cdb06af523"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-ba2a006ff070916b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 27:33: The instruction forbids examining for good or bad and exchanging the tenth animal.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-89cdb06af523"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-9694462fb5e1ee17",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:3: The law then describes the offerer laying a hand on the animal's head.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-a2a75f6c152d5ca9",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:5: The altar was at the entrance of the Tent of Meeting.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-7300505d6bdd91bd",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 1:11: The priests then sprinkled the blood around the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-df7efa4f8ea02b74",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:8: The offerer presented it to the priest, who brought it to the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-b3a55bf193610dbb",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 3:2: Aaron's sons were then to sprinkle the blood around the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-9b5c3609b5f34c9b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:13-14: The assembly was to bring a young bull before the Tent of Meeting.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-60ed12f10a3c74"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-c796b9e075788127",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:34-35: The priest burned the fat and made atonement for the person's sin.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f80e7202d20d190b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:10: He wore linen garments for removing the ashes, then changed garments to carry them outside.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-43aa80ae8b540d"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-60422a34c0bb7583",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 6:22: This offering was to be wholly burned to the LORD.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-088e90be6ea974"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-423864b29a86d164",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:2: The priest was to sprinkle its blood around the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-ee3823d12736b882",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:14: The text specifies sprinkling before the mercy seat seven times.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-def1eb8c6ece7553",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:18-19: He used some of the bull's and goat's blood, sprinkling it seven times.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-398be85def0636a7",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:24: The offerings made atonement for Aaron and for the people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-75d3d64a8f66d7ec",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:27-28: The person who burned them was to wash clothes and bathe before entering the camp.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-fc462e0c763935ab",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 16:32-33: The priest was to wear the holy linen garments and make atonement for the sanctuary, priests and people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-6239b4c3bbcfc21b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 17:6: The priest sprinkled the blood on the altar at the Tent entrance.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-278c263622cac9"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-b06b3f681874adfd",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 17:8-9: The instruction says a person who did not bring it there would be cut off from the people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-9a07a2015dc7db1e",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 24:10: His mother was an Israelite woman, Shelomith of the tribe of Dan.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-4f122b55172589"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-9d9460a3935d615b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 2:11-12: The law distinguishes presenting these as firstfruits from making them rise as a pleasing aroma on the altar.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-cc483cdcfea5"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-174ea867f376c78a",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 4:8-10: The priest burned those portions on the altar of burnt offering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-7f1cc24fe2de874b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 5:2-3: The passage describes later awareness of the uncleanness as bringing guilt.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-dc79690940cef3b7",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 7:37-38: The summary locates the command in the wilderness of Sinai.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-d0b0e85d5244a944",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 8:7: Moses put on the tunic, sash, robe and ephod before fastening the woven band.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-5d96da88cd2d"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-37a71b50e43dbf78",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 9:11: The fat, kidneys and covering of the liver had been burned on the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-132ff7a86667be41",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 9:15: Aaron presented the people's offering after his own sin and burnt offerings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-b2203fa773d13fd5",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 11:34: The same verse describes drink in such a vessel as unclean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-5b00dbc209dab1e6",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:31: The priest was to isolate the person for seven days before another examination.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-ba728a68bc4fb1cb",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:36: The spread itself was enough for the priest to pronounce the person unclean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-dd40af3fcde35256",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 13:47-49: The inspection also covered marks in leather and in the warp or woof.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-389ba8332803a507",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 14:19-20: The priest was to make atonement for the person, who would then be clean.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-69a932431b8aea24",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:2-3: The opening description includes both a flowing discharge and one stopped in the body.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-85e259b4d00ebef8",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:10: Both cases involved uncleanness until evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-0fd3cd1cae0c1917",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 15:19: A person touching her was described as unclean until evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-63d8590d4753768b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 17:4: The following verse explains the instruction to bring field sacrifices to the Tent entrance.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-law-278c263622cac9"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-6b378b9b87bd724b",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 17:16: The preceding verse requires washing clothes and bathing, with uncleanness until evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-4b878975a308c151",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 18:9: The verse names a sister who is the daughter of either one's father or one's mother.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-34953fe22f00c7a5",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 18:16: The verse describes the relationship as the brother's nakedness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-32873ccf1a2b25fe",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 18:20: The instruction describes the act as defiling oneself with the neighbor's wife.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-45b804f5e5d14dbb",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 22:8: The instruction occurs among rules about the priest's access to holy food.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-f81732e13312ee93",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 23:25: The day also included an offering made by fire to the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-3e32358babeac8d5",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 25:27: The seller was to return the surplus to the buyer and recover the property.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-40889b5c8a454567",
+      "pair-places-3f3e6e5f6637"
+    ]
+  },
+  {
+    "id": "quiz-leviticus-017-60ea7caf55e10feb",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 26:17: The warning also says those who hated them would rule over them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-leviticus-017-973ebe2794f2159f",
+    "reviewer": "coordinator-leviticus-017-review",
+    "status": "approved",
+    "reason": "WEBP Leviticus 27:27: If it was not redeemed, the text says it was to be sold according to the valuation.",
+    "duplicateCheck": "distinct"
+  }
+]

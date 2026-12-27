@@ -1,0 +1,27 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-context-054-bd6eb98764c0afde",
+      "factId": "context-054-bd6eb98764c0afde",
+      "reference": "Ecclesiastes 4:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ECC04.htm",
+      "book": "Ecclesiastes",
+      "testament": "old",
+      "category": "Prophets and lament",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The brief image precedes the comparison of quietness with exhausting labor.",
+      "left": "The fool who folds his hands",
+      "right": "Ruins himself"
+    },
+    "review": {
+      "id": "pair-context-054-bd6eb98764c0afde",
+      "reviewer": "coordinator-context-054",
+      "status": "rejected",
+      "reason": "The relationship merely repeats the brief observation without enough context.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The relationship merely repeats the brief observation without enough context."
+  }
+]

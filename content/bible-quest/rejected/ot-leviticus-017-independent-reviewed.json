@@ -1,0 +1,716 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-38ece15e35c7141f",
+      "factId": "leviticus-017-38ece15e35c7141f",
+      "reference": "Leviticus 3:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV03.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The lamb's entire tail fat is specified alongside the fat covering the entrails.",
+      "type": "fill_blank",
+      "question": "The distinctive fatty portion named for a lamb was ____.",
+      "options": [
+        "The entire tail fat",
+        "The fat of the head",
+        "The fat of the feet",
+        "The fat of the neck alone"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-leviticus-017-38ece15e35c7141f",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the existing lamb-tail relationship as a fill-in.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-law-6c5cc232f15055"
+      ]
+    },
+    "reason": "Repeats the existing lamb-tail relationship as a fill-in."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-d20da4f6a6fff66d",
+      "factId": "leviticus-017-d20da4f6a6fff66d",
+      "reference": "Leviticus 5:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV05.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage distinguishes the initial lack of awareness from later recognition of the uncleanness.",
+      "type": "multiple_choice",
+      "question": "What could make a previously unnoticed case of uncleanness known to the person?",
+      "options": [
+        "Receiving a royal summons",
+        "Recognizing contact with an unclean thing",
+        "Seeing the next new moon",
+        "Finishing the harvest"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-leviticus-017-d20da4f6a6fff66d",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "The question is circular and does not identify a distinct answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question is circular and does not identify a distinct answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-416f92d1cf8f7b2f",
+      "factId": "leviticus-017-416f92d1cf8f7b2f",
+      "reference": "Leviticus 5:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV05.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Confession precedes the instruction to bring the trespass offering.",
+      "type": "fill_blank",
+      "question": "When the guilt of one of these sins became known, the person was to ____.",
+      "options": [
+        "Keep the matter secret",
+        "Ask the king for a ruling",
+        "Wait until the Jubilee",
+        "Confess the particular sin"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-leviticus-017-416f92d1cf8f7b2f",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the existing confession relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-law-64f4aa5046ed62"
+      ]
+    },
+    "reason": "Repeats the existing confession relationship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-2f0cf05f156dbc35",
+      "factId": "leviticus-017-2f0cf05f156dbc35",
+      "reference": "Leviticus 6:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV06.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The ram was the trespass offering through which the priest made atonement.",
+      "type": "true_false",
+      "question": "The trespass offering after restoring the property was a pair of birds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-leviticus-017-2f0cf05f156dbc35",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "The invented bird alternative makes a weak true/false question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented bird alternative makes a weak true/false question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-5ccdfeba6a01e2e5",
+      "factId": "leviticus-017-5ccdfeba6a01e2e5",
+      "reference": "Leviticus 6:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV06.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The altar fire was to be kept burning through the night.",
+      "type": "multiple_choice",
+      "question": "How long was the burnt offering to remain on the altar hearth?",
+      "options": [
+        "Until noon only",
+        "All night until morning",
+        "For seven days",
+        "Until the next new moon"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-leviticus-017-5ccdfeba6a01e2e5",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the existing altar-fire overnight relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-law-43aa80ae8b540d"
+      ]
+    },
+    "reason": "Repeats the existing altar-fire overnight relationship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-6507c2f10398d654",
+      "factId": "leviticus-017-6507c2f10398d654",
+      "reference": "Leviticus 6:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV06.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The priest removed the linen garments used when taking ashes from the altar.",
+      "type": "true_false",
+      "question": "The priest wore the same linen garments when removing ashes and carrying them outside the camp.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-leviticus-017-6507c2f10398d654",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the garment change explained in the following question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-law-43aa80ae8b540d"
+      ]
+    },
+    "reason": "Repeats the garment change explained in the following question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-57fc6ec8eab96e08",
+      "factId": "leviticus-017-57fc6ec8eab96e08",
+      "reference": "Leviticus 7:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV07.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The opening of the trespass-offering law identifies its sacred status.",
+      "type": "true_false",
+      "question": "The law calls the trespass offering most holy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-leviticus-017-57fc6ec8eab96e08",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "The general label most holy adds little context as a standalone question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The general label most holy adds little context as a standalone question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-885c95189af25376",
+      "factId": "leviticus-017-885c95189af25376",
+      "reference": "Leviticus 11:47",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV11.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The closing statement gathers the instructions about animals, birds, water creatures and creeping things.",
+      "type": "true_false",
+      "question": "The food laws conclude by distinguishing what may and may not be eaten.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-leviticus-017-885c95189af25376",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "The question restates the general purpose of the food laws.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question restates the general purpose of the food laws."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-07bf0a79bf14b1ad",
+      "factId": "leviticus-017-07bf0a79bf14b1ad",
+      "reference": "Leviticus 13:38-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV13.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The priest was to examine the bright spots on either a man or a woman.",
+      "type": "multiple_choice",
+      "question": "How were dull white spots described when the priest found them to be harmless?",
+      "options": [
+        "A spreading mildew",
+        "A boil scar",
+        "A burn scar",
+        "A harmless rash"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-leviticus-017-07bf0a79bf14b1ad",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "The question supplies the conclusion and asks for the same description.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question supplies the conclusion and asks for the same description."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-f5a6408052b1877d",
+      "factId": "leviticus-017-f5a6408052b1877d",
+      "reference": "Leviticus 14:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV14.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The priest used his right finger to sprinkle some oil from the left hand seven times before the LORD.",
+      "type": "true_false",
+      "question": "The priest poured the oil into his right palm before sprinkling it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-leviticus-017-f5a6408052b1877d",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "An arbitrary wrong-hand statement gives little educational context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An arbitrary wrong-hand statement gives little educational context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-ede21f01933a51c0",
+      "factId": "leviticus-017-ede21f01933a51c0",
+      "reference": "Leviticus 24:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV24.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The text identifies Shelomith as Dibri's daughter of the tribe of Dan.",
+      "type": "fill_blank",
+      "question": "The Israelite mother of the man brought to Moses was named ____.",
+      "options": [
+        "Miriam",
+        "Elisheba",
+        "Shelomith",
+        "Zipporah"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-leviticus-017-ede21f01933a51c0",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "An isolated name without enough context for a useful question.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-law-4f122b55172589"
+      ]
+    },
+    "reason": "An isolated name without enough context for a useful question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-c2bc1c9f7342ddb7",
+      "factId": "leviticus-017-c2bc1c9f7342ddb7",
+      "reference": "Leviticus 24:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV24.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The passage describes corresponding consequences for injury to a neighbor.",
+      "type": "true_false",
+      "question": "The examples of fracture, eye and tooth describe consequences corresponding to injury done.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-leviticus-017-c2bc1c9f7342ddb7",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "A generic restatement of the principle in the verse.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-law-6c4d976713a796"
+      ]
+    },
+    "reason": "A generic restatement of the principle in the verse."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-d477538c0e2d58de",
+      "factId": "leviticus-017-d477538c0e2d58de",
+      "reference": "Leviticus 25:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV25.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Unwalled village houses were treated differently, like the fields.",
+      "type": "multiple_choice",
+      "question": "What happened to a walled-city house not redeemed within a full year?",
+      "options": [
+        "It returned automatically at the next Jubilee",
+        "It became the property of the priests",
+        "It was demolished at the next new moon",
+        "It remained with the buyer and was not released at Jubilee"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-leviticus-017-d477538c0e2d58de",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the existing walled-city redemption period.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-5262bca4fc746390"
+      ]
+    },
+    "reason": "Repeats the existing walled-city redemption period."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-680f724ab54fe269",
+      "factId": "leviticus-017-680f724ab54fe269",
+      "reference": "Leviticus 27:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV27.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "These amounts belong to the stated valuation schedule, which varies by age and sex.",
+      "type": "fill_blank",
+      "question": "For a person aged five to twenty, the stated valuations were ____.",
+      "options": [
+        "Fifty and thirty shekels",
+        "Fifteen and ten shekels",
+        "Five and three shekels",
+        "Twenty shekels for a male and ten for a female"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-leviticus-017-680f724ab54fe269",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "An isolated valuation duplicates the surrounding age schedule pattern.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated valuation duplicates the surrounding age schedule pattern."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-62248b011d5b589a",
+      "factId": "leviticus-017-62248b011d5b589a",
+      "reference": "Leviticus 27:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV27.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The valuation schedule distinguishes this age group from older children and adults.",
+      "type": "fill_blank",
+      "question": "For a child aged one month to five years, the stated valuations were ____.",
+      "options": [
+        "Five shekels for a male and three for a female",
+        "Twenty and ten shekels",
+        "Fifty and thirty shekels",
+        "Fifteen and ten shekels"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-leviticus-017-62248b011d5b589a",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the age-schedule pattern without a distinct learning task.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the age-schedule pattern without a distinct learning task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-89ca27864a63a175",
+      "factId": "leviticus-017-89ca27864a63a175",
+      "reference": "Leviticus 27:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV27.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The next verse allows a priest to adjust a valuation according to a person's ability to pay.",
+      "type": "fill_blank",
+      "question": "For a person aged sixty or older, the stated valuations were ____.",
+      "options": [
+        "Twenty and ten shekels",
+        "Fifty and thirty shekels",
+        "Fifteen shekels for a male and ten for a female",
+        "Five and three shekels"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-leviticus-017-89ca27864a63a175",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the age-schedule pattern without a distinct learning task.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Repeats the age-schedule pattern without a distinct learning task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-fd417cdceba5d675",
+      "factId": "leviticus-017-fd417cdceba5d675",
+      "reference": "Leviticus 27:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV27.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage calls a permanently devoted thing most holy to the LORD.",
+      "type": "multiple_choice",
+      "question": "What could not be sold or redeemed under the rule for a permanently devoted thing?",
+      "options": [
+        "Every house in a walled city",
+        "Anything permanently devoted to the LORD",
+        "Every animal bought at market",
+        "All land sold before Jubilee"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-leviticus-017-fd417cdceba5d675",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "The question repeats its answer in the wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question repeats its answer in the wording."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-78021d3a66903e39",
+      "factId": "leviticus-017-78021d3a66903e39",
+      "reference": "Leviticus 3:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV03.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The passage also names the covering of the liver among the portions removed.",
+      "type": "multiple_choice",
+      "question": "Where does the peace-offering instruction locate the fat on the kidneys?",
+      "options": [
+        "Around the head",
+        "Under the tail only",
+        "By the loins",
+        "Around the lungs"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-leviticus-017-78021d3a66903e39",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "An isolated anatomical location has little context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated anatomical location has little context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-ce97eb13489fc964",
+      "factId": "leviticus-017-ce97eb13489fc964",
+      "reference": "Leviticus 24:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV24.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The animal was to be made good, while the text gives a different penalty for killing a person.",
+      "type": "multiple_choice",
+      "question": "How did the law distinguish a fatal injury to a person from the loss of an animal?",
+      "options": [
+        "It prescribed payment for both in every case",
+        "It assigned both cases to the priest as offerings",
+        "It treated the loss of an animal as no concern",
+        "It prescribed different consequences for the two"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-leviticus-017-ce97eb13489fc964",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "The answer says only that the consequences differ.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-law-6c4d976713a796"
+      ]
+    },
+    "reason": "The answer says only that the consequences differ."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-eaa4ded77ea3cd29",
+      "factId": "leviticus-017-eaa4ded77ea3cd29",
+      "reference": "Leviticus 26:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV26.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The warning describes the cities and sanctuaries becoming desolate.",
+      "type": "true_false",
+      "question": "The LORD said he would delight in the fragrance of offerings in the desolated cities.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-leviticus-017-eaa4ded77ea3cd29",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "The negative statement repeats the desolation warning without a useful distinction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The negative statement repeats the desolation warning without a useful distinction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-120cba0b2c989cda",
+      "factId": "leviticus-017-120cba0b2c989cda",
+      "reference": "Leviticus 27:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV27.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "If the field was dedicated later, the priest adjusted the amount for the years remaining until Jubilee.",
+      "type": "fill_blank",
+      "question": "A field dedicated from the Year of Jubilee had ____.",
+      "options": [
+        "The stated full valuation",
+        "A valuation based on one remaining year",
+        "The price set by the nearest buyer",
+        "No valuation at all"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-leviticus-017-120cba0b2c989cda",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the field valuation timing already tested nearby.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the field valuation timing already tested nearby."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-leviticus-017-ec3880c3fd9ed996",
+      "factId": "leviticus-017-ec3880c3fd9ed996",
+      "reference": "Leviticus 27:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV27.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Leviticus",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The addition allowed the field to remain his under the stated rule.",
+      "type": "fill_blank",
+      "question": "To redeem a dedicated field of his possession, the owner added ____.",
+      "options": [
+        "One fifth of its valuation",
+        "One half of its valuation",
+        "One tenth of the seed",
+        "A full second valuation"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-leviticus-017-ec3880c3fd9ed996",
+      "reviewer": "coordinator-leviticus-017-review",
+      "status": "rejected",
+      "reason": "Repeats the one-fifth redemption task without enough distinct context.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the one-fifth redemption task without enough distinct context."
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-luke-012-e11c40afd06870c4",
+      "factId": "luke-012-e11c40afd06870c4",
+      "reference": "Luke 2:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK02.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke says Mary treasured these things and pondered them in her heart.",
+      "type": "true_false",
+      "question": "Mary told everyone immediately everything she had seen.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-luke-012-e11c40afd06870c4",
+      "reviewer": "coordinator-luke-012-review",
+      "status": "rejected",
+      "reason": "The verse describes Mary pondering the sayings; it does not establish that she told nobody immediately.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The verse describes Mary pondering the sayings; it does not establish that she told nobody immediately."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-luke-012-81afa59e4e74ef70",
+      "factId": "luke-012-81afa59e4e74ef70",
+      "reference": "Luke 3:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK03.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Luke lists Joseph, Heli, Matthat and Levi in sequence, naming Matthat as the son of Levi.",
+      "type": "multiple_choice",
+      "question": "In Luke's genealogy, whose son was Matthat?",
+      "options": [
+        "Jannai's",
+        "Levi's",
+        "Joseph's",
+        "Melchi's"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-luke-012-81afa59e4e74ef70",
+      "reviewer": "coordinator-luke-012-review",
+      "status": "rejected",
+      "reason": "This asks for an obscure adjacent genealogy name without a useful learning context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This asks for an obscure adjacent genealogy name without a useful learning context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-luke-012-d937ce3faad1545f",
+      "factId": "luke-012-d937ce3faad1545f",
+      "reference": "Luke 3:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK03.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke names Zerubbabel as a son of Shealtiel in the genealogy and names Neri as Shealtiel's father.",
+      "type": "fill_blank",
+      "question": "Shealtiel is named as the son of ____.",
+      "options": [
+        "Melchi",
+        "Neri",
+        "Zerubbabel",
+        "Rhesa"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-luke-012-d937ce3faad1545f",
+      "reviewer": "coordinator-luke-012-review",
+      "status": "rejected",
+      "reason": "This tests a less informative genealogy link in isolation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This tests a less informative genealogy link in isolation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-luke-012-029752b4091d192c",
+      "factId": "luke-012-029752b4091d192c",
+      "reference": "Luke 3:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK03.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Luke lists Jesse, Obed, Boaz, Salmon and Nahshon in the line back from David.",
+      "type": "fill_blank",
+      "question": "Obed was the son of ____.",
+      "options": [
+        "Salmon",
+        "Boaz",
+        "Jesse",
+        "Nahshon"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-luke-012-029752b4091d192c",
+      "reviewer": "coordinator-luke-012-review",
+      "status": "rejected",
+      "reason": "This repeats a genealogy-name recall pattern without explaining its significance.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This repeats a genealogy-name recall pattern without explaining its significance."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-luke-012-b1342a6f916e76ad",
+      "factId": "luke-012-b1342a6f916e76ad",
+      "reference": "Luke 3:36",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK03.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The sequence in Luke is Sala, Cainan, Arphaxad, Shem, then Noah.",
+      "type": "multiple_choice",
+      "question": "Which name comes immediately after Cainan when reading Luke's list backward toward Noah?",
+      "options": [
+        "Arphaxad",
+        "Shem",
+        "Eber",
+        "Sala"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-luke-012-b1342a6f916e76ad",
+      "reviewer": "coordinator-luke-012-review",
+      "status": "rejected",
+      "reason": "The wording tests the mechanical order of names rather than a meaningful biblical relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The wording tests the mechanical order of names rather than a meaningful biblical relationship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-luke-012-1de157e3780f1bff",
+      "factId": "luke-012-1de157e3780f1bff",
+      "reference": "Luke 22:43",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK22.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel of Luke",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The angel appears in Luke's account of the prayer on the Mount of Olives.",
+      "type": "multiple_choice",
+      "question": "Who appeared to strengthen Jesus as he prayed?",
+      "options": [
+        "One of the twelve",
+        "A priest from the temple",
+        "A messenger from Herod",
+        "An angel from heaven"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-luke-012-1de157e3780f1bff",
+      "reviewer": "coordinator-luke-012-review",
+      "status": "rejected",
+      "reason": "The verse has a significant manuscript variation; avoid presenting it as an unqualified recall question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The verse has a significant manuscript variation; avoid presenting it as an unqualified recall question."
+  }
+]

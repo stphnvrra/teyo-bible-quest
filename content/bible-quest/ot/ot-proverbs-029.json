@@ -1,0 +1,200 @@
+[
+  {
+    "id": "quiz-proverbs-029-7bdb9fba9f2604a0",
+    "factId": "proverbs-029-7bdb9fba9f2604a0",
+    "reference": "Proverbs 16:6",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The verse says mercy and truth atone for iniquity, while fear of the LORD turns people from evil.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "What does Proverbs associate with departing from evil?",
+    "options": [
+      "Pleasant speech",
+      "Fear of the LORD",
+      "Mercy and truth",
+      "Commitment of deeds"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-proverbs-029-db452ceba15b8c2a",
+    "factId": "proverbs-029-db452ceba15b8c2a",
+    "reference": "Proverbs 16:19",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The comparison sets lowliness with the poor against sharing spoil with the proud.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "With whom does the proverb say it is better to be lowly in spirit?",
+    "options": [
+      "The mighty",
+      "The poor",
+      "The wise",
+      "The righteous"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-proverbs-029-8266201a221d8a45",
+    "factId": "proverbs-029-8266201a221d8a45",
+    "reference": "Proverbs 16:21",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The verse calls the wise in heart prudent and says pleasantness of lips promotes instruction.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "In the saying about pleasant lips, what do they promote?",
+    "options": [
+      "Justice",
+      "Prosperity",
+      "Instruction",
+      "Peace"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-proverbs-029-91c25d451e67215b",
+    "factId": "proverbs-029-91c25d451e67215b",
+    "reference": "Proverbs 16:32",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO16.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The second half compares ruling one's spirit favorably with taking a city.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "Whom does the first half of Proverbs 16:32 rank above the mighty?",
+    "options": [
+      "One skilled in counsel",
+      "One rich in possessions",
+      "One honored by kings",
+      "One slow to anger"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-proverbs-029-703fbbca464c0022",
+    "factId": "proverbs-029-703fbbca464c0022",
+    "reference": "Proverbs 18:2",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The proverb contrasts revealing one's own opinion with delighting in understanding.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "What does the fool delight in revealing, according to the proverb?",
+    "options": [
+      "His own opinion",
+      "A neighbor's counsel",
+      "The meaning of a proverb",
+      "The judgment of a wise teacher"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "quiz-proverbs-029-2dec3279f9a3476f",
+    "factId": "proverbs-029-2dec3279f9a3476f",
+    "reference": "Proverbs 18:12",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The first half places a proud heart before destruction.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "What does the second half of the proverb place before honor?",
+    "options": [
+      "Wisdom",
+      "Counsel",
+      "Diligence",
+      "Humility"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-proverbs-029-31ed445d3c9826e5",
+    "factId": "proverbs-029-31ed445d3c9826e5",
+    "reference": "Proverbs 20:22",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO20.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The verse says the LORD will save the one who waits for him.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "Instead of promising to repay evil, what does the proverb urge?",
+    "options": [
+      "Seek a counselor",
+      "Ask a ruler for judgment",
+      "Guard an inheritance",
+      "Wait for the LORD"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-proverbs-029-ff67c440243544aa",
+    "factId": "proverbs-029-ff67c440243544aa",
+    "reference": "Proverbs 22:1",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The verse also values loving favor above silver and gold.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "What does the proverb value above great riches?",
+    "options": [
+      "A large harvest",
+      "A good name",
+      "A long life",
+      "A strong household"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-proverbs-029-99bc13a9f082b4d3",
+    "factId": "proverbs-029-99bc13a9f082b4d3",
+    "reference": "Proverbs 22:9",
+    "sourceUrl": "https://www.ebible.org/engwebp/PRO22.htm",
+    "book": "Proverbs",
+    "testament": "old",
+    "category": "Proverbs and wisdom",
+    "difficulty": "medium",
+    "reviewStatus": "pending",
+    "explanation": "The verse calls the generous eye blessed because the person shares bread with the poor.",
+    "kind": "quiz",
+    "type": "multiple_choice",
+    "question": "What does the generous person share with the poor in the proverb?",
+    "options": [
+      "Counsel",
+      "A field",
+      "A garment",
+      "Food"
+    ],
+    "correctIndex": 3
+  }
+]

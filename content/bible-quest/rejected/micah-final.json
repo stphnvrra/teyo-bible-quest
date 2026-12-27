@@ -1,0 +1,26 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-infra-micah-95a165a152fb",
+      "factId": "prophetic-95a165a152fb",
+      "reference": "Micah 4:3",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Micah pairs the transformation of spears into pruning hooks with the end of warfare.",
+      "left": "Spears in Micah's peace vision",
+      "right": "Beaten into pruning hooks"
+    },
+    "review": {
+      "id": "pair-infra-micah-95a165a152fb",
+      "reviewer": "coordinator-scripture-review",
+      "status": "rejected",
+      "reason": "Repeats the same peace transformation already represented by the swords-to-plowshares item."
+    },
+    "reason": "Repeats the same peace transformation already represented by the swords-to-plowshares item."
+  }
+]

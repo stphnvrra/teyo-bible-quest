@@ -1,0 +1,66 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-luke-9-1-6-12baade4cd",
+      "factId": "quiz-nt-luke-9-1-6-12baade4cd",
+      "reference": "Luke 9:1-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK09.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "What did Jesus tell the twelve not to take on their journey?",
+      "options": [
+        "A written letter",
+        "A fishing net",
+        "Bread",
+        "A basket of figs"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jesus told the twelve to take nothing for the journey, including bread and money."
+    },
+    "review": {
+      "id": "quiz-nt-luke-9-1-6-12baade4cd",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "The instruction is to take nothing for the journey, so several offered objects could qualify. Narrow the question to the item explicitly named.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The instruction is to take nothing for the journey, so several offered objects could qualify. Narrow the question to the item explicitly named."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-revelation-5-1-7-94c8ac3fef",
+      "factId": "quiz-nt-revelation-5-1-7-94c8ac3fef",
+      "reference": "Revelation 5:1-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV05.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Who is described as worthy to take the sealed scroll?",
+      "options": [
+        "The Lamb",
+        "The angel Gabriel",
+        "John himself",
+        "One of the elders"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Lamb comes and takes the scroll from the one seated on the throne."
+    },
+    "review": {
+      "id": "quiz-nt-revelation-5-1-7-94c8ac3fef",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "rejected",
+      "reason": "The passage identifies the Lamb taking the scroll, but the explicit declaration of worthiness is in Revelation 5:9. Extend the citation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage identifies the Lamb taking the scroll, but the explicit declaration of worthiness is in Revelation 5:9. Extend the citation."
+  }
+]

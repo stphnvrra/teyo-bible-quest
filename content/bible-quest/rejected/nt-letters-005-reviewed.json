@@ -1,0 +1,1805 @@
+[
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-cf2b695da6fee7",
+      "factId": "quiz-nt-letters-005-cf2b695da6fee7",
+      "reference": "Philemon 1:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHM01.htm",
+      "book": "Philemon",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Philemon's love brought him joy and comfort because the saints' hearts were refreshed.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The hearts of the saints had been refreshed through Philemon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-cf2b695da6fee7",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philemon 1:7: The same fact about Philemon refreshing the saints is already tested in the letters batch.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-phm-df865d5c7405"
+      ]
+    },
+    "reason": "WEBP Philemon 1:7: The same fact about Philemon refreshing the saints is already tested in the letters batch."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-ac91bb644b8c68",
+      "factId": "quiz-nt-letters-005-ac91bb644b8c68",
+      "reference": "Philemon 1:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHM01.htm",
+      "book": "Philemon",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Onesimus is now useful both to Philemon and to Paul.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul contrasts Onesimus's former usefulness with his present usefulness to ____.",
+      "options": [
+        "the assembly alone",
+        "Timothy alone",
+        "the authorities",
+        "both of you"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-ac91bb644b8c68",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philemon 1:11: The answer “both of you” is unclear about the two people. WEBP specifies Philemon and Paul.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Philemon 1:11: The answer “both of you” is unclear about the two people. WEBP specifies Philemon and Paul."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-95a7f369548c20",
+      "factId": "quiz-nt-letters-005-95a7f369548c20",
+      "reference": "Titus 1:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT01.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The opening grounds hope in God's promise before time began.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "When does Paul say God promised eternal life?",
+      "options": [
+        "time",
+        "the exile",
+        "the journey",
+        "the assembly"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-95a7f369548c20",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Titus 1:1-2: The answer “time” does not answer when. WEBP says the promise was made before time began.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Titus 1:1-2: The answer “time” does not answer when. WEBP says the promise was made before time began."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-281dcf592791f9",
+      "factId": "quiz-nt-letters-005-281dcf592791f9",
+      "reference": "Titus 1:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT01.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul gives both setting things in order and appointing elders as reasons for leaving Titus in Crete.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Titus was to set unfinished matters in order as well as appoint elders.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-281dcf592791f9",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Titus 1:5: The question repeats the existing reason for leaving Titus in Crete, chiefly the appointment of elders.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:b8cf164f-8563-4b9e-bf94-67c53c2e2387"
+      ]
+    },
+    "reason": "WEBP Titus 1:5: The question repeats the existing reason for leaving Titus in Crete, chiefly the appointment of elders."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-36bbe58744d866",
+      "factId": "quiz-nt-letters-005-36bbe58744d866",
+      "reference": "Titus 1:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT01.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul directs Titus to establish elders in each city.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Titus was to appoint elders in every ____.",
+      "options": [
+        "household",
+        "harbor",
+        "province",
+        "city"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-36bbe58744d866",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Titus 1:5: The appointment of elders in every city is already tested by the legacy question about Titus in Crete.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:b8cf164f-8563-4b9e-bf94-67c53c2e2387"
+      ]
+    },
+    "reason": "WEBP Titus 1:5: The appointment of elders in every city is already tested by the legacy question about Titus in Crete."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-a53b7a917fbb87",
+      "factId": "quiz-nt-letters-005-a53b7a917fbb87",
+      "reference": "Titus 1:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT01.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The overseer should be hospitable and a lover of good.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul lists public debate skills among the qualities of an overseer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-a53b7a917fbb87",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Titus 1:7-8: The invented public-debate qualification is an arbitrary negative and gives little insight into the actual qualifications.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Titus 1:7-8: The invented public-debate qualification is an arbitrary negative and gives little insight into the actual qualifications."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-e2e1b3f9be3ba2",
+      "factId": "quiz-nt-letters-005-e2e1b3f9be3ba2",
+      "reference": "Titus 2:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT02.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Their reverent conduct and teaching are connected to training younger wives.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Older women are described as teachers of what is good.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-e2e1b3f9be3ba2",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Titus 2:3-4: The existing letters question already tests whether older women teach what is good.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-tit-80922b8c1b9e"
+      ]
+    },
+    "reason": "WEBP Titus 2:3-4: The existing letters question already tests whether older women teach what is good."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-10e4075ee8e4c8",
+      "factId": "quiz-nt-letters-005-10e4075ee8e4c8",
+      "reference": "Titus 2:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT02.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The instruction to younger men in this verse is to be sober minded.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul particularly urges older men to be sober minded.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-10e4075ee8e4c8",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Titus 2:6: The reference addresses younger men, but Titus 2:2 also urges older men to be sober minded. The wording invites a misleading answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Titus 2:6: The reference addresses younger men, but Titus 2:2 also urges older men to be sober minded. The wording invites a misleading answer."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-96ccdbdae96e0d",
+      "factId": "quiz-nt-letters-005-96ccdbdae96e0d",
+      "reference": "Titus 2:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT02.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Sound speech leaves an opponent without grounds for an evil accusation.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul wants Titus's speech to be sound and beyond condemnation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-96ccdbdae96e0d",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Titus 2:8: Sound speech in Titus’s teaching is already tested in the existing Titus quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-titus-2-7-8-7431f1065e"
+      ]
+    },
+    "reason": "WEBP Titus 2:8: Sound speech in Titus’s teaching is already tested in the existing Titus quiz."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-468cc91e48f81c",
+      "factId": "quiz-nt-letters-005-468cc91e48f81c",
+      "reference": "Titus 3:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/TIT03.htm",
+      "book": "Titus",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He speaks of what we also once were before describing God's saving kindness.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul excludes himself with those who were once foolish and disobedient.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-468cc91e48f81c",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Titus 3:3: The wording “excludes himself with those” is unclear. WEBP says “we were also once” foolish and disobedient.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Titus 3:3: The wording “excludes himself with those” is unclear. WEBP says “we were also once” foolish and disobedient."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-3ad21dcbf3eef1",
+      "factId": "quiz-nt-letters-005-3ad21dcbf3eef1",
+      "reference": "2 Thessalonians 1:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH01.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He connects their suffering with being counted worthy of God's Kingdom.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul calls the endurance of the Thessalonians proof that they had lost their place in the Kingdom.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-3ad21dcbf3eef1",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Thessalonians 1:5: The invented claim about losing a place in the Kingdom is an unsupported reversal of the passage’s point about being counted worthy.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Thessalonians 1:5: The invented claim about losing a place in the Kingdom is an unsupported reversal of the passage’s point about being counted worthy."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-3c9782f0763a01",
+      "factId": "quiz-nt-letters-005-3c9782f0763a01",
+      "reference": "2 Thessalonians 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH02.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul places the rebellion and revelation of the man of sin before that day.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Paul say must come first before the day under discussion?",
+      "options": [
+        "gathering of the saints",
+        "rebellion",
+        "return to Jerusalem",
+        "mission to Rome"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-3c9782f0763a01",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Thessalonians 2:3: The rebellion before the day of the Lord is already part of the legacy question’s answer.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:0ba3d4da-f8fe-4605-97ac-9a41b7b9ead9"
+      ]
+    },
+    "reason": "WEBP 2 Thessalonians 2:3: The rebellion before the day of the Lord is already part of the legacy question’s answer."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-dec4bd2c444416",
+      "factId": "quiz-nt-letters-005-dec4bd2c444416",
+      "reference": "2 Thessalonians 2:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH02.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prayer pairs good work with good word.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul asks that the believers be established in every good work and ____.",
+      "options": [
+        "service",
+        "word",
+        "journey",
+        "tradition"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-dec4bd2c444416",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Thessalonians 2:17: The existing pair already tests establishment in every good work and word.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-7b6f5b862ed4d7"
+      ]
+    },
+    "reason": "WEBP 2 Thessalonians 2:17: The existing pair already tests establishment in every good work and word."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-cefade3cbe52b1",
+      "factId": "quiz-nt-letters-005-cefade3cbe52b1",
+      "reference": "2 Thessalonians 3:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH03.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Their labor served to avoid burdening the community.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says his group worked night and day to avoid being a ____ to the believers.",
+      "options": [
+        "stranger",
+        "burden",
+        "visitor",
+        "teacher"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-cefade3cbe52b1",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Thessalonians 3:8: The existing quiz and pair both test Paul’s labor to avoid burdening the Thessalonians.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-2th-4f30de90b3af"
+      ]
+    },
+    "reason": "WEBP 2 Thessalonians 3:8: The existing quiz and pair both test Paul’s labor to avoid burdening the Thessalonians."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-d82d0131725fdd",
+      "factId": "quiz-nt-letters-005-d82d0131725fdd",
+      "reference": "1 Timothy 1:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI01.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul identifies these three sources of the love that is the command's goal.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The goal of Paul's command is love from a pure heart, a good conscience and sincere ____.",
+      "options": [
+        "zeal",
+        "knowledge",
+        "hope",
+        "faith"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-d82d0131725fdd",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 1:5: The existing letters quiz already tests love from a pure heart and sincere faith as the aim of the command.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-1ti-3323387c328d"
+      ]
+    },
+    "reason": "WEBP 1 Timothy 1:5: The existing letters quiz already tests love from a pure heart and sincere faith as the aim of the command."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-946c956a91c4ac",
+      "factId": "quiz-nt-letters-005-946c956a91c4ac",
+      "reference": "1 Timothy 1:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI01.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The goodness of the law is linked to its proper use.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "How does Paul say the law should be used?",
+      "options": [
+        "frequently",
+        "independently",
+        "lawfully",
+        "publicly"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-946c956a91c4ac",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 1:8: “Lawfully” merely repeats the word “law”; the question does not test the substantive point about the law’s use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Timothy 1:8: “Lawfully” merely repeats the word “law”; the question does not test the substantive point about the law’s use."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-e27dfdfd4d6dfb",
+      "factId": "quiz-nt-letters-005-e27dfdfd4d6dfb",
+      "reference": "1 Timothy 1:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI01.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He says mercy shown to him displays Christ's patience for those who would believe.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul presents Christ's patience with him as a warning that no one else could receive mercy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-e27dfdfd4d6dfb",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 1:16: The invented warning that nobody else could receive mercy is an implausible reversal. WEBP presents Paul as an example of Christ’s patience.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Timothy 1:16: The invented warning that nobody else could receive mercy is an implausible reversal. WEBP presents Paul as an example of Christ’s patience."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-35230e6c62df24",
+      "factId": "quiz-nt-letters-005-35230e6c62df24",
+      "reference": "1 Timothy 2:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI02.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He connects prayer for rulers with a tranquil and quiet life.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul specifically includes only those who teach in the assembly in the call to prayer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-35230e6c62df24",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 2:2: The invented restriction to teachers obscures the specific instruction to pray for kings and those in authority.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Timothy 2:2: The invented restriction to teachers obscures the specific instruction to pray for kings and those in authority."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-988dc736b35668",
+      "factId": "quiz-nt-letters-005-988dc736b35668",
+      "reference": "1 Timothy 3:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI03.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul includes teaching ability among the overseer's qualifications.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "In what skill should an overseer be capable, according to Paul?",
+      "options": [
+        "writing",
+        "teaching",
+        "trading",
+        "traveling"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-988dc736b35668",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 3:2: The legacy overseer qualifications question already explicitly includes ability to teach.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:1e988e05-bbcc-461b-a9e9-0ea8508d09d8"
+      ]
+    },
+    "reason": "WEBP 1 Timothy 3:2: The legacy overseer qualifications question already explicitly includes ability to teach."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-710415987153e6",
+      "factId": "quiz-nt-letters-005-710415987153e6",
+      "reference": "1 Timothy 3:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI03.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He calls for testing first and service afterward if they are blameless.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says servants should be tested before serving if blameless.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-710415987153e6",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 3:9-10: The existing pair already tests that deacons are first tested for blamelessness.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-ec428a679b4001"
+      ]
+    },
+    "reason": "WEBP 1 Timothy 3:9-10: The existing pair already tests that deacons are first tested for blamelessness."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-9fd7cafa991b44",
+      "factId": "quiz-nt-letters-005-9fd7cafa991b44",
+      "reference": "1 Timothy 3:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI03.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He explains the assembly's character even if his visit is delayed.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul writes to be read only after Paul arrives.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-9fd7cafa991b44",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 3:14-15: The claim that the letter was to be read only after Paul arrived is an artificial alternative. WEBP says he writes in case he is delayed.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Timothy 3:14-15: The claim that the letter was to be read only after Paul arrived is an artificial alternative. WEBP says he writes in case he is delayed."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-4feb4f77b95cee",
+      "factId": "quiz-nt-letters-005-4feb4f77b95cee",
+      "reference": "1 Timothy 4:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI04.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He describes such service as nourished by the words of faith and good doctrine.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says keeping these teachings from the brothers makes Timothy a good servant of Christ Jesus.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-4feb4f77b95cee",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 4:6: “Keeping these teachings from the brothers” ambiguously suggests withholding them. WEBP says instructing the brothers makes Timothy a good servant.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Timothy 4:6: “Keeping these teachings from the brothers” ambiguously suggests withholding them. WEBP says instructing the brothers makes Timothy a good servant."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-3ddc764a335c9b",
+      "factId": "quiz-nt-letters-005-3ddc764a335c9b",
+      "reference": "1 Timothy 4:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI04.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He tells Timothy to give himself wholly to these matters so his progress may be revealed.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul wants Timothy's progress to be known only to Paul.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-3ddc764a335c9b",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 4:15: The restriction of Timothy’s progress to Paul is arbitrary. WEBP says his progress may be revealed to all.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Timothy 4:15: The restriction of Timothy’s progress to Paul is arbitrary. WEBP says his progress may be revealed to all."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-4bf8a2f8239f9c",
+      "factId": "quiz-nt-letters-005-4bf8a2f8239f9c",
+      "reference": "1 Timothy 6:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI06.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He urges contentment when food and clothing are provided.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Paul join with godliness when describing great gain?",
+      "options": [
+        "honor",
+        "wealth",
+        "shelter",
+        "clothing"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-4bf8a2f8239f9c",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 6:8: The keyed answer “clothing” does not answer the question. Godliness with contentment is great gain in 1 Timothy 6:6; verse 8 mentions food and clothing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 1 Timothy 6:8: The keyed answer “clothing” does not answer the question. Godliness with contentment is great gain in 1 Timothy 6:6; verse 8 mentions food and clothing."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-4d68ff81041567",
+      "factId": "quiz-nt-letters-005-4d68ff81041567",
+      "reference": "1 Timothy 6:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI06.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He warns that some have wandered from faith in their greed and suffered many sorrows.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Paul call a root of all kinds of evil?",
+      "options": [
+        "labor",
+        "learning",
+        "evil",
+        "wealth"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-4d68ff81041567",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 6:10: The keyed answer is “evil,” but WEBP says the love of money is a root of all kinds of evil. This also repeats the legacy money question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:254a597c-a44f-4bf1-a202-6f93e9c95b9c"
+      ]
+    },
+    "reason": "WEBP 1 Timothy 6:10: The keyed answer is “evil,” but WEBP says the love of money is a root of all kinds of evil. This also repeats the legacy money question."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-391dbef41a9d94",
+      "factId": "quiz-nt-letters-005-391dbef41a9d94",
+      "reference": "1 Timothy 6:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI06.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He warns against arrogance and dependence on uncertain riches.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul directs the rich to set their hope on the certainty of their riches.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-391dbef41a9d94",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 1 Timothy 6:17: The existing letters quiz already tests the false claim that the rich should hope in riches.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-1ti-be00a2c71abd"
+      ]
+    },
+    "reason": "WEBP 1 Timothy 6:17: The existing letters quiz already tests the false claim that the rich should hope in riches."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-d59dab27e8ce14",
+      "factId": "quiz-nt-letters-005-d59dab27e8ce14",
+      "reference": "2 Timothy 1:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI01.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Onesiphorus found him after seeking him diligently.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Onesiphorus searched diligently for Paul when he was in Ephesus.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-d59dab27e8ce14",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 1:17: The existing letters quiz already tests Onesiphorus’s conduct toward Paul in Rome. This reversal uses the same fact about his search for Paul.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-2ti-811bcd67a489"
+      ]
+    },
+    "reason": "WEBP 2 Timothy 1:17: The existing letters quiz already tests Onesiphorus’s conduct toward Paul in Rome. This reversal uses the same fact about his search for Paul."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-a74098fba45188",
+      "factId": "quiz-nt-letters-005-a74098fba45188",
+      "reference": "2 Timothy 2:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI02.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He warns that such disputes bring no profit to listeners.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says arguments about words can subvert those who ____.",
+      "options": [
+        "hear",
+        "teach",
+        "lead",
+        "travel"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-a74098fba45188",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 2:14: The missing word “hear” is a near-automatic completion and does not test the point about arguments subverting listeners.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Timothy 2:14: The missing word “hear” is a near-automatic completion and does not test the point about arguments subverting listeners."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-35a94a0e2ecdd4",
+      "factId": "quiz-nt-letters-005-35a94a0e2ecdd4",
+      "reference": "2 Timothy 2:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI02.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He identifies this claim as a departure from truth that upset some people's faith.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What event did some falsely claim had already happened?",
+      "options": [
+        "hidden",
+        "impossible",
+        "near",
+        "past"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-35a94a0e2ecdd4",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 2:18: “Past” describes when, not what event. WEBP identifies the event as the resurrection.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Timothy 2:18: “Past” describes when, not what event. WEBP identifies the event as the resurrection."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-0209315131a8ff",
+      "factId": "quiz-nt-letters-005-0209315131a8ff",
+      "reference": "2 Timothy 3:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI03.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He introduces a description of conduct associated with those times.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "When does Paul say grievous times will come?",
+      "options": [
+        "present",
+        "former",
+        "last",
+        "earliest"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-0209315131a8ff",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 3:1: The answer “last” is incomplete. WEBP says “in the last days.”",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Timothy 3:1: The answer “last” is incomplete. WEBP says “in the last days.”"
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-c36ebc5a2963c0",
+      "factId": "quiz-nt-letters-005-c36ebc5a2963c0",
+      "reference": "2 Timothy 3:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI03.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He also lists faith, patience, love and steadfastness.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says Timothy followed his travel plans, family and possessions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-c36ebc5a2963c0",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 3:10: The invented list of travel plans, family and possessions is unrelated to the actual list of teaching, conduct and purpose.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Timothy 3:10: The invented list of travel plans, family and possessions is unrelated to the actual list of teaching, conduct and purpose."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-abf1657a2ab7b1",
+      "factId": "quiz-nt-letters-005-abf1657a2ab7b1",
+      "reference": "2 Timothy 3:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI03.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul grounds perseverance in Timothy's knowledge of those who taught him.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Timothy is urged to remain in the things he has learned, knowing from whom he ____.",
+      "options": [
+        "learned them",
+        "received money",
+        "learned his trade",
+        "received letters"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-abf1657a2ab7b1",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 3:14: The sentence supplies “learned” before the blank, making “learned them” a trivial repetition.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Timothy 3:14: The sentence supplies “learned” before the blank, making “learned them” a trivial repetition."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-3ada5a97761f2b",
+      "factId": "quiz-nt-letters-005-3ada5a97761f2b",
+      "reference": "2 Timothy 3:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI03.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He describes Scripture as God-breathed and useful for forming God's servant.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says Scripture is profitable for teaching, reproof, correction and instruction in ____.",
+      "options": [
+        "custom",
+        "eloquence",
+        "righteousness",
+        "history"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-3ada5a97761f2b",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 3:16: The legacy Scripture question already tests its usefulness for teaching, reproof, correction and training.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:5dc31cf8-5fd2-40e2-baa5-e0cda9fe6e57"
+      ]
+    },
+    "reason": "WEBP 2 Timothy 3:16: The legacy Scripture question already tests its usefulness for teaching, reproof, correction and training."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-eb16bfacf652ba",
+      "factId": "quiz-nt-letters-005-eb16bfacf652ba",
+      "reference": "2 Timothy 3:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI03.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The purpose is that the person belonging to God may be complete and thoroughly equipped.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says Scripture equips the person of God only for public teaching.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-eb16bfacf652ba",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 3:17: The restriction to public teaching is invented. WEBP says Scripture equips the person of God for every good work.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Timothy 3:17: The restriction to public teaching is invented. WEBP says Scripture equips the person of God for every good work."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-e6bf0b5665e030",
+      "factId": "quiz-nt-letters-005-e6bf0b5665e030",
+      "reference": "2 Timothy 4:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI04.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He calls for patient teaching and exhortation whether convenient or not.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul urges Timothy to preach the word in season and ____ of season.",
+      "options": [
+        "out",
+        "before",
+        "at",
+        "the middle"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-e6bf0b5665e030",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 4:2: The fixed phrase “in season and out of season” is already part of the legacy final-charge passage.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:25101d44-97d8-4fff-8138-f627365da85c"
+      ]
+    },
+    "reason": "WEBP 2 Timothy 4:2: The fixed phrase “in season and out of season” is already part of the legacy final-charge passage."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-976bf69fecdd0d",
+      "factId": "quiz-nt-letters-005-976bf69fecdd0d",
+      "reference": "2 Timothy 4:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI04.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He describes people gathering teachers to suit their own desires.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul predicts that some will turn their ears away from truth toward sound doctrine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-976bf69fecdd0d",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 4:3-4: The reversal toward sound doctrine is artificial and leaves the actual contrast with fables untested.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Timothy 4:3-4: The reversal toward sound doctrine is artificial and leaves the actual contrast with fables untested."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-2d59a4bd5265fc",
+      "factId": "quiz-nt-letters-005-2d59a4bd5265fc",
+      "reference": "2 Timothy 4:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TI04.htm",
+      "book": "2 Timothy",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The final greeting includes Eubulus, Pudens, Linus and Claudia.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul asks Timothy to make an effort to come after winter.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-2d59a4bd5265fc",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 Timothy 4:21: The explanation lists greetings without correcting the claim. WEBP asks Timothy to come before winter.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 2 Timothy 4:21: The explanation lists greetings without correcting the claim. WEBP asks Timothy to come before winter."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-37757581b071a0",
+      "factId": "quiz-nt-letters-005-37757581b071a0",
+      "reference": "2 John 1:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2JN01.htm",
+      "book": "2 John",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He gives participation in the deeds as the reason for not welcoming such a teacher.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The elder says welcoming a teacher who brings a different teaching shares in that teacher’s evil deeds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-37757581b071a0",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 2 John 1:11: The existing letters quiz already tests welcoming a teacher who does not bring Christ’s teaching. This restates the immediate consequence in the same warning.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-2jn-1a15c2f8334d"
+      ]
+    },
+    "reason": "WEBP 2 John 1:11: The existing letters quiz already tests welcoming a teacher who does not bring Christ’s teaching. This restates the immediate consequence in the same warning."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-8dfa3501b3ef9a",
+      "factId": "quiz-nt-letters-005-8dfa3501b3ef9a",
+      "reference": "3 John 1:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/3JN01.htm",
+      "book": "3 John",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The elder uses their manner of travel to explain why believers should support them.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The travelers went out for the sake of the Name and asked the Gentiles to support them.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-8dfa3501b3ef9a",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 3 John 1:7: WEBP says the travelers took nothing from the Gentiles. Asking for support is not the same as receiving it, so the false statement is not securely contradicted.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP 3 John 1:7: WEBP says the travelers took nothing from the Gentiles. Asking for support is not the same as receiving it, so the false statement is not securely contradicted."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-9387d5c15d7268",
+      "factId": "quiz-nt-letters-005-9387d5c15d7268",
+      "reference": "3 John 1:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/3JN01.htm",
+      "book": "3 John",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The elder says Diotrephes rejected his words and refused to receive the brothers.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Diotrephes was content to be last among the assembly.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-9387d5c15d7268",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP 3 John 1:9-10: The existing quiz already tests Diotrephes’s conduct. The new reversal of his desire to be first adds little.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-3jn-fe8b8415c70e"
+      ]
+    },
+    "reason": "WEBP 3 John 1:9-10: The existing quiz already tests Diotrephes’s conduct. The new reversal of his desire to be first adds little."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-4974aa0baa6d31",
+      "factId": "quiz-nt-letters-005-4974aa0baa6d31",
+      "reference": "Jude 1:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JUD01.htm",
+      "book": "Jude",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He cites the way of Cain, Balaam's error and Korah's rebellion.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Which three figures does Jude name together in his warning?",
+      "options": [
+        "Moses",
+        "Korah",
+        "Abraham",
+        "Enoch"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-4974aa0baa6d31",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Jude 1:11: The prompt asks for three figures but the keyed answer gives only Korah. WEBP names Cain, Balaam and Korah.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Jude 1:11: The prompt asks for three figures but the keyed answer gives only Korah. WEBP names Cain, Balaam and Korah."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-2a7447a7e19169",
+      "factId": "quiz-nt-letters-005-2a7447a7e19169",
+      "reference": "Jude 1:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JUD01.htm",
+      "book": "Jude",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image describes clouds carried along by winds that bring no water.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Jude compares the people at the love feasts to clouds without ____.",
+      "options": [
+        "water",
+        "rain",
+        "wind",
+        "light"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-2a7447a7e19169",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Jude 1:12: Both “water” and “rain” plausibly complete “clouds without” in the metaphor. The options do not clearly distinguish the intended answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Jude 1:12: Both “water” and “rain” plausibly complete “clouds without” in the metaphor. The options do not clearly distinguish the intended answer."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-b8096cb11c508a",
+      "factId": "quiz-nt-letters-005-b8096cb11c508a",
+      "reference": "Jude 1:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JUD01.htm",
+      "book": "Jude",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He introduces Enoch's prophecy with this description.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Jude identifies Enoch as the first from Adam.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-b8096cb11c508a",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Jude 1:14: The explanation does not correct the false claim. WEBP calls Enoch the seventh from Adam.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Jude 1:14: The explanation does not correct the false claim. WEBP calls Enoch the seventh from Adam."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-3266edc37bca52",
+      "factId": "quiz-nt-letters-005-3266edc37bca52",
+      "reference": "Philippians 1:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP01.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He reports increased boldness among believers.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What did many brothers speak God’s word without?",
+      "options": [
+        "doubt",
+        "hesitation",
+        "fear",
+        "anger"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-3266edc37bca52",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philippians 1:14: “Without hesitation” and “without fear” both plausibly describe bold speech, so the options are insufficiently distinct.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Philippians 1:14: “Without hesitation” and “without fear” both plausibly describe bold speech, so the options are insufficiently distinct."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-a555f82bd616b0",
+      "factId": "quiz-nt-letters-005-a555f82bd616b0",
+      "reference": "Philippians 2:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP02.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He also calls for the same love and unity.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul asks the Philippians to make his joy full by competing for recognition.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-a555f82bd616b0",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philippians 2:2: The invented competition for recognition is not stated in the passage. WEBP asks for like-mindedness, shared love and unity.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Philippians 2:2: The invented competition for recognition is not stated in the passage. WEBP asks for like-mindedness, shared love and unity."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-d5660f257e162e",
+      "factId": "quiz-nt-letters-005-d5660f257e162e",
+      "reference": "Philippians 2:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP02.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He specifies the death of the cross.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says Christ humbled himself and became exempt from death.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-d5660f257e162e",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philippians 2:8: The legacy Christ-hymn question already tests Christ’s humiliation to death. This invented exemption reverses that same fact.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:26d53e22-47fb-430e-8dd4-c312ea7d9c70"
+      ]
+    },
+    "reason": "WEBP Philippians 2:8: The legacy Christ-hymn question already tests Christ’s humiliation to death. This invented exemption reverses that same fact."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-e31f8ef01adb5d",
+      "factId": "quiz-nt-letters-005-e31f8ef01adb5d",
+      "reference": "Philippians 2:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP02.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He connects God's work in them with their continuing obedience.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says God works in believers only to work, without affecting their will for his good pleasure.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-e31f8ef01adb5d",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philippians 2:12-13: “Works in believers only to work” is awkward and obscures the meaningful distinction between willing and working in WEBP.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Philippians 2:12-13: “Works in believers only to work” is awkward and obscures the meaningful distinction between willing and working in WEBP."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-4b7556c13c7c6b",
+      "factId": "quiz-nt-letters-005-4b7556c13c7c6b",
+      "reference": "Philippians 2:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP02.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Epaphroditus longed for them and was distressed by their concern.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Epaphroditus was troubled because the Philippians had heard that he was ____.",
+      "options": [
+        "absent",
+        "weary",
+        "sick",
+        "returning"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-4b7556c13c7c6b",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philippians 2:26: The existing letters quiz already tests Epaphroditus’s illness. This blank repeats the illness rather than testing his concern about the report.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-php-caace12f32cc"
+      ]
+    },
+    "reason": "WEBP Philippians 2:26: The existing letters quiz already tests Epaphroditus’s illness. This blank repeats the illness rather than testing his concern about the report."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-68128ad19e49be",
+      "factId": "quiz-nt-letters-005-68128ad19e49be",
+      "reference": "Philippians 2:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP02.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He also asks them to honor people of that kind.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul asks the Philippians to receive Epaphroditus with a formal rebuke.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-68128ad19e49be",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philippians 2:29: The formal rebuke is an arbitrary reversal. WEBP asks for a joyful welcome and honor.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Philippians 2:29: The formal rebuke is an arbitrary reversal. WEBP asks for a joyful welcome and honor."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-996a215b64cefe",
+      "factId": "quiz-nt-letters-005-996a215b64cefe",
+      "reference": "Philippians 3:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP03.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He connects this desire with being conformed to Christ's death.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul wants to know both the power of Christ's resurrection and the fellowship of his sufferings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-996a215b64cefe",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Philippians 3:10: The legacy question about Paul’s goal already tests knowing Christ and the power of his resurrection. This statement repeats that central objective.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:4e3b8057-f5ce-4268-9f96-daf4620be725"
+      ]
+    },
+    "reason": "WEBP Philippians 3:10: The legacy question about Paul’s goal already tests knowing Christ and the power of his resurrection. This statement repeats that central objective."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-d3f17cb253ab08",
+      "factId": "quiz-nt-letters-005-d3f17cb253ab08",
+      "reference": "Colossians 1:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He describes the Son as the image of the invisible God and firstborn of all creation.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul calls Christ the image of the ____ God.",
+      "options": [
+        "merciful",
+        "eternal",
+        "invisible",
+        "almighty"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-d3f17cb253ab08",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Colossians 1:15: The legacy Colossians question already includes Christ as the image of the invisible God.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:7886f8f4-905c-42da-8058-bc8463f2250e"
+      ]
+    },
+    "reason": "WEBP Colossians 1:15: The legacy Colossians question already includes Christ as the image of the invisible God."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-433ceadf29e984",
+      "factId": "quiz-nt-letters-005-433ceadf29e984",
+      "reference": "Colossians 1:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL01.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He also says that all things hold together in Christ.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says all things were created through Christ but for the angels.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-433ceadf29e984",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Colossians 1:16-17: The legacy Colossians question already tests that all things were created through and for Christ. The angels substitution reverses the same fact.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:7886f8f4-905c-42da-8058-bc8463f2250e"
+      ]
+    },
+    "reason": "WEBP Colossians 1:16-17: The legacy Colossians question already tests that all things were created through and for Christ. The angels substitution reverses the same fact."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-d45010c7fd2d01",
+      "factId": "quiz-nt-letters-005-d45010c7fd2d01",
+      "reference": "Colossians 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He points to Christ as the one in whom these treasures are hidden.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says the treasures of wisdom and knowledge are hidden in Christ.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-d45010c7fd2d01",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Colossians 2:3: The legacy question already asks in whom the treasures of wisdom are hidden.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:be49af94-4b2b-4f51-b267-1cacc4432425"
+      ]
+    },
+    "reason": "WEBP Colossians 2:3: The legacy question already asks in whom the treasures of wisdom are hidden."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-fca68470f4206e",
+      "factId": "quiz-nt-letters-005-fca68470f4206e",
+      "reference": "Colossians 2:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He connects being raised with Christ to faith in God's power.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says believers were raised with Christ through faith in the working of ____.",
+      "options": [
+        "God",
+        "the apostles",
+        "the elders",
+        "the assembly"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-fca68470f4206e",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Colossians 2:12: The existing baptism pair already tests being raised with Christ through faith in God’s power.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-5260649785c2ad"
+      ]
+    },
+    "reason": "WEBP Colossians 2:12: The existing baptism pair already tests being raised with Christ through faith in God’s power."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-e1519846b313e1",
+      "factId": "quiz-nt-letters-005-e1519846b313e1",
+      "reference": "Colossians 2:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He questions regulations about things that perish with use.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Paul says human rules about handling and tasting perish with ____.",
+      "options": [
+        "judgment",
+        "age",
+        "teaching",
+        "use"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-e1519846b313e1",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Colossians 2:22-23: The things that perish with use in WEBP are the consumable things, not the human rules themselves.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Colossians 2:22-23: The things that perish with use in WEBP are the consumable things, not the human rules themselves."
+  },
+  {
+    "item": {
+      "id": "quiz-nt-letters-005-d79fd66296d3e2",
+      "factId": "quiz-nt-letters-005-d79fd66296d3e2",
+      "reference": "Colossians 3:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He places this revelation at the revealing of Christ, their life.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Paul says believers will be revealed apart from Christ in obscurity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-letters-005-d79fd66296d3e2",
+      "reviewer": "independent-nt005-review",
+      "status": "rejected",
+      "reason": "WEBP Colossians 3:4: The invented obscurity apart from Christ reverses the passage without testing its distinctive promise of being revealed with Christ in glory.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Colossians 3:4: The invented obscurity apart from Christ reverses the passage without testing its distinctive promise of being revealed with Christ in glory."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-2f396ee9dd6b",
+      "factId": "history-2f396ee9dd6b",
+      "reference": "2 Samuel 2:1-4",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David went to Hebron at the LORD’s direction, and the men of Judah anointed him there.",
+      "left": "City where David was anointed king over Judah",
+      "right": "Hebron"
+    },
+    "review": {
+      "id": "pair-history-2f396ee9dd6b",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "2 Samuel 2:1-4 WEBP: David went to Hebron, where Judah anointed him king.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-b48a67f079668d0a"
+      ]
+    },
+    "reason": "Repeated Hebron location in the same David narrative as quiz-samuel-b48a67f079668d0a."
+  }
+]

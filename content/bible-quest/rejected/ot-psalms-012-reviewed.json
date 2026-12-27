@@ -1,0 +1,580 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-203b222e94d5c52c",
+      "factId": "quiz-ot-psalms-012-203b222e94d5c52c",
+      "reference": "Psalms 5:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA05.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 5 compares the speech of the unfaithful to an open tomb in its description of the throat. The picture comes alongside a flattering tongue, exposing the gap between speech and heart.",
+      "type": "true_false",
+      "question": "Psalm 5 compares the speech of the unfaithful to an open window in its description of the throat.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-203b222e94d5c52c",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-65a4c58d2528fbf9",
+      "factId": "quiz-ot-psalms-012-65a4c58d2528fbf9",
+      "reference": "Psalms 9:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA09.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 9 pictures the wicked caught by the work of their own hands. The verse connects that reversal with the LORD making himself known in judgment.",
+      "type": "true_false",
+      "question": "Psalm 9 pictures the wicked caught by the work of their own tongues.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-65a4c58d2528fbf9",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-cdbb846f96181cbe",
+      "factId": "quiz-ot-psalms-012-cdbb846f96181cbe",
+      "reference": "Psalms 11:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA11.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 11 asks what the righteous can do if the foundations are destroyed. The question follows a picture of danger in which the wicked aim at the upright.",
+      "type": "true_false",
+      "question": "Psalm 11 asks what the righteous can do if the harvests are destroyed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-cdbb846f96181cbe",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-b47c37dfe729651f",
+      "factId": "quiz-ot-psalms-012-b47c37dfe729651f",
+      "reference": "Psalms 19:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA19.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 19 compares the LORD's ordinances to the sweetness of honey. The psalm also values them above much fine gold, joining taste and treasure as images of worth.",
+      "type": "true_false",
+      "question": "Psalm 19 compares the LORD's ordinances to the sweetness of milk.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-b47c37dfe729651f",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-96b28c4b55670bda",
+      "factId": "quiz-ot-psalms-012-96b28c4b55670bda",
+      "reference": "Psalms 22:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA22.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 22 says God did not hide his face from the afflicted but heard his cry. This assurance appears before praise in the great assembly.",
+      "type": "true_false",
+      "question": "Psalm 22 says God did not hide his face from the afflicted but sent a messenger.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-96b28c4b55670bda",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-9a5374674ef5742c",
+      "factId": "quiz-ot-psalms-012-9a5374674ef5742c",
+      "reference": "Psalms 26:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA26.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 26 connects the request for judgment with walking in integrity. The speaker also describes trusting in the LORD without wavering.",
+      "type": "true_false",
+      "question": "Psalm 26 connects the request for judgment with walking in silence.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-9a5374674ef5742c",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-3cc83f9dd9ca47b9",
+      "factId": "quiz-ot-psalms-012-3cc83f9dd9ca47b9",
+      "reference": "Psalms 28:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA28.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 28 calls the LORD the speaker's rock. The speaker asks God not to be deaf, fearing that divine silence would leave him like those descending to the pit.",
+      "type": "true_false",
+      "question": "Psalm 28 calls the LORD the speaker's harp.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-3cc83f9dd9ca47b9",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-bf4dc21664afbd26",
+      "factId": "quiz-ot-psalms-012-bf4dc21664afbd26",
+      "reference": "Psalms 30:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA30.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 30 says mourning was turned into dancing. The image is paired with the removal of sackcloth and being clothed with gladness.",
+      "type": "true_false",
+      "question": "Psalm 30 says mourning was turned into silence.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-bf4dc21664afbd26",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-c9285cc3441d732d",
+      "factId": "quiz-ot-psalms-012-c9285cc3441d732d",
+      "reference": "Psalms 31:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA31.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The speaker describes contempt from neighbors and horror among acquaintances amid adversity.",
+      "type": "multiple_choice",
+      "question": "Why did people on the street flee from the speaker in Psalm 31?",
+      "options": [
+        "he carried a message",
+        "he was leading a procession",
+        "they were afraid of him",
+        "he offered them food"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-c9285cc3441d732d",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The reason for the bystanders fleeing is inferred rather than directly stated.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The reason for the bystanders fleeing is inferred rather than directly stated."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-a1fc3dcfd20bbf98",
+      "factId": "quiz-ot-psalms-012-a1fc3dcfd20bbf98",
+      "reference": "Psalms 33:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA33.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 33 says a horse is a vain thing for safety. The verse warns against relying on a horse's great power for deliverance.",
+      "type": "true_false",
+      "question": "Psalm 33 says a horse is a vain thing for plowing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-a1fc3dcfd20bbf98",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-7093ffdb516221da",
+      "factId": "quiz-ot-psalms-012-7093ffdb516221da",
+      "reference": "Psalms 37:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA37.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 37 urges the reader to rest in the LORD and wait patiently. The instruction addresses anxiety over people whose wicked plans seem to prosper.",
+      "type": "true_false",
+      "question": "Psalm 37 urges the reader to rest in the LORD and wait silently forever.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-7093ffdb516221da",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-6e2dfbc95bb6301d",
+      "factId": "quiz-ot-psalms-012-6e2dfbc95bb6301d",
+      "reference": "Psalms 39:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA39.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 39 compares the consuming of wealth under correction to a moth. The image leads into the statement that every person is but a breath.",
+      "type": "true_false",
+      "question": "Psalm 39 compares the consuming of wealth under correction to a storm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-6e2dfbc95bb6301d",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-30d2cc4adec26149",
+      "factId": "quiz-ot-psalms-012-30d2cc4adec26149",
+      "reference": "Psalms 42:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA42.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 42 describes God's waves and billows sweeping over the speaker. The image of deep calling to deep gives form to the speaker's overwhelming distress.",
+      "type": "true_false",
+      "question": "Psalm 42 describes God's clouds and billows sweeping over the speaker.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-30d2cc4adec26149",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-54157404c222dd6e",
+      "factId": "quiz-ot-psalms-012-54157404c222dd6e",
+      "reference": "Psalms 45:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA45.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 45 names myrrh and aloes alongside cassia in the scent of royal garments. The verse combines fragrant garments with music from ivory palaces.",
+      "type": "true_false",
+      "question": "Psalm 45 names myrrh and aloes alongside honey in the scent of royal garments.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-54157404c222dd6e",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-c89d1a196391f51c",
+      "factId": "quiz-ot-psalms-012-c89d1a196391f51c",
+      "reference": "Psalms 54:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA54.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 54 says the LORD delivered the speaker out of all trouble. The closing thanksgiving answers the earlier petition for salvation.",
+      "type": "true_false",
+      "question": "Psalm 54 says the LORD delivered the speaker out of all wealth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-c89d1a196391f51c",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-9f9176272dc875d1",
+      "factId": "quiz-ot-psalms-012-9f9176272dc875d1",
+      "reference": "Psalms 55:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA55.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next verses identify a familiar companion with whom the speaker had shared fellowship.",
+      "type": "multiple_choice",
+      "question": "Why does the insult in Psalm 55 hurt the speaker especially?",
+      "options": [
+        "it came at harvest",
+        "it came from a distant ruler",
+        "it came in writing",
+        "it came from a companion"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-9f9176272dc875d1",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The companion relationship is explained in the following verse, outside the cited reference.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The companion relationship is explained in the following verse, outside the cited reference."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-a55b0dbfd4f3a56b",
+      "factId": "quiz-ot-psalms-012-a55b0dbfd4f3a56b",
+      "reference": "Psalms 61:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA61.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 61 asks that loving kindness and truth preserve the king. The petition follows the image of the king enthroned in God's presence.",
+      "type": "true_false",
+      "question": "Psalm 61 asks that loving kindness and wealth preserve the king.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-a55b0dbfd4f3a56b",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The altered image or detail makes the true/false choice too obvious or misleading.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The altered image or detail makes the true/false choice too obvious or misleading."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-fc967cbc282082be",
+      "factId": "quiz-ot-psalms-012-fc967cbc282082be",
+      "reference": "Psalms 82:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA82.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The question leads into a call to defend the poor and fatherless.",
+      "type": "multiple_choice",
+      "question": "What does Psalm 82 challenge the judges for showing toward the wicked?",
+      "options": [
+        "mercy",
+        "fear",
+        "partiality",
+        "gratitude"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-fc967cbc282082be",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The question assumes an interpretation of the addressed figures as human judges.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question assumes an interpretation of the addressed figures as human judges."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-psalms-012-4b9ec1182c24c9cf",
+      "factId": "quiz-ot-psalms-012-4b9ec1182c24c9cf",
+      "reference": "Psalms 119:103",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA119.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The verse describes tasting the promises with the mouth, using sweetness as an image of delight.",
+      "type": "fill_blank",
+      "question": "Psalm 119 compares the sweetness of God's promises to something sweeter than ____.",
+      "options": [
+        "oil",
+        "milk",
+        "wine",
+        "honey"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-psalms-012-4b9ec1182c24c9cf",
+      "reviewer": "coordinator-psalms-012-review",
+      "status": "rejected",
+      "reason": "The comparison is grammatically misleading about what is sweeter than honey.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The comparison is grammatically misleading about what is sweeter than honey."
+  }
+]

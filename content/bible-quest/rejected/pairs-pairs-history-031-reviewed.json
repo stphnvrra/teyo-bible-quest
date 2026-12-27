@@ -1,0 +1,661 @@
+[
+  {
+    "item": {
+      "id": "pair-history-031-6dc06c938e3fbf5e",
+      "factId": "history-031-6dc06c938e3fbf5e",
+      "reference": "2 Kings 20:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI20.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "His response follows Isaiah's warning about the future.",
+      "kind": "pair",
+      "left": "The peace Hezekiah mentions in his reply",
+      "right": "Peace and truth in his own days"
+    },
+    "review": {
+      "id": "pair-history-031-6dc06c938e3fbf5e",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "The prompt repeats the answer about peace without identifying a distinct relationship to the wider account.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The prompt repeats the answer about peace without identifying a distinct relationship to the wider account."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-f86ad355e24ddc2a",
+      "factId": "history-031-f86ad355e24ddc2a",
+      "reference": "Ezra 4:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account identifies both the writing and the language of the correspondence.",
+      "kind": "pair",
+      "left": "The language of the letter to Artaxerxes",
+      "right": "The Syrian language"
+    },
+    "review": {
+      "id": "pair-history-031-f86ad355e24ddc2a",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the language of the letter already tested in the Ezra question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-4fe4be244a1bdd9d"
+      ]
+    },
+    "reason": "Repeats the language of the letter already tested in the Ezra question."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-70db596d014927b2",
+      "factId": "history-031-70db596d014927b2",
+      "reference": "Ezra 4:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The letter's authors warned Artaxerxes that a rebuilt city would threaten royal revenues.",
+      "kind": "pair",
+      "left": "The revenue concern raised against rebuilding Jerusalem",
+      "right": "Loss of tribute, custom and toll"
+    },
+    "review": {
+      "id": "pair-history-031-70db596d014927b2",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the tribute, custom and toll warning already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-a333dda0c865af2e",
+        "quiz-restoration-bf06cb4a3e02828c"
+      ]
+    },
+    "reason": "Repeats the tribute, custom and toll warning already tested."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-4d048970b6bfd91f",
+      "factId": "history-031-4d048970b6bfd91f",
+      "reference": "Ezra 4:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says work had stopped until then, before describing the encouragement of Haggai and Zechariah.",
+      "kind": "pair",
+      "left": "The reign in which temple work resumed",
+      "right": "The second year of Darius"
+    },
+    "review": {
+      "id": "pair-history-031-4d048970b6bfd91f",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the existing identification of Darius’s second year.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-c004f42d99c035e4"
+      ]
+    },
+    "reason": "Repeats the existing identification of Darius’s second year."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-3d90d5eb88c04728",
+      "factId": "history-031-3d90d5eb88c04728",
+      "reference": "Ezra 5:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR05.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "His letter to Darius describes the work as proceeding diligently.",
+      "kind": "pair",
+      "left": "The building materials reported by Tattenai",
+      "right": "Great stones and timber in the walls"
+    },
+    "review": {
+      "id": "pair-history-031-3d90d5eb88c04728",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the stones and timber in the existing fill-in item.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-852be9674ba52813"
+      ]
+    },
+    "reason": "Repeats the stones and timber in the existing fill-in item."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-7a194058dfff11f2",
+      "factId": "history-031-7a194058dfff11f2",
+      "reference": "Ezra 6:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The decree instructs officials to provide the elders' expenses without hindrance.",
+      "kind": "pair",
+      "left": "The source Darius assigned for building expenses",
+      "right": "Royal tribute beyond the River"
+    },
+    "review": {
+      "id": "pair-history-031-7a194058dfff11f2",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the source of the expenses in the existing tribute question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-753d96146ec5e1fc"
+      ]
+    },
+    "reason": "Repeats the source of the expenses in the existing tribute question."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-e491aef7bf437809",
+      "factId": "history-031-e491aef7bf437809",
+      "reference": "Ezra 6:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Darius asks that supplies be provided so the priests can pray for their lives.",
+      "kind": "pair",
+      "left": "The royal family named in the purpose of the offerings",
+      "right": "The king and his sons"
+    },
+    "review": {
+      "id": "pair-history-031-e491aef7bf437809",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the king and sons named in the existing prayer question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-b22bc367cb0f9098",
+        "pair-ezra-020-7ae9c2065579a74b"
+      ]
+    },
+    "reason": "Repeats the king and sons named in the existing prayer question."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-985a7ed15cc98054",
+      "factId": "history-031-985a7ed15cc98054",
+      "reference": "Ezra 6:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The dedication offerings included one male goat for each tribe in the account.",
+      "kind": "pair",
+      "left": "The number of male goats for all Israel's sin offering",
+      "right": "Twelve, corresponding to Israel's tribes"
+    },
+    "review": {
+      "id": "pair-history-031-985a7ed15cc98054",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the twelve goats and their correspondence to the tribes in existing items.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-ezra-6-17-d4d0dc5f42",
+        "quiz-restoration-0db066ee330cbb6d"
+      ]
+    },
+    "reason": "Repeats the twelve goats and their correspondence to the tribes in existing items."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-4735e2f4bc4febbd",
+      "factId": "history-031-4735e2f4bc4febbd",
+      "reference": "Ezra 6:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The priests were set in divisions and the Levites in courses for the work in Jerusalem.",
+      "kind": "pair",
+      "left": "The guide for organizing temple service",
+      "right": "The book of Moses"
+    },
+    "review": {
+      "id": "pair-history-031-4735e2f4bc4febbd",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the existing relationship between temple divisions and the book of Moses.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-ezra-6-18-daa899a1cc",
+        "quiz-restoration-a5d88181fe5d64d4"
+      ]
+    },
+    "reason": "Repeats the existing relationship between temple divisions and the book of Moses."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-f37ea5a6e5e60a2b",
+      "factId": "history-031-f37ea5a6e5e60a2b",
+      "reference": "Ezra 7:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He began the journey from Babylon on the first day of the first month.",
+      "kind": "pair",
+      "left": "Ezra's arrival in Jerusalem in the seventh year",
+      "right": "The first day of the fifth month"
+    },
+    "review": {
+      "id": "pair-history-031-f37ea5a6e5e60a2b",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the fifth-month arrival already tested; adding the day offers little new context.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ezra-7-9-5894b7b9d9",
+        "quiz-restoration-ba80b9492ccd7e24",
+        "pair-history-31c7db53f144"
+      ]
+    },
+    "reason": "Repeats the fifth-month arrival already tested; adding the day offers little new context."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-07b2e2b77b1d43ec",
+      "factId": "history-031-07b2e2b77b1d43ec",
+      "reference": "Ezra 7:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Artaxerxes permits Israelites, priests and Levites in his realm to go of their own free will.",
+      "kind": "pair",
+      "left": "The condition for joining Ezra's journey under the decree",
+      "right": "Willingness to go to Jerusalem"
+    },
+    "review": {
+      "id": "pair-history-031-07b2e2b77b1d43ec",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats who could willingly accompany Ezra in the existing question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-aca522a8812907a7"
+      ]
+    },
+    "reason": "Repeats who could willingly accompany Ezra in the existing question."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-3b23c63415a95332",
+      "factId": "history-031-3b23c63415a95332",
+      "reference": "Ezra 7:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The letter allows Ezra and his brothers to decide how to use what remains under that condition.",
+      "kind": "pair",
+      "left": "The use of remaining silver and gold",
+      "right": "According to the will of God"
+    },
+    "review": {
+      "id": "pair-history-031-3b23c63415a95332",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "The prompt and response are too general to distinguish this instruction from other permissions.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt and response are too general to distinguish this instruction from other permissions."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-fb521c25c22e3419",
+      "factId": "history-031-fb521c25c22e3419",
+      "reference": "Ezra 7:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Artaxerxes also instructs treasurers beyond the River to supply Ezra diligently.",
+      "kind": "pair",
+      "left": "The source for further temple needs",
+      "right": "The king's treasure house"
+    },
+    "review": {
+      "id": "pair-history-031-fb521c25c22e3419",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the king’s treasure house as a source for temple needs.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-3767ca396fa471e5"
+      ]
+    },
+    "reason": "Repeats the king’s treasure house as a source for temple needs."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-28d9f3b6d8fe7b4f",
+      "factId": "history-031-28d9f3b6d8fe7b4f",
+      "reference": "Ezra 8:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The delegation to Casiphia brought men from the families of Mahli and Merari.",
+      "kind": "pair",
+      "left": "The Levites named among those brought to Ezra",
+      "right": "Sherebiah, Hashabiah and Jeshaiah"
+    },
+    "review": {
+      "id": "pair-history-031-28d9f3b6d8fe7b4f",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Overlaps the existing Sherebiah question and the identification of the Levites.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-478a52958ee022a7",
+        "pair-history-a8d1ef313fd1"
+      ]
+    },
+    "reason": "Overlaps the existing Sherebiah question and the identification of the Levites."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-ddce21df86bc4322",
+      "factId": "history-031-ddce21df86bc4322",
+      "reference": "Ezra 8:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account links their appointment to David and the princes.",
+      "kind": "pair",
+      "left": "The earlier assignment of the temple servants",
+      "right": "Service of the Levites"
+    },
+    "review": {
+      "id": "pair-history-031-ddce21df86bc4322",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the existing description of the temple servants assigned to Levite service.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-ac1f9481bd0238be",
+        "pair-history-a8d1ef313fd1"
+      ]
+    },
+    "reason": "Repeats the existing description of the temple servants assigned to Levite service."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-9a6d40f6b2483134",
+      "factId": "history-031-9a6d40f6b2483134",
+      "reference": "Ezra 8:33-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The weighing took place in the house of God on the fourth day after arrival.",
+      "kind": "pair",
+      "left": "The record made when the offerings arrived",
+      "right": "Everything was counted and weighed, and the weight written down"
+    },
+    "review": {
+      "id": "pair-history-031-9a6d40f6b2483134",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the recorded weighing of the treasures in the existing arrival items.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-2aa81cfada7a44cb",
+        "quiz-restoration-9608d7c1ce8e229d",
+        "pair-history-bc06bffd4774",
+        "pair-places-788d1ef35f37cd"
+      ]
+    },
+    "reason": "Repeats the recorded weighing of the treasures in the existing arrival items."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-b99f052e8ef390fc",
+      "factId": "history-031-b99f052e8ef390fc",
+      "reference": "Nehemiah 8:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people answered the blessing and worshiped with their faces to the ground.",
+      "kind": "pair",
+      "left": "The posture accompanying the people's Amen",
+      "right": "Raised hands and bowed heads"
+    },
+    "review": {
+      "id": "pair-history-031-b99f052e8ef390fc",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the raised hands and Amen in the existing blessing items.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-2f800aa439b16e42",
+        "quiz-restoration-79f46a913ea2ee3f",
+        "pair-nehemiah-019-c81c3d46c89535fe"
+      ]
+    },
+    "reason": "Repeats the raised hands and Amen in the existing blessing items."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-1c884286b8511b09",
+      "factId": "history-031-1c884286b8511b09",
+      "reference": "Nehemiah 8:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people had wept on hearing the law, and the leaders told them not to mourn that day.",
+      "kind": "pair",
+      "left": "The leaders' response to weeping at the reading",
+      "right": "Called the holy day a time for rejoicing"
+    },
+    "review": {
+      "id": "pair-history-031-1c884286b8511b09",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the holy-day reason for the leaders’ response to the weeping people.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-nehemiah-8-9-10-450071e55f",
+        "quiz-restoration-6bb5a0682b1754f5",
+        "quiz-restoration-515d4425c6a4f117",
+        "quiz-restoration-5fe3b769ef2c7526",
+        "pair-places-95f2b9403216eb"
+      ]
+    },
+    "reason": "Repeats the holy-day reason for the leaders’ response to the weeping people."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-26a1642bf86786bd",
+      "factId": "history-031-26a1642bf86786bd",
+      "reference": "Nehemiah 8:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The shelters were also made in the courts of God's house.",
+      "kind": "pair",
+      "left": "Places where families made temporary shelters",
+      "right": "Rooftops, courtyards and public squares"
+    },
+    "review": {
+      "id": "pair-history-031-26a1642bf86786bd",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the locations of temporary shelters in the existing question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-7f6a222a0e96aa3c",
+        "pair-history-ca88ba6e0822"
+      ]
+    },
+    "reason": "Repeats the locations of temporary shelters in the existing question."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-16d2824619b6b094",
+      "factId": "history-031-16d2824619b6b094",
+      "reference": "Nehemiah 8:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The feast lasted seven days, followed by a solemn assembly on the eighth.",
+      "kind": "pair",
+      "left": "The reading during the feast of booths",
+      "right": "Day by day from first to last"
+    },
+    "review": {
+      "id": "pair-history-031-16d2824619b6b094",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the daily reading already tested by the existing feast question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-1d276663e50cd8b3",
+        "quiz-restoration-6e4dec1c35c75058",
+        "pair-history-ca88ba6e0822"
+      ]
+    },
+    "reason": "Repeats the daily reading already tested by the existing feast question."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-44ac4d7fb6f928db",
+      "factId": "history-031-44ac4d7fb6f928db",
+      "reference": "Nehemiah 9:36-38",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH09.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The prayer describes the people as servants in the land before announcing the covenant.",
+      "kind": "pair",
+      "left": "The response to the community's distress under kings",
+      "right": "A written covenant sealed by leaders"
+    },
+    "review": {
+      "id": "pair-history-031-44ac4d7fb6f928db",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the written and sealed covenant in the existing pair.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nehemiah-019-457f7d5e0a90f22f"
+      ]
+    },
+    "reason": "Repeats the written and sealed covenant in the existing pair."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-fb22563e145f9723",
+      "factId": "history-031-fb22563e145f9723",
+      "reference": "Nehemiah 13:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH13.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Eliashib prepared the room for Tobiah even though it had held provisions for temple service.",
+      "kind": "pair",
+      "left": "The former use of the room given to Tobiah",
+      "right": "Storing offerings, vessels and tithes"
+    },
+    "review": {
+      "id": "pair-history-031-fb22563e145f9723",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the former contents of Tobiah’s room in the existing pair.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nehemiah-019-05d62d1b76314e4d"
+      ]
+    },
+    "reason": "Repeats the former contents of Tobiah’s room in the existing pair."
+  },
+  {
+    "item": {
+      "id": "pair-history-031-a6b2be6c163a9ac1",
+      "factId": "history-031-a6b2be6c163a9ac1",
+      "reference": "Nehemiah 13:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH13.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah appointed people considered faithful after Judah brought the tithes into the treasuries.",
+      "kind": "pair",
+      "left": "The task of the appointed treasurers",
+      "right": "Distributing provisions to their brothers"
+    },
+    "review": {
+      "id": "pair-history-031-a6b2be6c163a9ac1",
+      "reviewer": "coordinator-history-031",
+      "status": "rejected",
+      "reason": "Repeats the existing description of treasurers distributing provisions.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-53efb3df7fe5",
+        "pair-nehemiah-019-8e33fa565f29da19"
+      ]
+    },
+    "reason": "Repeats the existing description of treasurers distributing provisions."
+  }
+]

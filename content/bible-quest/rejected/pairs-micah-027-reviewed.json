@@ -1,0 +1,497 @@
+[
+  {
+    "item": {
+      "id": "pair-micah-027-6ece57e3458ade15",
+      "factId": "micah-027-6ece57e3458ade15",
+      "reference": "Micah 1:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC01.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle compares the melting mountains and splitting valleys to familiar natural images.",
+      "kind": "pair",
+      "left": "Mountains before the descending LORD",
+      "right": "Melt like wax before fire"
+    },
+    "review": {
+      "id": "pair-micah-027-6ece57e3458ade15",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The wax comparison repeats the existing Micah 1:4 mountain image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-35ad4cc3898f6b0a"
+      ]
+    },
+    "reason": "The wax comparison repeats the existing Micah 1:4 mountain image."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-eccf7263375a8273",
+      "factId": "micah-027-eccf7263375a8273",
+      "reference": "Micah 1:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC01.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD says Samaria's stones will be poured into the valley and its foundations uncovered.",
+      "kind": "pair",
+      "left": "Samaria in the coming judgment",
+      "right": "A rubble heap like a place for planting vineyards"
+    },
+    "review": {
+      "id": "pair-micah-027-eccf7263375a8273",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing question already asks what Samaria becomes in the judgment.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-8e003227031050df"
+      ]
+    },
+    "reason": "The existing question already asks what Samaria becomes in the judgment."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-a8c4ae5c2fae48bc",
+      "factId": "micah-027-a8c4ae5c2fae48bc",
+      "reference": "Micah 1:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC01.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prophet describes his public grief through animal sounds.",
+      "kind": "pair",
+      "left": "Micah's lament for the coming disaster",
+      "right": "Howling like jackals and mourning like ostriches"
+    },
+    "review": {
+      "id": "pair-micah-027-a8c4ae5c2fae48bc",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing question already asks which animals describe the lament.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-d73626de03b539dc"
+      ]
+    },
+    "reason": "The existing question already asks which animals describe the lament."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-53e6b0de9dc57e3f",
+      "factId": "micah-027-53e6b0de9dc57e3f",
+      "reference": "Micah 2:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC02.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The imagined lament describes the loss of the people's land.",
+      "kind": "pair",
+      "left": "The lament about divided possessions",
+      "right": "Fields assigned to traitors"
+    },
+    "review": {
+      "id": "pair-micah-027-53e6b0de9dc57e3f",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing lament question already asks what happens to the fields.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-3ee48ceb0f0bbb90"
+      ]
+    },
+    "reason": "The existing lament question already asks what happens to the fields."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-2d731e055b43bf06",
+      "factId": "micah-027-2d731e055b43bf06",
+      "reference": "Micah 2:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC02.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle exposes the preference for flattering prophecy.",
+      "kind": "pair",
+      "left": "A false prophet acceptable to the people",
+      "right": "Promises wine and strong drink"
+    },
+    "review": {
+      "id": "pair-micah-027-2d731e055b43bf06",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "Micah 2:11 describes prophesying about wine and strong drink, not promising to provide them. The pairing overstates the verse.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Micah 2:11 describes prophesying about wine and strong drink, not promising to provide them. The pairing overstates the verse."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-19262fb51f1744ce",
+      "factId": "micah-027-19262fb51f1744ce",
+      "reference": "Micah 3:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC03.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle says the LORD will hide his face because of their deeds.",
+      "kind": "pair",
+      "left": "The unjust rulers' later cry",
+      "right": "The LORD will not answer"
+    },
+    "review": {
+      "id": "pair-micah-027-19262fb51f1744ce",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item already asks whether the LORD answers the rulers when they cry.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-c6b34842218a5521"
+      ]
+    },
+    "reason": "The existing item already asks whether the LORD answers the rulers when they cry."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-f81bfd6b9d7065a0",
+      "factId": "micah-027-f81bfd6b9d7065a0",
+      "reference": "Micah 3:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC03.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle pictures darkness and disappointed seers.",
+      "kind": "pair",
+      "left": "The misleading prophets' coming night",
+      "right": "No vision or answer from God"
+    },
+    "review": {
+      "id": "pair-micah-027-f81bfd6b9d7065a0",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The loss of vision and divine answer repeats the existing night and darkness question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-71a7d7571047303e"
+      ]
+    },
+    "reason": "The loss of vision and divine answer repeats the existing night and darkness question."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-cac19442b6268575",
+      "factId": "micah-027-cac19442b6268575",
+      "reference": "Micah 3:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC03.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Micah says he is filled with power, judgment and might to declare Israel's sin.",
+      "kind": "pair",
+      "left": "Micah's source of power to speak",
+      "right": "The LORD's Spirit"
+    },
+    "review": {
+      "id": "pair-micah-027-cac19442b6268575",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing question already asks the source of Micah’s power to speak.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-af48266b1773236e"
+      ]
+    },
+    "reason": "The existing question already asks the source of Micah’s power to speak."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-551d1293fc9d939c",
+      "factId": "micah-027-551d1293fc9d939c",
+      "reference": "Micah 4:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC04.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker contrasts this with nations walking in the names of their gods.",
+      "kind": "pair",
+      "left": "The people's declared walk",
+      "right": "In the name of the LORD their God"
+    },
+    "review": {
+      "id": "pair-micah-027-551d1293fc9d939c",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item asks in whose name the people will walk.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-d0f3604611e38ce4"
+      ]
+    },
+    "reason": "The existing item asks in whose name the people will walk."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-08327242338290b6",
+      "factId": "micah-027-08327242338290b6",
+      "reference": "Micah 5:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC05.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage connects the birth with the brothers returning to Israel.",
+      "kind": "pair",
+      "left": "The return of the ruler's brothers",
+      "right": "After the woman in labor gives birth"
+    },
+    "review": {
+      "id": "pair-micah-027-08327242338290b6",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item already asks when the ruler’s brothers return.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-5c6e83580b6ffa4d"
+      ]
+    },
+    "reason": "The existing item already asks when the ruler’s brothers return."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-db35c66436c7b246",
+      "factId": "micah-027-db35c66436c7b246",
+      "reference": "Micah 5:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC05.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage names both lands in its account of deliverance from the Assyrian.",
+      "kind": "pair",
+      "left": "The land of Nimrod in the oracle",
+      "right": "Associated with Assyria"
+    },
+    "review": {
+      "id": "pair-micah-027-db35c66436c7b246",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "Associated with Assyria is too vague to establish the specific relationship in 5:6.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Associated with Assyria is too vague to establish the specific relationship in 5:6."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-ea624b0b7ca8e7f1",
+      "factId": "micah-027-ea624b0b7ca8e7f1",
+      "reference": "Micah 5:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC05.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image says the showers do not wait for human beings.",
+      "kind": "pair",
+      "left": "The remnant of Jacob among many peoples",
+      "right": "Like dew and showers on grass"
+    },
+    "review": {
+      "id": "pair-micah-027-ea624b0b7ca8e7f1",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item already asks about the remnant’s comparison to dew and showers.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-28cd98b3f23a4a7a"
+      ]
+    },
+    "reason": "The existing item already asks about the remnant’s comparison to dew and showers."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-ab66a52b59fcc654",
+      "factId": "micah-027-ab66a52b59fcc654",
+      "reference": "Micah 6:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC06.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD recalls bringing the people out of Egypt and redeeming them from bondage.",
+      "kind": "pair",
+      "left": "The question about burdening Israel",
+      "right": "Followed by the exodus reminder"
+    },
+    "review": {
+      "id": "pair-micah-027-ab66a52b59fcc654",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The pairing describes only the sequence of neighboring statements and gives little independent learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The pairing describes only the sequence of neighboring statements and gives little independent learning value."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-5724fd3400b6374c",
+      "factId": "micah-027-5724fd3400b6374c",
+      "reference": "Micah 6:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC06.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD names all three while recalling the exodus.",
+      "kind": "pair",
+      "left": "Moses, Aaron and Miriam in the reminder",
+      "right": "Sent before the people"
+    },
+    "review": {
+      "id": "pair-micah-027-5724fd3400b6374c",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item already asks whom the LORD sent before Israel.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-micah-6-4-12d58d9d24"
+      ]
+    },
+    "reason": "The existing item already asks whom the LORD sent before Israel."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-6c0cde0de6baadd1",
+      "factId": "micah-027-6c0cde0de6baadd1",
+      "reference": "Micah 6:6-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC06.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage asks about costly offerings before stating what the LORD requires.",
+      "kind": "pair",
+      "left": "The prophet's questions about offerings",
+      "right": "Answered with justice, mercy and humility"
+    },
+    "review": {
+      "id": "pair-micah-027-6c0cde0de6baadd1",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item already asks the LORD’s requirements in Micah 6:8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-micah-6-8-51a2157a32"
+      ]
+    },
+    "reason": "The existing item already asks the LORD’s requirements in Micah 6:8."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-17f2f68f76c9580e",
+      "factId": "micah-027-17f2f68f76c9580e",
+      "reference": "Micah 6:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC06.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle also names the works and counsels of Ahab's house.",
+      "kind": "pair",
+      "left": "The statutes kept by the people in the charge",
+      "right": "Those of Omri"
+    },
+    "review": {
+      "id": "pair-micah-027-17f2f68f76c9580e",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item already identifies the statutes of Omri.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-ea60f4d0d630f38b"
+      ]
+    },
+    "reason": "The existing item already identifies the statutes of Omri."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-a047b30434b9586b",
+      "factId": "micah-027-a047b30434b9586b",
+      "reference": "Micah 7:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC07.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage expresses hope of being brought out to see the LORD's righteousness.",
+      "kind": "pair",
+      "left": "The LORD when the speaker sits in darkness",
+      "right": "A light to the speaker"
+    },
+    "review": {
+      "id": "pair-micah-027-a047b30434b9586b",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item already asks what the LORD will be when the speaker sits in darkness.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-c7f0b76ad560ae72"
+      ]
+    },
+    "reason": "The existing item already asks what the LORD will be when the speaker sits in darkness."
+  },
+  {
+    "item": {
+      "id": "pair-micah-027-dbf582fb4819ab80",
+      "factId": "micah-027-dbf582fb4819ab80",
+      "reference": "Micah 7:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC07.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Micah and justice",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prayer asks for the people to be shepherded in fertile pasture as in days of old.",
+      "kind": "pair",
+      "left": "The requested pasture for the flock",
+      "right": "Bashan and Gilead"
+    },
+    "review": {
+      "id": "pair-micah-027-dbf582fb4819ab80",
+      "reviewer": "independent-micah-027-review",
+      "status": "rejected",
+      "reason": "The existing item already asks where the flock is to pasture.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-2393027759862a0d"
+      ]
+    },
+    "reason": "The existing item already asks where the flock is to pasture."
+  }
+]

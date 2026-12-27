@@ -1,0 +1,27 @@
+[
+  {
+    "item": {
+      "id": "pair-proverbs-020-b038a1cb6e8674ae",
+      "factId": "proverbs-020-b038a1cb6e8674ae",
+      "reference": "Proverbs 18:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/PRO18.htm",
+      "book": "Proverbs",
+      "testament": "old",
+      "category": "Proverbs and wisdom",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse connects speech with its consequences through the picture of a harvest.",
+      "kind": "pair",
+      "left": "The fruit of a person's mouth",
+      "right": "Fills the stomach in the image"
+    },
+    "review": {
+      "id": "pair-proverbs-020-b038a1cb6e8674ae",
+      "reviewer": "coordinator-proverbs-020-review",
+      "status": "rejected",
+      "reason": "The harvest image is restated without a distinct learning task.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The harvest image is restated without a distinct learning task."
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "item": {
+      "id": "pair-revelation-6bbd6f34bb80fa",
+      "factId": "revelation-6bbd6f34bb80fa",
+      "reference": "Revelation 1:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV01.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "John describes a sharp sword from the figure's mouth and seven stars in his right hand.",
+      "kind": "pair",
+      "left": "The object proceeding from the figure's mouth",
+      "right": "A sharp two-edged sword"
+    },
+    "review": {
+      "id": "pair-revelation-6bbd6f34bb80fa",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-05a39b16aabcf3",
+      "factId": "revelation-05a39b16aabcf3",
+      "reference": "Revelation 2:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV02.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The speaker warns of war against those refusing repentance with the sword of his mouth.",
+      "kind": "pair",
+      "left": "The sword in the warning to Pergamum",
+      "right": "Proceeds from the speaker's mouth"
+    },
+    "review": {
+      "id": "pair-revelation-05a39b16aabcf3",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-39c652d849645f",
+      "factId": "revelation-39c652d849645f",
+      "reference": "Revelation 4:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV04.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John compares the four creatures to a lion, calf, human face and flying eagle.",
+      "kind": "pair",
+      "left": "The face of the third living creature",
+      "right": "Like a human face"
+    },
+    "review": {
+      "id": "pair-revelation-39c652d849645f",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. The existing four-living-creatures question already tests their forms, including the human face.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. The existing four-living-creatures question already tests their forms, including the human face."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-054a76bc6f7045",
+      "factId": "revelation-054a76bc6f7045",
+      "reference": "Revelation 5:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV05.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elder tells John that the Lion can open the book and its seals.",
+      "kind": "pair",
+      "left": "The elder's announcement to John",
+      "right": "The Lion of Judah, Root of David, has overcome"
+    },
+    "review": {
+      "id": "pair-revelation-054a76bc6f7045",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. The existing scroll-opening question already identifies the Lion of Judah, Root of David.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. The existing scroll-opening question already identifies the Lion of Judah, Root of David."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-90717afd88419c",
+      "factId": "revelation-90717afd88419c",
+      "reference": "Revelation 6:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV06.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The first rider goes out conquering with a bow and a granted crown.",
+      "kind": "pair",
+      "left": "The rider on the white horse",
+      "right": "Carries a bow and receives a crown"
+    },
+    "review": {
+      "id": "pair-revelation-90717afd88419c",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-c181489557c325",
+      "factId": "revelation-c181489557c325",
+      "reference": "Revelation 6:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV06.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The second rider is given a great sword and power to remove peace from the earth.",
+      "kind": "pair",
+      "left": "The rider on the red horse",
+      "right": "Given a great sword and power to take peace"
+    },
+    "review": {
+      "id": "pair-revelation-c181489557c325",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-df0a39aa9f0670",
+      "factId": "revelation-df0a39aa9f0670",
+      "reference": "Revelation 8:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV08.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "An angel offers incense with the prayers before God.",
+      "kind": "pair",
+      "left": "The incense at the golden altar",
+      "right": "Rises with the saints' prayers"
+    },
+    "review": {
+      "id": "pair-revelation-df0a39aa9f0670",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. The incense and prayers identification is already tested by the bowls in Revelation 5:8.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. The incense and prayers identification is already tested by the bowls in Revelation 5:8."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-e71567552bc9cc",
+      "factId": "revelation-e71567552bc9cc",
+      "reference": "Revelation 14:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV14.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "John sees one like a son of man holding a sickle.",
+      "kind": "pair",
+      "left": "The figure on the white cloud",
+      "right": "Golden crown and sharp sickle"
+    },
+    "review": {
+      "id": "pair-revelation-e71567552bc9cc",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-c3a76e3f2f2f59",
+      "factId": "revelation-c3a76e3f2f2f59",
+      "reference": "Revelation 14:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV14.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "John sees another angel with a sickle after the first harvest.",
+      "kind": "pair",
+      "left": "The angel emerging from the heavenly temple",
+      "right": "Also carries a sharp sickle"
+    },
+    "review": {
+      "id": "pair-revelation-c3a76e3f2f2f59",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-53f1d5a74131ef",
+      "factId": "revelation-53f1d5a74131ef",
+      "reference": "Revelation 14:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV14.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "John describes the angel gathering the vintage with the sickle.",
+      "kind": "pair",
+      "left": "The gathered grapes of the earth",
+      "right": "Thrown into the great winepress of God's wrath"
+    },
+    "review": {
+      "id": "pair-revelation-53f1d5a74131ef",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-18ef8baee42bbe",
+      "factId": "revelation-18ef8baee42bbe",
+      "reference": "Revelation 16:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV16.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The angel links the judgment to the shedding of saints' and prophets' blood.",
+      "kind": "pair",
+      "left": "The angel of the waters' judgment song",
+      "right": "Calls God righteous in giving blood to drink"
+    },
+    "review": {
+      "id": "pair-revelation-18ef8baee42bbe",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Weak match. The passage records the angel's speech without describing it as a song.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Weak match. The passage records the angel's speech without describing it as a song."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-8aec1cc356ef35",
+      "factId": "revelation-8aec1cc356ef35",
+      "reference": "Revelation 19:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV19.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John also describes the rider ruling with a rod of iron.",
+      "kind": "pair",
+      "left": "The rider's instrument from his mouth",
+      "right": "A sharp double-edged sword"
+    },
+    "review": {
+      "id": "pair-revelation-8aec1cc356ef35",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for weapon identification or use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for weapon identification or use."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-7ee802352be0d6",
+      "factId": "revelation-7ee802352be0d6",
+      "reference": "Revelation 20:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV20.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "John says the angel binds him for a thousand years.",
+      "kind": "pair",
+      "left": "The dragon bound by the angel",
+      "right": "The old serpent, devil and Satan"
+    },
+    "review": {
+      "id": "pair-revelation-7ee802352be0d6",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Revelation 12:9 already identifies the old serpent as the devil and Satan in this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Revelation 12:9 already identifies the old serpent as the devil and Satan in this batch."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-97ee855d9ced5d",
+      "factId": "revelation-97ee855d9ced5d",
+      "reference": "Revelation 21:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV21.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker identifies himself as Alpha and Omega and offers the water freely.",
+      "kind": "pair",
+      "left": "The water offered to the thirsty",
+      "right": "Freely from the spring of life"
+    },
+    "review": {
+      "id": "pair-revelation-97ee855d9ced5d",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. The existing final-invitation question already tests the offer of water of life to the thirsty.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. The existing final-invitation question already tests the offer of water of life to the thirsty."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-470cd53d23cf10",
+      "factId": "revelation-470cd53d23cf10",
+      "reference": "Revelation 22:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV22.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "John says the servants need no lamp or sun and will reign forever.",
+      "kind": "pair",
+      "left": "The light in the city without night",
+      "right": "Provided by the Lord God"
+    },
+    "review": {
+      "id": "pair-revelation-470cd53d23cf10",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. The city-light image is already tested by the Lamb as its lamp in Revelation 21:23.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. The city-light image is already tested by the Lamb as its lamp in Revelation 21:23."
+  },
+  {
+    "item": {
+      "id": "pair-revelation-92a74ee4ac84ab",
+      "factId": "revelation-92a74ee4ac84ab",
+      "reference": "Revelation 22:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV22.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Revelation",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The angel calls himself a fellow servant of John, the prophets and those keeping the book's words.",
+      "kind": "pair",
+      "left": "The angel's correction of John at the close",
+      "right": "Worship God"
+    },
+    "review": {
+      "id": "pair-revelation-92a74ee4ac84ab",
+      "reviewer": "independent-revelation-pairs-review",
+      "status": "rejected",
+      "reason": "Duplicate learning objective. Revelation 19:10 already tests the angel's instruction to John to worship God.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Duplicate learning objective. Revelation 19:10 already tests the angel's instruction to John to worship God."
+  }
+]

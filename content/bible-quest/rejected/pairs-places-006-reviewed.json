@@ -1,0 +1,980 @@
+[
+  {
+    "item": {
+      "id": "pair-places-2623238bf4fd0d",
+      "factId": "places-2623238bf4fd0d",
+      "reference": "Ezra 7:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Artaxerxes tells Ezra to appoint judges and teach those who do not know the law.",
+      "kind": "pair",
+      "left": "People unfamiliar with God's law in Ezra's commission",
+      "right": "To be taught by appointed judges"
+    },
+    "review": {
+      "id": "pair-places-2623238bf4fd0d",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "The instruction to teach those who do not know the law is addressed to Ezra; it does not specify teaching by appointed judges.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The instruction to teach those who do not know the law is addressed to Ezra; it does not specify teaching by appointed judges."
+  },
+  {
+    "item": {
+      "id": "pair-places-e6a99526cdc2e1",
+      "factId": "places-e6a99526cdc2e1",
+      "reference": "2 Chronicles 3:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH03.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The veil was ornamented with cherubim.",
+      "kind": "pair",
+      "left": "The temple veil in Solomon's construction",
+      "right": "Blue, purple, crimson and fine linen"
+    },
+    "review": {
+      "id": "pair-places-e6a99526cdc2e1",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-places-2ac41dfe819c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-2ac41dfe819c"
+      ]
+    },
+    "reason": "Same learning fact as pair-places-2ac41dfe819c."
+  },
+  {
+    "item": {
+      "id": "pair-places-1792a82a8bfbe6",
+      "factId": "places-1792a82a8bfbe6",
+      "reference": "2 Chronicles 15:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH15.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Asa removed Maacah as queen mother and burned her Asherah image at Kidron.",
+      "kind": "pair",
+      "left": "Maacah's image under Asa",
+      "right": "Burned at the brook Kidron"
+    },
+    "review": {
+      "id": "pair-places-1792a82a8bfbe6",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "The removal of Maacah and burning of her image is in 2 Chronicles 15:16, not 15:8.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The removal of Maacah and burning of her image is in 2 Chronicles 15:16, not 15:8."
+  },
+  {
+    "item": {
+      "id": "pair-places-fc6b633db7a22a",
+      "factId": "places-fc6b633db7a22a",
+      "reference": "2 Chronicles 15:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH15.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Asa gathered Judah, Benjamin and others who had come from Israel.",
+      "kind": "pair",
+      "left": "Asa's assembly in the fifteenth year",
+      "right": "Jerusalem in the third month"
+    },
+    "review": {
+      "id": "pair-places-fc6b633db7a22a",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-chronicles-007-fe93c69af74e5c0a.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-fe93c69af74e5c0a"
+      ]
+    },
+    "reason": "Same learning fact as quiz-chronicles-007-fe93c69af74e5c0a."
+  },
+  {
+    "item": {
+      "id": "pair-places-af04a4e1737e59",
+      "factId": "places-af04a4e1737e59",
+      "reference": "2 Chronicles 16:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH16.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Asa's people carried away the materials Baasha had used at Ramah.",
+      "kind": "pair",
+      "left": "The stones and timber taken from Ramah",
+      "right": "Used to build Geba and Mizpah"
+    },
+    "review": {
+      "id": "pair-places-af04a4e1737e59",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-chronicles-007-137684d6e0a8b2ec.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-137684d6e0a8b2ec"
+      ]
+    },
+    "reason": "Same learning fact as quiz-chronicles-007-137684d6e0a8b2ec."
+  },
+  {
+    "item": {
+      "id": "pair-places-56e9d65cabe93c",
+      "factId": "places-56e9d65cabe93c",
+      "reference": "2 Chronicles 17:7-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH17.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Princes, Levites and priests went through Judah's cities teaching from the law.",
+      "kind": "pair",
+      "left": "Jehoshaphat's teaching mission",
+      "right": "Carried the book of the LORD's law"
+    },
+    "review": {
+      "id": "pair-places-56e9d65cabe93c",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-history-962650db75e5.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-962650db75e5"
+      ]
+    },
+    "reason": "Same learning fact as pair-history-962650db75e5."
+  },
+  {
+    "item": {
+      "id": "pair-places-8adc91707d0901",
+      "factId": "places-8adc91707d0901",
+      "reference": "2 Chronicles 24:8-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH24.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The people put contributions in the chest, which was emptied when full.",
+      "kind": "pair",
+      "left": "The collection chest for Joash's temple repairs",
+      "right": "Set outside at the gate of the LORD's house"
+    },
+    "review": {
+      "id": "pair-places-8adc91707d0901",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-chronicles-007-196a3e40de55b3d0.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-196a3e40de55b3d0"
+      ]
+    },
+    "reason": "Same learning fact as quiz-chronicles-007-196a3e40de55b3d0."
+  },
+  {
+    "item": {
+      "id": "pair-places-01a69df9c42109",
+      "factId": "places-01a69df9c42109",
+      "reference": "2 Chronicles 26:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH26.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Uzziah dug cisterns and had farmers and vineyard keepers in the mountains and fields.",
+      "kind": "pair",
+      "left": "Uzziah's waterworks for his livestock",
+      "right": "Cisterns in the wilderness"
+    },
+    "review": {
+      "id": "pair-places-01a69df9c42109",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-chronicles-007-219c2676de932a20.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-219c2676de932a20"
+      ]
+    },
+    "reason": "Same learning fact as quiz-chronicles-007-219c2676de932a20."
+  },
+  {
+    "item": {
+      "id": "pair-places-a06da194b24cd2",
+      "factId": "places-a06da194b24cd2",
+      "reference": "2 Chronicles 29:3-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "In his first year Hezekiah opened the doors and called priests and Levites to cleanse the house.",
+      "kind": "pair",
+      "left": "Hezekiah's first-month temple action",
+      "right": "Opened and repaired the doors"
+    },
+    "review": {
+      "id": "pair-places-a06da194b24cd2",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-chronicles-007-b5e5aedb1291c389.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-b5e5aedb1291c389"
+      ]
+    },
+    "reason": "Same learning fact as quiz-chronicles-007-b5e5aedb1291c389."
+  },
+  {
+    "item": {
+      "id": "pair-places-9f50f7be33ecc4",
+      "factId": "places-9f50f7be33ecc4",
+      "reference": "2 Chronicles 29:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Priests brought it into the court, and Levites carried it to Kidron.",
+      "kind": "pair",
+      "left": "The uncleanness removed from the temple",
+      "right": "Carried to the brook Kidron"
+    },
+    "review": {
+      "id": "pair-places-9f50f7be33ecc4",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-chronicles-007-dc37f31ebefe8af3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-dc37f31ebefe8af3"
+      ]
+    },
+    "reason": "Same learning fact as quiz-chronicles-007-dc37f31ebefe8af3."
+  },
+  {
+    "item": {
+      "id": "pair-places-f93e097ea0ced5",
+      "factId": "places-f93e097ea0ced5",
+      "reference": "2 Chronicles 30:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH30.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The assembly agreed to continue for seven more days, and the king and princes supplied offerings.",
+      "kind": "pair",
+      "left": "The feast extended by the assembly",
+      "right": "Another seven days"
+    },
+    "review": {
+      "id": "pair-places-f93e097ea0ced5",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-chronicles-007-489ff7f7fc47f2f9.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-489ff7f7fc47f2f9"
+      ]
+    },
+    "reason": "Same learning fact as quiz-chronicles-007-489ff7f7fc47f2f9."
+  },
+  {
+    "item": {
+      "id": "pair-places-e1ae43afe1edcb",
+      "factId": "places-e1ae43afe1edcb",
+      "reference": "Joshua 18:4-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS18.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The surveyors traversed the land and wrote its description before returning to Joshua at Shiloh.",
+      "kind": "pair",
+      "left": "The surveyors' report for the remaining land",
+      "right": "A written description by cities in seven divisions"
+    },
+    "review": {
+      "id": "pair-places-e1ae43afe1edcb",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-places-11b5e1c9d6ca.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-11b5e1c9d6ca"
+      ]
+    },
+    "reason": "Same learning fact as pair-places-11b5e1c9d6ca."
+  },
+  {
+    "item": {
+      "id": "pair-places-22ce0fe9263ef0",
+      "factId": "places-22ce0fe9263ef0",
+      "reference": "Judges 9:7-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG09.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jotham's trees sought a king; the olive declined to leave its oil.",
+      "kind": "pair",
+      "left": "The tree that declined ruling in Jotham's fable",
+      "right": "The olive tree"
+    },
+    "review": {
+      "id": "pair-places-22ce0fe9263ef0",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "The olive, fig and vine all decline to rule; the prompt does not distinguish the olive.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The olive, fig and vine all decline to rule; the prompt does not distinguish the olive."
+  },
+  {
+    "item": {
+      "id": "pair-places-e510164cc1bd33",
+      "factId": "places-e510164cc1bd33",
+      "reference": "Judges 16:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG16.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account names the valley of Sorek as Delilah's home.",
+      "kind": "pair",
+      "left": "The valley where Samson loved Delilah",
+      "right": "Sorek"
+    },
+    "review": {
+      "id": "pair-places-e510164cc1bd33",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "The passage says Samson loved a woman in the valley of Sorek; it does not identify the valley as her home.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage says Samson loved a woman in the valley of Sorek; it does not identify the valley as her home."
+  },
+  {
+    "item": {
+      "id": "pair-places-eecab6b6f32cee",
+      "factId": "places-eecab6b6f32cee",
+      "reference": "2 Kings 4:42-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI04.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha distributed them to a hundred men, who ate and had some left.",
+      "kind": "pair",
+      "left": "The first fruits brought from Baal Shalishah",
+      "right": "Twenty barley loaves and fresh grain"
+    },
+    "review": {
+      "id": "pair-places-eecab6b6f32cee",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-history-33019d8ac231.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-33019d8ac231"
+      ]
+    },
+    "reason": "Same learning fact as pair-history-33019d8ac231."
+  },
+  {
+    "item": {
+      "id": "pair-places-bbd7d3f9d3fa5f",
+      "factId": "places-bbd7d3f9d3fa5f",
+      "reference": "Numbers 21:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM21.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song calls on the well to spring up and speaks of the leaders digging it.",
+      "kind": "pair",
+      "left": "The well at Beer in Israel's song",
+      "right": "Dug by princes and nobles"
+    },
+    "review": {
+      "id": "pair-places-bbd7d3f9d3fa5f",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-places-ce118cef2b91.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-ce118cef2b91"
+      ]
+    },
+    "reason": "Same learning fact as pair-places-ce118cef2b91."
+  },
+  {
+    "item": {
+      "id": "pair-places-e5d41a4b0fb354",
+      "factId": "places-e5d41a4b0fb354",
+      "reference": "Leviticus 16:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV16.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Aaron put incense on the fire before the LORD so the cloud covered the mercy seat.",
+      "kind": "pair",
+      "left": "The incense within the veil",
+      "right": "A cloud over the mercy seat"
+    },
+    "review": {
+      "id": "pair-places-e5d41a4b0fb354",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-places-7b62ca47aa2e.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-7b62ca47aa2e"
+      ]
+    },
+    "reason": "Same learning fact as pair-places-7b62ca47aa2e."
+  },
+  {
+    "item": {
+      "id": "pair-places-96a160de948282",
+      "factId": "places-96a160de948282",
+      "reference": "Leviticus 16:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV16.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After confessing the people’s iniquities over the live goat, Aaron sent it into the wilderness.",
+      "kind": "pair",
+      "left": "The live goat in the atonement rite",
+      "right": "Sent into the wilderness"
+    },
+    "review": {
+      "id": "pair-places-96a160de948282",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-ot-leviticus-16-20-22-1a8553ed4b.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-leviticus-16-20-22-1a8553ed4b"
+      ]
+    },
+    "reason": "Same learning fact as quiz-ot-leviticus-16-20-22-1a8553ed4b."
+  },
+  {
+    "item": {
+      "id": "pair-places-f19c8627196092",
+      "factId": "places-f19c8627196092",
+      "reference": "Leviticus 25:29-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV25.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The law gave the seller a full year to redeem a house in a walled city.",
+      "kind": "pair",
+      "left": "A house sold in a walled city",
+      "right": "Redeemable within one year"
+    },
+    "review": {
+      "id": "pair-places-f19c8627196092",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-ot-5262bca4fc746390.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-5262bca4fc746390"
+      ]
+    },
+    "reason": "Same learning fact as quiz-ot-5262bca4fc746390."
+  },
+  {
+    "item": {
+      "id": "pair-places-dd0ca515d733c9",
+      "factId": "places-dd0ca515d733c9",
+      "reference": "Leviticus 25:32-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/LEV25.htm",
+      "book": "Leviticus",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Levites retained a right to redeem houses in their cities, while their surrounding pastureland was not to be sold.",
+      "kind": "pair",
+      "left": "The Levites’ city houses",
+      "right": "Redeemable at any time"
+    },
+    "review": {
+      "id": "pair-places-dd0ca515d733c9",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-ot-0807b35cefd72b42.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-0807b35cefd72b42"
+      ]
+    },
+    "reason": "Same learning fact as quiz-ot-0807b35cefd72b42."
+  },
+  {
+    "item": {
+      "id": "pair-places-6b60b43d980b0b",
+      "factId": "places-6b60b43d980b0b",
+      "reference": "1 Samuel 9:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1SA09.htm",
+      "book": "1 Samuel",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Saul wondered what to bring, and the servant offered a quarter shekel of silver.",
+      "kind": "pair",
+      "left": "The servant’s gift for the man of God",
+      "right": "A quarter shekel of silver"
+    },
+    "review": {
+      "id": "pair-places-6b60b43d980b0b",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-samuel-36e1c651f5349a04.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-samuel-36e1c651f5349a04"
+      ]
+    },
+    "reason": "Same learning fact as quiz-samuel-36e1c651f5349a04."
+  },
+  {
+    "item": {
+      "id": "pair-places-9dd1f5d5f8ceb7",
+      "factId": "places-9dd1f5d5f8ceb7",
+      "reference": "Exodus 26:3-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO26.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Five curtains were coupled to five others with gold clasps to form a unit.",
+      "kind": "pair",
+      "left": "The two groups of inner curtains",
+      "right": "Joined by gold clasps"
+    },
+    "review": {
+      "id": "pair-places-9dd1f5d5f8ceb7",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-ot-7652fa85885a0d9c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-7652fa85885a0d9c"
+      ]
+    },
+    "reason": "Same learning fact as quiz-ot-7652fa85885a0d9c."
+  },
+  {
+    "item": {
+      "id": "pair-places-ec0901623896a4",
+      "factId": "places-ec0901623896a4",
+      "reference": "1 Kings 19:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI19.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "When Elijah heard the quiet voice, he covered his face with his mantle and stood at the cave entrance.",
+      "kind": "pair",
+      "left": "Elijah’s response to the quiet voice",
+      "right": "Covered his face with his mantle"
+    },
+    "review": {
+      "id": "pair-places-ec0901623896a4",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-ot-1-kings-19-13-6322fb3abf.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-1-kings-19-13-6322fb3abf"
+      ]
+    },
+    "reason": "Same learning fact as pair-ot-1-kings-19-13-6322fb3abf."
+  },
+  {
+    "item": {
+      "id": "pair-places-9d8f1a5a5212d1",
+      "factId": "places-9d8f1a5a5212d1",
+      "reference": "2 Kings 12:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI12.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoiada placed the chest beside the altar so the priests at the threshold could put money into it.",
+      "kind": "pair",
+      "left": "Jehoiada’s collection chest",
+      "right": "A hole cut in its lid"
+    },
+    "review": {
+      "id": "pair-places-9d8f1a5a5212d1",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-history-58ffa2339c0c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-58ffa2339c0c"
+      ]
+    },
+    "reason": "Same learning fact as pair-history-58ffa2339c0c."
+  },
+  {
+    "item": {
+      "id": "pair-places-d1b87583c792da",
+      "factId": "places-d1b87583c792da",
+      "reference": "2 Kings 22:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI22.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The delegation went to Huldah the prophetess, who lived in Jerusalem in the second quarter.",
+      "kind": "pair",
+      "left": "Huldah’s residence in Jerusalem",
+      "right": "The second quarter"
+    },
+    "review": {
+      "id": "pair-places-d1b87583c792da",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as pair-ot-2-kings-22-14-0ed4a76196.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-2-kings-22-14-0ed4a76196"
+      ]
+    },
+    "reason": "Same learning fact as pair-ot-2-kings-22-14-0ed4a76196."
+  },
+  {
+    "item": {
+      "id": "pair-places-97f446b8103662",
+      "factId": "places-97f446b8103662",
+      "reference": "2 Kings 23:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI23.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Josiah brought it out of the house and burned it at the brook Kidron.",
+      "kind": "pair",
+      "left": "The Asherah removed from the LORD’s house",
+      "right": "Taken to the brook Kidron"
+    },
+    "review": {
+      "id": "pair-places-97f446b8103662",
+      "reviewer": "independent-pairs-places-006-review",
+      "status": "rejected",
+      "reason": "Same learning fact as quiz-ot-9cc6d7bb20e19688.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-9cc6d7bb20e19688"
+      ]
+    },
+    "reason": "Same learning fact as quiz-ot-9cc6d7bb20e19688."
+  },
+  {
+    "item": {
+      "id": "pair-places-f1a1bf4d68b8fd",
+      "factId": "places-f1a1bf4d68b8fd",
+      "reference": "Nehemiah 8:14-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people gathered branches and made shelters on roofs, in courts and in public places.",
+      "kind": "pair",
+      "left": "Branches gathered for the feast shelters",
+      "right": "Olive, wild olive, myrtle and palm branches"
+    },
+    "review": {
+      "id": "pair-places-f1a1bf4d68b8fd",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "The list omits branches of thick trees in Nehemiah 8:15.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The list omits branches of thick trees in Nehemiah 8:15."
+  },
+  {
+    "item": {
+      "id": "pair-places-d22c6759864ce2",
+      "factId": "places-d22c6759864ce2",
+      "reference": "2 Chronicles 24:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH24.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Zechariah stood above the people and rebuked them for disobeying the LORD.",
+      "kind": "pair",
+      "left": "Zechariah son of Jehoiada's warning",
+      "right": "Spoken in the court of the LORD's house"
+    },
+    "review": {
+      "id": "pair-places-d22c6759864ce2",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "The text places the later event in the court, without explicitly placing the warning there.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The text places the later event in the court, without explicitly placing the warning there."
+  },
+  {
+    "item": {
+      "id": "pair-places-6d3df97e5f5853",
+      "factId": "places-6d3df97e5f5853",
+      "reference": "2 Chronicles 29:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The work began on the first day and reached the porch on the eighth.",
+      "kind": "pair",
+      "left": "The completion of Hezekiah's temple cleansing",
+      "right": "Sixteenth day of the first month"
+    },
+    "review": {
+      "id": "pair-places-6d3df97e5f5853",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "Repeats the temple cleansing completion date.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-chronicles-007-095dc032faeb3a0c"
+      ]
+    },
+    "reason": "Repeats the temple cleansing completion date."
+  },
+  {
+    "item": {
+      "id": "pair-places-efe39e3ed410b4",
+      "factId": "places-efe39e3ed410b4",
+      "reference": "Joshua 9:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOS09.htm",
+      "book": "Joshua",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The men took some of the provisions and made peace with the Gibeonites.",
+      "kind": "pair",
+      "left": "The question Israel's leaders neglected over the provisions",
+      "right": "They did not ask counsel from the LORD"
+    },
+    "review": {
+      "id": "pair-places-efe39e3ed410b4",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "The question label and statement answer do not form a clear matching relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question label and statement answer do not form a clear matching relationship."
+  },
+  {
+    "item": {
+      "id": "pair-places-7cb4828650a32e",
+      "factId": "places-7cb4828650a32e",
+      "reference": "Judges 7:16-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG07.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The men broke the jars and held the torches while sounding trumpets.",
+      "kind": "pair",
+      "left": "The jars carried by Gideon's three groups",
+      "right": "Contained torches"
+    },
+    "review": {
+      "id": "pair-places-7cb4828650a32e",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "Excluded during safety review of battle equipment content.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded during safety review of battle equipment content."
+  },
+  {
+    "item": {
+      "id": "pair-places-ee395bfd98c8da",
+      "factId": "places-ee395bfd98c8da",
+      "reference": "2 Kings 4:38-41",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI04.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The men could not eat the stew until Elisha threw meal into it.",
+      "kind": "pair",
+      "left": "The wild gourds in the prophets' stew",
+      "right": "Elisha added meal to the pot"
+    },
+    "review": {
+      "id": "pair-places-ee395bfd98c8da",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "Repeats the meal added to the prophets’ stew.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-b9b0409daf3e"
+      ]
+    },
+    "reason": "Repeats the meal added to the prophets’ stew."
+  },
+  {
+    "item": {
+      "id": "pair-places-975503c31a522d",
+      "factId": "places-975503c31a522d",
+      "reference": "Esther 2:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST02.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account identifies Hadassah as Esther, whom Mordecai raised as his daughter after her parents died.",
+      "kind": "pair",
+      "left": "Hadassah in Mordecai’s household",
+      "right": "Known as Esther"
+    },
+    "review": {
+      "id": "pair-places-975503c31a522d",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "Repeats the established Hadassah and Esther name relationship.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the established Hadassah and Esther name relationship."
+  },
+  {
+    "item": {
+      "id": "pair-places-cadd458af7805b",
+      "factId": "places-cadd458af7805b",
+      "reference": "Esther 3:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST03.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account calls the lot Pur and says the casting selected the month of Adar.",
+      "kind": "pair",
+      "left": "Pur in Haman’s court",
+      "right": "A lot cast to choose a time"
+    },
+    "review": {
+      "id": "pair-places-cadd458af7805b",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "Repeats the meaning of Pur.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-aa45988fffd73a86"
+      ]
+    },
+    "reason": "Repeats the meaning of Pur."
+  },
+  {
+    "item": {
+      "id": "pair-places-9dc55d5c6d82d7",
+      "factId": "places-9dc55d5c6d82d7",
+      "reference": "Esther 9:20-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST09.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mordecai called for annual days of gladness, sharing food, and giving gifts to the poor.",
+      "kind": "pair",
+      "left": "Mordecai’s annual observance letter",
+      "right": "Feasting and gifts to the needy"
+    },
+    "review": {
+      "id": "pair-places-9dc55d5c6d82d7",
+      "reviewer": "independent-second-source-review",
+      "status": "rejected",
+      "reason": "Repeats the Purim gifts to the needy learning fact.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-56597e95d977087f"
+      ]
+    },
+    "reason": "Repeats the Purim gifts to the needy learning fact."
+  },
+  {
+    "item": {
+      "id": "pair-places-d99ed031e3f64c",
+      "factId": "places-d99ed031e3f64c",
+      "reference": "Job 38:8-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB38.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD describes setting a limit for the sea’s proud waves.",
+      "kind": "pair",
+      "left": "The sea in the LORD’s questions",
+      "right": "Bounded by doors and bars"
+    },
+    "review": {
+      "id": "pair-places-d99ed031e3f64c",
+      "reviewer": "coordinator-left-side-audit",
+      "status": "rejected",
+      "reason": "The same sea-boundary image in Job 38:8-11 is already paired with the LORD setting boundaries for its waters.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same sea-boundary image in Job 38:8-11 is already paired with the LORD setting boundaries for its waters."
+  }
+]

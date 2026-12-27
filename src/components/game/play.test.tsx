@@ -137,7 +137,7 @@ describe('matching player', () => {
         rightItems: [{ id: 'r1', text: 'Ark' }, { id: 'r2', text: 'Exodus' }, { id: 'r3', text: 'Goliath' }],
       }))
       .mockImplementationOnce(() => response({ matched: false }))
-      .mockImplementationOnce(() => response({ matched: true, xpEarned: 10 }))
+      .mockImplementationOnce(() => response({ matched: true, xpEarned: 10, explanation: 'Noah built an ark.', reference: 'Genesis 6:14' }))
       .mockImplementationOnce(() => response({ matched: true, xpEarned: 10 }))
       .mockImplementationOnce(() => response({ matched: true, xpEarned: 10 }))
       .mockImplementationOnce(() => response({ score: 100, pairsMatched: 3, totalPairs: 3, xpEarned: 80 }));
@@ -151,6 +151,8 @@ describe('matching player', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ark' }));
     fireEvent.click(screen.getByRole('button', { name: 'Noah' }));
     await waitFor(() => expect(screen.getByRole('button', { name: /Noah/ })).toBeDisabled());
+    expect(await screen.findByText('Noah built an ark.')).toBeInTheDocument();
+    expect(screen.getByText('Genesis 6:14')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Moses' }));
     fireEvent.click(screen.getByRole('button', { name: 'Exodus' }));
     await waitFor(() => expect(screen.getByRole('button', { name: /Moses/ })).toBeDisabled());

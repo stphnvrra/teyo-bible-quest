@@ -1,0 +1,177 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-places-ed51b1bd6254",
+      "factId": "places-ed51b1bd6254",
+      "reference": "Genesis 21:14-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN21.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God opened Hagar's eyes and she saw a well, filled the skin and gave the boy a drink.",
+      "left": "The well God showed Hagar in the wilderness",
+      "right": "Water for Ishmael"
+    },
+    "review": {
+      "id": "pair-places-ed51b1bd6254",
+      "reviewer": "independent-places-review",
+      "status": "rejected",
+      "reason": "The left asks for a well while the right describes its use; the two sides do not identify a clear relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The left asks for a well while the right describes its use; the two sides do not identify a clear relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-places-0779bd7ee182",
+      "factId": "places-0779bd7ee182",
+      "reference": "Genesis 24:62-63",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN24.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Isaac came from the way of Beer Lahai Roi and went into the field in the evening.",
+      "left": "The direction Isaac came from before meeting Rebekah",
+      "right": "Beer Lahai Roi"
+    },
+    "review": {
+      "id": "pair-places-0779bd7ee182",
+      "reviewer": "independent-places-review",
+      "status": "rejected",
+      "reason": "Beer Lahai Roi is a place on the route, not a direction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Beer Lahai Roi is a place on the route, not a direction."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-places-72391c45c320",
+      "factId": "places-72391c45c320",
+      "reference": "Exodus 13:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO13.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Objects and biblical context",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Moses carried Joseph's bones because Joseph had made Israel's children swear to do so.",
+      "left": "The bones Moses took when leaving Egypt",
+      "right": "Joseph's remains"
+    },
+    "review": {
+      "id": "pair-places-72391c45c320",
+      "reviewer": "independent-places-review",
+      "status": "rejected",
+      "reason": "Repeats the relationship about Joseph’s bones and leaving Egypt in Genesis 50:24-26.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the relationship about Joseph’s bones and leaving Egypt in Genesis 50:24-26."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-places-f754914fb44b",
+      "factId": "places-f754914fb44b",
+      "reference": "Deuteronomy 8:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU08.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Objects and biblical context",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Moses recalled that God brought water from flint rock and fed Israel manna in the wilderness.",
+      "left": "Water from the hard rock in Moses' reminder",
+      "right": "Provision in the thirsty wilderness"
+    },
+    "review": {
+      "id": "pair-places-f754914fb44b",
+      "reviewer": "independent-places-review",
+      "status": "rejected",
+      "reason": "The right side restates the left without identifying a distinct fact.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The right side restates the left without identifying a distinct fact."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-places-104e83b01850",
+      "factId": "places-104e83b01850",
+      "reference": "Deuteronomy 26:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU26.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Objects and biblical context",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The worshiper was to put firstfruits in a basket and bring it to the place the LORD chose.",
+      "left": "The firstfruits basket before the priest",
+      "right": "Produce brought to the chosen place"
+    },
+    "review": {
+      "id": "pair-places-104e83b01850",
+      "reviewer": "independent-places-review",
+      "status": "rejected",
+      "reason": "The right is a generic restatement of the firstfruits basket.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The right is a generic restatement of the firstfruits basket."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-places-46a0ae518d01",
+      "factId": "places-46a0ae518d01",
+      "reference": "Deuteronomy 12:5-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU12.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Objects and biblical context",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Moses instructed Israel to seek the place the LORD chose and bring offerings there.",
+      "left": "The offerings at the chosen place",
+      "right": "Brought before the LORD"
+    },
+    "review": {
+      "id": "pair-places-46a0ae518d01",
+      "reviewer": "independent-places-review",
+      "status": "rejected",
+      "reason": "The right is a generic restatement of offerings at the chosen place.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The right is a generic restatement of offerings at the chosen place."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-places-4d862d2494df",
+      "factId": "places-4d862d2494df",
+      "reference": "Ezekiel 21:18-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK21.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Places and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ezekiel was told to mark two roads for the king of Babylon, one toward Rabbah and one toward Jerusalem.",
+      "left": "The road sign at the fork",
+      "right": "Pointed toward Rabbah or Jerusalem"
+    },
+    "review": {
+      "id": "pair-places-4d862d2494df",
+      "reviewer": "independent-places-review",
+      "status": "rejected",
+      "reason": "The passage describes two roads and the king’s choice, not a sign pointing both ways.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage describes two roads and the king’s choice, not a sign pointing both ways."
+  }
+]
