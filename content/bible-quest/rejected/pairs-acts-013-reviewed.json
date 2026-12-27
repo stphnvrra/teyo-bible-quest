@@ -1,0 +1,1270 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-a7ed8180c10162ad",
+      "factId": "acts-013-a7ed8180c10162ad",
+      "reference": "Acts 1:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT01.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told them to wait there for the Father's promise of the Holy Spirit.",
+      "left": "Place the apostles were told to wait",
+      "right": "Jerusalem"
+    },
+    "review": {
+      "id": "pair-acts-013-a7ed8180c10162ad",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-1-4-5-56935b87ec.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-1-4-5-56935b87ec"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-1-4-5-56935b87ec."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-19c0289688eed13e",
+      "factId": "acts-013-19c0289688eed13e",
+      "reference": "Acts 1:23-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT01.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The lot fell to Matthias, who was counted with the eleven apostles.",
+      "left": "Candidate chosen by lot",
+      "right": "Matthias"
+    },
+    "review": {
+      "id": "pair-acts-013-19c0289688eed13e",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-1-23-26-b4352be7a5.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-1-23-26-b4352be7a5"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-1-23-26-b4352be7a5."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-d84f41a324207816",
+      "factId": "acts-013-d84f41a324207816",
+      "reference": "Acts 4:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT04.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The meeting place shook, and the believers spoke God's word boldly.",
+      "left": "Place after the believers prayed",
+      "right": "Shaken"
+    },
+    "review": {
+      "id": "pair-acts-013-d84f41a324207816",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "WEBP Acts 4:31: The prompt asks for a place, but the answer is a condition (shaken).",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Acts 4:31: The prompt asks for a place, but the answer is a condition (shaken)."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-98f64fdc0718207f",
+      "factId": "acts-013-98f64fdc0718207f",
+      "reference": "Acts 4:36-37",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT04.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joses was a Levite of Cyprus who sold a field and brought the proceeds.",
+      "left": "Barnabas's home by origin",
+      "right": "Cyprus"
+    },
+    "review": {
+      "id": "pair-acts-013-98f64fdc0718207f",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "WEBP Acts 4:36-37: WEBP says Barnabas was a man of Cyprus by race, not that Cyprus was his home.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Acts 4:36-37: WEBP says Barnabas was a man of Cyprus by race, not that Cyprus was his home."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-fe67503d8c28f815",
+      "factId": "acts-013-fe67503d8c28f815",
+      "reference": "Acts 8:14-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT08.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Jerusalem apostles sent Peter and John, who prayed for the Samaritan believers.",
+      "left": "Apostles sent to Samaria",
+      "right": "Peter and John"
+    },
+    "review": {
+      "id": "pair-acts-013-fe67503d8c28f815",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-8-14-17-45f3cd5fb3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-8-14-17-45f3cd5fb3"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-8-14-17-45f3cd5fb3."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-23f30d6659ce44c7",
+      "factId": "acts-013-23f30d6659ce44c7",
+      "reference": "Acts 8:28-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT08.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Philip heard the official reading Isaiah and asked whether he understood.",
+      "left": "Scripture read by the Ethiopian official",
+      "right": "Isaiah"
+    },
+    "review": {
+      "id": "pair-acts-013-23f30d6659ce44c7",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-8-26-30-18f195a30c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-8-26-30-18f195a30c"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-8-26-30-18f195a30c."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-60d1d478772509bb",
+      "factId": "acts-013-60d1d478772509bb",
+      "reference": "Acts 9:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT09.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Lord sent Ananias to the house of Judas on the street called Straight.",
+      "left": "Street where Ananias was sent",
+      "right": "Straight"
+    },
+    "review": {
+      "id": "pair-acts-013-60d1d478772509bb",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "WEBP Acts 9:10-11: The explanation names Judas, while the WEBP source calls the house Judah. The street is correct but the explanation is unsupported as written.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Acts 9:10-11: The explanation names Judas, while the WEBP source calls the house Judah. The street is correct but the explanation is unsupported as written."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-09b126a2ba603af4",
+      "factId": "acts-013-09b126a2ba603af4",
+      "reference": "Acts 9:32-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT09.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Aeneas had been bedridden for eight years and rose when Peter spoke to him.",
+      "left": "Man Peter met in Lydda",
+      "right": "Aeneas"
+    },
+    "review": {
+      "id": "pair-acts-013-09b126a2ba603af4",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-9-32-35-36702eb5d2.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-9-32-35-36702eb5d2"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-9-32-35-36702eb5d2."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-770d9571cc372c38",
+      "factId": "acts-013-770d9571cc372c38",
+      "reference": "Acts 9:36",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT09.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The disciple at Joppa was called Tabitha, translated Dorcas, and was known for good works.",
+      "left": "Tabitha's translated name",
+      "right": "Dorcas"
+    },
+    "review": {
+      "id": "pair-acts-013-770d9571cc372c38",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-9-36-42-2fa88241f0.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-9-36-42-2fa88241f0"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-9-36-42-2fa88241f0."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-6a93a9188f61ad33",
+      "factId": "acts-013-6a93a9188f61ad33",
+      "reference": "Acts 10:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT10.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The exchange about what God had cleansed happened three times.",
+      "left": "Repetitions of Peter's vision instruction",
+      "right": "Three"
+    },
+    "review": {
+      "id": "pair-acts-013-6a93a9188f61ad33",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-99276e1aca598675.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-99276e1aca598675"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-99276e1aca598675."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-73f4f44da28076b0",
+      "factId": "acts-013-73f4f44da28076b0",
+      "reference": "Acts 11:22-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT11.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Jerusalem assembly sent Barnabas, who encouraged the believers to remain near the Lord.",
+      "left": "Jerusalem's emissary to Antioch",
+      "right": "Barnabas"
+    },
+    "review": {
+      "id": "pair-acts-013-73f4f44da28076b0",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-6531fcd239a70cff.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-6531fcd239a70cff"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-6531fcd239a70cff."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-e031e171e2b730c2",
+      "factId": "acts-013-e031e171e2b730c2",
+      "reference": "Acts 11:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT11.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Barnabas found Saul in Tarsus and brought him to Antioch.",
+      "left": "City where Barnabas sought Saul",
+      "right": "Tarsus"
+    },
+    "review": {
+      "id": "pair-acts-013-e031e171e2b730c2",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-96be06971db20c38.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-96be06971db20c38"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-96be06971db20c38."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-aafd5e4e510aed97",
+      "factId": "acts-013-aafd5e4e510aed97",
+      "reference": "Acts 11:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT11.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Barnabas and Saul taught in Antioch for a year, and the disciples were first called Christians there.",
+      "left": "First place disciples were called Christians",
+      "right": "Antioch"
+    },
+    "review": {
+      "id": "pair-acts-013-aafd5e4e510aed97",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of legacy:characters.json:0abb7b9a-d958-46d6-bb0f-16136d7d92d0, legacy:characters.json:04fadbc4-d2d7-4812-950e-0cd6bb3fc819, legacy:characters.json:4f666656-bea0-4a7f-8c6f-71bbf0353334, legacy:characters.json:aa5aee45-091e-43ba-8e7d-65c679249123, legacy:characters.json:3043997e-db03-4149-aaf1-fccabc854384.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:characters.json:0abb7b9a-d958-46d6-bb0f-16136d7d92d0",
+        "legacy:characters.json:04fadbc4-d2d7-4812-950e-0cd6bb3fc819",
+        "legacy:characters.json:4f666656-bea0-4a7f-8c6f-71bbf0353334",
+        "legacy:characters.json:aa5aee45-091e-43ba-8e7d-65c679249123",
+        "legacy:characters.json:3043997e-db03-4149-aaf1-fccabc854384"
+      ]
+    },
+    "reason": "Repeats the learning objective of legacy:characters.json:0abb7b9a-d958-46d6-bb0f-16136d7d92d0, legacy:characters.json:04fadbc4-d2d7-4812-950e-0cd6bb3fc819, legacy:characters.json:4f666656-bea0-4a7f-8c6f-71bbf0353334, legacy:characters.json:aa5aee45-091e-43ba-8e7d-65c679249123, legacy:characters.json:3043997e-db03-4149-aaf1-fccabc854384."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-8401262fd7d742a2",
+      "factId": "acts-013-8401262fd7d742a2",
+      "reference": "Acts 11:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT11.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Agabus foretold a great famine that the account places in the days of Claudius.",
+      "left": "Prophet who foretold famine",
+      "right": "Agabus"
+    },
+    "review": {
+      "id": "pair-acts-013-8401262fd7d742a2",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-031883636a0bf67b.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-031883636a0bf67b"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-031883636a0bf67b."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-9278420665351e45",
+      "factId": "acts-013-9278420665351e45",
+      "reference": "Acts 12:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT12.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Rhoda recognized Peter at the gate and ran to report it without opening.",
+      "left": "Servant who recognized Peter's voice",
+      "right": "Rhoda"
+    },
+    "review": {
+      "id": "pair-acts-013-9278420665351e45",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-12-12-16-6e0a7abc37.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-12-12-16-6e0a7abc37"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-12-12-16-6e0a7abc37."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-509b029f25f1da05",
+      "factId": "acts-013-509b029f25f1da05",
+      "reference": "Acts 12:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT12.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Barnabas and Saul took John, also called Mark, when they returned.",
+      "left": "John's other name in Barnabas's return",
+      "right": "Mark"
+    },
+    "review": {
+      "id": "pair-acts-013-509b029f25f1da05",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-5252e3925b7042c3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-5252e3925b7042c3"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-5252e3925b7042c3."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-25bad79da1c9ca8c",
+      "factId": "acts-013-25bad79da1c9ca8c",
+      "reference": "Acts 13:6-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT13.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage identifies the opposing sorcerer as Bar Jesus and gives his name as Elymas by interpretation.",
+      "left": "Other name for Bar Jesus in the account",
+      "right": "Elymas"
+    },
+    "review": {
+      "id": "pair-acts-013-25bad79da1c9ca8c",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-13-6-12-9d52453d1c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-13-6-12-9d52453d1c"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-13-6-12-9d52453d1c."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-d0f587d4ac54891f",
+      "factId": "acts-013-d0f587d4ac54891f",
+      "reference": "Acts 13:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT13.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul and his companions went to the synagogue in Antioch of Pisidia on the Sabbath.",
+      "left": "Synagogue stop after Perga",
+      "right": "Antioch of Pisidia"
+    },
+    "review": {
+      "id": "pair-acts-013-d0f587d4ac54891f",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-13-14-16-7ca1400cf2.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-13-14-16-7ca1400cf2"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-13-14-16-7ca1400cf2."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-920a119b2d5e7fdf",
+      "factId": "acts-013-920a119b2d5e7fdf",
+      "reference": "Acts 14:19-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT14.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After the events at Lystra, Paul and Barnabas went to Derbe to preach.",
+      "left": "City visited after Lystra",
+      "right": "Derbe"
+    },
+    "review": {
+      "id": "pair-acts-013-920a119b2d5e7fdf",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-14-19-20-59756622d1.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-14-19-20-59756622d1"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-14-19-20-59756622d1."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-e9e038facaf90ac0",
+      "factId": "acts-013-e9e038facaf90ac0",
+      "reference": "Acts 15:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT15.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul, Barnabas and others went to the apostles and elders in Jerusalem.",
+      "left": "Delegation destination in the circumcision dispute",
+      "right": "Jerusalem"
+    },
+    "review": {
+      "id": "pair-acts-013-e9e038facaf90ac0",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-81bcd8d393360e3d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-81bcd8d393360e3d"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-81bcd8d393360e3d."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-22985e1dbe6479dc",
+      "factId": "acts-013-22985e1dbe6479dc",
+      "reference": "Acts 15:39-41",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT15.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Barnabas sailed with Mark to Cyprus, while Paul chose Silas and went through Syria and Cilicia.",
+      "left": "Companion Paul chose after the disagreement",
+      "right": "Silas"
+    },
+    "review": {
+      "id": "pair-acts-013-22985e1dbe6479dc",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-15-36-40-40020a6609.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-15-36-40-40020a6609"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-15-36-40-40020a6609."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-bede30afd28cf6ff",
+      "factId": "acts-013-bede30afd28cf6ff",
+      "reference": "Acts 16:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT16.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Timothy had a believing Jewish mother and a Greek father, and the brothers spoke well of him.",
+      "left": "Disciple Paul met at Lystra",
+      "right": "Timothy"
+    },
+    "review": {
+      "id": "pair-acts-013-bede30afd28cf6ff",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-16-1-3-b615190669.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-16-1-3-b615190669"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-16-1-3-b615190669."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-a99dba279fe98af4",
+      "factId": "acts-013-a99dba279fe98af4",
+      "reference": "Acts 16:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT16.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "A Macedonian man appealed to Paul in a vision, prompting the journey.",
+      "left": "Request in Paul's night vision",
+      "right": "Come to Macedonia and help"
+    },
+    "review": {
+      "id": "pair-acts-013-a99dba279fe98af4",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-16-6-10-e4ca983da5.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-16-6-10-e4ca983da5"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-16-6-10-e4ca983da5."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-62929d0b2ff0c3b9",
+      "factId": "acts-013-62929d0b2ff0c3b9",
+      "reference": "Acts 16:29-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT16.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The jailer asked how to be saved, and Paul and Silas told him to believe in the Lord Jesus.",
+      "left": "Jailer's question in Philippi",
+      "right": "What must I do to be saved?"
+    },
+    "review": {
+      "id": "pair-acts-013-62929d0b2ff0c3b9",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-16-30-34-a000e511ac.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-16-30-34-a000e511ac"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-16-30-34-a000e511ac."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-0abaf8d93feaef70",
+      "factId": "acts-013-0abaf8d93feaef70",
+      "reference": "Acts 17:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT17.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul reasoned from the Scriptures for three Sabbath days in the synagogue.",
+      "left": "Paul's weekly reasoning in Thessalonica",
+      "right": "Three Sabbaths"
+    },
+    "review": {
+      "id": "pair-acts-013-0abaf8d93feaef70",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-17-1-3-3182d3ea20.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-17-1-3-3182d3ea20"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-17-1-3-3182d3ea20."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-8453affd2628e04f",
+      "factId": "acts-013-8453affd2628e04f",
+      "reference": "Acts 17:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT17.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul used the altar's inscription as a starting point for his address at the Areopagus.",
+      "left": "Inscription Paul found in Athens",
+      "right": "To an unknown god"
+    },
+    "review": {
+      "id": "pair-acts-013-8453affd2628e04f",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-17-22-23-c391a54b3a.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-17-22-23-c391a54b3a"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-17-22-23-c391a54b3a."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-51ed9b581758b51c",
+      "factId": "acts-013-51ed9b581758b51c",
+      "reference": "Acts 18:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT18.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Aquila was from Pontus and had recently come from Italy with Priscilla.",
+      "left": "Aquila's birthplace in the account",
+      "right": "Pontus"
+    },
+    "review": {
+      "id": "pair-acts-013-51ed9b581758b51c",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "WEBP Acts 18:2: WEBP calls Aquila a man of Pontus by race, which does not establish his birthplace.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Acts 18:2: WEBP calls Aquila a man of Pontus by race, which does not establish his birthplace."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-4761446c025af78d",
+      "factId": "acts-013-4761446c025af78d",
+      "reference": "Acts 18:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT18.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul stayed and worked with Aquila and Priscilla because they shared the trade.",
+      "left": "Trade shared by Paul and the couple",
+      "right": "Tentmaking"
+    },
+    "review": {
+      "id": "pair-acts-013-4761446c025af78d",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-18-1-3-b4c6ddf432.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-18-1-3-b4c6ddf432"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-18-1-3-b4c6ddf432."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-8ccb677c5803773d",
+      "factId": "acts-013-8ccb677c5803773d",
+      "reference": "Acts 19:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT19.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The disciples told Paul they had received John's baptism.",
+      "left": "Baptism known by the Ephesian disciples",
+      "right": "John's baptism"
+    },
+    "review": {
+      "id": "pair-acts-013-8ccb677c5803773d",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-19-1-7-5146b9a660.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-19-1-7-5146b9a660"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-19-1-7-5146b9a660."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-d737cf45b2712082",
+      "factId": "acts-013-d737cf45b2712082",
+      "reference": "Acts 19:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT19.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul separated the disciples and reasoned daily in the school for two years.",
+      "left": "Teaching place after the synagogue in Ephesus",
+      "right": "The school of Tyrannus"
+    },
+    "review": {
+      "id": "pair-acts-013-d737cf45b2712082",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-19-8-10-afc084e8c9.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-19-8-10-afc084e8c9"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-19-8-10-afc084e8c9."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-2ed75dc89077acb8",
+      "factId": "acts-013-2ed75dc89077acb8",
+      "reference": "Acts 20:7-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT20.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Eutychus fell asleep in the window during Paul's long speech and was brought in alive.",
+      "left": "Young man in the window at Troas",
+      "right": "Eutychus"
+    },
+    "review": {
+      "id": "pair-acts-013-2ed75dc89077acb8",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-20-7-12-6e719d2d63.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-20-7-12-6e719d2d63"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-20-7-12-6e719d2d63."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-4ccdbda2165807f0",
+      "factId": "acts-013-4ccdbda2165807f0",
+      "reference": "Acts 20:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT20.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul went by land to Assos, where the others took him aboard.",
+      "left": "Place Paul joined the ship by arrangement",
+      "right": "Assos"
+    },
+    "review": {
+      "id": "pair-acts-013-4ccdbda2165807f0",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-20-13-16-7901c0f19a.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-20-13-16-7901c0f19a"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-20-13-16-7901c0f19a."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-9a4c3948f89822c4",
+      "factId": "acts-013-9a4c3948f89822c4",
+      "reference": "Acts 21:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT21.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Agabus used Paul's belt as a sign of the binding Paul would face in Jerusalem.",
+      "left": "Prophet who came from Judea",
+      "right": "Agabus"
+    },
+    "review": {
+      "id": "pair-acts-013-9a4c3948f89822c4",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-21-10-14-e62b77bad7.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-21-10-14-e62b77bad7"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-21-10-14-e62b77bad7."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-fdde2f1dd862079f",
+      "factId": "acts-013-fdde2f1dd862079f",
+      "reference": "Acts 22:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT22.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The crowd grew quieter when Paul addressed them in Hebrew.",
+      "left": "Language of Paul's defense to the crowd",
+      "right": "Hebrew"
+    },
+    "review": {
+      "id": "pair-acts-013-fdde2f1dd862079f",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-a8f487ba3f490b1d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-a8f487ba3f490b1d"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-a8f487ba3f490b1d."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-3185813a54aa7cba",
+      "factId": "acts-013-3185813a54aa7cba",
+      "reference": "Acts 22:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT22.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul said he was brought up in Jerusalem at the feet of Gamaliel.",
+      "left": "Teacher named in Paul's account of his upbringing",
+      "right": "Gamaliel"
+    },
+    "review": {
+      "id": "pair-acts-013-3185813a54aa7cba",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-7c2dd14425b5befa.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-7c2dd14425b5befa"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-7c2dd14425b5befa."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-201d15c95aee81c0",
+      "factId": "acts-013-201d15c95aee81c0",
+      "reference": "Acts 23:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT23.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul's nephew heard of the plan against him and brought the news to Paul.",
+      "left": "Relative who warned Paul of the plot",
+      "right": "His sister's son"
+    },
+    "review": {
+      "id": "pair-acts-013-201d15c95aee81c0",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-acts-23-12-22-eb8360762b.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-acts-23-12-22-eb8360762b"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-acts-23-12-22-eb8360762b."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-81891400bc76008e",
+      "factId": "acts-013-81891400bc76008e",
+      "reference": "Acts 24:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT24.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The high priest Ananias and elders came with the orator Tertullus to accuse Paul.",
+      "left": "Speaker presenting charges against Paul",
+      "right": "Tertullus"
+    },
+    "review": {
+      "id": "pair-acts-013-81891400bc76008e",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-313bd4862ea317c7.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-313bd4862ea317c7"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-313bd4862ea317c7."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-79f06bfdcffd0314",
+      "factId": "acts-013-79f06bfdcffd0314",
+      "reference": "Acts 24:10-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT24.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul answered before Felix, saying he served the God of his fathers according to the Way.",
+      "left": "Governor hearing Paul's defense in Acts 24",
+      "right": "Felix"
+    },
+    "review": {
+      "id": "pair-acts-013-79f06bfdcffd0314",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "WEBP Acts 24:10-14: The cited verses describe the governor without naming Felix. The identification requires earlier context outside the reference.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Acts 24:10-14: The cited verses describe the governor without naming Felix. The identification requires earlier context outside the reference."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-9938dcb214fa6f9b",
+      "factId": "acts-013-9938dcb214fa6f9b",
+      "reference": "Acts 24:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT24.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Felix came with Drusilla to hear Paul speak about faith in Christ.",
+      "left": "Felix's wife who heard Paul",
+      "right": "Drusilla"
+    },
+    "review": {
+      "id": "pair-acts-013-9938dcb214fa6f9b",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of quiz-nt-0224469a16e7430f.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-0224469a16e7430f"
+      ]
+    },
+    "reason": "Repeats the learning objective of quiz-nt-0224469a16e7430f."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-1dd2669430ea4171",
+      "factId": "acts-013-1dd2669430ea4171",
+      "reference": "Acts 25:10-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT25.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul appealed to Caesar, and Festus said he would go to Caesar.",
+      "left": "Paul's appeal before Festus",
+      "right": "Caesar"
+    },
+    "review": {
+      "id": "pair-acts-013-1dd2669430ea4171",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-25-8-12-2cc92a2ae4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-25-8-12-2cc92a2ae4"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-25-8-12-2cc92a2ae4."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-4766e77777cf7a21",
+      "factId": "acts-013-4766e77777cf7a21",
+      "reference": "Acts 27:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT27.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The travelers reached Fair Havens on Crete after difficult sailing.",
+      "left": "Harbor near Lasea",
+      "right": "Fair Havens"
+    },
+    "review": {
+      "id": "pair-acts-013-4766e77777cf7a21",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-places-45df5e9b561a.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-45df5e9b561a"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-places-45df5e9b561a."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-4bda2e6a73773bcd",
+      "factId": "acts-013-4bda2e6a73773bcd",
+      "reference": "Acts 28:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT28.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After reaching land, the survivors learned the island was called Malta.",
+      "left": "Island where the survivors landed",
+      "right": "Malta"
+    },
+    "review": {
+      "id": "pair-acts-013-4bda2e6a73773bcd",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-28-1-6-cb13a7d462.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-28-1-6-cb13a7d462"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-28-1-6-cb13a7d462."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-561a384a0aceb103",
+      "factId": "acts-013-561a384a0aceb103",
+      "reference": "Acts 6:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT06.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The assembly chose Stephen, described as full of faith and the Holy Spirit, alongside six others.",
+      "left": "First of the seven named in Acts 6",
+      "right": "Stephen"
+    },
+    "review": {
+      "id": "pair-acts-013-561a384a0aceb103",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "Repeats the learning objective of pair-nt-acts-6-5-6-d187eb5d98.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-acts-6-5-6-d187eb5d98"
+      ]
+    },
+    "reason": "Repeats the learning objective of pair-nt-acts-6-5-6-d187eb5d98."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-4d16a3c32794fd2a",
+      "factId": "acts-013-4d16a3c32794fd2a",
+      "reference": "Acts 6:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT06.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Philip follows Stephen in the list of seven chosen for the service.",
+      "left": "Second of the seven named in Acts 6",
+      "right": "Philip"
+    },
+    "review": {
+      "id": "pair-acts-013-4d16a3c32794fd2a",
+      "reviewer": "independent-acts-013-review",
+      "status": "rejected",
+      "reason": "WEBP Acts 6:5: The answer depends only on the order of names in a list, with no learning significance for Philip.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Acts 6:5: The answer depends only on the order of names in a list, with no learning significance for Philip."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-8082fac4b01c9daa",
+      "factId": "acts-013-8082fac4b01c9daa",
+      "reference": "Acts 8:18-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT08.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Simon offered money after seeing the Spirit given through the apostles' laying on of hands.",
+      "left": "Simon's offer to the apostles",
+      "right": "Money for the power"
+    },
+    "review": {
+      "id": "pair-acts-013-8082fac4b01c9daa",
+      "reviewer": "coordinator-left-side-audit",
+      "status": "rejected",
+      "reason": "The same relationship is already present in the earlier Acts pair batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same relationship is already present in the earlier Acts pair batch."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-acts-013-c241b6a1ba9657c9",
+      "factId": "acts-013-c241b6a1ba9657c9",
+      "reference": "Acts 9:23-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT09.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Acts and the early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The disciples lowered Saul through the wall in a basket by night.",
+      "left": "Saul's escape from Damascus",
+      "right": "A basket through the wall"
+    },
+    "review": {
+      "id": "pair-acts-013-c241b6a1ba9657c9",
+      "reviewer": "coordinator-left-side-audit",
+      "status": "rejected",
+      "reason": "The same relationship is already present in the earlier Acts pair batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same relationship is already present in the earlier Acts pair batch."
+  }
+]

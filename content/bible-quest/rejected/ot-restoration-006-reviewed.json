@@ -1,0 +1,1805 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-3ff2ffef59db4379",
+      "factId": "restoration-3ff2ffef59db4379",
+      "reference": "Ezra 1:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR01.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The vessels had been taken from Jerusalem by Nebuchadnezzar.",
+      "type": "multiple_choice",
+      "question": "What did Cyrus bring out for the returning community?",
+      "options": [
+        "The royal treasury's tax rolls",
+        "The gates of Jerusalem",
+        "The vessels of the LORD's house",
+        "The records of David's reign"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-3ff2ffef59db4379",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Distractors are unrelated objects rather than plausible items brought out for the return.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Distractors are unrelated objects rather than plausible items brought out for the return."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-14d1c9206c934621",
+      "factId": "restoration-14d1c9206c934621",
+      "reference": "Ezra 2:43-54",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR02.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list of temple servants follows the gatekeepers.",
+      "type": "multiple_choice",
+      "question": "How does the list describe the people named after the gatekeepers?",
+      "options": [
+        "Provincial governors",
+        "Royal scribes",
+        "Temple musicians",
+        "Temple servants"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-14d1c9206c934621",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The prompt depends on the list’s ordering and gives little meaningful context for identifying temple servants.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt depends on the list’s ordering and gives little meaningful context for identifying temple servants."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-5d2518abed8ffa31",
+      "factId": "restoration-5d2518abed8ffa31",
+      "reference": "Ezra 2:68-69",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR02.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The household heads gave willingly according to their ability.",
+      "type": "multiple_choice",
+      "question": "How did some household heads decide the amount of their offerings?",
+      "options": [
+        "By their place in the travel order",
+        "By the number of servants",
+        "By the length of their journey",
+        "According to their ability"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-5d2518abed8ffa31",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The distractors rely on unrelated travel details and do not offer plausible ways of determining an offering.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The distractors rely on unrelated travel details and do not offer plausible ways of determining an offering."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-fd9ca513694e3a23",
+      "factId": "restoration-fd9ca513694e3a23",
+      "reference": "Ezra 3:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The offerings began before the temple foundation was laid.",
+      "type": "multiple_choice",
+      "question": "What had not yet been laid when the offerings began?",
+      "options": [
+        "The temple foundation",
+        "The altar's base",
+        "The first month's calendar",
+        "The city gate foundations"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-fd9ca513694e3a23",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The calendar distractor is unrelated to what had been laid; the answer is too easily isolated.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The calendar distractor is unrelated to what had been laid; the answer is too easily isolated."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-5a3e0f95348e0b9b",
+      "factId": "restoration-5a3e0f95348e0b9b",
+      "reference": "Ezra 3:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They praised the LORD's goodness and enduring loving kindness toward Israel.",
+      "type": "multiple_choice",
+      "question": "What enduring quality of the LORD did the singers praise?",
+      "options": [
+        "His royal ancestry",
+        "His hidden dwelling",
+        "His loving kindness",
+        "His earthly riches"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-5a3e0f95348e0b9b",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The options about royal ancestry and earthly riches are implausible descriptions of the LORD here.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The options about royal ancestry and earthly riches are implausible descriptions of the LORD here."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-191ae4bd90dc2776",
+      "factId": "restoration-191ae4bd90dc2776",
+      "reference": "Ezra 3:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR03.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The sound of joy and weeping mingled together.",
+      "type": "multiple_choice",
+      "question": "What could the people not distinguish amid the noise?",
+      "options": [
+        "The trumpets from the cymbals",
+        "The returning families from the residents",
+        "The joyful shouting from the weeping",
+        "The priests from the Levites"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-191ae4bd90dc2776",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Only the first option contrasts two sounds; the other choices concern people.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Only the first option contrasts two sounds; the other choices concern people."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-9f12f3a726108746",
+      "factId": "restoration-9f12f3a726108746",
+      "reference": "Ezra 4:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people troubled the builders and hired counselors against them.",
+      "type": "multiple_choice",
+      "question": "How did the people of the land try to frustrate the building work?",
+      "options": [
+        "They supplied timber without charge",
+        "They appointed new priests",
+        "They discouraged the builders and hired counselors",
+        "They withdrew all written accusations"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-9f12f3a726108746",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives describe obvious assistance or withdrawal rather than plausible attempts to frustrate the work.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives describe obvious assistance or withdrawal rather than plausible attempts to frustrate the work."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-cb52bcefd884fcf0",
+      "factId": "restoration-cb52bcefd884fcf0",
+      "reference": "Ezra 4:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR04.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The reply described past revolts and mighty kings who received tribute.",
+      "type": "multiple_choice",
+      "question": "What did the search reveal about Jerusalem?",
+      "options": [
+        "It had been founded by Persian scribes",
+        "It had no history before Cyrus",
+        "It had a history of rebellion and powerful kings",
+        "It had never paid tribute to anyone"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-cb52bcefd884fcf0",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The distractors are implausible or absolute claims that give away the historical account.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The distractors are implausible or absolute claims that give away the historical account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-848ea55de5588840",
+      "factId": "restoration-848ea55de5588840",
+      "reference": "Ezra 5:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR05.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Haggai and Zechariah prophesied in the name of Israel's God.",
+      "type": "multiple_choice",
+      "question": "Which prophets spoke to the Jews in Judah and Jerusalem?",
+      "options": [
+        "Amos and Hosea",
+        "Ezra and Nehemiah",
+        "Haggai and Zechariah",
+        "Isaiah and Jeremiah"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-848ea55de5588840",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats the identification of Haggai and Zechariah as the prophets encouraging the rebuilding.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-f89bfe4786b0"
+      ]
+    },
+    "reason": "Repeats the identification of Haggai and Zechariah as the prophets encouraging the rebuilding."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-312dc7ce5a1b950f",
+      "factId": "restoration-312dc7ce5a1b950f",
+      "reference": "Ezra 5:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR05.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elders connected its destruction and the exile with their fathers' provocation.",
+      "type": "multiple_choice",
+      "question": "How did the elders explain the earlier house's destruction?",
+      "options": [
+        "The builders had abandoned it before the exile",
+        "Cyrus had ordered it removed",
+        "The temple had never been finished",
+        "Their fathers had provoked God and were handed to Nebuchadnezzar"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-312dc7ce5a1b950f",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives do not offer credible explanations of the earlier house’s destruction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives do not offer credible explanations of the earlier house’s destruction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-1294b25732026f07",
+      "factId": "restoration-1294b25732026f07",
+      "reference": "Ezra 5:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR05.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The elders named Sheshbazzar as the governor who received the vessels.",
+      "type": "fill_blank",
+      "question": "Cyrus gave the vessels to ____ when sending them back to Jerusalem.",
+      "options": [
+        "Sheshbazzar",
+        "Jeshua",
+        "Ezra",
+        "Zerubbabel"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-1294b25732026f07",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats index 5: Sheshbazzar received the returned temple vessels from Cyrus.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-c085bd0ce37a7ac2"
+      ]
+    },
+    "reason": "Repeats index 5: Sheshbazzar received the returned temple vessels from Cyrus."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-30eebe6c82df53ab",
+      "factId": "restoration-30eebe6c82df53ab",
+      "reference": "Ezra 6:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The search of the archives found the scroll at Achmetha in Media.",
+      "type": "multiple_choice",
+      "question": "Where was the scroll recording Cyrus's decree found?",
+      "options": [
+        "Jerusalem",
+        "Susa",
+        "Achmetha",
+        "Babylon"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-30eebe6c82df53ab",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats the location where the decree scroll was found.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-235f9087c030"
+      ]
+    },
+    "reason": "Repeats the location where the decree scroll was found."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-ca55f2d2af87fe48",
+      "factId": "restoration-ca55f2d2af87fe48",
+      "reference": "Ezra 6:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR06.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The completion date was the third of Adar in the sixth year of Darius.",
+      "type": "fill_blank",
+      "question": "The house was finished on the third day of ____ in Darius's sixth year.",
+      "options": [
+        "Nisan",
+        "Sivan",
+        "Tebeth",
+        "Adar"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-ca55f2d2af87fe48",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats the month when the house was finished.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-ezra-6-15-2ed58155eb"
+      ]
+    },
+    "reason": "Repeats the month when the house was finished."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-89a69f1ef4f78f66",
+      "factId": "restoration-89a69f1ef4f78f66",
+      "reference": "Ezra 7:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The letter says Ezra was sent by the king and his seven counselors.",
+      "type": "multiple_choice",
+      "question": "How many counselors accompanied the king's commission to Ezra?",
+      "options": [
+        "Twelve",
+        "Twenty",
+        "Seven",
+        "Three"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-89a69f1ef4f78f66",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The question says counselors accompanied a commission, although the text says the king and counselors sent Ezra.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question says counselors accompanied a commission, although the text says the king and counselors sent Ezra."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-e34c2eac1d90324b",
+      "factId": "restoration-e34c2eac1d90324b",
+      "reference": "Ezra 7:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR07.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ezra praised God for moving the king's heart toward the LORD's house.",
+      "type": "multiple_choice",
+      "question": "Why did Ezra bless God at the end of the chapter?",
+      "options": [
+        "God had moved the king to beautify the house",
+        "God had made Ezra king of Persia",
+        "God had ended all travel from Babylon",
+        "God had appointed new tribal boundaries"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-e34c2eac1d90324b",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives are implausible and do not test the reason for Ezra’s blessing effectively.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives are implausible and do not test the reason for Ezra’s blessing effectively."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-bb4216907797f01a",
+      "factId": "restoration-bb4216907797f01a",
+      "reference": "Ezra 8:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR08.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ezra told the priests to guard the treasures until weighing them before the leaders in the LORD's house.",
+      "type": "multiple_choice",
+      "question": "When were the entrusted treasures to be weighed again?",
+      "options": [
+        "Before the Persian king",
+        "When the temple foundation was laid",
+        "Before the leaders in Jerusalem",
+        "At the next stop on the journey"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-bb4216907797f01a",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The prompt asks when, but the keyed answer identifies the people before whom weighing occurred.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt asks when, but the keyed answer identifies the people before whom weighing occurred."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-f084495499a94a40",
+      "factId": "restoration-f084495499a94a40",
+      "reference": "Ezra 10:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZR10.htm",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people said the many cases and rainy weather required an organized process.",
+      "type": "multiple_choice",
+      "question": "Why did the assembly propose appointed times for inquiries?",
+      "options": [
+        "The matter was too large to finish in a day or two",
+        "The king was arriving the next morning",
+        "The priests had not returned",
+        "The temple vessels were missing"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-f084495499a94a40",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about missing vessels and an imminent royal visit are not plausible explanations for the proposed schedule.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about missing vessels and an imminent royal visit are not plausible explanations for the proposed schedule."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-fff179f4b792ccb1",
+      "factId": "restoration-fff179f4b792ccb1",
+      "reference": "Nehemiah 1:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH01.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah locates himself in Susa the palace.",
+      "type": "multiple_choice",
+      "question": "Where was Nehemiah when Hanani arrived?",
+      "options": [
+        "Jerusalem",
+        "Babylon",
+        "Samaria",
+        "Susa the palace"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-fff179f4b792ccb1",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats Nehemiah’s location when Hanani brought news.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-19e996dba79a"
+      ]
+    },
+    "reason": "Repeats Nehemiah’s location when Hanani brought news."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-92823fdef8bf4dee",
+      "factId": "restoration-92823fdef8bf4dee",
+      "reference": "Nehemiah 1:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH01.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The visitors said the wall was broken and the gates burned.",
+      "type": "multiple_choice",
+      "question": "What did the visitors report about Jerusalem's gates?",
+      "options": [
+        "They had been sealed with stone",
+        "They had been moved to Susa",
+        "They had been burned",
+        "They had been rebuilt"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-92823fdef8bf4dee",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The distractor about moving Jerusalem’s gates to Susa is implausible and gives away the answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The distractor about moving Jerusalem’s gates to Susa is implausible and gives away the answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-29ca2cca330f5f24",
+      "factId": "restoration-29ca2cca330f5f24",
+      "reference": "Nehemiah 1:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH01.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah recalled God's promise to gather those who returned and obeyed.",
+      "type": "multiple_choice",
+      "question": "What promise did Nehemiah recall about the scattered people returning to God?",
+      "options": [
+        "They would appoint a king in Susa",
+        "Their former debts would become tribute",
+        "God would gather them to his chosen place",
+        "They would never leave Persia"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-29ca2cca330f5f24",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about debts becoming tribute and appointing a king in Susa are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about debts becoming tribute and appointing a king in Susa are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-b5a44c251714fe8c",
+      "factId": "restoration-b5a44c251714fe8c",
+      "reference": "Nehemiah 2:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH02.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah requested leave to rebuild the city, and the king asked about his return.",
+      "type": "multiple_choice",
+      "question": "What did Nehemiah ask permission to do in Judah?",
+      "options": [
+        "Rebuild the city of his fathers' tombs",
+        "Serve as a temple singer",
+        "Collect a new royal tax",
+        "Lead the people back to Babylon"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-b5a44c251714fe8c",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives are unrelated assignments and make the requested rebuilding too easy to identify.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives are unrelated assignments and make the requested rebuilding too easy to identify."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-299849cf44ca7c90",
+      "factId": "restoration-299849cf44ca7c90",
+      "reference": "Nehemiah 2:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH02.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The timber request included the citadel gates, city wall and his own house.",
+      "type": "multiple_choice",
+      "question": "What personal building did Nehemiah include in his timber request?",
+      "options": [
+        "The house he would occupy",
+        "A house for Hanani in Susa",
+        "A new royal palace",
+        "A house for the king in Babylon"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-299849cf44ca7c90",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The question asks for a personal building but the alternatives are unrelated residences, making the answer largely self-evident.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question asks for a personal building but the alternatives are unrelated residences, making the answer largely self-evident."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-be69730c5f35a71d",
+      "factId": "restoration-be69730c5f35a71d",
+      "reference": "Nehemiah 2:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH02.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He kept the inspection quiet and went out at night with a few men.",
+      "type": "true_false",
+      "question": "Nehemiah inspected the walls at night with only a few men.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-be69730c5f35a71d",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The few companions are stated in verse 12, outside the cited verses 13–16.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The few companions are stated in verse 12, outside the cited verses 13–16."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-92e2e3b9269006a5",
+      "factId": "restoration-92e2e3b9269006a5",
+      "reference": "Nehemiah 2:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH02.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people agreed to rise and build.",
+      "type": "multiple_choice",
+      "question": "What did the people say after Nehemiah described the king's support?",
+      "options": [
+        "Let us wait for Ezra",
+        "Let us abandon the wall",
+        "Let us rise and build",
+        "Let us return to Susa"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-92e2e3b9269006a5",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives to the people’s response are implausible reversals or unrelated travel.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives to the people’s response are implausible reversals or unrelated travel."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-afd23c39e87d68f2",
+      "factId": "restoration-afd23c39e87d68f2",
+      "reference": "Nehemiah 4:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH04.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They prayed to God and set a watch because of the opposition.",
+      "type": "true_false",
+      "question": "The builders prayed and set a watch day and night.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-afd23c39e87d68f2",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-532efddb246bbebe",
+      "factId": "restoration-532efddb246bbebe",
+      "reference": "Nehemiah 4:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH04.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Judah complained of failing strength and abundant rubble.",
+      "type": "multiple_choice",
+      "question": "What was weakening the burden bearers?",
+      "options": [
+        "They had run out of cedar",
+        "They had been ordered to leave the city",
+        "Their strength was failing amid much rubble",
+        "They lacked written permission"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-532efddb246bbebe",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The answer restates that strength was failing rather than directly identifying the source of the difficulty.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer restates that strength was failing rather than directly identifying the source of the difficulty."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-57a4f10d7848d42b",
+      "factId": "restoration-57a4f10d7848d42b",
+      "reference": "Nehemiah 4:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH04.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah told them to rally where they heard the trumpet.",
+      "type": "multiple_choice",
+      "question": "How were the scattered workers to know where to gather?",
+      "options": [
+        "By the trumpet sound",
+        "By a messenger from Susa",
+        "By a change of gate guards",
+        "By the evening offering"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-57a4f10d7848d42b",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-599ce3ee944cfebf",
+      "factId": "restoration-599ce3ee944cfebf",
+      "reference": "Nehemiah 4:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH04.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Staying in Jerusalem allowed night watches and daytime work.",
+      "type": "multiple_choice",
+      "question": "Where did Nehemiah ask workers and servants to stay at night?",
+      "options": [
+        "Inside Jerusalem",
+        "At the river Ahava",
+        "In the plain of Ono",
+        "In Susa"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-599ce3ee944cfebf",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-311881879ec91fb1",
+      "factId": "restoration-311881879ec91fb1",
+      "reference": "Nehemiah 5:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH05.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah asked for the return of property and the charges taken.",
+      "type": "multiple_choice",
+      "question": "Which property did Nehemiah ask them to restore?",
+      "options": [
+        "Fields, vineyards, olive groves and houses",
+        "Only the temple vessels",
+        "Only the royal forest",
+        "The gates and wall alone"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-311881879ec91fb1",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives are unrelated property rather than plausible combinations of the property under discussion.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives are unrelated property rather than plausible combinations of the property under discussion."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-f60e3c0bb1c3be43",
+      "factId": "restoration-f60e3c0bb1c3be43",
+      "reference": "Nehemiah 6:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH06.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They repeatedly invited Nehemiah to the villages in the plain of Ono.",
+      "type": "multiple_choice",
+      "question": "Where did Sanballat and Geshem invite Nehemiah to meet?",
+      "options": [
+        "The king's forest",
+        "The valley gate",
+        "The plain of Ono",
+        "The river Ahava"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-f60e3c0bb1c3be43",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats the meeting invitation to the plain of Ono.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-nehemiah-6-2-4-143f52051b"
+      ]
+    },
+    "reason": "Repeats the meeting invitation to the plain of Ono."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-7ecf48f17a3f83df",
+      "factId": "restoration-7ecf48f17a3f83df",
+      "reference": "Nehemiah 6:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH06.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah said he could not come down and stop the work.",
+      "type": "multiple_choice",
+      "question": "How did Nehemiah explain his refusal to leave the work?",
+      "options": [
+        "He was fasting at the river",
+        "He was doing a great work that should not cease",
+        "He had to wait for the king's letter",
+        "He had not heard the invitation"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-restoration-7ecf48f17a3f83df",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives do not plausibly explain the refusal, especially not hearing the invitation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives do not plausibly explain the refusal, especially not hearing the invitation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-9a9c536f90377493",
+      "factId": "restoration-9a9c536f90377493",
+      "reference": "Nehemiah 6:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH06.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah denied the charge and said Sanballat had imagined it.",
+      "type": "multiple_choice",
+      "question": "How did Nehemiah answer the accusation in the open letter?",
+      "options": [
+        "He said it was invented",
+        "He agreed to become king",
+        "He asked to meet at Ono",
+        "He appealed to the temple singers"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-9a9c536f90377493",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives are implausible responses to an accusation and reveal the keyed answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives are implausible responses to an accusation and reveal the keyed answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-597a4d531c212a05",
+      "factId": "restoration-597a4d531c212a05",
+      "reference": "Nehemiah 6:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH06.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah recognized that Shemaiah had been hired to frighten him into wrongdoing.",
+      "type": "multiple_choice",
+      "question": "Why did Nehemiah decline Shemaiah's proposal to hide in the temple?",
+      "options": [
+        "The temple had not been built",
+        "He could not find the temple doors",
+        "He discerned the proposal was meant to make him sin",
+        "He had been ordered to return to Susa"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-597a4d531c212a05",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about an unbuilt temple or inability to find the doors are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about an unbuilt temple or inability to find the doors are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-3fb69a2252a04e2d",
+      "factId": "restoration-3fb69a2252a04e2d",
+      "reference": "Nehemiah 6:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH06.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The nations lost confidence because they perceived God had done the work.",
+      "type": "multiple_choice",
+      "question": "What did the surrounding nations perceive about the completed work?",
+      "options": [
+        "It was a gift from Susa",
+        "It would remain unfinished",
+        "It had been done by God",
+        "It had been ordered by the priests alone"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-3fb69a2252a04e2d",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives include a future claim about work already finished and do not plausibly describe the nations’ perception.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives include a future claim about work already finished and do not plausibly describe the nations’ perception."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-17c3d22c6896e834",
+      "factId": "restoration-17c3d22c6896e834",
+      "reference": "Nehemiah 7:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH07.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah ordered the gates kept shut until the sun was hot.",
+      "type": "multiple_choice",
+      "question": "When were Jerusalem's gates to be opened?",
+      "options": [
+        "At the evening offering",
+        "When the sun was hot",
+        "Before sunrise",
+        "At midnight"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-restoration-17c3d22c6896e834",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-53359f88f4136cfe",
+      "factId": "restoration-53359f88f4136cfe",
+      "reference": "Nehemiah 7:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH07.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah found the earlier genealogical register when gathering the people for listing.",
+      "type": "multiple_choice",
+      "question": "Why did Nehemiah gather the nobles and people for registration?",
+      "options": [
+        "To appoint Persian governors",
+        "To assign new tribal names",
+        "To collect a second tribute",
+        "To list them by genealogy"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-53359f88f4136cfe",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about new tribal names or a second tribute do not plausibly describe the registration.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about new tribal names or a second tribute do not plausibly describe the registration."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-04d8c8b7b13fa85f",
+      "factId": "restoration-04d8c8b7b13fa85f",
+      "reference": "Nehemiah 8:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ezra stood on a wooden pulpit made for the purpose.",
+      "type": "multiple_choice",
+      "question": "What stood under Ezra for the public reading?",
+      "options": [
+        "A wooden platform",
+        "A stone altar",
+        "The city wall",
+        "A royal carriage"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-04d8c8b7b13fa85f",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats the wooden platform made for Ezra.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-nehemiah-8-4-5-66e6e31d4c"
+      ]
+    },
+    "reason": "Repeats the wooden platform made for Ezra."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-c9b4118a69b47638",
+      "factId": "restoration-c9b4118a69b47638",
+      "reference": "Nehemiah 8:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They found the command for the seventh-month feast of booths.",
+      "type": "multiple_choice",
+      "question": "What did the leaders discover in the law on the second day?",
+      "options": [
+        "The command to dwell in booths",
+        "A command to rebuild the palace",
+        "A new tax for the temple",
+        "A list of Persian governors"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-c9b4118a69b47638",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about a palace and a new tax are unrelated to the feast instruction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about a palace and a new tax are unrelated to the feast instruction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-38a25ce983035deb",
+      "factId": "restoration-38a25ce983035deb",
+      "reference": "Nehemiah 9:33-38",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH09.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people made a written covenant sealed by their leaders.",
+      "type": "multiple_choice",
+      "question": "What did the people make in writing despite their distress?",
+      "options": [
+        "A map of Persia",
+        "A list of foreign kings",
+        "A sure covenant",
+        "A new royal tax"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-38a25ce983035deb",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about maps and a royal tax are unrelated to the covenant described.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about maps and a royal tax are unrelated to the covenant described."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-08668280c5c9c718",
+      "factId": "restoration-08668280c5c9c718",
+      "reference": "Nehemiah 12:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH12.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Levites were gathered for the dedication with singing and instruments.",
+      "type": "multiple_choice",
+      "question": "Why were the Levites brought to Jerusalem?",
+      "options": [
+        "To receive new royal titles",
+        "To inspect the king's forest",
+        "To celebrate the wall's dedication",
+        "To restart the journey from Babylon"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-08668280c5c9c718",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about the royal forest and returning from Babylon are implausible purposes for gathering the Levites.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about the royal forest and returning from Babylon are implausible purposes for gathering the Levites."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-cba016cdc4d2226a",
+      "factId": "restoration-cba016cdc4d2226a",
+      "reference": "Nehemiah 12:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH12.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They purified themselves, the people, the gates and the wall.",
+      "type": "multiple_choice",
+      "question": "What did the priests and Levites purify besides themselves?",
+      "options": [
+        "The people, gates and wall",
+        "Only the treasury vessels",
+        "The king and his court",
+        "The forest and timber"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-cba016cdc4d2226a",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats what the priests and Levites purified at the dedication.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-nehemiah-12-30-0c141cd637"
+      ]
+    },
+    "reason": "Repeats what the priests and Levites purified at the dedication."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-79f3e0f21e769d47",
+      "factId": "restoration-79f3e0f21e769d47",
+      "reference": "Nehemiah 12:43",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH12.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The women and children also rejoiced, and Jerusalem's joy was heard far away.",
+      "type": "multiple_choice",
+      "question": "Whose joy was heard far away at the dedication?",
+      "options": [
+        "Only the returning priests",
+        "The people of Jerusalem, including women and children",
+        "Only the Persian officials",
+        "Only the gatekeepers"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-restoration-79f3e0f21e769d47",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives exclude the people whose joy is explicitly described and are too easily dismissed.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives exclude the people whose joy is explicitly described and are too easily dismissed."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-0bcceaf45e5995b5",
+      "factId": "restoration-0bcceaf45e5995b5",
+      "reference": "Nehemiah 13:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH13.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Eliashib had given Tobiah a room formerly used for offerings and vessels.",
+      "type": "multiple_choice",
+      "question": "What had Eliashib prepared for Tobiah in God's house?",
+      "options": [
+        "A large room formerly used for offerings",
+        "A new gate to the city",
+        "A seat in the singers' choir",
+        "A room for the royal court"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-0bcceaf45e5995b5",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives do not plausibly identify rooms used for offerings.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives do not plausibly identify rooms used for offerings."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-4336f043660d5fe0",
+      "factId": "restoration-4336f043660d5fe0",
+      "reference": "Nehemiah 13:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH13.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The treasurers were counted faithful and tasked with distribution.",
+      "type": "multiple_choice",
+      "question": "Why were the appointed treasurers trusted with distribution?",
+      "options": [
+        "They owned the surrounding fields",
+        "They had rebuilt the gates alone",
+        "They were counted faithful",
+        "They were all Persian officials"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-4336f043660d5fe0",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about land ownership and Persian office are implausible qualifications for these treasurers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about land ownership and Persian office are implausible qualifications for these treasurers."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-0a5df7c582909fbf",
+      "factId": "restoration-0a5df7c582909fbf",
+      "reference": "Esther 1:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST01.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king gave a seven-day feast in the garden court for great and small in Susa.",
+      "type": "multiple_choice",
+      "question": "What followed the long display for those in Susa?",
+      "options": [
+        "A thirty-day journey to Media",
+        "A council in the temple court",
+        "A three-day fast in the palace",
+        "A seven-day feast in the garden court"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-0a5df7c582909fbf",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about travel, a temple council and fasting are implausible following the display.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about travel, a temple council and fasting are implausible following the display."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-3726d43889b79bd0",
+      "factId": "restoration-3726d43889b79bd0",
+      "reference": "Esther 2:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST02.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mordecai had brought up Hadassah, also called Esther.",
+      "type": "multiple_choice",
+      "question": "What other name does the account give Esther?",
+      "options": [
+        "Abigail",
+        "Miriam",
+        "Hadassah",
+        "Hannah"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-3726d43889b79bd0",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats Esther’s other name.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:old-testament.json:7f2c1cfc-28bd-4e82-a310-c563bc4f670b",
+        "legacy:old-testament.json:d8463008-464f-483d-8616-cabe5cbbf1f7",
+        "legacy:old-testament.json:09f75b17-0c7c-4024-9c8e-dc701ab62f39",
+        "legacy:old-testament.json:b00f3535-303a-493d-a9c3-ede5006c6eef",
+        "legacy:old-testament.json:96d595a9-e008-4def-b265-658091350fd4"
+      ]
+    },
+    "reason": "Repeats Esther’s other name."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-cde5f8974de3484d",
+      "factId": "restoration-cde5f8974de3484d",
+      "reference": "Esther 2:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST02.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hegai provided for Esther and moved her and her attendants to the best place.",
+      "type": "multiple_choice",
+      "question": "What did Hegai do when Esther found favor with him?",
+      "options": [
+        "Sent her back to Jerusalem",
+        "Made her keeper of the women",
+        "Asked her to write to the king",
+        "Moved her to the best place in the women's house"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-cde5f8974de3484d",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives do not plausibly describe the options open to Hegai in the women’s house.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives do not plausibly describe the options open to Hegai in the women’s house."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-5530b8fb4849a03c",
+      "factId": "restoration-5530b8fb4849a03c",
+      "reference": "Esther 2:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST02.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Esther required nothing beyond what Hegai advised.",
+      "type": "multiple_choice",
+      "question": "What did Esther ask to take when her turn came?",
+      "options": [
+        "Only what Hegai advised",
+        "Everything offered to the other women",
+        "A copy of the king's records",
+        "A gift from Mordecai"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-5530b8fb4849a03c",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about a royal letter or a gift from Mordecai are not plausible choices for the preparation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about a royal letter or a gift from Mordecai are not plausible choices for the preparation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-d62554b956e89c26",
+      "factId": "restoration-d62554b956e89c26",
+      "reference": "Esther 2:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST02.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king made a feast for his servants and princes and proclaimed a holiday.",
+      "type": "multiple_choice",
+      "question": "How did the king mark Esther's becoming queen?",
+      "options": [
+        "He ordered a new census",
+        "He moved his court to Jerusalem",
+        "He recalled every provincial governor",
+        "He held Esther's feast and proclaimed a holiday"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-d62554b956e89c26",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving the court to Jerusalem or a census are implausible celebrations.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving the court to Jerusalem or a census are implausible celebrations."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-1f9083862253d79d",
+      "factId": "restoration-1f9083862253d79d",
+      "reference": "Esther 3:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST03.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king advanced Haman and set his seat above the other princes.",
+      "type": "multiple_choice",
+      "question": "What position did the king give Haman relative to the princes?",
+      "options": [
+        "Above them",
+        "Below them",
+        "Equal to the gatekeepers",
+        "Outside the court"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-1f9083862253d79d",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The distractors compare Haman with gatekeepers or put him outside the court instead of offering parallel ranks.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The distractors compare Haman with gatekeepers or put him outside the court instead of offering parallel ranks."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-cda2edabc400fbeb",
+      "factId": "restoration-cda2edabc400fbeb",
+      "reference": "Esther 3:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST03.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The scribes wrote according to the writing and language of each people.",
+      "type": "multiple_choice",
+      "question": "How were the decrees written for the provinces?",
+      "options": [
+        "Only in Hebrew",
+        "As spoken messages without writing",
+        "In each province's writing and each people's language",
+        "Only in the court's language"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-restoration-cda2edabc400fbeb",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats index 197’s writing and language convention for royal letters, with the same learning objective.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-4aa1be57595e2905"
+      ]
+    },
+    "reason": "Repeats index 197’s writing and language convention for royal letters, with the same learning objective."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-a549370703cbfa16",
+      "factId": "restoration-a549370703cbfa16",
+      "reference": "Esther 4:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST04.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mordecai warned that she would not necessarily escape in the king's house.",
+      "type": "multiple_choice",
+      "question": "What did Mordecai warn Esther not to assume?",
+      "options": [
+        "That the king would read a letter",
+        "That the feast would be delayed",
+        "That Haman had left Susa",
+        "That the palace would protect her from the decree"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-a549370703cbfa16",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "The alternatives about a delayed feast or Haman leaving Susa do not plausibly address Mordecai’s warning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about a delayed feast or Haman leaving Susa do not plausibly address Mordecai’s warning."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-78056eebef073e73",
+      "factId": "restoration-78056eebef073e73",
+      "reference": "Esther 8:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST08.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Esther set Mordecai over the house of Haman.",
+      "type": "multiple_choice",
+      "question": "Who was placed over Haman's house?",
+      "options": [
+        "Zeresh",
+        "Hegai",
+        "Hathach",
+        "Mordecai"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-restoration-78056eebef073e73",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats Mordecai’s elevation in the same episode and overlaps index 240’s identification.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-7574f1da3b958d8e"
+      ]
+    },
+    "reason": "Repeats Mordecai’s elevation in the same episode and overlaps index 240’s identification."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-fb508686ddaa7f54",
+      "factId": "restoration-fb508686ddaa7f54",
+      "reference": "Esther 9:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST09.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account derives the name Purim from Pur, the lot.",
+      "type": "multiple_choice",
+      "question": "What name was given to the days because of the lot?",
+      "options": [
+        "Purim",
+        "Passover",
+        "Booths",
+        "Dedication"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-restoration-fb508686ddaa7f54",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats the identification of Purim.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:old-testament.json:60098fc8-9764-4268-9744-542d29e10c71",
+        "legacy:old-testament.json:b6daad3a-944e-4c05-be3c-ee5132ce9942",
+        "legacy:old-testament.json:0947cee7-fa77-437f-8147-21c205677c2c",
+        "legacy:old-testament.json:4ea461a0-241f-4c44-b597-19567325eb1b",
+        "legacy:old-testament.json:761992ac-339c-48c9-91b4-135f5177cd9d"
+      ]
+    },
+    "reason": "Repeats the identification of Purim."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-restoration-cc63e1998fe1dda8",
+      "factId": "restoration-cc63e1998fe1dda8",
+      "reference": "Esther 4:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST04.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "Return and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Esther sent Hathach to find out what had happened.",
+      "type": "multiple_choice",
+      "question": "Whom did Esther send to learn why Mordecai was mourning?",
+      "options": [
+        "Zeresh",
+        "Hathach",
+        "Hegai",
+        "Harbona"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-restoration-cc63e1998fe1dda8",
+      "reviewer": "independent-restoration-006-review",
+      "status": "rejected",
+      "reason": "Repeats quiz-ot-esther-4-5-8-3e7709e5c1: both ask whom Esther sent to learn why Mordecai was mourning.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-esther-4-5-8-3e7709e5c1"
+      ]
+    },
+    "reason": "Repeats quiz-ot-esther-4-5-8-3e7709e5c1: both ask whom Esther sent to learn why Mordecai was mourning."
+  }
+]

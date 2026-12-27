@@ -1,0 +1,34 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-esther-055-18dcf0adc66e8306",
+      "factId": "esther-055-18dcf0adc66e8306",
+      "reference": "Esther 8:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/EST08.htm",
+      "book": "Esther",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account connects Mordecai's audience with Esther's disclosure of their relationship.",
+      "type": "multiple_choice",
+      "question": "What had Esther told the king that explains Mordecai's appearance before him?",
+      "options": [
+        "What Mordecai was to her",
+        "Where Mordecai had stored the chronicles",
+        "How Mordecai had chosen Haman's seat",
+        "Why Mordecai had visited the garden"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-esther-055-18dcf0adc66e8306",
+      "reviewer": "coordinator-esther-055",
+      "status": "rejected",
+      "reason": "The answer does not identify the relationship and is too vague.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer does not identify the relationship and is too vague."
+  }
+]

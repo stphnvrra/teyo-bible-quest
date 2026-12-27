@@ -1,0 +1,102 @@
+{
+  "ot/ot-exodus-042.json": {
+    "owner": "old-testament-writer",
+    "expected": 112
+  },
+  "nt/nt-gal-eph-col-043.json": {
+    "owner": "new-testament-writer",
+    "expected": 100
+  },
+  "pairs/pairs-luke-043.json": {
+    "owner": "coordinator",
+    "expected": 61
+  },
+  "pairs/pairs-pastoral-hebrews-044.json": {
+    "owner": "match-pairs-writer",
+    "expected": 122
+  },
+  "pairs/pairs-psalms-044.json": {
+    "owner": "coordinator",
+    "expected": 67
+  },
+  "ot/ot-job-045.json": {
+    "owner": "coordinator",
+    "expected": 50
+  },
+  "pairs/pairs-numbers-046.json": {
+    "owner": "coordinator",
+    "expected": 40
+  },
+  "ot/ot-genesis-047.json": {
+    "owner": "old-testament-writer",
+    "expected": 110
+  },
+  "pairs/pairs-song-048.json": {
+    "owner": "coordinator",
+    "expected": 29
+  },
+  "nt/nt-romans-045.json": {
+    "owner": "new-testament-writer",
+    "expected": 105
+  },
+  "ot/ot-isaiah-049.json": {
+    "owner": "old-testament-writer",
+    "expected": 89
+  },
+  "pairs/pairs-acts-050.json": {
+    "owner": "match-pairs-writer",
+    "expected": 100
+  },
+  "ot/ot-judges-051.json": {
+    "owner": "old-testament-writer",
+    "expected": 58
+  },
+  "nt/nt-matthew-051.json": {
+    "owner": "new-testament-writer",
+    "expected": 92
+  },
+  "pairs/pairs-context-052.json": {
+    "owner": "old-testament-writer",
+    "expected": 60
+  },
+  "nt/nt-revelation-052.json": {
+    "owner": "new-testament-writer",
+    "expected": 59
+  },
+  "ot/ot-zephaniah-053.json": {
+    "owner": "old-testament-writer",
+    "expected": 10
+  },
+  "pairs/pairs-context-053.json": {
+    "owner": "match-pairs-writer",
+    "expected": 39
+  },
+  "nt/nt-mark-053.json": {
+    "owner": "new-testament-writer",
+    "expected": 39
+  },
+  "pairs/pairs-context-054.json": {
+    "owner": "match-pairs-writer",
+    "expected": 34
+  },
+  "ot/ot-2-chronicles-054.json": {
+    "owner": "old-testament-writer",
+    "expected": 29
+  },
+  "nt/nt-2-corinthians-054.json": {
+    "owner": "new-testament-writer",
+    "expected": 30
+  },
+  "ot/ot-esther-055.json": {
+    "owner": "old-testament-writer",
+    "expected": 15
+  },
+  "nt/nt-timothy-055.json": {
+    "owner": "new-testament-writer",
+    "expected": 25
+  },
+  "pairs/pairs-context-055.json": {
+    "owner": "match-pairs-writer",
+    "expected": 41
+  }
+}

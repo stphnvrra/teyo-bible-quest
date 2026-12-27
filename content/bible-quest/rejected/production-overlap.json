@@ -1,0 +1,52 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-ruth-4-13-17-88855fda9b",
+      "factId": "ot-quiz-ruth-4-13-17-88855fda9b",
+      "reference": "Ruth 4:13-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/RUT04.htm",
+      "book": "Ruth",
+      "testament": "old",
+      "category": "Biblical narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The women named the child Obed, who became the father of Jesse and grandfather of David.",
+      "type": "multiple_choice",
+      "question": "What name did the neighboring women give Ruth's son?",
+      "options": [
+        "Chilion",
+        "Jesse",
+        "Boaz",
+        "Obed"
+      ],
+      "correctIndex": 3
+    },
+    "reason": "The connected question bank already asks the same fact with the same answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ot-jonah-1-3-362bd32be1",
+      "factId": "ot-quiz-jonah-1-3-362bd32be1",
+      "reference": "Jonah 1:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JON01.htm",
+      "book": "Jonah",
+      "testament": "old",
+      "category": "Biblical narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jonah went down to Joppa and paid passage on a ship bound for Tarshish.",
+      "type": "multiple_choice",
+      "question": "What destination did Jonah seek when he fled from the LORD?",
+      "options": [
+        "Nineveh",
+        "Samaria",
+        "Tarshish",
+        "Joppa"
+      ],
+      "correctIndex": 2
+    },
+    "reason": "The connected question bank already asks the same fact with the same answer."
+  }
+]

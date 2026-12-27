@@ -1,0 +1,198 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-judges-051-3af2112ddd40d251",
+      "factId": "judges-051-3af2112ddd40d251",
+      "reference": "Judges 1:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG01.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Judges distinguishes Debir's earlier name, Kiriath Sepher, from Kiriath Arba, the earlier name of Hebron.",
+      "type": "fill_blank",
+      "question": "The earlier name of Debir was _____.",
+      "options": [
+        "Zephath",
+        "Luz",
+        "Kiriath Sepher",
+        "Kiriath Arba"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-judges-051-3af2112ddd40d251",
+      "reviewer": "independent-judges-051-review",
+      "status": "rejected",
+      "reason": "The parallel account already asks the former name of Debir, Kiriath Sepher.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-joshua-judges-011-24add68a8404a6b9"
+      ]
+    },
+    "reason": "The parallel account already asks the former name of Debir, Kiriath Sepher."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-judges-051-c81c9df4a04edcf8",
+      "factId": "judges-051-c81c9df4a04edcf8",
+      "reference": "Judges 3:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG03.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Eglon gathered the children of Ammon and Amalek, and the account says they possessed the city of palm trees.",
+      "type": "fill_blank",
+      "question": "Eglon gathered the children of Ammon and _____ to himself.",
+      "options": [
+        "Amalek",
+        "Edom and Moab",
+        "Benjamin and Ephraim",
+        "Sidon and Tyre"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-judges-051-c81c9df4a04edcf8",
+      "reviewer": "independent-judges-051-review",
+      "status": "rejected",
+      "reason": "The fill-in asks for an isolated name and the other choices are pairs of unrelated peoples, making the answer conspicuous from the sentence structure.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The fill-in asks for an isolated name and the other choices are pairs of unrelated peoples, making the answer conspicuous from the sentence structure."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-judges-051-2dd5a2512c00e08c",
+      "factId": "judges-051-2dd5a2512c00e08c",
+      "reference": "Judges 4:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG04.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The narrator calls Deborah a prophetess and describes Israelites coming to her for judgment.",
+      "type": "fill_blank",
+      "question": "Alongside judging Israel, Deborah is called a _____.",
+      "options": [
+        "priestess",
+        "queen",
+        "scribe",
+        "prophetess"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-judges-051-2dd5a2512c00e08c",
+      "reviewer": "independent-judges-051-review",
+      "status": "rejected",
+      "reason": "The title prophetess is stated in Judges 4:4, outside the cited 4:5-6. The cited verses describe Deborah’s judging and her call to Barak.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The title prophetess is stated in Judges 4:4, outside the cited 4:5-6. The cited verses describe Deborah’s judging and her call to Barak."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-judges-051-646116d63e1e0022",
+      "factId": "judges-051-646116d63e1e0022",
+      "reference": "Judges 5:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG05.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song begins by blessing the LORD because leaders led and the people offered themselves willingly.",
+      "type": "multiple_choice",
+      "question": "In Deborah and Barak's song, whom does the opening praise alongside the LORD's blessing?",
+      "options": [
+        "The willing people and their leaders",
+        "The merchants of Sidon",
+        "The elders of Moab",
+        "The kings of Canaan"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-judges-051-646116d63e1e0022",
+      "reviewer": "independent-judges-051-review",
+      "status": "rejected",
+      "reason": "The song blesses the LORD because leaders led and people offered themselves willingly. The question implies they were also blessed or praised, and the same participation is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-judges-dbcdff58553195"
+      ]
+    },
+    "reason": "The song blesses the LORD because leaders led and people offered themselves willingly. The question implies they were also blessed or praised, and the same participation is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-judges-051-e699529dcbdb34a5",
+      "factId": "judges-051-e699529dcbdb34a5",
+      "reference": "Judges 9:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG09.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The narrator links the hostility to the violence against Jerubbaal's sons and the part Abimelech and Shechem played in it.",
+      "type": "true_false",
+      "question": "The narrator presents the hostility between Abimelech and Shechem as a dispute over grazing land.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-judges-051-e699529dcbdb34a5",
+      "reviewer": "independent-judges-051-review",
+      "status": "rejected",
+      "reason": "The invented grazing-land contrast gives little insight into the passage. A useful question would address the stated reason for the hostility, the violence against Jerubbaal’s sons.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The invented grazing-land contrast gives little insight into the passage. A useful question would address the stated reason for the hostility, the violence against Jerubbaal’s sons."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-judges-051-3fc608c6e30b508e",
+      "factId": "judges-051-3fc608c6e30b508e",
+      "reference": "Judges 14:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JDG14.htm",
+      "book": "Judges",
+      "testament": "old",
+      "category": "History",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account says Samson made a feast there, as young men were accustomed to do, and thirty companions were brought to him.",
+      "type": "multiple_choice",
+      "question": "What did Samson hold at the woman's home according to the custom mentioned in the account?",
+      "options": [
+        "A dedication of a field",
+        "A feast",
+        "A harvest auction",
+        "A court hearing"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-judges-051-3fc608c6e30b508e",
+      "reviewer": "independent-judges-051-review",
+      "status": "rejected",
+      "reason": "The question locates the feast in the woman’s home, which the passage does not specify. It says Samson made a feast there.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question locates the feast in the woman’s home, which the passage does not specify. It says Samson made a feast there."
+  }
+]

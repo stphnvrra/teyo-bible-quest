@@ -1,0 +1,31 @@
+[
+  {
+    "item": {
+      "id": "pair-ruth-esther-019-da2185e2889b74b4",
+      "factId": "ruth-esther-019-da2185e2889b74b4",
+      "reference": "Ruth 3:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/RUT03.htm",
+      "book": "Ruth",
+      "testament": "old",
+      "category": "Ruth and family loyalty",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Boaz mentions both poor and rich young men when explaining his praise.",
+      "kind": "pair",
+      "left": "Why Boaz praised Ruth's later kindness",
+      "right": "She had not followed younger men"
+    },
+    "review": {
+      "id": "pair-ruth-esther-019-da2185e2889b74b4",
+      "reviewer": "coordinator-ruth-esther-019-review",
+      "status": "rejected",
+      "reason": "Repeats the existing comparison of Ruth’s later kindness with the first.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-judges-2e5ef3a3a0a70c",
+        "pair-judges-b894c58e314ce0"
+      ]
+    },
+    "reason": "Repeats the existing comparison of Ruth’s later kindness with the first."
+  }
+]

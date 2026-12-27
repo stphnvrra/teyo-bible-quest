@@ -1,0 +1,130 @@
+[
+  {
+    "item": {
+      "id": "pair-zechariah-024-564dd1039a3a6569",
+      "factId": "zechariah-024-564dd1039a3a6569",
+      "reference": "Zechariah 10:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC10.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage lists the cornerstone, tent peg and other images as coming from him.",
+      "kind": "pair",
+      "left": "The cornerstone in the promise about Judah",
+      "right": "Named alongside the tent peg"
+    },
+    "review": {
+      "id": "pair-zechariah-024-564dd1039a3a6569",
+      "reviewer": "independent-zechariah-024-review",
+      "status": "rejected",
+      "reason": "The pairing merely lists two neighboring images without identifying their significance or the source of the promise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The pairing merely lists two neighboring images without identifying their significance or the source of the promise."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-024-907210b376557e02",
+      "factId": "zechariah-024-907210b376557e02",
+      "reference": "Zechariah 10:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC10.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage describes the children's joy and hearts glad in the LORD.",
+      "kind": "pair",
+      "left": "Ephraim's children in the promise",
+      "right": "See and rejoice"
+    },
+    "review": {
+      "id": "pair-zechariah-024-907210b376557e02",
+      "reviewer": "independent-zechariah-024-review",
+      "status": "rejected",
+      "reason": "The prompt leaves what Ephraim’s children see unstated, and the answer only repeats their general joy.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt leaves what Ephraim’s children see unstated, and the answer only repeats their general joy."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-024-101dbae8e5872af3",
+      "factId": "zechariah-024-101dbae8e5872af3",
+      "reference": "Zechariah 10:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC10.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle closes with the LORD strengthening his people in himself.",
+      "kind": "pair",
+      "left": "Walking in the LORD's name",
+      "right": "Follows the promise of strengthening"
+    },
+    "review": {
+      "id": "pair-zechariah-024-101dbae8e5872af3",
+      "reviewer": "independent-zechariah-024-review",
+      "status": "rejected",
+      "reason": "The answer gives a vague sequence rather than the substance of the promise or a clear relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer gives a vague sequence rather than the substance of the promise or a clear relationship."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-024-bd297a1d8581c2a4",
+      "factId": "zechariah-024-bd297a1d8581c2a4",
+      "reference": "Zechariah 12:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC12.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle describes the nations gathering against Jerusalem.",
+      "kind": "pair",
+      "left": "Jerusalem as a burdensome stone",
+      "right": "A burden to the surrounding peoples"
+    },
+    "review": {
+      "id": "pair-zechariah-024-bd297a1d8581c2a4",
+      "reviewer": "independent-zechariah-024-review",
+      "status": "rejected",
+      "reason": "The answer restates the description of Jerusalem as a burden without testing the consequence or meaning of the image.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer restates the description of Jerusalem as a burden without testing the consequence or meaning of the image."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-024-2b030aa7c69e4fc2",
+      "factId": "zechariah-024-2b030aa7c69e4fc2",
+      "reference": "Zechariah 13:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC13.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise names the house of David and Jerusalem's inhabitants.",
+      "kind": "pair",
+      "left": "The fountain opened to David's house",
+      "right": "For sin and uncleanness"
+    },
+    "review": {
+      "id": "pair-zechariah-024-2b030aa7c69e4fc2",
+      "reviewer": "independent-zechariah-024-review",
+      "status": "rejected",
+      "reason": "The existing pair already identifies the fountain opened for David’s house as for sin and uncleanness.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-d69bd458c03d7a"
+      ]
+    },
+    "reason": "The existing pair already identifies the fountain opened for David’s house as for sin and uncleanness."
+  }
+]

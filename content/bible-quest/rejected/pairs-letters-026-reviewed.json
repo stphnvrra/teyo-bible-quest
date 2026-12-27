@@ -1,0 +1,58 @@
+[
+  {
+    "item": {
+      "id": "pair-letters-026-c0161454855a2881",
+      "factId": "letters-026-c0161454855a2881",
+      "reference": "James 5:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS05.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "James also describes garments eaten by moths in his warning to the rich.",
+      "kind": "pair",
+      "left": "The corrosion of stored wealth",
+      "right": "A testimony against its owners"
+    },
+    "review": {
+      "id": "pair-letters-026-c0161454855a2881",
+      "reviewer": "coordinator-letters-026-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about corrosion being testimony against the rich.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-004-e08aea106798"
+      ]
+    },
+    "reason": "Repeats the existing question about corrosion being testimony against the rich."
+  },
+  {
+    "item": {
+      "id": "pair-letters-026-4a7a244945a3a1d1",
+      "factId": "letters-026-4a7a244945a3a1d1",
+      "reference": "2 Thessalonians 3:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH03.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "New Testament letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts their example with walking in rebellion.",
+      "kind": "pair",
+      "left": "The conduct Paul asks the community to imitate",
+      "right": "His team's orderly behavior among them"
+    },
+    "review": {
+      "id": "pair-letters-026-4a7a244945a3a1d1",
+      "reviewer": "coordinator-letters-026-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about Paul and his coworkers not burdening the community.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-2th-4f30de90b3af"
+      ]
+    },
+    "reason": "Repeats the existing question about Paul and his coworkers not burdening the community."
+  }
+]

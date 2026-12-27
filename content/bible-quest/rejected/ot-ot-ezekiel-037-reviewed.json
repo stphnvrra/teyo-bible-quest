@@ -1,0 +1,143 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ezekiel-037-cb03f465eaefbef3",
+      "factId": "ezekiel-037-cb03f465eaefbef3",
+      "reference": "Ezekiel 17:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK17.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Ezekiel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The vine bent toward the second eagle for water even though it had been planted in good soil beside many waters.",
+      "type": "multiple_choice",
+      "question": "Why did the vine turn toward the second eagle in the riddle?",
+      "options": [
+        "It had lost all its branches",
+        "It sought water from him",
+        "It had been planted in dry ground",
+        "It was trying to shelter the first eagle"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ezekiel-037-cb03f465eaefbef3",
+      "reviewer": "coordinator-ezekiel-037",
+      "status": "rejected",
+      "reason": "Repeats the vine’s turn toward the second eagle already tested in the pair bank.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-6dee69b3dd4b",
+        "pair-prophets-5f665ff4d8834c"
+      ]
+    },
+    "reason": "Repeats the vine’s turn toward the second eagle already tested in the pair bank."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ezekiel-037-3796f8635f8d8e75",
+      "factId": "ezekiel-037-3796f8635f8d8e75",
+      "reference": "Ezekiel 35:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK35.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Ezekiel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mount Seir claimed the two nations and lands for itself, but the oracle says the LORD was there and had heard the hostile claim.",
+      "type": "multiple_choice",
+      "question": "What assumption about the two lands is challenged in the oracle against Mount Seir?",
+      "options": [
+        "That the land could produce crops again",
+        "That they would belong to Mount Seir despite the LORD's presence",
+        "That they had once belonged to Egypt",
+        "That the exiles would never return from Babylon"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ezekiel-037-3796f8635f8d8e75",
+      "reviewer": "coordinator-ezekiel-037",
+      "status": "rejected",
+      "reason": "Repeats the existing pair about Mount Seir’s claim to the lands.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-78829c710eaf35"
+      ]
+    },
+    "reason": "Repeats the existing pair about Mount Seir’s claim to the lands."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ezekiel-037-16d22669da7b3107",
+      "factId": "ezekiel-037-16d22669da7b3107",
+      "reference": "Ezekiel 7:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK07.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Ezekiel",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle places the fruitless search for peace beside the loss of priestly law and elders' counsel.",
+      "type": "multiple_choice",
+      "question": "What would people find when they sought peace in the announced disaster?",
+      "options": [
+        "The king would promise an immediate return",
+        "The priests would restore the land",
+        "There would be none",
+        "The elders would settle the matter"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ezekiel-037-16d22669da7b3107",
+      "reviewer": "coordinator-ezekiel-037",
+      "status": "rejected",
+      "reason": "Repeats the existing failed search for counsel and peace in the judgment oracle.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-f21e600f2ebf17"
+      ]
+    },
+    "reason": "Repeats the existing failed search for counsel and peace in the judgment oracle."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-ezekiel-037-3fc27ab2cc99e03c",
+      "factId": "ezekiel-037-3fc27ab2cc99e03c",
+      "reference": "Ezekiel 47:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK47.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Ezekiel",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The vision says living creatures would live wherever the river came, with many fish because the waters were healed.",
+      "type": "multiple_choice",
+      "question": "What happened wherever the temple river flowed in the vision?",
+      "options": [
+        "The river became too shallow to carry life",
+        "Living creatures flourished and the waters were healed",
+        "The stream stopped at the boundary of the land",
+        "The fish left the sea for the mountains"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ezekiel-037-3fc27ab2cc99e03c",
+      "reviewer": "coordinator-ezekiel-037",
+      "status": "rejected",
+      "reason": "Repeats the existing pair on the waters becoming healthy.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-871467001e394e"
+      ]
+    },
+    "reason": "Repeats the existing pair on the waters becoming healthy."
+  }
+]

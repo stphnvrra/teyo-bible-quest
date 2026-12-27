@@ -1,21 +1,35 @@
 import { matchingDifficulty } from '@/lib/game/levels';
 import { randomUUID } from 'node:crypto';
-import { unstable_cache } from 'next/cache';
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
 import { createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { findAttempt, resumeAttempt, startAttempt, gameError, shuffle } from '@/lib/game/server';
+import { sampleOffsets, uniqueMatchingPairs } from '@/lib/game/matching-bank';
 
 const schema = z.object({ pairCount: z.number().int().min(3).max(10).default(6), topic: z.string().max(100).optional(), level: z.number().int().min(1).max(5).default(1) });
 
-const getMatchingBank = unstable_cache(async (topic: string) => {
+async function sampleBank(topic: string | undefined, difficulty?: string) {
   const admin = createAdminSupabaseClient();
-  let query = admin.from('questions').select('match_pairs,difficulty').eq('type', 'match_pairs').eq('review_status', 'approved');
-  if (topic) query = query.eq('topic', topic);
-  const { data, error } = await query.order('id').limit(1000);
+  const base = () => {
+    let query = admin.from('questions').select('match_pairs').eq('type', 'match_pairs').eq('review_status', 'approved');
+    if (topic) query = query.eq('topic', topic);
+    if (difficulty) query = query.eq('difficulty', difficulty);
+    return query;
+  };
+  let countQuery = admin.from('questions').select('id', { count: 'exact', head: true }).eq('type', 'match_pairs').eq('review_status', 'approved');
+  if (topic) countQuery = countQuery.eq('topic', topic);
+  if (difficulty) countQuery = countQuery.eq('difficulty', difficulty);
+  const { count, error } = await countQuery;
   if (error) throw new Error(error.message);
-  return data ?? [];
-}, ['approved-matching-bank-v2'], { revalidate: 300, tags: ['questions'] });
+  if (!count) return [];
+  const size = 16;
+  const windows = await Promise.all(sampleOffsets(count, size, 3).map(async offset => {
+    const result = await base().order('id').range(offset, Math.min(offset + size - 1, count - 1));
+    if (result.error) throw new Error(result.error.message);
+    return result.data ?? [];
+  }));
+  return windows.flat();
+}
 
 export async function POST(request: NextRequest) {
   try {
@@ -26,24 +40,11 @@ export async function POST(request: NextRequest) {
     if (existing) return NextResponse.json({ success: true, data: await resumeAttempt(user.id, existing) });
     const { topic } = parsed.data;
     const pairCount = 6;
-    const data = await getMatchingBank(topic ?? '');
-    const pairs: { left: string; right: string }[] = [];
-    const leftSeen = new Set<string>(), rightSeen = new Set<string>();
     const preferred = matchingDifficulty(parsed.data.level);
-    const rows = shuffle(data ?? []).sort((a, b) => Number(b.difficulty === preferred) - Number(a.difficulty === preferred));
-    for (const row of rows) {
-      if (!Array.isArray(row.match_pairs)) continue;
-      for (const item of shuffle(row.match_pairs)) {
-        if (!item || typeof item !== 'object' || Array.isArray(item)) continue;
-        const { left, right } = item;
-        if (typeof left !== 'string' || typeof right !== 'string' || !left.trim() || !right.trim()) continue;
-        if (leftSeen.has(left.trim()) || rightSeen.has(right.trim())) continue;
-        leftSeen.add(left.trim()); rightSeen.add(right.trim());
-        pairs.push({ left, right });
-      }
-    }
+    let pairs = uniqueMatchingPairs(await sampleBank(topic, preferred), pairCount, shuffle);
+    if (pairs.length < pairCount) pairs = uniqueMatchingPairs(await sampleBank(topic), pairCount, shuffle);
     if (pairs.length < pairCount) return NextResponse.json({ success: false, error: { code: 'INSUFFICIENT_PAIRS', message: 'Not enough pairs for this selection.' } }, { status: 404 });
-    const payload = pairs.slice(0, pairCount).map(p => ({ ...p, leftId: randomUUID(), rightId: randomUUID() }));
+    const payload = pairs.map(p => ({ ...p, leftId: randomUUID(), rightId: randomUUID() }));
     const started = await startAttempt(user.id, { kind: 'matching', level: parsed.data.level, payload });
     return NextResponse.json({ success: true, data: started });
   } catch (error) { return gameError(error); }

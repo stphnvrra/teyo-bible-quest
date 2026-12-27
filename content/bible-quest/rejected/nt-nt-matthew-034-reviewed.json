@@ -1,0 +1,103 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-034-9d66a7f3de839919",
+      "factId": "matt-034-9d66a7f3de839919",
+      "reference": "Matthew 21:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT21.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The second son said he would go but did not, in contrast with the first son's changed mind and action.",
+      "type": "true_false",
+      "question": "The second son said he would go to the vineyard but did not go.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-034-9d66a7f3de839919",
+      "reviewer": "coordinator-matthew-034",
+      "status": "rejected",
+      "reason": "Repeats the complementary response in the existing two-sons relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-matthew-21-28-32-ac1e68dc74"
+      ]
+    },
+    "reason": "Repeats the complementary response in the existing two-sons relationship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-034-58ef4e4d6c03872d",
+      "factId": "matt-034-58ef4e4d6c03872d",
+      "reference": "Matthew 22:40",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT22.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus connects the whole law and prophets to loving God and loving one's neighbor.",
+      "type": "multiple_choice",
+      "question": "On what did Jesus say the whole law and prophets depend?",
+      "options": [
+        "The two commandments to love God and neighbor",
+        "The question about paying taxes",
+        "The marriage custom in the Sadducees' example",
+        "The wedding invitation"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-matt-034-58ef4e4d6c03872d",
+      "reviewer": "coordinator-matthew-034",
+      "status": "rejected",
+      "reason": "The existing greatest-commandment item already identifies both commands in the same exchange.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-matthew-22-34-40-1509ffc6af"
+      ]
+    },
+    "reason": "The existing greatest-commandment item already identifies both commands in the same exchange."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-matt-034-00501676349dc3f9",
+      "factId": "matt-034-00501676349dc3f9",
+      "reference": "Matthew 23:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT23.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Matthew",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus tells the listeners to observe what they teach but warns against imitating their works because they say and do not do.",
+      "type": "true_false",
+      "question": "Jesus told the crowd to imitate the works of the scribes and Pharisees because they practiced what they taught.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-matt-034-00501676349dc3f9",
+      "reviewer": "coordinator-matthew-034",
+      "status": "rejected",
+      "reason": "A simple reversal of the existing contrast between teaching and conduct adds little.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-3c49c896b48c6beb"
+      ]
+    },
+    "reason": "A simple reversal of the existing contrast between teaching and conduct adds little."
+  }
+]

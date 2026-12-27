@@ -3,6 +3,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createServerSupabaseClient, createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
 import { validatePassword, isValidUsername, isValidEmail } from '@/lib/utils';
+import { isValidProfileImageDataUrl } from '@/lib/profile-avatar';
 
 // Registration schema (username + password + optional compressed avatar)
 const registerSchema = z.object({
@@ -14,8 +15,7 @@ const registerSchema = z.object({
   confirmPassword: z.string(),
   avatarUrl: z
     .string()
-    .max(1_400_000, 'Profile photo must be under 1 MB')
-    .refine((val) => val.startsWith('data:image/'), 'Invalid image format')
+    .refine(isValidProfileImageDataUrl, 'Profile photo must be a JPEG, PNG or WebP under 1 MB')
     .optional()
     .nullable(),
 }).refine((data) => data.password === data.confirmPassword, {

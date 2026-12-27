@@ -1,0 +1,2742 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-48b6da74ff22ed79",
+      "factId": "chronicles-007-48b6da74ff22ed79",
+      "reference": "2 Chronicles 11:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH11.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "People from the tribes came to Jerusalem to sacrifice and strengthen Judah.",
+      "type": "multiple_choice",
+      "question": "What did those who set their hearts to seek the LORD do?",
+      "options": [
+        "Go to Samaria to appoint priests",
+        "Return to their pasture lands",
+        "Come to Jerusalem to sacrifice",
+        "Remain in Egypt to study"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-48b6da74ff22ed79",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about studying in Egypt and appointing priests in Samaria are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about studying in Egypt and appointing priests in Samaria are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-9cf5ee546147f4d5",
+      "factId": "chronicles-007-9cf5ee546147f4d5",
+      "reference": "2 Chronicles 11:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH11.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He dispersed sons to fortified cities and provided them food.",
+      "type": "multiple_choice",
+      "question": "How did Rehoboam distribute some of his sons?",
+      "options": [
+        "Among the cities of Egypt",
+        "At the northern high places",
+        "In the royal forest",
+        "Among fortified cities of Judah and Benjamin"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-9cf5ee546147f4d5",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives offer unrelated places and make the distribution too easy to identify.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives offer unrelated places and make the distribution too easy to identify."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-4e7718321e3cde04",
+      "factId": "chronicles-007-4e7718321e3cde04",
+      "reference": "2 Chronicles 12:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH12.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says he did not set his heart to seek the LORD.",
+      "type": "true_false",
+      "question": "Rehoboam's evil conduct is explained by his refusal to build fortified cities.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-4e7718321e3cde04",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The false premise about refusing to build cities is unrelated to the stated reason for evil.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The false premise about refusing to build cities is unrelated to the stated reason for evil."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-f9c68d6015b418a0",
+      "factId": "chronicles-007-f9c68d6015b418a0",
+      "reference": "2 Chronicles 13:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH13.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He described the priests' care of the gold lampstand and its lamps.",
+      "type": "multiple_choice",
+      "question": "What did Abijah say the priests cared for each evening?",
+      "options": [
+        "The city gate lamps",
+        "The royal treasury lamps",
+        "The gold lampstand and its lamps",
+        "The ark's carrying poles"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-f9c68d6015b418a0",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about city and treasury lamps are implausible in this temple context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about city and treasury lamps are implausible in this temple context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-f80d757d25cb9456",
+      "factId": "chronicles-007-f80d757d25cb9456",
+      "reference": "2 Chronicles 13:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH13.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people cried to the LORD and the priests sounded the trumpets.",
+      "type": "multiple_choice",
+      "question": "What did Judah do when it saw danger before and behind?",
+      "options": [
+        "Sent a letter to Jerusalem",
+        "Waited for the next morning",
+        "Returned to the mountain alone",
+        "Cried to the LORD while priests sounded trumpets"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-f80d757d25cb9456",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives are unrelated responses rather than plausible reactions to the reported danger.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives are unrelated responses rather than plausible reactions to the reported danger."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-249b778a33cdcfa2",
+      "factId": "chronicles-007-249b778a33cdcfa2",
+      "reference": "2 Chronicles 14:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH14.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Asa said the LORD had given them rest on every side.",
+      "type": "multiple_choice",
+      "question": "Why did Asa propose building walls around the cities during those years?",
+      "options": [
+        "The cities had been moved from Egypt",
+        "The land was at rest and still available for building",
+        "The temple had just been completed",
+        "The king of Israel had invited him"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-249b778a33cdcfa2",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about cities moved from Egypt and an invitation do not plausibly explain the building.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about cities moved from Egypt and an invitation do not plausibly explain the building."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-51c328189d0ecc48",
+      "factId": "chronicles-007-51c328189d0ecc48",
+      "reference": "2 Chronicles 14:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH14.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Asa prayed that they relied on the LORD and came in his name.",
+      "type": "multiple_choice",
+      "question": "On whom did Asa say Judah relied for help?",
+      "options": [
+        "The surrounding cities",
+        "The LORD",
+        "The king of Syria",
+        "The governors of Egypt"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-51c328189d0ecc48",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about surrounding cities and governors do not plausibly answer whom Asa addressed.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about surrounding cities and governors do not plausibly answer whom Asa addressed."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-05eb4a20012cd67b",
+      "factId": "chronicles-007-05eb4a20012cd67b",
+      "reference": "2 Chronicles 15:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH15.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Azariah said God was found when they turned to him.",
+      "type": "multiple_choice",
+      "question": "What happened when the people sought the LORD in distress?",
+      "options": [
+        "They waited for a royal decree",
+        "They found him",
+        "They appointed a captain for Persia",
+        "They moved the temple to Samaria"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-05eb4a20012cd67b",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving the temple or appointing a captain are implausible, and the question repeats its premise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving the temple or appointing a captain are implausible, and the question repeats its premise."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-89be28a684eaa7ed",
+      "factId": "chronicles-007-89be28a684eaa7ed",
+      "reference": "2 Chronicles 15:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH15.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He brought what his father and he had dedicated.",
+      "type": "multiple_choice",
+      "question": "What did Asa bring into God's house?",
+      "options": [
+        "Scrolls of the king's laws",
+        "All the city gate keys",
+        "Dedicated silver, gold and vessels",
+        "The royal forest's timber"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-89be28a684eaa7ed",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about city keys and royal forest timber are unrelated to dedicated temple gifts.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about city keys and royal forest timber are unrelated to dedicated temple gifts."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-4ff0fb40ef168226",
+      "factId": "chronicles-007-4ff0fb40ef168226",
+      "reference": "2 Chronicles 16:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH16.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account says he sought the physicians and did not seek the LORD.",
+      "type": "multiple_choice",
+      "question": "Whom did Asa seek during his severe illness according to the account?",
+      "options": [
+        "The physicians",
+        "The prophets",
+        "The king of Syria",
+        "The temple singers"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-4ff0fb40ef168226",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about prophets and the king of Syria do not fit the account of treatment for illness.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about prophets and the king of Syria do not fit the account of treatment for illness."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-dda7eeb62d3a3866",
+      "factId": "chronicles-007-dda7eeb62d3a3866",
+      "reference": "2 Chronicles 19:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH19.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehu recognized the king's removal of Asheroth and desire to seek God.",
+      "type": "multiple_choice",
+      "question": "What good did Jehu acknowledge in Jehoshaphat?",
+      "options": [
+        "He had appointed foreign priests",
+        "He had removed Asheroth and sought God",
+        "He had restored every high place",
+        "He had moved the temple to Samaria"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-dda7eeb62d3a3866",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving the temple to Samaria and appointing foreign priests are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving the temple to Samaria and appointing foreign priests are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-480e7f74073d8c49",
+      "factId": "chronicles-007-480e7f74073d8c49",
+      "reference": "2 Chronicles 19:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH19.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "He reminded the judges that they judged for the LORD, who shows no partiality.",
+      "type": "multiple_choice",
+      "question": "For whom did Jehoshaphat say the judges were judging?",
+      "options": [
+        "For the wealthy",
+        "For the foreign governors",
+        "For the LORD",
+        "For the king alone"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-480e7f74073d8c49",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about the wealthy and foreign governors do not plausibly fit the judgment instruction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about the wealthy and foreign governors do not plausibly fit the judgment instruction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-dd262a3c4b4208b2",
+      "factId": "chronicles-007-dd262a3c4b4208b2",
+      "reference": "2 Chronicles 20:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH20.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prayer calls God ruler over all kingdoms of the nations.",
+      "type": "multiple_choice",
+      "question": "What did Jehoshaphat affirm about God's rule?",
+      "options": [
+        "He rules through the Persian king",
+        "He gave every kingdom to Ahab",
+        "He rules over all kingdoms of the nations",
+        "He rules only over Judah"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-dd262a3c4b4208b2",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives are implausible descriptions of God’s rule in this prayer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives are implausible descriptions of God’s rule in this prayer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-0d190830958d4800",
+      "factId": "chronicles-007-0d190830958d4800",
+      "reference": "2 Chronicles 20:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH20.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prayer recalls standing before the house and crying to God in affliction.",
+      "type": "multiple_choice",
+      "question": "What response did Jehoshaphat recall for trouble at the sanctuary?",
+      "options": [
+        "Send the king a gift",
+        "Move the sanctuary east",
+        "Ask the priests to leave",
+        "Cry to God and ask him to hear and save"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-0d190830958d4800",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving the sanctuary or sending a gift do not fit the prayer context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving the sanctuary or sending a gift do not fit the prayer context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-5ecf179b488b8fc7",
+      "factId": "chronicles-007-5ecf179b488b8fc7",
+      "reference": "2 Chronicles 20:30-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH20.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account notes that the high places remained and the people had not set their hearts on God.",
+      "type": "multiple_choice",
+      "question": "What remained despite Jehoshaphat's generally right conduct?",
+      "options": [
+        "The priests had left for Egypt",
+        "The high places were not removed",
+        "The temple was unfinished",
+        "The king lived outside Jerusalem"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-5ecf179b488b8fc7",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about priests in Egypt and an unfinished temple are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about priests in Egypt and an unfinished temple are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-07d9a9757cfa3f5a",
+      "factId": "chronicles-007-07d9a9757cfa3f5a",
+      "reference": "2 Chronicles 20:35-37",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH20.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The ships were wrecked and could not go to Tarshish.",
+      "type": "true_false",
+      "question": "The ships made with Ahaziah reached Tarshish safely.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-07d9a9757cfa3f5a",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Repeats the outcome of Jehoshaphat’s ships with Ahaziah.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-292bf8d4c16517"
+      ]
+    },
+    "reason": "Repeats the outcome of Jehoshaphat’s ships with Ahaziah."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-a06564d6e24f675f",
+      "factId": "chronicles-007-a06564d6e24f675f",
+      "reference": "2 Chronicles 21:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH21.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoshaphat gave Jehoram the kingdom as firstborn and gave his brothers wealth and cities.",
+      "type": "multiple_choice",
+      "question": "Why did Jehoram receive the kingdom while his brothers received gifts?",
+      "options": [
+        "He was the chief priest",
+        "He had built the temple",
+        "He was appointed by the king of Israel",
+        "He was the firstborn"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-a06564d6e24f675f",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about priesthood and building the temple do not plausibly explain succession.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about priesthood and building the temple do not plausibly explain succession."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-784b223531963d4f",
+      "factId": "chronicles-007-784b223531963d4f",
+      "reference": "2 Chronicles 22:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH22.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The older sons had been killed by the band that came with the Arabians.",
+      "type": "multiple_choice",
+      "question": "Why did the inhabitants make the youngest son Ahaziah king?",
+      "options": [
+        "His father had moved to Egypt",
+        "The older sons had been slain",
+        "He was the only son born in Jerusalem",
+        "He had served as high priest"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-784b223531963d4f",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about the father moving to Egypt and the son serving as high priest are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about the father moving to Egypt and the son serving as high priest are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-33441828f4bc0b2a",
+      "factId": "chronicles-007-33441828f4bc0b2a",
+      "reference": "2 Chronicles 22:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH22.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Athaliah counseled him, and Ahab's house advised him after his father's death.",
+      "type": "multiple_choice",
+      "question": "Who counseled Ahaziah in acting wickedly?",
+      "options": [
+        "His mother and Ahab's house",
+        "Jehoiada and the Levites",
+        "The elders of Judah alone",
+        "The prophets of the LORD"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-33441828f4bc0b2a",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives make the prophets or foreign kings the advisers without plausible support from the narrative.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives make the prophets or foreign kings the advisers without plausible support from the narrative."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-4ec3314640c42225",
+      "factId": "chronicles-007-4ec3314640c42225",
+      "reference": "2 Chronicles 23:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "They gathered Levites and heads of fathers' households in Jerusalem.",
+      "type": "multiple_choice",
+      "question": "Whom did the leaders gather from the cities of Judah?",
+      "options": [
+        "Governors from Persia",
+        "Levites and household heads",
+        "Only the royal scribes",
+        "Merchants from Tyre"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-4ec3314640c42225",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about merchants and Persian governors do not plausibly identify the gathered Judahite leaders.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about merchants and Persian governors do not plausibly identify the gathered Judahite leaders."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-ac33585a342dfd8f",
+      "factId": "chronicles-007-ac33585a342dfd8f",
+      "reference": "2 Chronicles 23:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The assembly made the covenant in God's house.",
+      "type": "multiple_choice",
+      "question": "Where did the assembly make a covenant with the king?",
+      "options": [
+        "On Mount Zemaraim",
+        "In God's house",
+        "At the river Ahava",
+        "In the king's forest"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-ac33585a342dfd8f",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives at Ahava and in the royal forest are implausible settings for this assembly.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives at Ahava and in the royal forest are implausible settings for this assembly."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-4df1d8a65b6eb9f2",
+      "factId": "chronicles-007-4df1d8a65b6eb9f2",
+      "reference": "2 Chronicles 23:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Athaliah saw him by his pillar, with captains and trumpeters.",
+      "type": "multiple_choice",
+      "question": "Where did Athaliah see the king standing?",
+      "options": [
+        "At the city fountain",
+        "On the roof of the palace",
+        "In the royal forest",
+        "By his pillar at the entrance"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-4df1d8a65b6eb9f2",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives on a palace roof and in a forest are implausible descriptions of the ceremony.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives on a palace roof and in a forest are implausible descriptions of the ceremony."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-3f621022b8382a84",
+      "factId": "chronicles-007-3f621022b8382a84",
+      "reference": "2 Chronicles 23:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoiada appointed officers for the LORD's house according to David's ordering.",
+      "type": "multiple_choice",
+      "question": "According to whose arrangements were the offerings accompanied by singing?",
+      "options": [
+        "Ahab's",
+        "Rehoboam's",
+        "David's",
+        "Cyrus's"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-3f621022b8382a84",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives include Cyrus, an anachronistic source for the arrangements.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives include Cyrus, an anachronistic source for the arrangements."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-57b5123cda6fc936",
+      "factId": "chronicles-007-57b5123cda6fc936",
+      "reference": "2 Chronicles 24:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH24.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joash asked them to gather money for repairs from year to year.",
+      "type": "multiple_choice",
+      "question": "What work did Joash initially ask priests and Levites to support by collection?",
+      "options": [
+        "Building a new palace",
+        "Moving the city gates",
+        "Endowing a royal school",
+        "Repairing the LORD's house"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-57b5123cda6fc936",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving gates and funding a school are unrelated to the collection.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving gates and funding a school are unrelated to the collection."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-3f38561e6bf915e8",
+      "factId": "chronicles-007-3f38561e6bf915e8",
+      "reference": "2 Chronicles 24:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH24.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The money paid masons, carpenters and workers in iron and bronze.",
+      "type": "multiple_choice",
+      "question": "Which craftspeople were hired for the repairs?",
+      "options": [
+        "Masons, carpenters and metalworkers",
+        "Singers and perfumers",
+        "Scribes and shepherds",
+        "Vine dressers and bakers"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-3f38561e6bf915e8",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives concern unrelated trades instead of plausible repair crafts.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives concern unrelated trades instead of plausible repair crafts."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-ea1c8ead3236193d",
+      "factId": "chronicles-007-ea1c8ead3236193d",
+      "reference": "2 Chronicles 24:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH24.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The remaining money funded vessels for service and offerings.",
+      "type": "multiple_choice",
+      "question": "What was made with the remaining repair money?",
+      "options": [
+        "Vessels for the LORD's house",
+        "A new throne",
+        "A royal chariot",
+        "A city gate"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-ea1c8ead3236193d",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Repeats what the remaining repair money made.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-04a4fb3c779581"
+      ]
+    },
+    "reason": "Repeats what the remaining repair money made."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-e5647c2456f5d18d",
+      "factId": "chronicles-007-e5647c2456f5d18d",
+      "reference": "2 Chronicles 24:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH24.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The princes came to Joash, and the king listened to them.",
+      "type": "multiple_choice",
+      "question": "Whose counsel did Joash listen to after Jehoiada died?",
+      "options": [
+        "The princes of Judah",
+        "The prophets of God",
+        "The kings of Persia",
+        "The Levites of Asaph"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-e5647c2456f5d18d",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Persian kings and prophets give away the local advisers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Persian kings and prophets give away the local advisers."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-cecafa25d1709bf3",
+      "factId": "chronicles-007-cecafa25d1709bf3",
+      "reference": "2 Chronicles 25:6-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH25.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Amaziah asked about his payment, and the man of God said the LORD could give much more.",
+      "type": "multiple_choice",
+      "question": "What troubled Amaziah when the man of God told him to send the hired army home?",
+      "options": [
+        "The grain owed to the priests",
+        "The letters sent to Syria",
+        "The hundred talents already paid",
+        "The temple vessels left behind"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-cecafa25d1709bf3",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about letters and temple vessels do not plausibly explain the concern over the hired army.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about letters and temple vessels do not plausibly explain the concern over the hired army."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-87b44e16bd01b3f9",
+      "factId": "chronicles-007-87b44e16bd01b3f9",
+      "reference": "2 Chronicles 25:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH25.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The men were angry with Judah when Amaziah sent them back.",
+      "type": "multiple_choice",
+      "question": "How did the hired men from Ephraim respond to being sent home?",
+      "options": [
+        "They returned in fierce anger",
+        "They stayed to teach the law",
+        "They joined Amaziah's advisers",
+        "They went to Jerusalem for the feast"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-87b44e16bd01b3f9",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about teaching or attending a feast are implausible responses to dismissal.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about teaching or attending a feast are implausible responses to dismissal."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-02537796c838e86a",
+      "factId": "chronicles-007-02537796c838e86a",
+      "reference": "2 Chronicles 25:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH25.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Amaziah set up the gods of Seir, and a prophet questioned their power.",
+      "type": "multiple_choice",
+      "question": "What did Amaziah bring back that drew a prophet's rebuke?",
+      "options": [
+        "A letter from the Persian king",
+        "The gods of the people of Seir",
+        "The records of David's reign",
+        "The temple's old vessels"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-02537796c838e86a",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Persian letters and records are implausible objects of the prophetic rebuke.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Persian letters and records are implausible objects of the prophetic rebuke."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-f6847ec7f0def6f5",
+      "factId": "chronicles-007-f6847ec7f0def6f5",
+      "reference": "2 Chronicles 25:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH25.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prophet said God had determined judgment because Amaziah did not listen.",
+      "type": "multiple_choice",
+      "question": "How did the prophet answer when Amaziah silenced him?",
+      "options": [
+        "He warned of judgment for refusing counsel",
+        "He appointed himself a royal adviser",
+        "He requested payment for his journey",
+        "He urged the king to summon the priests"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-f6847ec7f0def6f5",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about payment and appointment as adviser are implausible responses to being silenced.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about payment and appointment as adviser are implausible responses to being silenced."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-779a298bd8d9881c",
+      "factId": "chronicles-007-779a298bd8d9881c",
+      "reference": "2 Chronicles 26:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH26.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account says he built cities in the country of Ashdod and among the Philistines.",
+      "type": "multiple_choice",
+      "question": "Which cities did Uzziah build in the country of Ashdod?",
+      "options": [
+        "Store cities in Moab",
+        "Cities in Egypt",
+        "Cities among the Philistines",
+        "Cities of the Levites"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-779a298bd8d9881c",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The prompt asks which cities, but the keyed answer names a region rather than cities.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt asks which cities, but the keyed answer names a region rather than cities."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-219c2676de932a20",
+      "factId": "chronicles-007-219c2676de932a20",
+      "reference": "2 Chronicles 26:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH26.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account connects the cisterns with his abundant livestock.",
+      "type": "multiple_choice",
+      "question": "Why did Uzziah dig many cisterns in the wilderness?",
+      "options": [
+        "He had much livestock",
+        "He was moving the temple",
+        "He was gathering soldiers from Egypt",
+        "He had abolished farming"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-219c2676de932a20",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving the temple and abolishing farming are implausible reasons for digging cisterns.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving the temple and abolishing farming are implausible reasons for digging cisterns."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-da9e1a609a329e41",
+      "factId": "chronicles-007-da9e1a609a329e41",
+      "reference": "2 Chronicles 26:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH26.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account says Uzziah loved farming.",
+      "type": "fill_blank",
+      "question": "Uzziah's love of ____ explains the mention of his farmers and vineyard keepers.",
+      "options": [
+        "metalworking",
+        "singing",
+        "farming",
+        "shipbuilding"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-da9e1a609a329e41",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The question nearly supplies its answer through the mention of farmers and vineyard keepers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question nearly supplies its answer through the mention of farmers and vineyard keepers."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-141add24a444c4da",
+      "factId": "chronicles-007-141add24a444c4da",
+      "reference": "2 Chronicles 26:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH26.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Azariah and eighty priests told Uzziah the service belonged to consecrated priests.",
+      "type": "multiple_choice",
+      "question": "Who challenged Uzziah in the temple?",
+      "options": [
+        "Isaiah and the royal scribes",
+        "Zechariah and the singers",
+        "Azariah the priest and eighty priests",
+        "Jotham and the city governors"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-141add24a444c4da",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives name unrelated court and temple personnel instead of plausible priestly challengers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives name unrelated court and temple personnel instead of plausible priestly challengers."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-1fec60a4ea1c8f5d",
+      "factId": "chronicles-007-1fec60a4ea1c8f5d",
+      "reference": "2 Chronicles 26:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH26.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The priests saw leprosy break out on his forehead while he was angry.",
+      "type": "multiple_choice",
+      "question": "What did the priests see on Uzziah's forehead?",
+      "options": [
+        "Leprosy",
+        "A crown mark",
+        "Ashes",
+        "A healed wound"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-1fec60a4ea1c8f5d",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The crown mark and healed wound are implausible alternatives to the reported condition.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The crown mark and healed wound are implausible alternatives to the reported condition."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-d185b1690e528571",
+      "factId": "chronicles-007-d185b1690e528571",
+      "reference": "2 Chronicles 27:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH27.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He built cities in the hill country and fortresses and towers in the forests.",
+      "type": "multiple_choice",
+      "question": "Where did Jotham build fortresses and towers?",
+      "options": [
+        "At the river Ahava",
+        "In the temple court",
+        "On the coast of Tyre",
+        "In the forests"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-d185b1690e528571",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives at Ahava and in the temple court are implausible locations for these settlements.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives at Ahava and in the temple court are implausible locations for these settlements."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-3d7df5515a77def2",
+      "factId": "chronicles-007-3d7df5515a77def2",
+      "reference": "2 Chronicles 27:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH27.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jotham's strength is linked to ordering his ways before God.",
+      "type": "multiple_choice",
+      "question": "Why does the account say Jotham became mighty?",
+      "options": [
+        "He copied the worship of the Baals",
+        "He depended on the king of Syria",
+        "He left Jerusalem permanently",
+        "He ordered his ways before the LORD"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-3d7df5515a77def2",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about permanent departure and following the Baals do not plausibly explain Jotham’s strength.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about permanent departure and following the Baals do not plausibly explain Jotham’s strength."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-f0b3dd4b6f8de592",
+      "factId": "chronicles-007-f0b3dd4b6f8de592",
+      "reference": "2 Chronicles 28:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH28.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ahaz made molten images for the Baals.",
+      "type": "multiple_choice",
+      "question": "What did Ahaz make for the Baals?",
+      "options": [
+        "Priestly garments",
+        "Molten images",
+        "Cedar doors",
+        "Silver bowls"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-f0b3dd4b6f8de592",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives of garments and doors are unrelated to what Ahaz made for the Baals.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives of garments and doors are unrelated to what Ahaz made for the Baals."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-0e1c509b7e23f354",
+      "factId": "chronicles-007-0e1c509b7e23f354",
+      "reference": "2 Chronicles 28:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH28.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Oded reminded them of their own trespasses before urging release of the captives.",
+      "type": "multiple_choice",
+      "question": "What question did Oded ask about Israel's own conduct?",
+      "options": [
+        "Whether they also had trespasses against God",
+        "Whether they had repaired the temple",
+        "Whether they knew the road to Jericho",
+        "Whether they had paid tribute to Egypt"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-0e1c509b7e23f354",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about roads and tribute do not plausibly reflect the prophet’s challenge.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about roads and tribute do not plausibly reflect the prophet’s challenge."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-0382007faa727520",
+      "factId": "chronicles-007-0382007faa727520",
+      "reference": "2 Chronicles 28:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH28.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Named heads of Ephraim warned that keeping the captives would add to their guilt.",
+      "type": "multiple_choice",
+      "question": "Who supported Oded's objection to bringing captives into Samaria?",
+      "options": [
+        "The governors of Egypt",
+        "The Levites of Jerusalem alone",
+        "Some heads of Ephraim",
+        "The king's priests in Judah"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-0382007faa727520",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Egyptian governors and Judahite priests are implausible for the local objection.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Egyptian governors and Judahite priests are implausible for the local objection."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-851d0f005a10696c",
+      "factId": "chronicles-007-851d0f005a10696c",
+      "reference": "2 Chronicles 28:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH28.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Ahaz sent to the kings of Assyria for help.",
+      "type": "multiple_choice",
+      "question": "Whom did Ahaz seek for help at that time?",
+      "options": [
+        "The priests of Egypt",
+        "The princes of Judah",
+        "The king of Moab",
+        "The kings of Assyria"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-851d0f005a10696c",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives involving Egyptian priests and Judahite princes do not plausibly identify foreign help.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives involving Egyptian priests and Judahite princes do not plausibly identify foreign help."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-7db17abda907703a",
+      "factId": "chronicles-007-7db17abda907703a",
+      "reference": "2 Chronicles 28:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH28.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ahaz reasoned that the gods of Syria might help him.",
+      "type": "multiple_choice",
+      "question": "Why did Ahaz sacrifice to the gods of Damascus?",
+      "options": [
+        "He was restoring worship in Jerusalem",
+        "He was following Hezekiah's counsel",
+        "He had made a covenant with the priests",
+        "He thought they might help him as they had Syria"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-7db17abda907703a",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Hezekiah’s counsel and a priestly covenant are implausible in this account.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Hezekiah’s counsel and a priestly covenant are implausible in this account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-750355075b22fb54",
+      "factId": "chronicles-007-750355075b22fb54",
+      "reference": "2 Chronicles 28:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH28.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ahaz shut the doors and made altars in Jerusalem.",
+      "type": "multiple_choice",
+      "question": "What did Ahaz do to the doors of the LORD's house?",
+      "options": [
+        "He covered them with gold",
+        "He shut them",
+        "He replaced them with cedar",
+        "He moved them to Samaria"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-750355075b22fb54",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving the doors to Samaria and covering them in gold are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving the doors to Samaria and covering them in gold are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-b5e5aedb1291c389",
+      "factId": "chronicles-007-b5e5aedb1291c389",
+      "reference": "2 Chronicles 29:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah opened and repaired the doors in his first year, first month.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah do to the temple doors in his first month?",
+      "options": [
+        "Removed them to Babylon",
+        "Sealed them with stone",
+        "Gave them to the priests",
+        "Opened and repaired them"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-b5e5aedb1291c389",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about sending doors to Babylon and giving them to priests are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about sending doors to Babylon and giving them to priests are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-0b9b972622bc6265",
+      "factId": "chronicles-007-0b9b972622bc6265",
+      "reference": "2 Chronicles 29:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah told them to sanctify themselves and the house and remove uncleanness.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah ask the priests and Levites to remove?",
+      "options": [
+        "The gates of the city",
+        "Uncleanness from the holy place",
+        "The table of show bread",
+        "The records of David"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-0b9b972622bc6265",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about records of David and city gates are unrelated to cleansing the holy place.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about records of David and city gates are unrelated to cleansing the holy place."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-1fa334f105ec6562",
+      "factId": "chronicles-007-1fa334f105ec6562",
+      "reference": "2 Chronicles 29:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah desired a covenant with the LORD, the God of Israel.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah set his heart to make with the LORD?",
+      "options": [
+        "A written census",
+        "A covenant",
+        "A new city",
+        "A royal treaty"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-1fa334f105ec6562",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about a census and new city are not plausible covenants or commitments.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about a census and new city are not plausible covenants or commitments."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-e96bb9fd86daaa8a",
+      "factId": "chronicles-007-e96bb9fd86daaa8a",
+      "reference": "2 Chronicles 29:12-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Levites gathered and sanctified themselves before cleansing the house.",
+      "type": "multiple_choice",
+      "question": "What did the Levites do before entering to cleanse the house?",
+      "options": [
+        "Moved the ark to the palace",
+        "Gathered their brothers and sanctified themselves",
+        "Returned to their villages for grain",
+        "Asked the king for a new decree"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-e96bb9fd86daaa8a",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving the ark to the palace and seeking grain are unrelated to cleansing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving the ark to the palace and seeking grain are unrelated to cleansing."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-4064ee1649f16590",
+      "factId": "chronicles-007-4064ee1649f16590",
+      "reference": "2 Chronicles 29:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah gathered the city princes and went to the LORD's house.",
+      "type": "multiple_choice",
+      "question": "Who accompanied Hezekiah to the house after the cleansing?",
+      "options": [
+        "The princes of the city",
+        "The rulers of Damascus",
+        "The scribes of Babylon",
+        "The prophets of Samaria"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-4064ee1649f16590",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Babylonian scribes and Damascus rulers are implausible attendees.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Babylonian scribes and Damascus rulers are implausible attendees."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-a3d486f5dbf8d901",
+      "factId": "chronicles-007-a3d486f5dbf8d901",
+      "reference": "2 Chronicles 29:34",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The priests could not prepare all the offerings, so the Levites helped.",
+      "type": "multiple_choice",
+      "question": "Why did the Levites help the priests prepare the offerings?",
+      "options": [
+        "The priests were too few and not all sanctified",
+        "The king had dismissed all the priests",
+        "The Levites alone could enter the court",
+        "The offerings had been sent to another city"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-a3d486f5dbf8d901",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about dismissed priests and offerings sent elsewhere are implausible explanations.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about dismissed priests and offerings sent elsewhere are implausible explanations."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-b2ca877aeab7827d",
+      "factId": "chronicles-007-b2ca877aeab7827d",
+      "reference": "2 Chronicles 30:17-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH30.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The Levites acted for those who were not clean.",
+      "type": "multiple_choice",
+      "question": "Why did the Levites prepare the Passover for some people?",
+      "options": [
+        "The king had forbidden participation",
+        "The law forbade all families to attend",
+        "Many had not sanctified themselves",
+        "The priests had all left Jerusalem"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-b2ca877aeab7827d",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives claim all priests had left or all families were forbidden, implausible in context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives claim all priests had left or all families were forbidden, implausible in context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-e838636927eac611",
+      "factId": "chronicles-007-e838636927eac611",
+      "reference": "2 Chronicles 30:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH30.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah spoke encouragingly to the Levites who understood the service.",
+      "type": "multiple_choice",
+      "question": "Whom did Hezekiah encourage for understanding the LORD's service?",
+      "options": [
+        "The Levites",
+        "The Persian couriers",
+        "The governors of Egypt",
+        "The merchants of Tyre"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-e838636927eac611",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Persian couriers and Egyptian governors are unrelated to the service.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Persian couriers and Egyptian governors are unrelated to the service."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-a0a77d1a9bbdb580",
+      "factId": "chronicles-007-a0a77d1a9bbdb580",
+      "reference": "2 Chronicles 31:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH31.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah assigned a portion for the morning, evening and festival offerings.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah assign from his own possessions?",
+      "options": [
+        "The whole royal city",
+        "The king's portion for offerings",
+        "The priests' family records",
+        "The gates of Jerusalem"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-a0a77d1a9bbdb580",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about giving away the city and its gates do not plausibly describe an offering.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about giving away the city and its gates do not plausibly describe an offering."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-1ccde208bf711f7a",
+      "factId": "chronicles-007-1ccde208bf711f7a",
+      "reference": "2 Chronicles 31:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH31.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Rooms were prepared to receive offerings, tithes and dedicated things.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah order prepared for the offerings?",
+      "options": [
+        "Tents outside Jerusalem",
+        "A new palace in Samaria",
+        "A store in the king's forest",
+        "Rooms in the LORD's house"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-1ccde208bf711f7a",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about a forest store and a palace in Samaria are implausible arrangements.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about a forest store and a palace in Samaria are implausible arrangements."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-b9e3b8eab0a7a2f1",
+      "factId": "chronicles-007-b9e3b8eab0a7a2f1",
+      "reference": "2 Chronicles 31:15-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH31.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Named men distributed portions according to the genealogical lists and service.",
+      "type": "multiple_choice",
+      "question": "How were portions distributed to priests in their cities?",
+      "options": [
+        "By whoever first reached Jerusalem",
+        "By appointed men to those listed and their households",
+        "Only by the king personally",
+        "By foreign merchants"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-b9e3b8eab0a7a2f1",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about foreign merchants and the king personally are implausible distributors.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about foreign merchants and the king personally are implausible distributors."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-479655ebd06af31c",
+      "factId": "chronicles-007-479655ebd06af31c",
+      "reference": "2 Chronicles 32:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH32.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The people stopped springs and the brook so the Assyrian kings would not find abundant water.",
+      "type": "multiple_choice",
+      "question": "Why did Hezekiah stop the springs outside Jerusalem?",
+      "options": [
+        "To move the festival to another month",
+        "To fill the temple courts",
+        "To deny abundant water to the Assyrian kings",
+        "To prevent the priests washing"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-479655ebd06af31c",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-0f1df04b0cf259be",
+      "factId": "chronicles-007-0f1df04b0cf259be",
+      "reference": "2 Chronicles 32:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH32.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah repaired the wall and strengthened Millo in David's city.",
+      "type": "multiple_choice",
+      "question": "What part of David's city did Hezekiah strengthen?",
+      "options": [
+        "Ophel",
+        "Ezion Geber",
+        "The royal forest",
+        "Millo"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-0f1df04b0cf259be",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-49c85209a3183ef0",
+      "factId": "chronicles-007-49c85209a3183ef0",
+      "reference": "2 Chronicles 32:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH32.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account describes the water brought down to the west side of David's city.",
+      "type": "multiple_choice",
+      "question": "Where did Hezekiah bring the waters of Gihon?",
+      "options": [
+        "Down the west side of David's city",
+        "To the east side of Samaria",
+        "To the valley of Hinnom",
+        "To the royal forest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-49c85209a3183ef0",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-ecd7881eaaa07b29",
+      "factId": "chronicles-007-ecd7881eaaa07b29",
+      "reference": "2 Chronicles 33:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH33.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The wall ran west of Gihon in the valley toward the fish gate and around Ophel.",
+      "type": "multiple_choice",
+      "question": "Where did Manasseh build an outer wall after his return?",
+      "options": [
+        "Along the river Ahava",
+        "Along the west side of Gihon toward the fish gate",
+        "From Samaria to Beth Shemesh",
+        "Around the palace at Susa"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-ecd7881eaaa07b29",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-09913fa9f03901c4",
+      "factId": "chronicles-007-09913fa9f03901c4",
+      "reference": "2 Chronicles 33:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH33.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account mentions his prayer, sins and the places of his former high places.",
+      "type": "multiple_choice",
+      "question": "What is recorded alongside Manasseh's prayer in the history of Hozai?",
+      "options": [
+        "Only the names of his servants",
+        "The design of Solomon's temple",
+        "The travels of Ezra",
+        "His sin and the places of his high places"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-09913fa9f03901c4",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Ezra’s travels and temple design are unrelated to the record of Manasseh.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Ezra’s travels and temple design are unrelated to the record of Manasseh."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-a0609aa619e1fda3",
+      "factId": "chronicles-007-a0609aa619e1fda3",
+      "reference": "2 Chronicles 34:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account names those northern territories before his return to Jerusalem.",
+      "type": "multiple_choice",
+      "question": "How far did Josiah's work extend beyond Judah?",
+      "options": [
+        "Through Manasseh, Ephraim and Simeon to Naphtali",
+        "Only to the gates of Jerusalem",
+        "From Susa to Babylon",
+        "From Edom to Egypt"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-a0609aa619e1fda3",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Susa and Egypt are implausible extensions of Josiah’s work in Israel.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Susa and Egypt are implausible extensions of Josiah’s work in Israel."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-e6e7d7513c110c9b",
+      "factId": "chronicles-007-e6e7d7513c110c9b",
+      "reference": "2 Chronicles 34:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jahath and Obadiah of Merari are named with Zechariah and Meshullam.",
+      "type": "multiple_choice",
+      "question": "Which Levites are named among the work's overseers?",
+      "options": [
+        "Hanani and Nehemiah",
+        "Jahath and Obadiah",
+        "Hilkiah and Huldah",
+        "Jeshua and Zerubbabel"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-e6e7d7513c110c9b",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives identify unrelated or much later figures, making the overseers easy to isolate.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives identify unrelated or much later figures, making the overseers easy to isolate."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-c8bdd8cdb675eeaf",
+      "factId": "chronicles-007-c8bdd8cdb675eeaf",
+      "reference": "2 Chronicles 34:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hilkiah reported the find to Shaphan.",
+      "type": "true_false",
+      "question": "Hilkiah found the book of the law in the LORD's house.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-c8bdd8cdb675eeaf",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Repeats Hilkiah’s discovery of the law book in the parallel Kings account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-kings-22-8-11-f642273645",
+        "pair-places-83c40c25488736"
+      ]
+    },
+    "reason": "Repeats Hilkiah’s discovery of the law book in the parallel Kings account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-6be9878aad5ae7a4",
+      "factId": "chronicles-007-6be9878aad5ae7a4",
+      "reference": "2 Chronicles 34:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The king tore his clothes when he heard the words.",
+      "type": "multiple_choice",
+      "question": "How did Josiah respond when Shaphan read the law?",
+      "options": [
+        "He closed the book unread",
+        "He sent it to Egypt",
+        "He ordered a new census",
+        "He tore his clothes"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-6be9878aad5ae7a4",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Repeats Josiah’s response on hearing the law.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-kings-22-10-13-84676dd5d3"
+      ]
+    },
+    "reason": "Repeats Josiah’s response on hearing the law."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-2ec1a5933299808a",
+      "factId": "chronicles-007-2ec1a5933299808a",
+      "reference": "2 Chronicles 34:20-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The delegation went to Huldah in Jerusalem's second quarter.",
+      "type": "multiple_choice",
+      "question": "To which prophetess did the delegation go?",
+      "options": [
+        "Miriam",
+        "Deborah",
+        "Noadiah",
+        "Huldah"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-2ec1a5933299808a",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Repeats the identification of Huldah as the consulted prophetess.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-kings-22-14-aa53e8213f"
+      ]
+    },
+    "reason": "Repeats the identification of Huldah as the consulted prophetess."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-62ce4432ab239839",
+      "factId": "chronicles-007-62ce4432ab239839",
+      "reference": "2 Chronicles 34:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account places the prophetess in the second quarter.",
+      "type": "fill_blank",
+      "question": "Huldah lived in Jerusalem's second ____.",
+      "options": [
+        "temple",
+        "court",
+        "quarter",
+        "gate"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-62ce4432ab239839",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Repeats Huldah’s residence in the second quarter.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-d1b87583c792da"
+      ]
+    },
+    "reason": "Repeats Huldah’s residence in the second quarter."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-c31921ac61ad34a0",
+      "factId": "chronicles-007-c31921ac61ad34a0",
+      "reference": "2 Chronicles 34:26-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "God had heard Josiah because he humbled himself and wept.",
+      "type": "multiple_choice",
+      "question": "What did Huldah say God had noticed about Josiah?",
+      "options": [
+        "His wealth and building skill",
+        "His tribute to Egypt",
+        "His father's long reign",
+        "His tender heart and humility"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-c31921ac61ad34a0",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about the king’s wealth and building skill do not plausibly reflect the response to the law.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about the king’s wealth and building skill do not plausibly reflect the response to the law."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-efcd56173ad7eb1b",
+      "factId": "chronicles-007-efcd56173ad7eb1b",
+      "reference": "2 Chronicles 34:29-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Josiah gathered the people and read the book in their hearing.",
+      "type": "multiple_choice",
+      "question": "Who heard the book of the covenant read by the king?",
+      "options": [
+        "Only the king's servants",
+        "Only the provincial governors",
+        "The captives in Babylon",
+        "The people of Judah and Jerusalem with priests and Levites"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-efcd56173ad7eb1b",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Repeats the assembly hearing Josiah read the covenant book in the parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-7a90e2c24abd7bcc"
+      ]
+    },
+    "reason": "Repeats the assembly hearing Josiah read the covenant book in the parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-82e8f21d017cb535",
+      "factId": "chronicles-007-82e8f21d017cb535",
+      "reference": "2 Chronicles 34:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "He pledged to follow the LORD and keep his commandments with heart and soul.",
+      "type": "multiple_choice",
+      "question": "What did Josiah commit to do in the covenant?",
+      "options": [
+        "Walk after the LORD and keep his commandments",
+        "Move the temple to Bethel",
+        "Take tribute from the Levites",
+        "Restore the high places"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-82e8f21d017cb535",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving the temple and collecting tribute are implausible covenant commitments.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving the temple and collecting tribute are implausible covenant commitments."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-06fbc3dfee00af8c",
+      "factId": "chronicles-007-06fbc3dfee00af8c",
+      "reference": "2 Chronicles 35:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH35.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Josiah directed the Levites to put the ark in the house Solomon built.",
+      "type": "multiple_choice",
+      "question": "What did Josiah tell the Levites about the ark?",
+      "options": [
+        "Take it to Egypt",
+        "Put it in Solomon's house",
+        "Carry it back to Gibeon",
+        "Place it in the king's palace"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-06fbc3dfee00af8c",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about taking the ark to Egypt or the palace are implausible instructions to the Levites.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about taking the ark to Egypt or the palace are implausible instructions to the Levites."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-4a7ef5755ed456e2",
+      "factId": "chronicles-007-4a7ef5755ed456e2",
+      "reference": "2 Chronicles 35:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH35.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "They were to prepare by household divisions according to David and Solomon's writings.",
+      "type": "multiple_choice",
+      "question": "How were the Levites to prepare for service?",
+      "options": [
+        "By the cities of Egypt",
+        "By the king's age",
+        "By fathers' houses and divisions",
+        "By the order of arrival"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-4a7ef5755ed456e2",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Egyptian cities and the king’s age do not plausibly organize Levitical service.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Egyptian cities and the king’s age do not plausibly organize Levitical service."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-4dfd930b3f050579",
+      "factId": "chronicles-007-4dfd930b3f050579",
+      "reference": "2 Chronicles 35:10-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH35.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The priests and Levites took their assigned places.",
+      "type": "multiple_choice",
+      "question": "How were the priests and Levites arranged for service?",
+      "options": [
+        "The priests went to the city gate",
+        "The Levites left for the fields",
+        "Both groups waited in the palace",
+        "The priests stood in place and Levites in divisions"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-4dfd930b3f050579",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about leaving for the fields and waiting in the palace are implausible service arrangements.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about leaving for the fields and waiting in the palace are implausible service arrangements."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-e0543921ce86aa47",
+      "factId": "chronicles-007-e0543921ce86aa47",
+      "reference": "2 Chronicles 35:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH35.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Neco said his conflict was with another house and urged Josiah not to interfere.",
+      "type": "multiple_choice",
+      "question": "What did Neco say about his campaign when he warned Josiah?",
+      "options": [
+        "He was not coming against Josiah",
+        "He was coming to take Jerusalem",
+        "He sought a treaty with Judah",
+        "He had come to visit the temple"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-e0543921ce86aa47",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about visiting the temple and seeking a treaty do not plausibly reflect Neco’s warning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about visiting the temple and seeking a treaty do not plausibly reflect Neco’s warning."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-a1e1c83b79be5e35",
+      "factId": "chronicles-007-a1e1c83b79be5e35",
+      "reference": "2 Chronicles 36:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH36.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Some vessels were taken to Babylon and placed in his temple there.",
+      "type": "multiple_choice",
+      "question": "What did Nebuchadnezzar take from the LORD's house to Babylon?",
+      "options": [
+        "The entire city wall",
+        "All the singers' villages",
+        "The king's forest",
+        "Some of its vessels"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-a1e1c83b79be5e35",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about taking the entire wall and a royal forest are unrelated to the house’s contents.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about taking the entire wall and a royal forest are unrelated to the house’s contents."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-90d98973cbe5a0a8",
+      "factId": "chronicles-007-90d98973cbe5a0a8",
+      "reference": "2 Chronicles 36:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH36.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says they mocked the messengers and scoffed at the prophets.",
+      "type": "multiple_choice",
+      "question": "How did the people respond to God's messengers?",
+      "options": [
+        "They welcomed every message",
+        "They appointed them governors",
+        "They sent them to Egypt",
+        "They mocked them and despised the words"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-90d98973cbe5a0a8",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about appointing messengers governors and sending them to Egypt are implausible responses.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about appointing messengers governors and sending them to Egypt are implausible responses."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-e56a6c1ac502569c",
+      "factId": "chronicles-007-e56a6c1ac502569c",
+      "reference": "2 Chronicles 36:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH36.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account connects the land's rest with Jeremiah's word and seventy years.",
+      "type": "multiple_choice",
+      "question": "What did the land enjoy during its desolation?",
+      "options": [
+        "The harvest of Egypt",
+        "A yearly royal feast",
+        "Its Sabbaths",
+        "A new king's festival"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-e56a6c1ac502569c",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about Egyptian harvests and royal festivals are unrelated to the land’s Sabbaths.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about Egyptian harvests and royal festivals are unrelated to the land’s Sabbaths."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-ebe3a4156f6aa6b4",
+      "factId": "chronicles-007-ebe3a4156f6aa6b4",
+      "reference": "2 Chronicles 26:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH26.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account locates the farmers and vineyard keepers in the mountains and fruitful fields.",
+      "type": "multiple_choice",
+      "question": "Where were Uzziah's farmers and vineyard keepers employed?",
+      "options": [
+        "Only in the king's forest",
+        "In the mountains and fruitful fields",
+        "Only in the temple courts",
+        "Along the coast of Egypt"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-ebe3a4156f6aa6b4",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives at the temple and Egyptian coast are implausible places for the farming work.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives at the temple and Egyptian coast are implausible places for the farming work."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-dae53c6c2e94b229",
+      "factId": "chronicles-007-dae53c6c2e94b229",
+      "reference": "2 Chronicles 27:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH27.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jotham built the upper gate of the LORD's house and worked on the wall of Ophel.",
+      "type": "multiple_choice",
+      "question": "What work did Jotham do on Ophel?",
+      "options": [
+        "He removed its gatekeepers",
+        "He moved its market to Susa",
+        "He built a new royal forest",
+        "He built extensively on its wall"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-dae53c6c2e94b229",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about moving a market to Susa and building a forest are implausible.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about moving a market to Susa and building a forest are implausible."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-e337543c17de45b4",
+      "factId": "chronicles-007-e337543c17de45b4",
+      "reference": "2 Chronicles 28:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH28.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ahaz made high places throughout Judah to burn incense to other gods.",
+      "type": "multiple_choice",
+      "question": "Where did Ahaz make high places for other gods?",
+      "options": [
+        "At the river Ahava",
+        "In every city of Judah",
+        "Only in Samaria",
+        "Only in Jerusalem's palace"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-chronicles-007-e337543c17de45b4",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives at Ahava and in a palace are unrelated to high places throughout Judah.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives at Ahava and in a palace are unrelated to high places throughout Judah."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-0d09395b79a7694b",
+      "factId": "chronicles-007-0d09395b79a7694b",
+      "reference": "2 Chronicles 29:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH29.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah invited willing offerings after the assembly had consecrated itself.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah invite the consecrated assembly to bring?",
+      "options": [
+        "Timber and tribute",
+        "Royal letters",
+        "New gate keys",
+        "Sacrifices and thank offerings"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-0d09395b79a7694b",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about new gate keys and royal letters are implausible offerings.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about new gate keys and royal letters are implausible offerings."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-a7de9998149bea87",
+      "factId": "chronicles-007-a7de9998149bea87",
+      "reference": "2 Chronicles 30:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH30.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Levitical priests blessed the people, and their prayer was heard.",
+      "type": "multiple_choice",
+      "question": "Who arose to bless the people at the close of the celebration?",
+      "options": [
+        "The governors of Samaria",
+        "The foreign couriers",
+        "The Levitical priests",
+        "The royal scribes"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-chronicles-007-a7de9998149bea87",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about foreign couriers and governors are unrelated to the blessing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about foreign couriers and governors are unrelated to the blessing."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-12c1e9fc710f1ed4",
+      "factId": "chronicles-007-12c1e9fc710f1ed4",
+      "reference": "2 Chronicles 32:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH32.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account attributes his failure to respond to pride.",
+      "type": "multiple_choice",
+      "question": "Why did Hezekiah fail to respond appropriately to the benefit he received?",
+      "options": [
+        "He had no knowledge of the sign",
+        "He was still in Babylon",
+        "He had left the throne vacant",
+        "His heart was lifted up"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-12c1e9fc710f1ed4",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The alternatives about a vacant throne and being in Babylon are implausible explanations.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The alternatives about a vacant throne and being in Babylon are implausible explanations."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-39dd077190e3e69d",
+      "factId": "chronicles-007-39dd077190e3e69d",
+      "reference": "2 Chronicles 33:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH33.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Manasseh's wall encircled Ophel and was raised very high.",
+      "type": "multiple_choice",
+      "question": "Around what area did Manasseh raise his new outer wall?",
+      "options": [
+        "The plain of Ono",
+        "The royal forest",
+        "The valley of Beracah",
+        "Ophel"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-39dd077190e3e69d",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Excluded under the safety boundary for operational safeguards in a violent context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded under the safety boundary for operational safeguards in a violent context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-49a0e6bf9a28d621",
+      "factId": "chronicles-007-49a0e6bf9a28d621",
+      "reference": "2 Chronicles 34:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account includes Levites skilled with instruments among those directing the work.",
+      "type": "multiple_choice",
+      "question": "Which Levites were also listed among the workers' supervisors?",
+      "options": [
+        "Those skilled with musical instruments",
+        "Only the gatekeepers of Egypt",
+        "Only the royal horse keepers",
+        "Those who brought tribute from Assyria"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-chronicles-007-49a0e6bf9a28d621",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "The answer about musical skill is in verse 12, outside the cited verse 13.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer about musical skill is in verse 12, outside the cited verse 13."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-chronicles-007-38f506150e64f7bb",
+      "factId": "chronicles-007-38f506150e64f7bb",
+      "reference": "2 Chronicles 34:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH34.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Judah in Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hilkiah gave the book to Shaphan, who read from it to Josiah.",
+      "type": "multiple_choice",
+      "question": "Who carried the found book to the king and read from it?",
+      "options": [
+        "Hilkiah the priest",
+        "Huldah the prophetess",
+        "Joah the recorder",
+        "Shaphan the scribe"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-chronicles-007-38f506150e64f7bb",
+      "reviewer": "independent-chronicles-007-review",
+      "status": "rejected",
+      "reason": "Repeats the account of Shaphan reading the recovered book to the king.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-83c40c25488736",
+        "quiz-ot-ddf622d847c751c0"
+      ]
+    },
+    "reason": "Repeats the account of Shaphan reading the recovered book to the king."
+  }
+]

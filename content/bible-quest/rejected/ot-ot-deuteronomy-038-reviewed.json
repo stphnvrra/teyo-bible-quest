@@ -1,0 +1,37 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-deuteronomy-038-060dcd9417c3e770",
+      "factId": "deuteronomy-038-060dcd9417c3e770",
+      "reference": "Deuteronomy 9:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU09.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Deuteronomy",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Moses asks the LORD to consider how the Egyptians might misread the fate of the people brought out of Egypt.",
+      "type": "multiple_choice",
+      "question": "What might the Egyptians say, according to Moses' appeal for Israel?",
+      "options": [
+        "Moses had never received the tablets",
+        "The people had settled in Egypt by choice",
+        "The LORD was unable to bring them into the promised land",
+        "The LORD had forgotten where the people were"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-deuteronomy-038-060dcd9417c3e770",
+      "reviewer": "coordinator-deuteronomy-038",
+      "status": "rejected",
+      "reason": "Repeats the same intercession and Egypt’s anticipated response already covered in item 12.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-deuteronomy-038-68ff65cb1d01d290"
+      ]
+    },
+    "reason": "Repeats the same intercession and Egypt’s anticipated response already covered in item 12."
+  }
+]

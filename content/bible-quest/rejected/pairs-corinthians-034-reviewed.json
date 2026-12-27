@@ -1,0 +1,224 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-corinthians-034-4b1a94e25a5abde5",
+      "factId": "corinthians-034-4b1a94e25a5abde5",
+      "reference": "2 Corinthians 2:5-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO02.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says the community should forgive and comfort the person and confirm its love for him.",
+      "left": "The person who had caused sorrow in Paul's account",
+      "right": "Forgive, comfort and reaffirm love"
+    },
+    "review": {
+      "id": "pair-corinthians-034-4b1a94e25a5abde5",
+      "reviewer": "independent-corinthians-034-review",
+      "status": "rejected",
+      "reason": "Same forgiveness and comfort for the offender as the existing 2 Corinthians 2:6–8 quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-2co-b50181d72f4f"
+      ]
+    },
+    "reason": "Same forgiveness and comfort for the offender as the existing 2 Corinthians 2:6–8 quiz."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-corinthians-034-d4672da8f948d2c0",
+      "factId": "corinthians-034-d4672da8f948d2c0",
+      "reference": "2 Corinthians 3:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO03.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul asks whether he needs such letters and points to the community as Christ's letter.",
+      "left": "Letters of recommendation in Paul's contrast",
+      "right": "The Corinthians themselves as a letter of Christ"
+    },
+    "review": {
+      "id": "pair-corinthians-034-d4672da8f948d2c0",
+      "reviewer": "independent-corinthians-034-review",
+      "status": "rejected",
+      "reason": "The community as Christ’s letter is already the objective of the 3:2–3 quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-2co-d3a6129c2fc5"
+      ]
+    },
+    "reason": "The community as Christ’s letter is already the objective of the 3:2–3 quiz."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-corinthians-034-f027303656c0fa2a",
+      "factId": "corinthians-034-f027303656c0fa2a",
+      "reference": "2 Corinthians 3:12-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO03.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul uses Moses' veil in his discussion of the passing glory and the reading of the covenant.",
+      "left": "Moses' veil in Paul's account",
+      "right": "Covered his face before Israel"
+    },
+    "review": {
+      "id": "pair-corinthians-034-f027303656c0fa2a",
+      "reviewer": "independent-corinthians-034-review",
+      "status": "rejected",
+      "reason": "The prior quiz already asks what Moses placed over his face, the veil.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-003-b592f3fcb423"
+      ]
+    },
+    "reason": "The prior quiz already asks what Moses placed over his face, the veil."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-corinthians-034-a2514a87aa868f03",
+      "factId": "corinthians-034-a2514a87aa868f03",
+      "reference": "2 Corinthians 6:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO06.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says his own heart is open to them and asks them to respond in kind.",
+      "left": "Paul's appeal about the Corinthians' affections",
+      "right": "Open their hearts in return"
+    },
+    "review": {
+      "id": "pair-corinthians-034-a2514a87aa868f03",
+      "reviewer": "independent-corinthians-034-review",
+      "status": "rejected",
+      "reason": "The reciprocal opening of hearts is already the objective of the 6:11–13 quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-2co-12e27df5dd63"
+      ]
+    },
+    "reason": "The reciprocal opening of hearts is already the objective of the 6:11–13 quiz."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-corinthians-034-03ec09ff7f3edfbb",
+      "factId": "corinthians-034-03ec09ff7f3edfbb",
+      "reference": "2 Corinthians 7:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO07.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul distinguishes joy in repentance from joy in the sorrow itself.",
+      "left": "Paul's response to the sorrow caused by his letter",
+      "right": "Rejoiced in the repentance it produced"
+    },
+    "review": {
+      "id": "pair-corinthians-034-03ec09ff7f3edfbb",
+      "reviewer": "independent-corinthians-034-review",
+      "status": "rejected",
+      "reason": "Joy in repentance following sorrow repeats the existing godly sorrow and repentance quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-003-37ed5d187319"
+      ]
+    },
+    "reason": "Joy in repentance following sorrow repeats the existing godly sorrow and repentance quiz."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-corinthians-034-ec07579bb5c2a239",
+      "factId": "corinthians-034-ec07579bb5c2a239",
+      "reference": "2 Corinthians 12:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO12.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul reports that the Lord's power is made perfect in weakness.",
+      "left": "The Lord's answer to Paul's plea about the thorn",
+      "right": "Grace sufficient in weakness"
+    },
+    "review": {
+      "id": "pair-corinthians-034-ec07579bb5c2a239",
+      "reviewer": "independent-corinthians-034-review",
+      "status": "rejected",
+      "reason": "The Lord’s sufficient grace in Paul’s thorn is already the subject of the legacy thorn question and the weakness quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:e997f8fc-f48c-436d-8ee5-d820eb9ac491",
+        "quiz-nt-letters-003-7b089a1bd744"
+      ]
+    },
+    "reason": "The Lord’s sufficient grace in Paul’s thorn is already the subject of the legacy thorn question and the weakness quiz."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-corinthians-034-7a7e3113a7059125",
+      "factId": "corinthians-034-7a7e3113a7059125",
+      "reference": "2 Corinthians 12:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO12.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul asks whether Titus took advantage of the readers and points to their shared conduct.",
+      "left": "Titus and his companion in Paul's defense",
+      "right": "Walked in the same spirit and steps"
+    },
+    "review": {
+      "id": "pair-corinthians-034-7a7e3113a7059125",
+      "reviewer": "independent-corinthians-034-review",
+      "status": "rejected",
+      "reason": "In 12:18 Paul asks whether Titus took advantage and whether “we” walked in the same spirit and steps. The pair incorrectly attributes that comparison to Titus and his companion.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "In 12:18 Paul asks whether Titus took advantage and whether “we” walked in the same spirit and steps. The pair incorrectly attributes that comparison to Titus and his companion."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-corinthians-034-464d3627036b91c6",
+      "factId": "corinthians-034-464d3627036b91c6",
+      "reference": "2 Corinthians 12:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO12.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says his words in Christ are for their edification.",
+      "left": "The purpose of Paul's words before God",
+      "right": "Building up the Corinthians"
+    },
+    "review": {
+      "id": "pair-corinthians-034-464d3627036b91c6",
+      "reviewer": "independent-corinthians-034-review",
+      "status": "rejected",
+      "reason": "The purpose of building up repeats the authority for building up in 13:10, a more specific and complete pair in this batch.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-corinthians-034-da1e359c36728a66"
+      ]
+    },
+    "reason": "The purpose of building up repeats the authority for building up in 13:10, a more specific and complete pair in this batch."
+  }
+]

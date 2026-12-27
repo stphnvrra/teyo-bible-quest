@@ -1,0 +1,460 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-05007dddb042d814",
+      "factId": "exodus-042-05007dddb042d814",
+      "reference": "Exodus 21:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO21.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The text permits the imposed ransom to be paid for the owner's life.",
+      "type": "fill_blank",
+      "question": "If a ransom was imposed in the case of the habitually dangerous bull, the owner was to pay the amount imposed for the ____ of his life.",
+      "options": [
+        "assessment",
+        "loss",
+        "inheritance",
+        "redemption"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-exodus-042-05007dddb042d814",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The fill-in simply restates the ransom concept without testing a distinct learning objective.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The fill-in simply restates the ransom concept without testing a distinct learning objective."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-4db2601597995309",
+      "factId": "exodus-042-4db2601597995309",
+      "reference": "Exodus 23:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO23.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The text forbids spreading a false report or siding with a crowd to pervert justice.",
+      "type": "true_false",
+      "question": "The ordinance permits joining a crowd in giving testimony that perverts justice.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-exodus-042-4db2601597995309",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "Repeats the existing relationship about following a crowd to pervert justice.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-exodus-015-943cf829f043261f"
+      ]
+    },
+    "reason": "Repeats the existing relationship about following a crowd to pervert justice."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-bdcf40e8df156480",
+      "factId": "exodus-042-bdcf40e8df156480",
+      "reference": "Exodus 4:24-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO04.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account names a flint and records Zipporah's words after the circumcision.",
+      "type": "fill_blank",
+      "question": "In the lodging-place account, Zipporah used a ____ to circumcise her son.",
+      "options": [
+        "reed",
+        "bronze knife",
+        "stone tablet",
+        "flint"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-exodus-042-bdcf40e8df156480",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The difficult lodging-place episode is presented as an isolated object lookup with little explanatory value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The difficult lodging-place episode is presented as an isolated object lookup with little explanatory value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-963652be66d43ebf",
+      "factId": "exodus-042-963652be66d43ebf",
+      "reference": "Exodus 6:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO06.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise joins God's taking Israel as his people with his being their God.",
+      "type": "fill_blank",
+      "question": "The LORD promised to take Israel as his people and to be their ____.",
+      "options": [
+        "priest",
+        "judge",
+        "God",
+        "king"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-exodus-042-963652be66d43ebf",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The blank gives away the generic word God from its surrounding wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The blank gives away the generic word God from its surrounding wording."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-e3af0f2938922a77",
+      "factId": "exodus-042-e3af0f2938922a77",
+      "reference": "Exodus 9:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO09.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Even after Pharaoh's admission, Moses said he knew the king and his servants did not yet fear the LORD.",
+      "type": "fill_blank",
+      "question": "Moses said he knew Pharaoh and his servants did not yet ____ the LORD God.",
+      "options": [
+        "hear",
+        "fear",
+        "serve",
+        "know"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-exodus-042-e3af0f2938922a77",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The single-word blank is too dependent on the immediate phrasing to be useful.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The single-word blank is too dependent on the immediate phrasing to be useful."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-42f911c1da111cf0",
+      "factId": "exodus-042-42f911c1da111cf0",
+      "reference": "Exodus 27:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO27.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The grating was placed under the ledge around the altar so that it reached halfway up.",
+      "type": "multiple_choice",
+      "question": "Where was the bronze grating of the altar to reach?",
+      "options": [
+        "Only to the bottom of the altar",
+        "To the roof of the tent",
+        "Halfway up the altar",
+        "Above the top of the altar"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-exodus-042-42f911c1da111cf0",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "An isolated construction measurement adds little beyond the existing altar specifications.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "An isolated construction measurement adds little beyond the existing altar specifications."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-1730656e9bb77996",
+      "factId": "exodus-042-1730656e9bb77996",
+      "reference": "Exodus 27:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO27.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The court's length was one hundred cubits and its width fifty, with linen hangings five cubits high.",
+      "type": "multiple_choice",
+      "question": "What was the overall shape of the tabernacle court in the dimensions given?",
+      "options": [
+        "Fifty cubits long and one hundred wide",
+        "One hundred cubits long and fifty wide",
+        "Fifty cubits long and fifty wide",
+        "One hundred cubits long and twenty wide"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-exodus-042-1730656e9bb77996",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The court dimensions substantially repeat the existing court-side material.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-8d9989934d60"
+      ]
+    },
+    "reason": "The court dimensions substantially repeat the existing court-side material."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-dc3ed56e64582ec2",
+      "factId": "exodus-042-dc3ed56e64582ec2",
+      "reference": "Exodus 27:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO27.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The command calls for pure olive oil for the lamp that Aaron and his sons tended before the LORD.",
+      "type": "fill_blank",
+      "question": "The Israelites were to bring pure ____ oil for the light tended in the Tent of Meeting.",
+      "options": [
+        "olive",
+        "cinnamon",
+        "myrrh",
+        "cassia"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-exodus-042-dc3ed56e64582ec2",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The oil type is a low-value isolated blank alongside existing lamp material.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-exodus-015-7bfdadbd2564df49"
+      ]
+    },
+    "reason": "The oil type is a low-value isolated blank alongside existing lamp material."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-9c6edecc4c01e737",
+      "factId": "exodus-042-9c6edecc4c01e737",
+      "reference": "Exodus 31:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO31.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account says Moses received stone tablets written with God's finger.",
+      "type": "fill_blank",
+      "question": "The two covenant tablets were described as written with God's ____.",
+      "options": [
+        "finger",
+        "voice",
+        "breath",
+        "staff"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-exodus-042-9c6edecc4c01e737",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The image of the divine finger is reduced to a trivial single-word blank.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The image of the divine finger is reduced to a trivial single-word blank."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-9214ec6ee907c854",
+      "factId": "exodus-042-9214ec6ee907c854",
+      "reference": "Exodus 35:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO35.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account distinguishes the women spinning goats' hair from those spinning the colored materials and fine linen.",
+      "type": "multiple_choice",
+      "question": "What did the women whose hearts stirred them in wisdom spin in this verse?",
+      "options": [
+        "Olive oil",
+        "Acacia fibers",
+        "Goats' hair",
+        "Gold wire"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-exodus-042-9214ec6ee907c854",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The existing question already tests the skilled women spinning materials.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-exodus-35-25-26-6b6e31e754"
+      ]
+    },
+    "reason": "The existing question already tests the skilled women spinning materials."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-aad6e7edd71f8390",
+      "factId": "exodus-042-aad6e7edd71f8390",
+      "reference": "Exodus 38:29-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO38.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The bronze offering supplied the altar and its fittings, sockets and the pins of the tabernacle and court.",
+      "type": "multiple_choice",
+      "question": "Which group of items was made using the offered bronze?",
+      "options": [
+        "The breastplate stones and chains",
+        "The ark's gold covering",
+        "Altar fittings, sockets and pins",
+        "The mercy seat and cherubim"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-exodus-042-aad6e7edd71f8390",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The list of bronze fittings is a low-value inventory detail with implausible distractors.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The list of bronze fittings is a low-value inventory detail with implausible distractors."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-c190d63de231a528",
+      "factId": "exodus-042-c190d63de231a528",
+      "reference": "Exodus 40:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO40.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Moses placed the golden altar before the veil and burned sweet incense on it.",
+      "type": "multiple_choice",
+      "question": "What did Moses burn on the golden altar before the veil?",
+      "options": [
+        "Olive branches",
+        "Unleavened cakes",
+        "The lamps' wicks",
+        "Incense of sweet spices"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-exodus-042-c190d63de231a528",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The existing incense altar material makes this object-only prompt repetitive.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The existing incense altar material makes this object-only prompt repetitive."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-ec11437737149613",
+      "factId": "exodus-042-ec11437737149613",
+      "reference": "Exodus 7:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO07.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The warning says the fish would die, the river would become foul, and the Egyptians would loathe drinking it.",
+      "type": "multiple_choice",
+      "question": "What made the river water unpleasant to the Egyptians in the warning?",
+      "options": [
+        "The fish would die and the river become foul",
+        "The water would be covered in hail",
+        "The river would dry up entirely",
+        "The river would be blocked by reeds"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-exodus-042-ec11437737149613",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The river becoming foul and fish dying repeats the same event tested in the river-sign material.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The river becoming foul and fish dying repeats the same event tested in the river-sign material."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-exodus-042-f7bf88eca3e3a23b",
+      "factId": "exodus-042-f7bf88eca3e3a23b",
+      "reference": "Exodus 34:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/EXO34.htm",
+      "book": "Exodus",
+      "testament": "old",
+      "category": "Law",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse calls the LORD Jealous and warns Israel against worshiping another god.",
+      "type": "fill_blank",
+      "question": "The LORD's name in the warning against worshiping another god is ____.",
+      "options": [
+        "Holy",
+        "Jealous",
+        "Merciful",
+        "Faithful"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-exodus-042-f7bf88eca3e3a23b",
+      "reviewer": "coordinator-exodus-042",
+      "status": "rejected",
+      "reason": "The isolated divine-name blank lacks sufficient context for a useful match.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated divine-name blank lacks sufficient context for a useful match."
+  }
+]

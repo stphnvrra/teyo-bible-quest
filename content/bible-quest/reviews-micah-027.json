@@ -1,0 +1,163 @@
+[
+  {
+    "id": "pair-micah-027-3fdd1461f0126ee0",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "Micah identifies himself as of Morasheth in the opening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-98321d3800ad9fb3",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "Maroth waits anxiously for good as disaster reaches Jerusalem in 1:12.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-c68c726505ee7e48",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The houses of Achzib are called a deceitful thing to Israel’s kings in 1:14.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-175dc4a5134fb954",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The planners act in the morning when it is within their power, 2:1.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-342ee835e8e22b3f",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The protest in 2:6 tells the prophet to stop prophesying about these things. The prior item asks about the effect of the LORD’s words.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-minor-prophets-4b126065a0ed9716"
+    ]
+  },
+  {
+    "id": "pair-micah-027-53bab2f63d95776a",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The breaker goes up before the people in 2:13; the prior item asks about the flock image in 2:12.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-1e5abcc146ae5e"
+    ]
+  },
+  {
+    "id": "pair-micah-027-b5562078ad46ab3d",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The prophets proclaim peace to those who feed them in 3:5; the prior item concerns the later seers’ shame.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-b7620320c496762b",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "Micah 3:12 distinguishes Zion plowed as a field from Jerusalem becoming rubble; the prior item asks about Jerusalem.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-minor-prophets-662f2dc2e0dd1740"
+    ]
+  },
+  {
+    "id": "pair-micah-027-fe9c982a673c7ced",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "Micah 4:1 says the mountain of the LORD’s temple will be exalted above the hills.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-d274ebe4b2b41be7",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The former dominion comes to the tower of the flock in the oracle, 4:8.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-083cd37f9838fda8",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The nations do not understand the LORD’s counsel in 4:12; the prior item asks about the threshing-floor comparison.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-minor-prophets-aafe1f27555868b3"
+    ]
+  },
+  {
+    "id": "pair-micah-027-5daaec19b9420a80",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The oracle announces removal of both images and Asherah poles in 5:13–14, ending worship of the work of hands. The prior item identifies witchcraft.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-minor-prophets-146131fc7aab0ed9"
+    ]
+  },
+  {
+    "id": "pair-micah-027-a29a4b6eb355dccb",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "In 6:1–2 the mountains and hills are summoned to hear the LORD’s indictment.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-153ffa4c627f1e48",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The rhetorical question in 6:11 rejects dishonest scales; the prior item asks which weights are deceitful.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-minor-prophets-8889c52201b2012f"
+    ]
+  },
+  {
+    "id": "pair-micah-027-922fcfbe38c1f19e",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The warning in 6:15 says olives will be trodden without anointing with oil.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-bda84dd3e2fe24d6",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The opening of 7:1 pictures gleaning without a cluster of grapes to eat.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-089df53ca2d63abd",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "Micah 7:6 warns of conflict between family members within a household.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-6c7b743f967a5aa1",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The speaker looks to the LORD and waits for the God of his salvation in 7:7.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-eb0d6246af8bdcfc",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "Micah 7:15 compares promised marvels to the days of coming out of Egypt.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-micah-027-0b50d25ae581a588",
+    "reviewer": "independent-micah-027-review",
+    "status": "approved",
+    "reason": "The question in 7:18 says the LORD does not retain anger forever; the prior item concerns pardoning iniquity.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-micah-7-18-19-621363bb77"
+    ]
+  }
+]

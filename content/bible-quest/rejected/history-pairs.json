@@ -1,0 +1,277 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-49408c36a79a",
+      "factId": "history-49408c36a79a",
+      "reference": "1 Chronicles 13:13-14",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David carried the ark aside to the house of Obed-Edom the Gittite.",
+      "left": "The house where the ark stayed for three months",
+      "right": "Obed-Edom’s house"
+    },
+    "review": {
+      "id": "pair-history-49408c36a79a",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "1 Chronicles 13:13-14 WEBP: Obed-Edom's house duplicates the existing question about where the ark stayed.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "1 Chronicles 13:13-14 WEBP: Obed-Edom's house duplicates the existing question about where the ark stayed."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-c5cc27667745",
+      "factId": "history-c5cc27667745",
+      "reference": "2 Chronicles 29:3-11",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "In the first month of his first year, Hezekiah opened and repaired the doors of the house.",
+      "left": "Hezekiah’s first repair in the LORD’s house",
+      "right": "The doors"
+    },
+    "review": {
+      "id": "pair-history-c5cc27667745",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "2 Chronicles 29:3-11 WEBP: The first-year repair detail is supported, but the text does not establish that the doors were the first repair.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "2 Chronicles 29:3-11 WEBP: The first-year repair detail is supported, but the text does not establish that the doors were the first repair."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-aff3f8806616",
+      "factId": "history-aff3f8806616",
+      "reference": "Ezra 3:8-10",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Levites aged twenty and upward were appointed to oversee the work.",
+      "left": "The Levites appointed to oversee the temple work",
+      "right": "Those twenty years old and upward"
+    },
+    "review": {
+      "id": "pair-history-aff3f8806616",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Ezra 3:8-10 WEBP: The age threshold of twenty or older duplicates an existing question on Ezra 3:8-10.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Ezra 3:8-10 WEBP: The age threshold of twenty or older duplicates an existing question on Ezra 3:8-10."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-50222dd48156",
+      "factId": "history-50222dd48156",
+      "reference": "Ezra 3:11-13",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Many who had seen the first house wept aloud when the new foundation was laid.",
+      "left": "The older priests and Levites at the foundation",
+      "right": "Weeping when they saw the house"
+    },
+    "review": {
+      "id": "pair-history-50222dd48156",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Ezra 3:11-13 WEBP: The old men's weeping overlaps the existing question about the mingled shouts and weeping at the foundation.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Ezra 3:11-13 WEBP: The old men's weeping overlaps the existing question about the mingled shouts and weeping at the foundation."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-813376c3c7be",
+      "factId": "history-813376c3c7be",
+      "reference": "Ezra 6:13-15",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The house was finished on the third day of Adar in Darius’s sixth year.",
+      "left": "The month the second temple was completed",
+      "right": "Adar"
+    },
+    "review": {
+      "id": "pair-history-813376c3c7be",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Ezra 6:13-15 WEBP: The completion month Adar duplicates an existing Ezra 6:13-15 question.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Ezra 6:13-15 WEBP: The completion month Adar duplicates an existing Ezra 6:13-15 question."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-5d4450d06874",
+      "factId": "history-5d4450d06874",
+      "reference": "Ezra 6:19-22",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Ezra",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The returned captives kept the Passover on that date.",
+      "left": "The date of the Passover after the return",
+      "right": "The fourteenth day of the first month"
+    },
+    "review": {
+      "id": "pair-history-5d4450d06874",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Ezra 6:19-22 WEBP: The Passover date overlaps the existing question identifying the feast on that date.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Ezra 6:19-22 WEBP: The Passover date overlaps the existing question identifying the feast on that date."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-d63250d382c6",
+      "factId": "history-d63250d382c6",
+      "reference": "Nehemiah 3:12",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Shallum and his daughters made repairs together.",
+      "left": "The family members who helped Shallum repair the wall",
+      "right": "His daughters"
+    },
+    "review": {
+      "id": "pair-history-d63250d382c6",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Nehemiah 3:12 WEBP: The daughters of Shallum duplicate the existing question on Nehemiah 3:12.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Nehemiah 3:12 WEBP: The daughters of Shallum duplicate the existing question on Nehemiah 3:12."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-ca735245f42f",
+      "factId": "history-ca735245f42f",
+      "reference": "Nehemiah 6:15-16",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The wall was finished on the twenty-fifth day of Elul, in fifty-two days.",
+      "left": "The time taken to finish the wall",
+      "right": "Fifty-two days"
+    },
+    "review": {
+      "id": "pair-history-ca735245f42f",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Nehemiah 6:15-16 WEBP: The fifty-two-day duration duplicates an existing question on Nehemiah 6:15-16.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Nehemiah 6:15-16 WEBP: The fifty-two-day duration duplicates an existing question on Nehemiah 6:15-16."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-c9ef18101429",
+      "factId": "history-c9ef18101429",
+      "reference": "Nehemiah 8:7-8",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Levites helped the people understand the law as it was read and explained.",
+      "left": "The Levites’ role during the reading",
+      "right": "Helping the people understand the law"
+    },
+    "review": {
+      "id": "pair-history-c9ef18101429",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Nehemiah 8:7-8 WEBP: The Levites helping the people understand is already an existing pair on Nehemiah 8:7-8.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Nehemiah 8:7-8 WEBP: The Levites helping the people understand is already an existing pair on Nehemiah 8:7-8."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-3fd1a4bf2e7f",
+      "factId": "history-3fd1a4bf2e7f",
+      "reference": "Nehemiah 8:9-12",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people were told to send portions to those for whom nothing was prepared.",
+      "left": "The instruction to send portions to others on the holy day",
+      "right": "Share with those who had nothing prepared"
+    },
+    "review": {
+      "id": "pair-history-3fd1a4bf2e7f",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Nehemiah 8:9-12 WEBP: Sending portions to those without preparation is already an existing pair on Nehemiah 8:9-12.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Nehemiah 8:9-12 WEBP: Sending portions to those without preparation is already an existing pair on Nehemiah 8:9-12."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-history-280157c80a95",
+      "factId": "history-280157c80a95",
+      "reference": "Nehemiah 12:27-31",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Israelite history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nehemiah appointed two great companies to give thanks in procession.",
+      "left": "The musical groups at the wall dedication",
+      "right": "Two great companies giving thanks"
+    },
+    "review": {
+      "id": "pair-history-280157c80a95",
+      "reviewer": "independent-nt-history-review",
+      "status": "rejected",
+      "reason": "Nehemiah 12:27-31 WEBP: Nehemiah appointed two companies to give thanks, already an existing pair on Nehemiah 12:27-31.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Nehemiah 12:27-31 WEBP: Nehemiah appointed two companies to give thanks, already an existing pair on Nehemiah 12:27-31."
+  }
+]

@@ -1,0 +1,461 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-28f839625c484bd0",
+      "factId": "psalms-044-28f839625c484bd0",
+      "reference": "Psalms 9:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA009.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The LORD is described as a high tower in times of trouble.",
+      "left": "The image of refuge for the oppressed in Psalm 9",
+      "right": "A high tower"
+    },
+    "review": {
+      "id": "pair-psalms-044-28f839625c484bd0",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The same high-tower refuge image is already tested in Psalm 94:22. Naming the oppressed adds little to this repeated image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-psalms-d701bdbf1a89b791"
+      ]
+    },
+    "reason": "The same high-tower refuge image is already tested in Psalm 94:22. Naming the oppressed adds little to this repeated image."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-68e66e9716c12198",
+      "factId": "psalms-044-68e66e9716c12198",
+      "reference": "Psalms 22:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA022.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The speaker describes others dividing his garments and casting lots for his clothing.",
+      "left": "What happens to the speaker’s clothing in Psalm 22",
+      "right": "Garments are divided and lots cast for clothing"
+    },
+    "review": {
+      "id": "pair-psalms-044-68e66e9716c12198",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The division and casting of lots for Jesus’ clothing is already covered in John 19:23–24; this repeats the same event.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-b803cd9e4052c6c6"
+      ]
+    },
+    "reason": "The division and casting of lots for Jesus’ clothing is already covered in John 19:23–24; this repeats the same event."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-52f59b302785678f",
+      "factId": "psalms-044-52f59b302785678f",
+      "reference": "Psalms 22:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA022.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The psalm says the kingdom belongs to the LORD, who rules over the nations.",
+      "left": "The ruler over the nations in Psalm 22",
+      "right": "The LORD"
+    },
+    "review": {
+      "id": "pair-psalms-044-52f59b302785678f",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The LORD as king over all the earth is already tested in Psalm 47:2. This general reign-over-nations pairing repeats the idea.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-psalms-a969309b3f5f831a"
+      ]
+    },
+    "reason": "The LORD as king over all the earth is already tested in Psalm 47:2. This general reign-over-nations pairing repeats the idea."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-a3779e714c494d09",
+      "factId": "psalms-044-a3779e714c494d09",
+      "reference": "Psalms 39:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA039.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After considering the brevity of life, the speaker says his hope is in the Lord.",
+      "left": "Where the speaker places his hope in Psalm 39",
+      "right": "In the Lord"
+    },
+    "review": {
+      "id": "pair-psalms-044-a3779e714c494d09",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The answer merely names the Lord as the object of hope, with little distinctive information to match.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer merely names the Lord as the object of hope, with little distinctive information to match."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-2f2a58b86f7fad10",
+      "factId": "psalms-044-2f2a58b86f7fad10",
+      "reference": "Psalms 54:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA054.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker calls God his helper and the one who sustains his soul.",
+      "left": "The description of God in the middle of Psalm 54",
+      "right": "The helper who sustains the speaker"
+    },
+    "review": {
+      "id": "pair-psalms-044-2f2a58b86f7fad10",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The answer repeats the general description of God as helper and sustainer without a distinctive relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer repeats the general description of God as helper and sustainer without a distinctive relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-1d5242279e4f717b",
+      "factId": "psalms-044-1d5242279e4f717b",
+      "reference": "Psalms 70:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA070.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm calls those who seek God to rejoice and those who love his salvation to exalt him.",
+      "left": "What those who love God’s salvation are urged to say in Psalm 70",
+      "right": "Let God be exalted"
+    },
+    "review": {
+      "id": "pair-psalms-044-1d5242279e4f717b",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "Psalm 70:4 is already tested with the same question and answer, “Let God be exalted.”",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-psalms-012-1e8a939678217734"
+      ]
+    },
+    "reason": "Psalm 70:4 is already tested with the same question and answer, “Let God be exalted.”"
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-7acfbca21136ad7e",
+      "factId": "psalms-044-7acfbca21136ad7e",
+      "reference": "Psalms 105:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA105.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm calls for thanksgiving and for making the LORD’s deeds known among the peoples.",
+      "left": "What worshipers are to make known among the peoples in Psalm 105",
+      "right": "The LORD’s deeds"
+    },
+    "review": {
+      "id": "pair-psalms-044-7acfbca21136ad7e",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "Making the LORD’s deeds known among the peoples repeats the same instruction already paired from Psalm 9:11.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-psalms-044-f10bbc6ff0092333"
+      ]
+    },
+    "reason": "Making the LORD’s deeds known among the peoples repeats the same instruction already paired from Psalm 9:11."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-27b9a21541759243",
+      "factId": "psalms-044-27b9a21541759243",
+      "reference": "Psalms 105:8-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA105.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm recalls the covenant with Abraham, the oath to Isaac and its confirmation to Jacob.",
+      "left": "The patriarchs named in the covenant remembrance in Psalm 105",
+      "right": "Abraham, Isaac and Jacob"
+    },
+    "review": {
+      "id": "pair-psalms-044-27b9a21541759243",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The covenant with Abraham, Isaac and Jacob is already paired in Exodus 2:24 and 2 Kings 13:23. The list repeats the same patriarchs.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-exodus-015-16d69e8ce9956d1d",
+        "pair-kings-014-ce5ab617f8bb8698"
+      ]
+    },
+    "reason": "The covenant with Abraham, Isaac and Jacob is already paired in Exodus 2:24 and 2 Kings 13:23. The list repeats the same patriarchs."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-b335c86b3466731f",
+      "factId": "psalms-044-b335c86b3466731f",
+      "reference": "Psalms 105:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA105.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The covenant remembrance includes the promise of the land of Canaan.",
+      "left": "The land named as an inheritance in Psalm 105",
+      "right": "Canaan"
+    },
+    "review": {
+      "id": "pair-psalms-044-b335c86b3466731f",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "Canaan as the land of inheritance is a broad repeated promise, with no distinctive detail in this pairing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Canaan as the land of inheritance is a broad repeated promise, with no distinctive detail in this pairing."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-994cc00aa41e0517",
+      "factId": "psalms-044-994cc00aa41e0517",
+      "reference": "Psalms 105:17-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA105.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm recounts Joseph’s enslavement, release and appointment over the ruler’s possessions.",
+      "left": "The person sent ahead into Egypt in Psalm 105",
+      "right": "Joseph"
+    },
+    "review": {
+      "id": "pair-psalms-044-994cc00aa41e0517",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "Joseph being sent ahead is already the subject of the Genesis 45:5–7 question. The new item reverses the same familiar relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-92e0a6d184f28886"
+      ]
+    },
+    "reason": "Joseph being sent ahead is already the subject of the Genesis 45:5–7 question. The new item reverses the same familiar relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-54b06f69503fdf8f",
+      "factId": "psalms-044-54b06f69503fdf8f",
+      "reference": "Psalms 105:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA105.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm names Moses as the LORD’s servant and Aaron as the chosen one.",
+      "left": "The two servants sent in the account of Psalm 105",
+      "right": "Moses and Aaron"
+    },
+    "review": {
+      "id": "pair-psalms-044-54b06f69503fdf8f",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "Moses and Aaron as the servants sent in the Exodus account repeats a familiar narrative identification without a distinct context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Moses and Aaron as the servants sent in the Exodus account repeats a familiar narrative identification without a distinct context."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-b9a3a014d45011c5",
+      "factId": "psalms-044-b9a3a014d45011c5",
+      "reference": "Psalms 105:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA105.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm describes frogs filling the land, including the rooms of its kings.",
+      "left": "How far the frogs reached in Psalm 105",
+      "right": "Even into the rooms of the kings"
+    },
+    "review": {
+      "id": "pair-psalms-044-b9a3a014d45011c5",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The reach of the frogs into Egyptian homes is already paired in Exodus 8:3, including their sleeping areas.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-exodus-015-e5091de8ce9956d1"
+      ]
+    },
+    "reason": "The reach of the frogs into Egyptian homes is already paired in Exodus 8:3, including their sleeping areas."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-ffd4318da93a53d7",
+      "factId": "psalms-044-ffd4318da93a53d7",
+      "reference": "Psalms 105:39",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA105.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The psalm describes a cloud for covering and fire to give light at night.",
+      "left": "The two forms of guidance or covering in Psalm 105",
+      "right": "A cloud by day and fire at night"
+    },
+    "review": {
+      "id": "pair-psalms-044-ffd4318da93a53d7",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "Cloud by day and fire by night is already tested in Nehemiah 9:12, including the same day/night pairing.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-14226bf588525f6d"
+      ]
+    },
+    "reason": "Cloud by day and fire by night is already tested in Nehemiah 9:12, including the same day/night pairing."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-08ad2ce0a205e68a",
+      "factId": "psalms-044-08ad2ce0a205e68a",
+      "reference": "Psalms 135:15-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA135.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The psalm describes idols made by human hands with mouths, eyes and ears that cannot function.",
+      "left": "The contrast in the description of the nations’ idols in Psalm 135",
+      "right": "They have features but cannot speak, see or hear"
+    },
+    "review": {
+      "id": "pair-psalms-044-08ad2ce0a205e68a",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "Psalm 115:7 already tests the nonfunctioning idol features, and its explanation explicitly names speech, sight and hearing. Psalm 135 repeats the same description.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-psalms-513592cd5aa669c5"
+      ]
+    },
+    "reason": "Psalm 115:7 already tests the nonfunctioning idol features, and its explanation explicitly names speech, sight and hearing. Psalm 135 repeats the same description."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-ddc4388cd1dab1df",
+      "factId": "psalms-044-ddc4388cd1dab1df",
+      "reference": "Psalms 144:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA144.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The speaker promises a new song accompanied by a ten-stringed lyre.",
+      "left": "The kind of song promised in Psalm 144",
+      "right": "A new song to God"
+    },
+    "review": {
+      "id": "pair-psalms-044-ddc4388cd1dab1df",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The new-song answer is generic and gives little distinctive context beyond a frequently repeated praise instruction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The new-song answer is generic and gives little distinctive context beyond a frequently repeated praise instruction."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-153f90b4ad67fbd3",
+      "factId": "psalms-044-153f90b4ad67fbd3",
+      "reference": "Psalms 144:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA144.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The psalm pictures full barns and abundant flocks in the fields.",
+      "left": "What fills the barns in the picture of abundance in Psalm 144",
+      "right": "All kinds of provision"
+    },
+    "review": {
+      "id": "pair-psalms-044-153f90b4ad67fbd3",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "The answer “all kinds of provision” simply restates the picture of full barns without identifying a specific relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer “all kinds of provision” simply restates the picture of full barns without identifying a specific relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-psalms-044-056bbbed884cd8b4",
+      "factId": "psalms-044-056bbbed884cd8b4",
+      "reference": "Psalms 150:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA150.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 150 calls for praise with trumpet, harp and lyre.",
+      "left": "The stringed instruments named together in Psalm 150",
+      "right": "Harp and lyre"
+    },
+    "review": {
+      "id": "pair-psalms-044-056bbbed884cd8b4",
+      "reviewer": "independent-psalms-044-review",
+      "status": "rejected",
+      "reason": "Harp and lyre as paired praise instruments are already tested in Psalm 71:22. This repeats the same identification.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-psalms-687e62dae005a06b"
+      ]
+    },
+    "reason": "Harp and lyre as paired praise instruments are already tested in Psalm 71:22. This repeats the same identification."
+  }
+]

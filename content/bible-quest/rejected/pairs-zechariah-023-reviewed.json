@@ -1,0 +1,223 @@
+[
+  {
+    "item": {
+      "id": "pair-zechariah-023-780995db1b285a02",
+      "factId": "zechariah-023-780995db1b285a02",
+      "reference": "Zechariah 1:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC01.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The ancestors eventually acknowledged that the LORD's words had overtaken them.",
+      "kind": "pair",
+      "left": "The former prophets' warning",
+      "right": "Turn from evil ways and deeds"
+    },
+    "review": {
+      "id": "pair-zechariah-023-780995db1b285a02",
+      "reviewer": "independent-zechariah-023-review",
+      "status": "rejected",
+      "reason": "The opening call already asks the people to return to the LORD. This repeats the same repentance instruction given to their ancestors.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-zechariah-023-04e2d5363fa6929a"
+      ]
+    },
+    "reason": "The opening call already asks the people to return to the LORD. This repeats the same repentance instruction given to their ancestors."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-023-c2b105cfdb3b8c32",
+      "factId": "zechariah-023-c2b105cfdb3b8c32",
+      "reference": "Zechariah 2:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC02.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The angel gives the abundance of people and livestock as the reason.",
+      "kind": "pair",
+      "left": "Jerusalem as villages without walls",
+      "right": "Multitudes of people and livestock"
+    },
+    "review": {
+      "id": "pair-zechariah-023-c2b105cfdb3b8c32",
+      "reviewer": "independent-zechariah-023-review",
+      "status": "rejected",
+      "reason": "The earlier quiz already asks why Jerusalem would be inhabited as villages without walls.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-5d6aa9bfddcc2a42"
+      ]
+    },
+    "reason": "The earlier quiz already asks why Jerusalem would be inhabited as villages without walls."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-023-8551546eaec68a0f",
+      "factId": "zechariah-023-8551546eaec68a0f",
+      "reference": "Zechariah 3:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC03.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD says he will engrave its inscription.",
+      "kind": "pair",
+      "left": "The stone set before Joshua",
+      "right": "Marked with seven eyes"
+    },
+    "review": {
+      "id": "pair-zechariah-023-8551546eaec68a0f",
+      "reviewer": "independent-zechariah-023-review",
+      "status": "rejected",
+      "reason": "The earlier quiz already tests the seven eyes on the stone set before Joshua.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-76bacde8ef6cd488"
+      ]
+    },
+    "reason": "The earlier quiz already tests the seven eyes on the stone set before Joshua."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-023-0d8dc2c5da1f4c7c",
+      "factId": "zechariah-023-0d8dc2c5da1f4c7c",
+      "reference": "Zechariah 4:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC04.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The vision describes a golden lampstand with a bowl and seven lamps.",
+      "kind": "pair",
+      "left": "The bowl on the lampstand",
+      "right": "Located at its top"
+    },
+    "review": {
+      "id": "pair-zechariah-023-0d8dc2c5da1f4c7c",
+      "reviewer": "independent-zechariah-023-review",
+      "status": "rejected",
+      "reason": "The bowl’s position is a nearly self-answering spatial detail and offers little learning value.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "pair-infra-zechariah-db56ad25b08f"
+      ]
+    },
+    "reason": "The bowl’s position is a nearly self-answering spatial detail and offers little learning value."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-023-3f68fe9e1e35407a",
+      "factId": "zechariah-023-3f68fe9e1e35407a",
+      "reference": "Zechariah 5:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC05.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Zechariah gives the scroll's dimensions when asked what he sees.",
+      "kind": "pair",
+      "left": "The dimensions of the flying scroll",
+      "right": "Twenty cubits long and ten wide"
+    },
+    "review": {
+      "id": "pair-zechariah-023-3f68fe9e1e35407a",
+      "reviewer": "independent-zechariah-023-review",
+      "status": "rejected",
+      "reason": "The earlier quiz already asks the dimensions of the flying scroll.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-dc708d0f7754e0bb"
+      ]
+    },
+    "reason": "The earlier quiz already asks the dimensions of the flying scroll."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-023-c7557ebedaa533dd",
+      "factId": "zechariah-023-c7557ebedaa533dd",
+      "reference": "Zechariah 5:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC05.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The answer says the basket will be set there when the house is prepared.",
+      "kind": "pair",
+      "left": "The destination of the ephah basket",
+      "right": "A house in Shinar"
+    },
+    "review": {
+      "id": "pair-zechariah-023-c7557ebedaa533dd",
+      "reviewer": "independent-zechariah-023-review",
+      "status": "rejected",
+      "reason": "The earlier quiz already asks where the house for the basket’s occupant would be built.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-1482b2e9c8d6283c"
+      ]
+    },
+    "reason": "The earlier quiz already asks where the house for the basket’s occupant would be built."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-023-0fc482716b70efbb",
+      "factId": "zechariah-023-0fc482716b70efbb",
+      "reference": "Zechariah 7:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC07.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account also says they stopped their ears and turned their backs.",
+      "kind": "pair",
+      "left": "The people's hearts when they refused the law",
+      "right": "Made as hard as flint"
+    },
+    "review": {
+      "id": "pair-zechariah-023-0fc482716b70efbb",
+      "reviewer": "independent-zechariah-023-review",
+      "status": "rejected",
+      "reason": "The earlier quiz already tests the image of the people making their hearts as hard as flint.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-6d784badf58e1eec"
+      ]
+    },
+    "reason": "The earlier quiz already tests the image of the people making their hearts as hard as flint."
+  },
+  {
+    "item": {
+      "id": "pair-zechariah-023-f62935021a64a39c",
+      "factId": "zechariah-023-f62935021a64a39c",
+      "reference": "Zechariah 8:20-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEC08.htm",
+      "book": "Zechariah",
+      "testament": "old",
+      "category": "Zechariah and restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle pictures people going together to entreat the LORD in Jerusalem.",
+      "kind": "pair",
+      "left": "The inhabitants inviting one another to seek the LORD",
+      "right": "Many cities and strong nations"
+    },
+    "review": {
+      "id": "pair-zechariah-023-f62935021a64a39c",
+      "reviewer": "independent-zechariah-023-review",
+      "status": "rejected",
+      "reason": "The prompt describes the inhabitants’ invitation but the answer names broad groups rather than the invitation or destination.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt describes the inhabitants’ invitation but the answer names broad groups rather than the invitation or destination."
+  }
+]

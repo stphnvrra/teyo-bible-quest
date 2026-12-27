@@ -1,0 +1,326 @@
+[
+  {
+    "item": {
+      "id": "quiz-ot-psalms-7fa3c3916f75a75f",
+      "factId": "quiz-ot-psalms-7fa3c3916f75a75f",
+      "reference": "Psalms 36:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA36.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 36 locates the spring of life with God. The verse first pictures people drinking from God's river of delights, then connects divine light with seeing light.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Psalm 36 locates the spring of life in the king's palace.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-7fa3c3916f75a75f",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 36:9: The false statement substitutes the king’s palace for God as the spring of life. The invented setting offers little meaningful comparison.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Psalms 36:9: The false statement substitutes the king’s palace for God as the spring of life. The invented setting offers little meaningful comparison."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-d25d9858379ad3aa",
+      "factId": "quiz-ot-psalms-d25d9858379ad3aa",
+      "reference": "Psalms 39:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA39.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 39 compares a person's walk to a shadow. The comparison follows the claim that a lifetime is only a breath and precedes an expression of hope in God.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Psalm 39:6 compare a person's passing life to?",
+      "options": [
+        "a shadow",
+        "a mountain",
+        "a crown",
+        "a river"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-psalms-d25d9858379ad3aa",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 39:6: The life-as-shadow comparison repeats the learning objective in the existing Job 14:1-2 item.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-wisdom-job-7fe17186e38ac1"
+      ]
+    },
+    "reason": "WEBP Psalms 39:6: The life-as-shadow comparison repeats the learning objective in the existing Job 14:1-2 item."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-8734df2691fe6d24",
+      "factId": "quiz-ot-psalms-8734df2691fe6d24",
+      "reference": "Psalms 46:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA46.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 46 tells listeners to be still and know God is God. The psalm ends by repeating its assurance that the God of Jacob is a refuge.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Psalm 46 tells listeners to ____ and know God is God.",
+      "options": [
+        "write a song",
+        "build an altar",
+        "leave the city",
+        "be still"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-psalms-8734df2691fe6d24",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 46:10: The familiar “be still and know” phrase is already tested in the legacy verse-reference matching item.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:verses.json:931b1d84-8588-4a63-9f45-8b88a4653954"
+      ]
+    },
+    "reason": "WEBP Psalms 46:10: The familiar “be still and know” phrase is already tested in the legacy verse-reference matching item."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-6d2f6456bb62d632",
+      "factId": "quiz-ot-psalms-6d2f6456bb62d632",
+      "reference": "Psalms 54:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA54.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker mentions bringing a freewill offering willingly. The offering is paired with thanks to the LORD's good name after deliverance from trouble.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The speaker mentions bringing ____ willingly.",
+      "options": [
+        "a royal tribute",
+        "a freewill offering",
+        "a compulsory tax",
+        "a harvest payment"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-6d2f6456bb62d632",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 54:6: The word “willingly” gives away “freewill offering” without requiring knowledge of the psalm.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Psalms 54:6: The word “willingly” gives away “freewill offering” without requiring knowledge of the psalm."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-7552ccede2295300",
+      "factId": "quiz-ot-psalms-7552ccede2295300",
+      "reference": "Psalms 68:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA68.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 68 pictures the LORD riding on the clouds. God is also named father to the fatherless and defender of widows.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Psalm 68 pictures the LORD sailing on a ship.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-7552ccede2295300",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 68:4: The ship distractor is an arbitrary substitution for the cloud-riding image and offers little meaningful discrimination.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Psalms 68:4: The ship distractor is an arbitrary substitution for the cloud-riding image and offers little meaningful discrimination."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-d95fbe473fd8a0b1",
+      "factId": "quiz-ot-psalms-d95fbe473fd8a0b1",
+      "reference": "Psalms 73:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA73.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "When flesh and heart fail, God remains the speaker's strength and portion. The speaker asks whom he has in heaven and desires no one comparable on earth.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "When flesh and heart fail, Psalm 73 calls the king the speaker's portion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-d95fbe473fd8a0b1",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 73:26: Replacing God with the king as the speaker’s portion makes a weak, obvious false statement.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Psalms 73:26: Replacing God with the king as the speaker’s portion makes a weak, obvious false statement."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-5f180e7e9b60a853",
+      "factId": "quiz-ot-psalms-5f180e7e9b60a853",
+      "reference": "Psalms 93:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA93.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "God's throne is described as established from long ago. The opening describes the LORD reigning in majesty and the world standing firm.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Psalm 93 says God's throne was established only since yesterday.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-psalms-5f180e7e9b60a853",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 93:2: “Only since yesterday” is an implausible reversal of the everlasting throne image and makes the answer too easy.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Psalms 93:2: “Only since yesterday” is an implausible reversal of the everlasting throne image and makes the answer too easy."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-43f9e7aa399f0863",
+      "factId": "quiz-ot-psalms-43f9e7aa399f0863",
+      "reference": "Psalms 111:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA111.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 111 calls the fear of the LORD the beginning of wisdom. Redemption and an enduring covenant are recalled just before the link between reverence and wisdom.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Psalm 111 calls the fear of the LORD the beginning of ____.",
+      "options": [
+        "wealth",
+        "old age",
+        "wisdom",
+        "travel"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-psalms-43f9e7aa399f0863",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 111:10: The same fear-of-the-LORD as beginning of wisdom teaching is already tested in Proverbs 9:10.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:old-testament.json:40d960b8-8184-4484-9624-fc964adc410a"
+      ]
+    },
+    "reason": "WEBP Psalms 111:10: The same fear-of-the-LORD as beginning of wisdom teaching is already tested in Proverbs 9:10."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-ac2800c4bd21fd70",
+      "factId": "quiz-ot-psalms-ac2800c4bd21fd70",
+      "reference": "Psalms 134:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA134.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Psalm 134 asks for blessing from Zion. Worshipers are invited to lift their hands in the sanctuary before receiving the blessing.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Psalm 134 asks for blessing from ____.",
+      "options": [
+        "Egypt",
+        "the Jordan",
+        "Zion",
+        "Carmel"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-psalms-ac2800c4bd21fd70",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 134:3: Repeats the question about receiving a blessing from Zion in Psalm 128:5.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-psalms-0c8a4db9fe4e82b9"
+      ]
+    },
+    "reason": "WEBP Psalms 134:3: Repeats the question about receiving a blessing from Zion in Psalm 128:5."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-psalms-dddf84781b661900",
+      "factId": "quiz-ot-psalms-dddf84781b661900",
+      "reference": "Psalms 142:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/PSA142.htm",
+      "book": "Psalms",
+      "testament": "old",
+      "category": "Psalms",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker looks on his right for someone concerned for him. The LORD is named as the speaker's refuge and portion in the land of the living.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Where does the speaker look in Psalm 142:4 for someone concerned for him?",
+      "options": [
+        "on the road",
+        "across the sea",
+        "at the temple",
+        "on his right"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-psalms-dddf84781b661900",
+      "reviewer": "independent-psalms-008-review",
+      "status": "rejected",
+      "reason": "WEBP Psalms 142:4: Psalm 142:4 tells the addressee to look on the speaker’s right; the question instead says the speaker looks there.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Psalms 142:4: Psalm 142:4 tells the addressee to look on the speaker’s right; the question instead says the speaker looks there."
+  }
+]

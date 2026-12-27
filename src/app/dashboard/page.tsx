@@ -153,7 +153,7 @@ export default function DashboardPage() {
           displayName={profile.displayName || profile.username}
           avatarUrl={profile.avatarUrl}
           level={currentLevel}
-          title={`${(stats?.totalXp ?? 0).toLocaleString()} XP`}
+          xp={stats?.totalXp ?? 0}
         />
 
         <section className={`${styles.hero} ${styles.dashboardHero}`}>

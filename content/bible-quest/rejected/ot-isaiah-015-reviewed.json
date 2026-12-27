@@ -1,0 +1,868 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-32152660d8cbfa43",
+      "factId": "isaiah-015-32152660d8cbfa43",
+      "reference": "Isaiah 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA02.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The peoples seek the God of Jacob's teaching, and the word goes out from Jerusalem.",
+      "type": "fill_blank",
+      "question": "The LORD's word will go out from ____.",
+      "options": [
+        "Hebron",
+        "Jerusalem",
+        "Samaria",
+        "Bethlehem"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-isaiah-015-32152660d8cbfa43",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-657c3a2199da3b.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-657c3a2199da3b"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-657c3a2199da3b."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-29263293cdb315be",
+      "factId": "isaiah-015-29263293cdb315be",
+      "reference": "Isaiah 4:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA04.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The oracle pictures cloud and smoke by day and flaming fire by night over Zion.",
+      "type": "fill_blank",
+      "question": "Over Mount Zion by day the LORD will create ____.",
+      "options": [
+        "A rainbow and mist",
+        "A flight of birds",
+        "A cloud and smoke",
+        "A shower of rain"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-015-29263293cdb315be",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-890edf492e2fc6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-890edf492e2fc6"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-890edf492e2fc6."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-3cee7fa04be0625c",
+      "factId": "isaiah-015-3cee7fa04be0625c",
+      "reference": "Isaiah 5:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA05.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The owner had cleared stones, planted choice vines, and prepared a winepress.",
+      "type": "fill_blank",
+      "question": "Instead of the expected grapes, the vineyard produced ____.",
+      "options": [
+        "Olives",
+        "Figs",
+        "Wild grapes",
+        "Barley"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-015-3cee7fa04be0625c",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-0c33aad719ea64.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-0c33aad719ea64"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-0c33aad719ea64."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-8682cc207a22d928",
+      "factId": "isaiah-015-8682cc207a22d928",
+      "reference": "Isaiah 5:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA05.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The warning concerns accumulating property until others have no room.",
+      "type": "true_false",
+      "question": "The warning concerns people joining house to house and field to field.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-015-8682cc207a22d928",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by quiz-ot-prophets-d21ca94ceabe2c6d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-d21ca94ceabe2c6d"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by quiz-ot-prophets-d21ca94ceabe2c6d."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-8d75250cace659b3",
+      "factId": "isaiah-015-8d75250cace659b3",
+      "reference": "Isaiah 6:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA06.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The remaining stump of a terebinth or oak illustrates the holy seed.",
+      "type": "multiple_choice",
+      "question": "What remains in Isaiah's comparison of the holy seed to a cut tree?",
+      "options": [
+        "A new branch",
+        "A stump",
+        "A pile of leaves",
+        "A rootless trunk"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-isaiah-015-8d75250cace659b3",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-ba8c1a94989fe4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-ba8c1a94989fe4"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-ba8c1a94989fe4."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-d9dd16761d5bc64b",
+      "factId": "isaiah-015-d9dd16761d5bc64b",
+      "reference": "Isaiah 7:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA07.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The meeting was at the end of the conduit, on the highway of the fuller's field.",
+      "type": "multiple_choice",
+      "question": "Where was Isaiah told to meet Ahaz with his son Shearjashub?",
+      "options": [
+        "At the gate of the temple",
+        "At the conduit of the upper pool",
+        "At the valley of Hinnom",
+        "At the spring of Gihon"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-isaiah-015-d9dd16761d5bc64b",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-places-23c4fd1aefb5.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-23c4fd1aefb5"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-places-23c4fd1aefb5."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-ddc05ce10352e457",
+      "factId": "isaiah-015-ddc05ce10352e457",
+      "reference": "Isaiah 7:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA07.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The LORD is pictured whistling for a fly from Egypt and a bee from Assyria.",
+      "type": "fill_blank",
+      "question": "The LORD pictures Assyria with ____ in his call from afar.",
+      "options": [
+        "A bee",
+        "A locust",
+        "A moth",
+        "A beetle"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-015-ddc05ce10352e457",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by quiz-ot-prophets-a42af49d8c5600da.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-a42af49d8c5600da"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by quiz-ot-prophets-a42af49d8c5600da."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-4eef331bbf5d0cd4",
+      "factId": "isaiah-015-4eef331bbf5d0cd4",
+      "reference": "Isaiah 8:6-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA08.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The gentle waters of Shiloah contrast with the overflowing river representing Assyria.",
+      "type": "multiple_choice",
+      "question": "What quiet waters had the people refused before the flood image of Assyria?",
+      "options": [
+        "The waters of Meribah",
+        "The waters of Marah",
+        "The waters of the Jordan",
+        "The waters of Shiloah"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-015-4eef331bbf5d0cd4",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-8e766f330bd802.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-8e766f330bd802"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-8e766f330bd802."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-a59569b8cc5c0b2a",
+      "factId": "isaiah-015-a59569b8cc5c0b2a",
+      "reference": "Isaiah 12:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA12.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The song calls for declaring the LORD's deeds among the peoples and making them known throughout the earth.",
+      "type": "multiple_choice",
+      "question": "To whom are the LORD's deeds to be made known?",
+      "options": [
+        "Only to the priests",
+        "Among the peoples",
+        "Only to the kings",
+        "Only to the inhabitants of Zion"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-isaiah-015-a59569b8cc5c0b2a",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by quiz-ot-prophets-47e2bae96e045c4e.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-47e2bae96e045c4e"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by quiz-ot-prophets-47e2bae96e045c4e."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-b0c2baf7c283d677",
+      "factId": "isaiah-015-b0c2baf7c283d677",
+      "reference": "Isaiah 14:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA14.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The trees rejoice because no lumberjack comes against them.",
+      "type": "true_false",
+      "question": "The cypresses and cedars rejoice when the oppressor is humbled.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-015-b0c2baf7c283d677",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by quiz-ot-prophets-0462e761aa19ddf6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-0462e761aa19ddf6"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by quiz-ot-prophets-0462e761aa19ddf6."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-2dfe7b2b3874185d",
+      "factId": "isaiah-015-2dfe7b2b3874185d",
+      "reference": "Isaiah 15:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA15.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The picture emphasizes withered grass and the absence of green growth.",
+      "type": "multiple_choice",
+      "question": "What happens to the waters of Nimrim in the oracle?",
+      "options": [
+        "They overflow into the fields",
+        "They become a place of trade",
+        "They become desolate as the grass withers",
+        "They are turned into wine"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-015-2dfe7b2b3874185d",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-d5288d928c8b38.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-d5288d928c8b38"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-d5288d928c8b38."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-9b94a3a30f4198b8",
+      "factId": "isaiah-015-9b94a3a30f4198b8",
+      "reference": "Isaiah 15:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA15.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The people carry away what they have gathered over the brook of the willows.",
+      "type": "multiple_choice",
+      "question": "Across what watercourse is Moab's stored abundance carried?",
+      "options": [
+        "The brook of the willows",
+        "The river Jordan",
+        "The stream of Egypt",
+        "The river Nile"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-015-9b94a3a30f4198b8",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-13309c380c875d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-13309c380c875d"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-13309c380c875d."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-fac972c3b3273af7",
+      "factId": "isaiah-015-fac972c3b3273af7",
+      "reference": "Isaiah 16:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA16.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The ruler on the throne judges in truth and seeks justice.",
+      "type": "multiple_choice",
+      "question": "In whose tent is the throne of loving kindness established?",
+      "options": [
+        "Moses'",
+        "David's",
+        "Aaron's",
+        "Solomon's"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-isaiah-015-fac972c3b3273af7",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-729fb9fa915855.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-729fb9fa915855"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-729fb9fa915855."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-7b84e2e442c3f1ff",
+      "factId": "isaiah-015-7b84e2e442c3f1ff",
+      "reference": "Isaiah 17:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA17.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The few olives in the upper branches illustrate the small number left after gathering.",
+      "type": "true_false",
+      "question": "The few remaining olives picture the small number left after gathering.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-015-7b84e2e442c3f1ff",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-1772b05c9d6d20.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-1772b05c9d6d20"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-1772b05c9d6d20."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-90eb2df4ed3ecfed",
+      "factId": "isaiah-015-90eb2df4ed3ecfed",
+      "reference": "Isaiah 17:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA17.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The passage contrasts looking to the Holy One of Israel with respect for handmade altars.",
+      "type": "multiple_choice",
+      "question": "To whom would people's eyes turn in Isaiah's description?",
+      "options": [
+        "Their king",
+        "The rulers of Damascus",
+        "The priests of Egypt",
+        "Their Maker"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-015-90eb2df4ed3ecfed",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-391ef970221f48.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-391ef970221f48"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-391ef970221f48."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-212bc2c7222c51c7",
+      "factId": "isaiah-015-212bc2c7222c51c7",
+      "reference": "Isaiah 17:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA17.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The nations roar like waters but flee when rebuked.",
+      "type": "multiple_choice",
+      "question": "How is the rushing of the nations compared in Isaiah's oracle?",
+      "options": [
+        "To a flock returning",
+        "To rain on a field",
+        "To a fire in a lamp",
+        "To the roaring of mighty waters"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-015-212bc2c7222c51c7",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-abcc6c91b57504.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-abcc6c91b57504"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-abcc6c91b57504."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-46b73d1030dbeb99",
+      "factId": "isaiah-015-46b73d1030dbeb99",
+      "reference": "Isaiah 18:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA18.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah pictures ambassadors traveling on the waters in vessels of papyrus.",
+      "type": "fill_blank",
+      "question": "The messengers from beyond Ethiopia’s rivers travel in vessels of ____.",
+      "options": [
+        "Cedar",
+        "Bronze",
+        "Stone",
+        "Papyrus"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-015-46b73d1030dbeb99",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-b5f1d955d797d7.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-b5f1d955d797d7"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-b5f1d955d797d7."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-491d436801a5ef73",
+      "factId": "isaiah-015-491d436801a5ef73",
+      "reference": "Isaiah 18:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA18.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The LORD describes being still and watching, like heat in sunshine or a cloud of dew.",
+      "type": "multiple_choice",
+      "question": "What quiet image describes the LORD watching from his dwelling?",
+      "options": [
+        "A storm over the sea",
+        "A cloud of dew in harvest heat",
+        "A flame in the temple",
+        "A river in flood"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-isaiah-015-491d436801a5ef73",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-ec4e6d05f9a1d8.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-ec4e6d05f9a1d8"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-ec4e6d05f9a1d8."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-a99c5871e7193562",
+      "factId": "isaiah-015-a99c5871e7193562",
+      "reference": "Isaiah 18:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA18.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The present is brought from the people described as tall and smooth to the place of the LORD's name.",
+      "type": "multiple_choice",
+      "question": "Where is the present brought to the LORD of Armies?",
+      "options": [
+        "Mount Zion",
+        "The city of Tyre",
+        "The Nile delta",
+        "Mount Carmel"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-015-a99c5871e7193562",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-720ba32ccfe82f.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-720ba32ccfe82f"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-720ba32ccfe82f."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-826dcd1a780ec359",
+      "factId": "isaiah-015-826dcd1a780ec359",
+      "reference": "Isaiah 19:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA19.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The vision places an altar in Egypt and a pillar at its border.",
+      "type": "fill_blank",
+      "question": "At Egypt’s border the LORD will have ____ as a witness.",
+      "options": [
+        "A tower",
+        "A pillar",
+        "A gate",
+        "A market"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-isaiah-015-826dcd1a780ec359",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by quiz-ot-prophets-a507f9b2a42946e0, pair-places-15732b1beb0c.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-a507f9b2a42946e0",
+        "pair-places-15732b1beb0c"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by quiz-ot-prophets-a507f9b2a42946e0, pair-places-15732b1beb0c."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-dda6aa212fb5701c",
+      "factId": "isaiah-015-dda6aa212fb5701c",
+      "reference": "Isaiah 19:23-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA19.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The vision joins Egypt and Assyria in worship, with Israel as a third blessing.",
+      "type": "true_false",
+      "question": "The highway in Isaiah’s vision joins Egypt and Assyria.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-015-dda6aa212fb5701c",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-6792d639ea0ecb.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-6792d639ea0ecb"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-6792d639ea0ecb."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-ac7a79c1d4d0713c",
+      "factId": "isaiah-015-ac7a79c1d4d0713c",
+      "reference": "Isaiah 20:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA20.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah walked barefoot as part of the sign concerning Egypt and Ethiopia.",
+      "type": "multiple_choice",
+      "question": "What was Isaiah told to remove from his feet for the sign?",
+      "options": [
+        "His anklets",
+        "His linen cloth",
+        "His sandals",
+        "His robe"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-015-ac7a79c1d4d0713c",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-c0ba2f39f9d8c7.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-c0ba2f39f9d8c7"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-c0ba2f39f9d8c7."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-c98b11597fb29887",
+      "factId": "isaiah-015-c98b11597fb29887",
+      "reference": "Isaiah 30:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA30.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The broken pieces are described as too small even to carry fire or dip water.",
+      "type": "fill_blank",
+      "question": "The broken wall is compared with ____.",
+      "options": [
+        "A silver cup",
+        "A stone jar",
+        "A wooden bowl",
+        "A potter's vessel"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-015-c98b11597fb29887",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by pair-prophets-b65fcff9c6075d.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-b65fcff9c6075d"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by pair-prophets-b65fcff9c6075d."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-611f8fddbabc70fb",
+      "factId": "isaiah-015-611f8fddbabc70fb",
+      "reference": "Isaiah 31:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA31.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The lion is not dismayed by the shepherds' noise, an image for the LORD's coming to Zion.",
+      "type": "multiple_choice",
+      "question": "What does the lion in Isaiah's comparison ignore?",
+      "options": [
+        "The sound of a trumpet",
+        "The sight of a river",
+        "The movement of birds",
+        "The voices of gathered shepherds"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-015-611f8fddbabc70fb",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "Repeated learning objective already represented by quiz-ot-prophets-e252d7db12a64908, pair-prophets-1d2f288dfc56cc.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-e252d7db12a64908",
+        "pair-prophets-1d2f288dfc56cc"
+      ]
+    },
+    "reason": "Repeated learning objective already represented by quiz-ot-prophets-e252d7db12a64908, pair-prophets-1d2f288dfc56cc."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-015-fc3863a86b2db129",
+      "factId": "isaiah-015-fc3863a86b2db129",
+      "reference": "Isaiah 43:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA43.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Isaiah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle names Babylon and the Chaldeans in the Redeemer's declaration.",
+      "type": "multiple_choice",
+      "question": "In what does the LORD say he will bring the Chaldeans down as fugitives?",
+      "options": [
+        "The ships of their rejoicing",
+        "The hills of Judah",
+        "The fields of Moab",
+        "The gates of Jerusalem"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-015-fc3863a86b2db129",
+      "reviewer": "coordinator-isaiah-015-review",
+      "status": "rejected",
+      "reason": "The phrase about ships of rejoicing is obscure in isolation and does not teach a clear point.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The phrase about ships of rejoicing is obscure in isolation and does not teach a clear point."
+  }
+]

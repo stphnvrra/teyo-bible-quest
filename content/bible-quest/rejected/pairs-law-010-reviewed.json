@@ -1,0 +1,52 @@
+[
+  {
+    "item": {
+      "id": "pair-law-e2083a1dc69d56",
+      "factId": "law-e2083a1dc69d56",
+      "reference": "Deuteronomy 28:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU28.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning repeats the household objects named in the blessing section, now with the opposite outcome.",
+      "kind": "pair",
+      "left": "Basket and kneading trough in the warning",
+      "right": "A reversal of the household blessing"
+    },
+    "review": {
+      "id": "pair-law-e2083a1dc69d56",
+      "reviewer": "coordinator-law-010-review",
+      "status": "rejected",
+      "reason": "WEBP Deuteronomy 28:17 gives the curse alone; the proposed reversal also requires the blessing in 28:5.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Deuteronomy 28:17 gives the curse alone; the proposed reversal also requires the blessing in 28:5."
+  },
+  {
+    "item": {
+      "id": "pair-law-fd5bb77b2aa711",
+      "factId": "law-fd5bb77b2aa711",
+      "reference": "Deuteronomy 29:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/DEU29.htm",
+      "book": "Deuteronomy",
+      "testament": "old",
+      "category": "Law and covenant",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "After recalling the signs in Egypt, Moses speaks of a heart to know, eyes to see and ears to hear.",
+      "kind": "pair",
+      "left": "Heart, eyes and ears in Moses’ address",
+      "right": "Images of understanding what was witnessed"
+    },
+    "review": {
+      "id": "pair-law-fd5bb77b2aa711",
+      "reviewer": "coordinator-law-010-review",
+      "status": "rejected",
+      "reason": "WEBP Deuteronomy 29:4 says understanding was not given; the pair omits this negation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Deuteronomy 29:4 says understanding was not given; the pair omits this negation."
+  }
+]

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "pair-luke-043-0a55f60afbb574e8",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 13:13 says the woman straightened and glorified God; the other pair asks what Jesus did to her.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-luke-13-10-17-43b158423d"
+    ]
+  },
+  {
+    "id": "pair-luke-043-e10de01455b53c86",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 13:16 calls the woman a daughter of Abraham. The related items ask about the healing or its duration.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-luke-012-86a4bbcece36ecb0",
+      "pair-nt-luke-13-10-17-43b158423d"
+    ]
+  },
+  {
+    "id": "pair-luke-043-9a36bd542a708a32",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 16:22 identifies the angels as carrying Lazarus; the earlier items concern his condition or destination.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "legacy:parables.json:6341b5f0-88ea-4182-8784-125b1e5165ee",
+      "pair-nt-luke-16-19-31-10ac83728f"
+    ]
+  },
+  {
+    "id": "pair-luke-043-358af0d34af8e68c",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 16:31 adds the conditional claim about someone rising from the dead; the existing pair identifies the witnesses in verse 29.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-gospels-f6b2f930c6b4"
+    ]
+  },
+  {
+    "id": "pair-luke-043-c8261769918873a7",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 17:28 lists buying, selling, planting and building in the comparison with Lot; the existing Matthew pair concerns the days of Noah.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-gospels-b122e5ca9aa4"
+    ]
+  },
+  {
+    "id": "pair-luke-043-a7ada5812c14ae17",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 17:33 explicitly contrasts saving and losing one’s life; the related Mark pair concerns self-denial in following Jesus.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-mark-8-34-38-1f4d835ab1"
+    ]
+  },
+  {
+    "id": "pair-luke-043-cd79df38fe3b86b3",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 18:9 identifies the intended hearers as self-righteous and contemptuous; the existing parable items identify the characters and their prayers.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "legacy:parables.json:3e18c6ee-f9c0-4e7a-9b3b-1d4c3e7c5a4a"
+    ]
+  },
+  {
+    "id": "pair-luke-043-67cce800b2034efb",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 18:17 describes receiving the Kingdom like a child; the Mark pair asks how Jesus responded to children brought to him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-mark-10-13-16-880d435106"
+    ]
+  },
+  {
+    "id": "pair-luke-043-4532a88f6127a211",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 18:43 distinguishes the crowd’s praise from the blind man’s appeal and response to rebuke.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-gospels-cce378323fb6"
+    ]
+  },
+  {
+    "id": "pair-luke-043-5958b4c88fb6d7c2",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 19:6 says Zacchaeus received Jesus joyfully; the related pair asks about his gifts and restitution.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-luke-19-5-10-a7d9801a5a"
+    ]
+  },
+  {
+    "id": "pair-luke-043-6ec8f4eda4a61ccf",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 19:12 gives the nobleman’s purpose in traveling as receiving a kingdom and returning; the related quiz asks why Jesus told the parable.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-e9117e27649d52ea"
+    ]
+  },
+  {
+    "id": "pair-luke-043-84d5965750c2f6aa",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 20:39 records some scribes saying Jesus spoke well after the resurrection answer; the related quiz asks who posed the question.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-luke-20-27-40-9dc6697c97"
+    ]
+  },
+  {
+    "id": "pair-luke-043-07d8e5506a06ff25",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 21:16 names parents, relatives and friends among those who may hand over followers. The source supports the listed groups.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-luke-043-0c866f2b3ec9c28d",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 21:19 connects endurance with winning one’s life; this is a specific relationship in the warning.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-luke-043-cf03fd4f9fc63eb2",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 21:27 describes the Son of Man coming in a cloud with power and glory; the related items ask about the disciples’ response or the gathering.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-luke-012-a1b06eaddc0aa710",
+      "quiz-mark-020-83b4449364963516"
+    ]
+  },
+  {
+    "id": "pair-luke-043-0f801e9a927d6c21",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 23:20 says Pilate wanted to release Jesus; the related John item asks about the leaders’ warning to Pilate.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-john-013-984cf195a1453318"
+    ]
+  },
+  {
+    "id": "pair-luke-043-e6ec06e64f170a1d",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 24:6–7 explicitly recalls Jesus’ earlier words in Galilee about rising on the third day; the existing items ask about the tomb question or messenger.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-luke-24-1-8-0251bce322",
+      "pair-nt-mark-16-5-7-427033eacf"
+    ]
+  },
+  {
+    "id": "pair-luke-043-e6ca0caf53532f99",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 24:27 says Jesus began with Moses and all the prophets when explaining the Scriptures to the travelers; this asks where the explanation began.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-luke-043-dfc7d27f092f8232",
+    "reviewer": "independent-luke-043-review",
+    "status": "approved",
+    "reason": "Luke 24:49 tells the disciples to remain in Jerusalem until clothed with power from on high.",
+    "duplicateCheck": "distinct"
+  }
+]

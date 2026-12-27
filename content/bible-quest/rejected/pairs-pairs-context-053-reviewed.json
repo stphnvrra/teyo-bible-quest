@@ -1,0 +1,52 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-context-053-4067244a466a7e57",
+      "factId": "context-053-4067244a466a7e57",
+      "reference": "Zephaniah 1:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEP01.htm",
+      "book": "Zephaniah",
+      "testament": "old",
+      "category": "Prophets and lament",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The cry from the fish gate and crashing from the hills form part of the same scene.",
+      "left": "The second quarter in Zephaniah's warning",
+      "right": "A place from which wailing is heard"
+    },
+    "review": {
+      "id": "pair-context-053-4067244a466a7e57",
+      "reviewer": "coordinator-context-053",
+      "status": "rejected",
+      "reason": "The answer repeats the prompt without adding meaningful information.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The answer repeats the prompt without adding meaningful information."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-context-053-66acc5c54aa2bb23",
+      "factId": "context-053-66acc5c54aa2bb23",
+      "reference": "Lamentations 3:51",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Prophets and lament",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The lament connects what the speaker sees with inward grief.",
+      "left": "The speaker's sorrow over the city's daughters",
+      "right": "The sight affects the speaker's soul"
+    },
+    "review": {
+      "id": "pair-context-053-66acc5c54aa2bb23",
+      "reviewer": "coordinator-context-053",
+      "status": "rejected",
+      "reason": "The answer restates the prompt with little educational value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer restates the prompt with little educational value."
+  }
+]

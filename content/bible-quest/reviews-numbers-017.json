@@ -1,0 +1,596 @@
+[
+  {
+    "id": "quiz-numbers-017-fd7191b7fe2f17db",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 6:9-12: The passage says the former days were void because the separation had been defiled.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-088753822177545b",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 6:13-18: The hair was placed on the fire beneath the peace offering after the vow was fulfilled.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-0fcbf3a932ad400a",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 6:19-20: The priest waved the portions as a wave offering after the Nazirite shaved.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-e718f71ad83a1189",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 6:20: The permission follows the completion of the rites described for the vow.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-26a7e03f100380d1",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 7:6-8: Moses gave two wagons and four oxen to the Gershonites according to their service.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-684812adc2544ed0",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 7:6-8: Merari received four wagons, while Gershon received two. This asks about Merari rather than the separate Gershon allocation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-numbers-017-26a7e03f100380d1"
+    ]
+  },
+  {
+    "id": "quiz-numbers-017-63d74d90b195c7e2",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 7:9: The sanctuary service entrusted to the Kohathites was to be carried on their shoulders.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-87effb029172d258",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 7:10-11: The LORD instructed Moses to receive the offering of each prince on his day.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-1c695423ab822b22",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 7:12-18: Nahshon of Judah offered first, followed by Nethanel of Issachar on the second day.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-5b5818e0cad563c1",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 7:89: The closing verse places the voice above the mercy seat on the ark, between the two cherubim.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-87771a9fbe09e10d",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 8:1-4: Aaron lit the lamps so they illuminated the area in front of the lamp stand.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-6c505d79e990a23f",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 8:6-7: The instructions include sprinkling cleansing water, shaving the body, and washing clothes.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-48575059bfa71d61",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 8:9-11: The Israelites laid hands on the Levites, and Aaron presented them for service.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-99c2d921b9d7367c",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 8:24-26: The passage distinguishes retirement from the work and continued assistance to fellow Levites.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-8a7886a6edf03b3a",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 8:24: Numbers 8 assigns the Levites to the work from twenty-five years of age.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-adbd2b5beef48080",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 9:1-3: The instruction places the observance on the fourteenth day of the first month at evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-e960305834f5f775",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 9:7-8: Moses waited to hear what the LORD would command concerning their situation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-649af1530e19a9b6",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 9:12: The instruction says to leave none of it until morning and not to break a bone of it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-0b08baba24109132",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 9:14: The text calls for one statute for the foreigner and the person born in the land.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-d046bb877b50dc5d",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 9:16: The cloud covered the tabernacle continually and had the appearance of fire at night.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-703cb3a5f7616069",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 10:5-6: The first alarm signaled the eastern camps and the second signaled those on the south.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-c0e03ea32b41c747",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 10:9-10: The trumpets were sounded over offerings on these occasions as a memorial before God.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-66ff85581c63a31b",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 10:11-12: The date introduces the departure from Sinai toward the wilderness of Paran.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-e2475ecfb8185e14",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 10:14-16: The camp of Judah led the first movement described in the itinerary.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-868c58195abeee36",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 10:25-27: The account identifies the camp of Dan as the rear guard of all the camps.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-391c456fae513d0f",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 10:33: The ark of the covenant went before them to seek a resting place.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-58e59848f6b417da",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 12:6-8: The LORD describes Moses as faithful in all his house and contrasts plain speech with riddles.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-dfa3e9e261ab384b",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 12:11-13: Moses responded to Aaron's plea by asking God to heal Miriam.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-7819a798e5bd31b3",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 12:15-16: The people waited until Miriam returned before traveling from Hazeroth to Paran.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-a9195ef0328579b0",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 13:17-20: Moses asked them to observe the land and bring some of its fruit.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-0e9d354408eea46e",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 13:28-29: The explorers described several peoples and the regions where they lived.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-e5be6c3b23e36ab2",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 14:1-4: The people spoke of choosing a leader to take them back to Egypt.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-593e01b3518bb20f",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 14:6-9: They tore their clothes and urged the people not to rebel or fear.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-53bf3c0dec32ef9e",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 14:13-19: Moses appealed to the LORD's reputation among the nations and his abundant loving kindness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-79da5b357197a9a1",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 14:24: The LORD promised to bring Caleb into the land because he followed fully.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-3a3649cab7aaee7f",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 14:39-45: The people went up despite the warning, while Moses and the ark did not depart the camp.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-76d80c7aa33676f2",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 15:13-16: The passage emphasizes one law and ordinance for the native-born and the resident foreigner.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-c593e4711ab9a009",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 15:18-21: The first dough was to be offered as a wave offering, compared with the offering of the threshing floor.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-1e5ee47808f7aaaa",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 15:37-40: The blue cord on the fringe was to help the people remember and do the commandments.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-591a102db5a71a87",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 16:3-4: Moses fell on his face when he heard the challenge.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-21e6fe04d4da78f7",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 16:12-14: Their reply twice states that they would not come up.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-1678cd8480a19c02",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 16:41-48: The account says Aaron made atonement and stood between the dead and the living.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-0be4114a85b1b1dc",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 18:2-4: The Levites were joined to the priests for the service of the Tent.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-0a5c9fe9a22cb0ea",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 18:12-13: The LORD names the best of the oil, vintage and grain among the firstfruits.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-ee51b12ee7bdd9c4",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 18:20-21: The Levites received the tithe for their service at the Tent of Meeting.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-bed7e731f9eb572b",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 18:25-28: The Levites were to offer a tenth of the tithe to the LORD and give the offering to Aaron.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-7f1f56c0d444a239",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 19:2: The instructions specify an unblemished red heifer that had never been yoked.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-c8e3974c84874c14",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 19:6: The priest was instructed to take cedar wood, hyssop and scarlet for the rite.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-84a73d2a63c3a3b0",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 19:11-12: The law specifies purification on the third day and cleanliness on the seventh.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-d9ed46428b860da3",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 19:14-15: The rule includes every open vessel without a bound covering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-165dfb988b9e7959",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 20:2-5: Their complaint describes the place as lacking crops and drinking water.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-36745914ddd4443e",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 20:9-11: Moses struck the rock twice, and water came out abundantly.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-4b645cfe1bce7366",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 20:12-13: The name is connected with the Israelites' contention with the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-1d57f7f84f589491",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 20:17-19: The renewed request offered payment for any water consumed.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-57eab58d38cfcf72",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 20:21-22: Israel turned away after the refusal and came to Mount Hor.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-d77135b2d4bf39b8",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 21:10-13: The itinerary names the valley of Zered after Iye Abarim.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-0e7494266a550b72",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 21:13-15: The account describes the Arnon as the border of Moab between Moab and the Amorites.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-47ad03677db77289",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 22:5-6: Balak sent to Balaam son of Beor at Pethor by the River.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-c3e015cf478b1c22",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 22:15-18: Balaam said he could not go beyond the LORD's word to do less or more.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-4bb0ffdaf03bb454",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 22:23-27: After turning aside and pressing against the wall earlier, the donkey lay down in the narrow place.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-38e92bc47518ac66",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 22:31-35: Balaam acknowledged that he had not seen the angel and offered to turn back.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-e476f1a50a43ec8b",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 23:4-6: The LORD gave Balaam the words he was to speak on returning to Balak.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-23716501ad40d2cc",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 23:9-10: The oracle asks who can count the dust of Jacob and speaks of the multitude of Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-07b3addfff0b3afb",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 23:19: The verse asks whether God would speak and then fail to act.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-5e2783a398a62673",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 23:27-28: The top of Peor is described as looking down on the desert.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-9ff7e4d802b71156",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 24:5-6: The oracle compares the dwellings to gardens by a river and to trees beside waters.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-57746597db384a8b",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 24:17: The oracle speaks of a star coming out of Jacob and a scepter rising from Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-66cb285900ffe540",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 27:6-8: The LORD affirmed their request and directed that their father's inheritance pass to them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-c6410ec7f28d7a3b",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 27:10-11: The stated order ends with the nearest kinsman of the family.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-6e7c05d7fe0c69c0",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 32:6-9: Moses recalled how the explorers discouraged the people from entering the land.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-be41711d62dbadc1",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 32:16-19: They proposed sheepfolds for livestock and cities for their little ones while the men went ahead.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-ff93e2f5b22316d0",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 32:28-30: Moses entrusted the conditional instructions to the priest, Joshua and the heads of households.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-546cbed20470a459",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 32:33: The grant included the half-tribe of Manasseh as well as Reuben and Gad.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-374cb53f1f29d47e",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 32:39-40: The passage says Moses gave Gilead to Machir, who lived there.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-779960aaea25592d",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 33:3-4: The itinerary dates the departure to the day after Passover, the fifteenth of the first month.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-efa4d9d351319883",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 33:14-15: Rephidim is identified as the camp without water. The Exodus 17:1 pair identifies the camp reached from the wilderness of Sin, a different relationship.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-1f4c705c3ee5c5de"
+    ]
+  },
+  {
+    "id": "quiz-numbers-017-7ae1287d4a0fbafe",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 34:6: The western border was described as the Great Sea and its border.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-c065f43364488d5c",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 34:13-15: Reuben, Gad and half of Manasseh already had their inheritance east of the Jordan.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-48b6dc5b70b84560",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 34:16-18: The LORD named Eleazar the priest and Joshua son of Nun with the tribal princes.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-9cdb62bbdc0d3cd1",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 35:3-5: The pasture lands were assigned for their livestock, possessions and animals.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-b302d0805c5a6ea2",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 35:13-15: The instructions specify three beyond the Jordan and three in Canaan.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-d4172901f541db5e",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 35:22-25: The congregation was to judge according to the ordinances and restore the manslayer to the refuge city when appropriate.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-1110bfc541bf25cc",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 35:30: The instruction requires testimony of witnesses and rules out a single witness for a death sentence.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-numbers-017-83e88efa51b19096",
+    "reviewer": "independent-numbers-017-review",
+    "status": "approved",
+    "reason": "WEBP Numbers 36:4: The leaders argued that at Jubilee the inheritance would be added to the tribe into which the daughters married.",
+    "duplicateCheck": "distinct"
+  }
+]

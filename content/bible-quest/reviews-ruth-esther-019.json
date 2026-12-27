@@ -1,0 +1,445 @@
+[
+  {
+    "id": "pair-ruth-esther-019-ddf3edd78b2fa189",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 1:4: After Elimelech died, Mahlon and Chilion married Moabite women. The account gives the period of residence before describing the deaths of both sons.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-ruth-1-2-5-f89fb4d195",
+      "pair-ot-ruth-1-4-eabf2c2d00",
+      "pair-judges-37f777c1f28153"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-b44a82fea74851bd",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 1:19: The arrival stirred the whole city, setting up Naomi's explanation of her sorrow.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-joshua-judges-011-abb12b8c6d9edd59"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-b31cc1b12d422324",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 2:5-7: The overseer also reported that Ruth had asked permission to glean behind the reapers.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-9bac4b95eb6ecf9c",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 2:10: Ruth bowed to the ground when she asked why Boaz had taken notice of her.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-0152cff8169f34ea",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 2:13: Ruth contrasted his kindness with her position, saying she was not like one of his servants.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-679c0cd87f7874ff",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 2:18: Ruth brought her gleaned grain into the city and also gave Naomi what remained from her meal.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-ot-ruth-2-17-18-e308cc52cf"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-db2b2d9c50a53d6b",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 3:1: Naomi introduces the threshing-floor plan by asking whether she should seek rest for Ruth.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-e0cb4d90ea089e24",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 3:2: Naomi identifies the work and its timing when explaining where Ruth could find Boaz.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-b338c811fe15b40b",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 3:13: Boaz promised to let the nearer relative act first and swore to do his part if that relative refused.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-ruth-3-12-13-bd9abb0934"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-9a92f460ebc54b4b",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 4:1: Boaz sat at the gate and called the passing relative to sit with him before gathering witnesses.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-ruth-4-1-2-4fee7f48b2"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-f4c71ff9313a662f",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 4:4: The relative initially agreed. His response changed after Boaz explained the obligation involving Ruth.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-judges-184aba63a5f262"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-d2d41eb7c912921a",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 4:10: Boaz said the name should not be cut off from the family or from the gate of his place.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-judges-4ad6ffa7b3b32e"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-538abda4470c8ab1",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 4:13: The account credits the LORD with enabling Ruth to conceive before describing the birth of her son.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-ff9082186b706260",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 4:15: The women praise Ruth's love while blessing Naomi over the birth of her grandson.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-judges-e4e46bf52ae2e4"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-9cc80cdbd59bd62c",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Ruth 4:17: The neighboring women gave the child his name, Obed, and spoke of a son being born to Naomi.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-ot-ruth-4-17-3c8e12b59c",
+      "pair-judges-02f8e3815e67c0"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-04b8578609987286",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 1:13: The king consulted the wise men after Vashti refused his command.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-e239690fefeb08a2",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 2:1: The king's recollection follows the decision concerning Vashti's royal position.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-37eaef945fa48fab",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 2:9: Hegai also provided Esther with cosmetics, food portions and seven choice maidens.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-9148020b15111eb2",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 2:13: The account describes this provision for each woman's turn before the king.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-6940ff10076d"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-1b6533cddb9e989e",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 2:15: Esther requested only the keeper's advice in choosing what to take, and she found favor with those who saw her.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-75d1cdc077ee770c",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 2:18: The king held Esther's feast for his princes and servants and proclaimed a holiday in the provinces.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-5e101c67c89725b7",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 2:22: Mordecai told Esther of the matter, and she informed the king in Mordecai's name.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-15827889bd750703",
+      "pair-places-a0ccf0c83b07"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-deb395f41bf9a300",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 3:3-4: After daily questioning failed, the servants told Haman; Mordecai had told them that he was a Jew.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-89f56260fcfdefbd"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-2def05b35f06d83b",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 3:7: The lot was cast in the first month and the twelfth month, Adar, was selected.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-aa45988fffd73a86"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-a4f9809a104d45ae",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 3:8: Haman used the alleged difference in laws to argue against allowing the people to remain.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-3c3950d7c1d03ce4",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 3:9: Haman offered the sum as he asked for the decree against the Jews.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-0d87ec4c7d6d15a3"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-62eeefd6004da6a9",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 3:13: The letters named the thirteenth day of the twelfth month as the appointed day.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-fb59d8a0dcada785",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 3:15: Their drinking contrasts with the confusion in the city of Susa.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-76bc54bb0e24b536"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-a4b4dd3db49b4516",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 4:3: The decree brought mourning in the provinces, where many also lay in sackcloth and ashes.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-6638ec7d5bf2ea03",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 4:4: Esther sent clothes to replace Mordecai's sackcloth before sending Hathach to learn what had happened.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-cc63e1998fe1dda8"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-6f87e0f40a7214a4",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 4:13: Mordecai warned Esther that being in the king's house did not remove the danger facing the Jews.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-56070c36cdaab098",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 4:14: Mordecai asks whether Esther's arrival in the kingdom may be connected to the present crisis.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-fd795b69149aaa3e",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 4:16: Esther asked the Jews in Susa to fast for her and said that she and her maidens would do the same.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-esther-4-15-16-d3b136a95c",
+      "quiz-restoration-f579d1d45c247824"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-0f24ee808e275d08",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 5:3: The king used this expression when asking Esther what she wanted.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-esther-5-1-3-d880941fb3",
+      "quiz-restoration-82b2e96a771c3a00"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-690d3a890d936ac9",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 6:4: Haman had come to speak about Mordecai just as the king was asking who was in the court.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-eabe3115b6e3f945",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 6:12: After the public honor, Mordecai returned to the gate while Haman hurried home in mourning.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-esther-6-12-14-93c51d79ac",
+      "quiz-restoration-914623c21b2a68b6"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-fd1fcaad5be8e74e",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 6:13: After hearing what had happened, they warned Haman that he would fall before Mordecai.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-esther-6-12-14-93c51d79ac",
+      "quiz-restoration-4f55402df9399fcc"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-f6a6c4f00b0ea3a7",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 7:4: Esther distinguishes enslavement from the threatened destruction when explaining her petition.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-7ddefd50e197"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-b5e6d84f798ac87d",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 7:8: The king had returned from the garden and spoke when he saw Haman at the couch.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-1366d94658e997a8",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 8:1-2: The king gave Esther the house of Haman, and Esther appointed Mordecai over it.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-7574f1da3b958d8e"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-2d69b2c81a0e59f1",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 8:11: The new writing allowed Jews in every city to gather in defense of their lives.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-f18cc477be07ff86",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 8:17: The verse says that many became Jews and connects this with fear of the Jews.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-7914096932a1"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-ad0793afaf44076b",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 9:3: The narrative links the officials' help to the fear inspired by Mordecai's position.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-f85d8e50ee76c1b2",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 9:10: The account notes that the Jews in Susa did not lay their hand on the plunder.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-10a676511708f4e6",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 9:21: Mordecai sent letters to Jews near and far, setting out the yearly observance.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-59fa0b23d3789dd5",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 9:22: The observance recalled the change from mourning to a holiday of feasting and generosity.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-56597e95d977087f"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-9855e824e40a553e",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 9:27: The Jews committed themselves and later generations to keeping the appointed days each year.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-be87d33d53d5efd1",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 9:31: The letter confirmed the days as decreed by Mordecai and Esther, including the matter of fastings and mourning.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-2fe1889b206bdbc8"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-599b04928302e4f8",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 10:3: The closing verse describes Mordecai's high position and his concern for the good of his people.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-2dd8210131750083"
+    ]
+  },
+  {
+    "id": "pair-ruth-esther-019-30d99a77c7e4b7f4",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 4:14: Mordecai expressed confidence that relief and deliverance would arise for the Jews, while warning Esther about her own household.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ruth-esther-019-6a561e8627f19aa2",
+    "reviewer": "coordinator-ruth-esther-019-review",
+    "status": "approved",
+    "reason": "WEBP Esther 8:5-6: Esther pleaded against the letters and asked how she could bear to see disaster come upon her people.",
+    "duplicateCheck": "distinct"
+  }
+]

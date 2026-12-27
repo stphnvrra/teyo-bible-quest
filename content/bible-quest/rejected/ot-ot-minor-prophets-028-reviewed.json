@@ -1,0 +1,522 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-481ff717a72394be",
+      "factId": "minor-prophets-028-481ff717a72394be",
+      "reference": "Habakkuk 1:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB01.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image portrays the conqueror honoring the means by which he prospers.",
+      "type": "true_false",
+      "question": "In Habakkuk's fishing image, the conqueror honors his net because it provides him with luxury and good food.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-481ff717a72394be",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Repeats the conqueror honoring his net already tested by the existing net question.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the conqueror honoring his net already tested by the existing net question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-c115a3e408a35831",
+      "factId": "minor-prophets-028-c115a3e408a35831",
+      "reference": "Habakkuk 2:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB02.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The woe is directed at gaining wealth through extortion, and the next verse pictures debtors rising against the oppressor.",
+      "type": "true_false",
+      "question": "The taunt condemns gaining wealth through extortion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-c115a3e408a35831",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Repeats the unjust gain condemned in the existing extortion and debtors question.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the unjust gain condemned in the existing extortion and debtors question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-3e34c2c6bcf10867",
+      "factId": "minor-prophets-028-3e34c2c6bcf10867",
+      "reference": "Habakkuk 2:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB02.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The high nest pictures the security sought through unjust gain; the following verse describes shame brought on the house.",
+      "type": "true_false",
+      "question": "The person who gains evil profit seeks a high nest to make himself safe from harm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-3e34c2c6bcf10867",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Overlaps the existing house materials crying against unjust gain; the contrast adds little.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Overlaps the existing house materials crying against unjust gain; the contrast adds little."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-8cea9c38c3d13e1b",
+      "factId": "minor-prophets-028-8cea9c38c3d13e1b",
+      "reference": "Habakkuk 2:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB02.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image makes the very materials of the house witnesses against the gain used to build it.",
+      "type": "multiple_choice",
+      "question": "In the woe about unjust gain, what answers the stone crying out of the wall?",
+      "options": [
+        "A beam from the woodwork",
+        "The owner of the house",
+        "A debtor standing outside",
+        "A ruler at the city gate"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-8cea9c38c3d13e1b",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Overlaps the existing crying stones relationship in the same oracle.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Overlaps the existing crying stones relationship in the same oracle."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-5c571650af780be9",
+      "factId": "minor-prophets-028-5c571650af780be9",
+      "reference": "Habakkuk 3:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB03.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The same verse pictures divine glory covering the heavens as praise fills the earth.",
+      "type": "true_false",
+      "question": "Habakkuk pictures the heavens filled with praise and the earth covered with glory.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-5c571650af780be9",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "The reversed glory and praise wording makes a weak true/false test of the existing vision.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The reversed glory and praise wording makes a weak true/false test of the existing vision."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-5f57f5b2fd96ac51",
+      "factId": "minor-prophets-028-5f57f5b2fd96ac51",
+      "reference": "Habakkuk 3:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB03.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prophet describes physical trembling while waiting for the coming trouble.",
+      "type": "fill_blank",
+      "question": "Although his body trembles, Habakkuk says he must wait quietly for the day of ____.",
+      "options": [
+        "rest",
+        "trouble",
+        "harvest",
+        "dedication"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-5f57f5b2fd96ac51",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Overlaps the existing question about the prophet’s trembling body and lips.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Overlaps the existing question about the prophet’s trembling body and lips."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-fe1b6f8d3d93b22b",
+      "factId": "minor-prophets-028-fe1b6f8d3d93b22b",
+      "reference": "Zephaniah 2:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEP02.htm",
+      "book": "Zephaniah",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The promise connects their rest with the LORD visiting and restoring them.",
+      "type": "true_false",
+      "question": "Zephaniah connects the remnant's rest in Ashkelon's houses with the LORD visiting and restoring them.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-fe1b6f8d3d93b22b",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Repeats the remnant’s restoration and pasture in the existing coast question.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the remnant’s restoration and pasture in the existing coast question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-4f91f4847a80d646",
+      "factId": "minor-prophets-028-4f91f4847a80d646",
+      "reference": "Zephaniah 3:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/ZEP03.htm",
+      "book": "Zephaniah",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise also includes gathering those who were driven away and giving honor to the shamed.",
+      "type": "true_false",
+      "question": "The LORD promises to save the lame and gather those who were driven away.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-4f91f4847a80d646",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Repeats the gathering and restoration of the scattered in the existing pair.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the gathering and restoration of the scattered in the existing pair."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-0fa0e85fcea59afd",
+      "factId": "minor-prophets-028-0fa0e85fcea59afd",
+      "reference": "Malachi 2:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL02.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning ties the curse to their failure to listen and give glory to the LORD's name.",
+      "type": "true_false",
+      "question": "Malachi describes the promised blessing as the LORD closing the windows of heaven.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-0fa0e85fcea59afd",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "The windows of heaven are from a different oracle; this false statement misrepresents the blessing warning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The windows of heaven are from a different oracle; this false statement misrepresents the blessing warning."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-4bba4c53e5b66be3",
+      "factId": "minor-prophets-028-4bba4c53e5b66be3",
+      "reference": "Malachi 2:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL02.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next verses recall life, peace and reverence in the covenant with Levi.",
+      "type": "true_false",
+      "question": "The speakers say the proud are brought low and those who do wickedness lose their prosperity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-4bba4c53e5b66be3",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "The speakers and claim do not belong to Malachi 2:4.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The speakers and claim do not belong to Malachi 2:4."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-d975bfdf01a75c7c",
+      "factId": "minor-prophets-028-d975bfdf01a75c7c",
+      "reference": "Malachi 2:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL02.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse calls the priest a messenger and says his lips should preserve knowledge.",
+      "type": "true_false",
+      "question": "Malachi calls the priest a messenger of the LORD of Armies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-d975bfdf01a75c7c",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Repeats the priest’s knowledge and messenger role already covered by the existing pair.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the priest’s knowledge and messenger role already covered by the existing pair."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-cb02e94e5131536f",
+      "factId": "minor-prophets-028-cb02e94e5131536f",
+      "reference": "Malachi 2:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL02.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The reply identifies the LORD as witness to the treachery against the wife described as companion and covenant partner.",
+      "type": "multiple_choice",
+      "question": "Why does Malachi say the LORD no longer receives the offering with favor?",
+      "options": [
+        "The people had offered no incense in the sanctuary",
+        "He witnessed betrayal of the wife of their youth",
+        "The people withheld the whole tithe",
+        "The priests sought favor without honoring his name"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-cb02e94e5131536f",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Repeats the LORD as witness to betrayal of the wife of youth already tested.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the LORD as witness to betrayal of the wife of youth already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-453405b2e5a5f781",
+      "factId": "minor-prophets-028-453405b2e5a5f781",
+      "reference": "Malachi 2:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL02.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The language highlights the relationship of covenant even as the passage condemns betrayal.",
+      "type": "fill_blank",
+      "question": "Malachi calls the wife of one's youth both a companion and the wife of one's ____.",
+      "options": [
+        "household",
+        "kingdom",
+        "inheritance",
+        "covenant"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-453405b2e5a5f781",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Overlaps the existing wife of youth and witness question without a sufficiently different learning task.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Overlaps the existing wife of youth and witness question without a sufficiently different learning task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-487dfaa5c138ee17",
+      "factId": "minor-prophets-028-487dfaa5c138ee17",
+      "reference": "Malachi 3:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL03.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The purified Levites are pictured offering in righteousness, followed by pleasing offerings from Judah and Jerusalem.",
+      "type": "true_false",
+      "question": "After the sons of Levi are purified, Malachi says they will stop offering to the LORD.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-487dfaa5c138ee17",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Repeats the purification and offerings in the existing refiner and Levite items; the inversion adds little.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the purification and offerings in the existing refiner and Levite items; the inversion adds little."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-e45b6adcd682eb8c",
+      "factId": "minor-prophets-028-e45b6adcd682eb8c",
+      "reference": "Malachi 3:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL03.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The invitation follows the charge that the people have turned away from the LORD's ordinances.",
+      "type": "fill_blank",
+      "question": "The LORD says, “Return to me, and I will ____ to you.”",
+      "options": [
+        "return",
+        "speak",
+        "give",
+        "listen"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-e45b6adcd682eb8c",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "The blank repeats the same word on both sides of the sentence and gives away the answer.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The blank repeats the same word on both sides of the sentence and gives away the answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-eda9999a4e09160a",
+      "factId": "minor-prophets-028-eda9999a4e09160a",
+      "reference": "Malachi 3:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL03.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The complaint about the apparent prosperity of the proud follows the question about the profit of serving God.",
+      "type": "true_false",
+      "question": "The speakers call the proud happy and say those who do wickedness are built up.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-eda9999a4e09160a",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "Overlaps the complaint about evildoers prospering already tested in Malachi 2:17.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Overlaps the complaint about evildoers prospering already tested in Malachi 2:17."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-minor-prophets-028-1857fbe9cd0e535b",
+      "factId": "minor-prophets-028-1857fbe9cd0e535b",
+      "reference": "Malachi 4:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAL04.htm",
+      "book": "Malachi",
+      "testament": "old",
+      "category": "Minor prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning compares the proud and wicked to stubble, before the following verse turns to healing for those who fear the LORD's name.",
+      "type": "true_false",
+      "question": "Malachi pictures the coming day as burning like a furnace, with the proud like stubble.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-minor-prophets-028-1857fbe9cd0e535b",
+      "reviewer": "coordinator-minor-prophets-028",
+      "status": "rejected",
+      "reason": "A literal true/false restatement provides little additional learning beyond the day-of-the-LORD imagery.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A literal true/false restatement provides little additional learning beyond the day-of-the-LORD imagery."
+  }
+]

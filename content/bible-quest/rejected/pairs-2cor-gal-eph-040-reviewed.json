@@ -1,0 +1,216 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-2cor-gal-eph-040-8fd218f395b4fc63",
+      "factId": "nt-2cor-gal-eph-040-8fd218f395b4fc63",
+      "reference": "2 Corinthians 4:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO04.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects their vulnerability for Jesus' sake with the revelation of Jesus' life in mortal flesh.",
+      "left": "What the apostles' exposure to death for Jesus makes visible",
+      "right": "Jesus' life in their mortal bodies"
+    },
+    "review": {
+      "id": "pair-nt-2cor-gal-eph-040-8fd218f395b4fc63",
+      "reviewer": "independent-2cor-gal-eph-040-review",
+      "status": "rejected",
+      "reason": "The same passage already tests death in the apostles and life in the Corinthians; this repeats the life-through-death contrast.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-003-baee91cc0cc3"
+      ]
+    },
+    "reason": "The same passage already tests death in the apostles and life in the Corinthians; this repeats the life-through-death contrast."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-2cor-gal-eph-040-8790c2f72f51eca5",
+      "factId": "nt-2cor-gal-eph-040-8790c2f72f51eca5",
+      "reference": "2 Corinthians 6:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CO06.htm",
+      "book": "2 Corinthians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul uses the contrast of light and darkness in an appeal concerning unequal yoking.",
+      "left": "What Paul contrasts with light in his question about fellowship",
+      "right": "Darkness"
+    },
+    "review": {
+      "id": "pair-nt-2cor-gal-eph-040-8790c2f72f51eca5",
+      "reviewer": "independent-2cor-gal-eph-040-review",
+      "status": "rejected",
+      "reason": "The answer is simply the opposite of light. The item does not test a distinctive biblical relationship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer is simply the opposite of light. The item does not test a distinctive biblical relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-2cor-gal-eph-040-6d80c9b587b7ee50",
+      "factId": "nt-2cor-gal-eph-040-6d80c9b587b7ee50",
+      "reference": "Galatians 3:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL03.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul cites Abraham's belief as he develops his argument about faith.",
+      "left": "What was counted to Abraham as righteousness",
+      "right": "His belief in God"
+    },
+    "review": {
+      "id": "pair-nt-2cor-gal-eph-040-6d80c9b587b7ee50",
+      "reviewer": "independent-2cor-gal-eph-040-review",
+      "status": "rejected",
+      "reason": "Abraham’s belief counted as righteousness is already tested in Romans 4:2–11, which draws on the same Genesis statement.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-003-79cbb6bdbb73",
+        "quiz-nt-letters-003-06a91e31a4a5"
+      ]
+    },
+    "reason": "Abraham’s belief counted as righteousness is already tested in Romans 4:2–11, which draws on the same Genesis statement."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-2cor-gal-eph-040-56667434178a436d",
+      "factId": "nt-2cor-gal-eph-040-56667434178a436d",
+      "reference": "Galatians 3:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL03.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul contrasts receiving the inheritance by promise with receiving it by law.",
+      "left": "The basis on which God granted Abraham the inheritance",
+      "right": "Promise"
+    },
+    "review": {
+      "id": "pair-nt-2cor-gal-eph-040-56667434178a436d",
+      "reviewer": "independent-2cor-gal-eph-040-review",
+      "status": "rejected",
+      "reason": "The contrast between law and promise in Abraham’s inheritance is already tested in Romans 4:13–16.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-003-d3860b1a244d"
+      ]
+    },
+    "reason": "The contrast between law and promise in Abraham’s inheritance is already tested in Romans 4:13–16."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-2cor-gal-eph-040-3f1d94043d7d8595",
+      "factId": "nt-2cor-gal-eph-040-3f1d94043d7d8595",
+      "reference": "Galatians 5:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/GAL05.htm",
+      "book": "Galatians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul presents neighbor-love as the fulfillment of the whole law.",
+      "left": "The neighbor-directed command in Paul's summary of the law",
+      "right": "Love your neighbor as yourself"
+    },
+    "review": {
+      "id": "pair-nt-2cor-gal-eph-040-3f1d94043d7d8595",
+      "reviewer": "independent-2cor-gal-eph-040-review",
+      "status": "rejected",
+      "reason": "Neighbor-love as the fulfillment of the law is already covered in Romans 13:8–10; James 2:8–9 also tests the same command.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-265f1dd8017a6d",
+        "pair-letters-b1adb9c92c97a5"
+      ]
+    },
+    "reason": "Neighbor-love as the fulfillment of the law is already covered in Romans 13:8–10; James 2:8–9 also tests the same command."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-2cor-gal-eph-040-02ed754971ed3c19",
+      "factId": "nt-2cor-gal-eph-040-02ed754971ed3c19",
+      "reference": "Ephesians 4:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH04.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul turns from the shared unity of believers to the grace given to each.",
+      "left": "The measure by which grace is given to each person",
+      "right": "The measure of Christ's gift"
+    },
+    "review": {
+      "id": "pair-nt-2cor-gal-eph-040-02ed754971ed3c19",
+      "reviewer": "independent-2cor-gal-eph-040-review",
+      "status": "rejected",
+      "reason": "The prompt and answer both say measure without adding a specific relationship or example. It gives little to learn beyond the wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt and answer both say measure without adding a specific relationship or example. It gives little to learn beyond the wording."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-2cor-gal-eph-040-39d36c8f43d6c21b",
+      "factId": "nt-2cor-gal-eph-040-39d36c8f43d6c21b",
+      "reference": "Ephesians 5:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH05.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul calls the readers to imitate God before describing a life of love.",
+      "left": "The model for beloved children in Paul's appeal",
+      "right": "God"
+    },
+    "review": {
+      "id": "pair-nt-2cor-gal-eph-040-39d36c8f43d6c21b",
+      "reviewer": "independent-2cor-gal-eph-040-review",
+      "status": "rejected",
+      "reason": "The answer repeats the object already named in the idea of imitation and offers little distinct learning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer repeats the object already named in the idea of imitation and offers little distinct learning."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-2cor-gal-eph-040-6c1e854d8ceec577",
+      "factId": "nt-2cor-gal-eph-040-6c1e854d8ceec577",
+      "reference": "Ephesians 5:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/EPH05.htm",
+      "book": "Ephesians",
+      "testament": "new",
+      "category": "Apostolic letters",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul tells the readers to avoid participating in these deeds and to reprove them.",
+      "left": "The response Paul urges to unfruitful deeds of darkness",
+      "right": "Expose them"
+    },
+    "review": {
+      "id": "pair-nt-2cor-gal-eph-040-6c1e854d8ceec577",
+      "reviewer": "independent-2cor-gal-eph-040-review",
+      "status": "rejected",
+      "reason": "WEBP says to reprove the deeds. Exposing them is a possible interpretation but is not the specific action named in this edition.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP says to reprove the deeds. Exposing them is a possible interpretation but is not the specific action named in this edition."
+  }
+]

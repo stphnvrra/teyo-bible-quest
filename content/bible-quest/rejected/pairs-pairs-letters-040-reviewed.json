@@ -1,0 +1,77 @@
+[
+  {
+    "item": {
+      "id": "pair-letters-040-3822faa713ab61c1",
+      "factId": "letters-040-3822faa713ab61c1",
+      "reference": "Romans 7:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ROM07.htm",
+      "book": "Romans",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes another law in his members warring against the law of his mind.",
+      "kind": "pair",
+      "left": "The inward delight contrasted with the law in the members",
+      "right": "Delight in God’s law"
+    },
+    "review": {
+      "id": "pair-letters-040-3822faa713ab61c1",
+      "reviewer": "coordinator-letters-040",
+      "status": "rejected",
+      "reason": "The prompt supplies the answer through the word delight and repeats the nearby contrast.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The prompt supplies the answer through the word delight and repeats the nearby contrast."
+  },
+  {
+    "item": {
+      "id": "pair-letters-040-56ee4f654eb937a5",
+      "factId": "letters-040-56ee4f654eb937a5",
+      "reference": "1 Timothy 5:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI05.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul places this direction beside safeguards for receiving accusations and an instruction to avoid partiality.",
+      "kind": "pair",
+      "left": "The public correction in Paul’s instruction about sinning elders",
+      "right": "Reproof before all"
+    },
+    "review": {
+      "id": "pair-letters-040-56ee4f654eb937a5",
+      "reviewer": "coordinator-letters-040",
+      "status": "rejected",
+      "reason": "The wording supplies public correction and asks for its restatement.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The wording supplies public correction and asks for its restatement."
+  },
+  {
+    "item": {
+      "id": "pair-letters-040-094164a2708dff1d",
+      "factId": "letters-040-094164a2708dff1d",
+      "reference": "1 Timothy 6:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TI06.htm",
+      "book": "1 Timothy",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul names envy, strife and evil suspicions among their effects.",
+      "kind": "pair",
+      "left": "The disputes associated with rejecting sound teaching in Paul’s warning",
+      "right": "Arguments and quarrels about words"
+    },
+    "review": {
+      "id": "pair-letters-040-094164a2708dff1d",
+      "reviewer": "coordinator-letters-040",
+      "status": "rejected",
+      "reason": "The prompt already names disputes and the answer repeats the same idea as arguments.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The prompt already names disputes and the answer repeats the same idea as arguments."
+  }
+]

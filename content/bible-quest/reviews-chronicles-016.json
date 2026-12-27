@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "pair-chronicles-016-8d14ea02841531db",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 1:50: The account names her father Matred and grandfather Mezahab.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-dbcb6c350d370851",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 2:19-20: Ephrath bore Hur, who was father of Uri, the father of Bezalel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-073de0f8f58c3cf8",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 2:21-22: He was the son of Segub and is said to have had twenty-three cities.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-826a88c69f4c3a2f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 2:24: The genealogy places his birth after Hezron's death.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-c409d7d7d38ab88d",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 2:26: The record distinguishes her from Jerahmeel's other family line.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-abef728b44910b02",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 2:34-35: Sheshan had no sons and gave his daughter to Jarha, who fathered Attai.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cd8ec5c08b4e08e3",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 2:55: The families named there include the Tirathites, Shimeathites and Sucathites.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-355c3e0853b851c3",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 3:19: The genealogy places them in the family of Zerubbabel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-2cd0b8a4a8f0078f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 4:5: Ashhur is identified as the father of Tekoa.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-4dbf6c5ce0675b3e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 4:9: The next verse records his appeal to the God of Israel.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-f09e4dce3cc1"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-5a2ce90e0a6df705",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 4:14: The record connects the place with Joab's family line.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-5053825430346ad3",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 4:21: The family record links the workers to Shelah's descendants.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-2b95ade89874ece2",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 4:23: The account says they lived there for the king's work.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-0da64fdd15a9bc05",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 4:27: The list contrasts the growth of these families with Judah's.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-ff44e9bf6b6847cf",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 4:39-40: The people found wide, quiet land with good pasture.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-6a81febaabe335cc",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 4:41: The account says the families settled where pasture was available.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-32945c27a8f9a064",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 5:1-2: The genealogy distinguishes the birthright from Judah's princely prominence.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-9b44f5f3cec7af8c",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 5:6: The account identifies Tilgath Pilneser as the king who carried him away.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-1e85b47ada75029e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 5:11: The record places the Gadites beside the Reubenites in Bashan.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-63388e88bdb15a9f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 5:17: The record identifies Jotham of Judah and Jeroboam of Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-7a6c81fe3e5b28a2",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 5:20: The account says God answered their prayer in the conflict.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-2379b8fcf0e6c5a6",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 5:26: The record connects their removal with the Assyrian kings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-273d8f2e117386f6",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 6:10: The genealogy notes his office within the line of Eleazar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-eba22bf219109dfd",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 6:14-15: The record links his captivity to the removal of Judah and Jerusalem.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8b12ac40847b0889",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 6:31-32: David appointed singers who served there until the house was built in Jerusalem.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-93d4ed519a27d5f0",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 6:33-34: The genealogy traces Heman's family within the Kohathite line.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-da26fea23fe8c4b0",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 6:39: The genealogy identifies Asaph as the son of Berechiah.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-93f91276f03d7f49",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 6:48-49: The Levites served the tabernacle, while Aaron's line performed the priestly duties.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-580ea0044eeeb996",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 6:71: These cities came from the half-tribe of Manasseh.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-3b9de2705c052d22",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 7:23: The name followed the mourning in Ephraim's household.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-454704d92dde5cc8",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 7:24: The record names both the lower and upper towns, as well as Uzzen Sheerah.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-1baab467b31955d5",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 8:12: The record names Eber, Misham and Shemed in this family line.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-e69595c8f965ad66",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 8:28: The preceding names belong to heads of fathers' households.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-295016b0dee209d8",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 8:29: The list names Abdon as their firstborn son.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-6ce0d81426d9396d",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 8:34: The record names Micah as Merib-baal's son.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-9e4792585271646b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:1: The genealogical account notes that Judah was taken to Babylon.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-6ffb9384ffd4353b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:2: The record introduces those living in their own possessions.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8b0cc00a04c5b9d1",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:3: The list includes families from all four tribes.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cdda9ca204a3dbbf",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:14: The record traces him through Hasshub and Azrikam.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-aae1003b7b888eee",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:17-18: Akkub, Talmon and Ahiman are also named in the list.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-0beeb86571216704",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:19: Their ancestors had guarded the entrance to the LORD's camp.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-390f01091188c7a7",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:20: The account recalls that the LORD was with him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-7c94debe79f0d3f9",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:21: He is associated with the door of the Tent of Meeting.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-e48be9a5e2634a0d",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:22: The gatekeepers were listed in their villages by genealogy.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-1172b2c8293588c3",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:24: The account describes gatekeeping on all four sides.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-49772b0ff766ec90",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:25: Their relatives came in from the villages to serve with them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-d504feceb7c2036b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:26: The record calls this an office of trust.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-663b5ce10456dc09",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:27: The gatekeepers stayed nearby because this was their responsibility.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-df1f6190258de58b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:28: Some gatekeepers were entrusted with the service vessels.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-19a5fe3cbf4844d9",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:29: The list also includes furniture and vessels of the sanctuary.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-68b43c3a2c8218fa",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:30: The responsibility is distinguished from keeping the supplies.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-431f1d34763a8097",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:31: He was the firstborn of Shallum the Korahite.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-b885a6178280d029",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:32: Some of their brothers were appointed over its preparation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8766d6aff7657c3b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 9:33: The singers were occupied with their work day and night.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cf19b81d91aff9b1",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 13:1-3: David consulted the leaders and proposed bringing the ark back.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-e52343ab77df4011",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 13:6: The account locates the town in Judah.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-7f6a17fdd1d155a2",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 13:12: David then turned the ark aside to Obed-Edom's house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-c07159d7e3f4eca8",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 14:2: David perceived that the LORD had established him as king.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-7dcb1128b0946d9e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 14:11: David used the comparison when naming the place.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-5aae8316f318b7b0",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 15:19: The three singers sounded the cymbals aloud.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-0be4e8e64e2a"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-eb043ba79cd32b7e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 15:21: The account describes them as tuned to the eight-stringed lyre.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-a3083bfcb14f0848",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 15:22: He was placed over the singing because he was skillful.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-3bfd3aee1692439a",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 15:27: The bearers and singers also wore robes of fine linen.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-997533f827f5c13b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:3: David gave portions to both men and women.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-5f1ba6aa1df6a1dc",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:4: David appointed Levites to these duties.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-8ef4bf1dbbd0"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-024c1f5d3f4389b5",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:7: The account introduces the thanksgiving that follows.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-8ef4bf1dbbd0"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-7fb80a3abc1c2754",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:18: The song recalls the covenant made with Abraham and confirmed to Jacob.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-04a766e6b485aa55",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:23: The song calls for salvation to be displayed day by day.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-70cc0a995f15b89e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:26: The thanksgiving contrasts the LORD's work with idols.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-c052a3525ee64087",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:32-33: The song also calls the sea to roar and the field to exult.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-21524a9b17c3e0d5",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:35: The prayer asks that the people gather to give thanks.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-4b6dd52b59efff81",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:37: Asaph and his brothers remained to do the work of each day.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-b4ac87e0a7a71a5f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:39-40: The priests served before the tabernacle at the high place.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-848a786476dd"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-57a4afc76587c40e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 16:43: The account ends with David returning to his house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-eb5186f899ef284b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 17:3-4: The word came to Nathan at night after his initial encouragement.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-2ab81e3afa07"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-9b396c1152b6165a",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 17:5: The LORD said he had not lived in a house since bringing Israel up.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-dc36f5ce97e43af4",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 17:6: The response recalled the LORD's journey with Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-e4607584d57822ac",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 17:9: The LORD said the people would dwell in their own place.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-77f88f96cd2cc0e0",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 17:10: The word to Nathan turned from David's building plan to his own house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-2efae9de1e2fb467",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 17:13: The promise continues with the son's relation to the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-194131de9cd9583a",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 17:16: David sat before the LORD in prayer.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cda1c1097fa128ee",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 17:20: David connected the confession with what Israel had heard.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-2ab9c61cb0d4688c",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 18:8: The account connects the bronze with the sea, pillars and vessels.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-0bc6e0cd062062cc",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 18:10: He brought vessels of gold, silver and bronze.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-5a1dd91b686e13a0",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 18:14: The account summarizes David's administration in these terms.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-fc2752df2078af91",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 18:16: The list also names the priests Zadok and Abimelech.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-ec2ad965ec218f83",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 19:2: David sent messengers after the death of Hanun's father.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-b3f1e99ed01b9962",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 19:3: The princes questioned the purpose of David's visit.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-a6d4b1893d3d6f72",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 19:5: He told them to remain until their beards had grown.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-16e22e9824820fdd",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 19:12-13: Joab also urged courage for their people and God's cities.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-1502a8ea246299a5",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 21:3: Joab questioned the king's request and wished the people multiplied.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cd664351338a5d9f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 21:6: The account says the king's command was abominable to Joab.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-9699503b99c17c2c",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 21:8: David confessed that he had acted foolishly.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-817603b61ca97543",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 21:9: The LORD told Gad to bring David three alternatives.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-3ce0dc13846b75f5",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 21:13: David said he did not want to fall into human hands.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-98543208d46fbfc1",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 21:15: The LORD told the angel to withdraw his hand.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-222f22c3175042ac",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 21:17: David asked what the people had done and accepted responsibility.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-19fa6a36d57a6119",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 21:23: Ornan offered the materials along with the place.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-530ae299222fc4"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-3c209df86ecda5b2",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 22:12: David connected these qualities with keeping the LORD's law.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-864e3da2840cc5c2",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 22:13: David also urged Solomon to be strong and courageous.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-af6f057cc6f9629f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 22:15: David said skilled workers of many kinds were ready.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-76d830a73f0950f9",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 22:17: David called on them to help build the sanctuary.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8bdafbd6fc170129",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 22:19: He called them to build the sanctuary and bring in the covenant ark.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-c5e46cdf3d47f86c",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:3: The initial count numbered thirty-eight thousand before the later change.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cc9902458d4c7b78",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:4: David also assigned officers, judges, doorkeepers and musicians.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-f10036b68780"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-88f6e2ac20809c80",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:6: The divisions followed the families of Levi.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-25ee4617bcb4839f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:11: Jahath and Zizah were chiefs, while Jeush and Beriah were combined.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-24a426b8316ffef3",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:13: The account also names incense, ministry and blessing in the LORD's name.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-698379b92e742842",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:14: The record distinguishes Moses' sons from Aaron's priestly appointment.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-735cc0a521113e8b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:15: The following verses name Shebuel and Rehabiah in their lines.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-c3eedab43abc9c11",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:17: The record says Eliezer had no other son but Rehabiah had many descendants.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8c68d438b9353d8e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:21-22: Eleazar had daughters and no sons.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-602d5477e3c33576",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:25-26: David connected the new arrangements with the settled place of worship.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-2586a8e8b82f2e"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-6cd588182baf3172",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:29: Their responsibilities also included fine flour and measures.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-943108b341f132",
+      "pair-places-28ad536cfe5e0f"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-5a6fd143c170cae4",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:29: The Levite duties included the preparation of bread and meal offerings.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-943108b341f132",
+      "pair-places-28ad536cfe5e0f"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-acbd564c60cc8a44",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 23:31: The offerings were made according to the ordinance.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-509ff12db40ee30f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 24:3: They represented the lines of Eleazar and Ithamar.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-403731591fca",
+      "pair-places-2fb4d529de756f"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-10b3513ce8093179",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 24:6: He wrote in the presence of the king and the assembled leaders.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-050f460ffa49f471",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 24:6: The scribe recorded the divisions before the leaders.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cfc46707a9f8ba17",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 24:31: The heads and younger brothers alike participated.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-df04257d5b89ae9a",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 25:2: His sons served under Asaph's direction.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-0c883bc98093",
+      "pair-places-051b8b943a57b7"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-6f177c1e7b329c11",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 25:3: His sons served under him in giving thanks and praising the LORD.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-0c883bc98093",
+      "pair-places-051b8b943a57b7"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-c2ff304e7f22efd9",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 25:5: Heman is described as the king's seer.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-0c883bc98093",
+      "pair-places-051b8b943a57b7"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-0dac76de02cd3a1e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 25:7: The count includes the musicians' brothers.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-57ced0b3f0ab7dac",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:10: His father made him chief, according to the record.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cb12ac6eacc4a591",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:13: Small and great households participated alike.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-826e62a3b1022d16",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:20: The account turns from gatekeeping to treasury duties.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-6c29f34cf9ad3a1a",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:22: They are named as sons of Jehieli.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-b37cbc1cbaa3376e",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:24: He is traced through Gershom, son of Moses.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-a7b63b6b500a515f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:26: The record names David and other leaders among those who dedicated them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-d8d46329c475a52d",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:27: The account describes goods dedicated for the house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-630675f45ee5d310",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:29: The Izharite family was appointed to business over Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-c4a838daf01bf815",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:30: Their duties included the LORD's business and the king's service.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-58d3cdfdaadb6dca",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:31-32: The search occurred in the fortieth year of David's reign.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-3bb4cd1145df041d",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:25: Jonathan son of Uzziah oversaw treasures in the fields and settlements.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-de6287b427fe33f3",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:25: The list distinguishes these stores from the king's own treasures.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-7a99d003bd889623",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:27: Zabdi oversaw the vineyard produce for the wine cellars.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-d366741305eee224",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:30: The list also names managers of donkeys and flocks.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-be04a8669a1a13a6",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:32: The account also calls him a man of understanding.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-99437f7d11833569",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:32: The list names him alongside the king's counselor Jonathan.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8e2a781f1890ef5b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:33: Ahithophel is identified as the king's counselor.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-08ce8268e5f40ffe",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:33: Hushai is called the king's friend.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-df830b32030ada9a",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:2: David also called it a place for God's footstool.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-6b96165543844f9b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:4: David traced the choice through his father's house to himself.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-aa75f0cbf2544e73",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:5-6: David said the LORD had chosen him to sit on Israel's throne.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-774cacbf93ef50ad",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:7: The promise is stated in David's account of the LORD's words.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8732fc662ef463de",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:8: He called on the assembly to seek and observe the LORD's commandments.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-215e03b38d6914d7",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:9: David said the LORD searches hearts and understands thoughts.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-ed2498cf145666e7",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:10: David told Solomon to take heed of the work entrusted to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-48f6a34654fc0c8f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:13: The plans covered work and vessels for the house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8f473b1c58f7d594",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:19: David said he understood the works of the pattern through it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-2b0c12d8ae1fc564",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:20: David urged him to be strong and courageous.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-0eeed67d9eaf7a8b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:21: David also named the divisions of priests and Levites.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-e2d9202393c3fb61",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:3: His personal gold and silver were added to what he had prepared.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-e17ffea275ac492c",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:4: David described giving gold and refined silver for the house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-4d7b9d82f02dd812",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:5: David linked the invitation with consecrating oneself.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-86f80faf98c4befe",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:8: The people brought their stones to the treasury.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-1a93de807c0abe52",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:10-11: David went on to ascribe greatness, power, glory and majesty to the LORD.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-ac080491e050"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-dd3a9b7e139950a6",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:12: David also said power and strength were in God's hand.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-ac080491e050"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-edecda6bd12f96ff",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:15: He described the people as strangers and foreigners before God.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-ot-1-chronicles-29-14-16-2695f06cdc"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-b606acac68ed89ea",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:18: He prayed that God would prepare their hearts for him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-3b238d648e897d0f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:19: David also asked that Solomon complete the building work.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-af859a7ebbbdf2d1",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:20: The assembly blessed the LORD before bowing.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-c56e9b9c45a93225",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:22: The account says the people celebrated with great gladness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-cf56f15cb170528a",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:23: Solomon reigned in David's place and Israel obeyed him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-2ea14159de9ef12f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:29: The account points to their histories for David's reign.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-3610d199ef536246",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 10:13-14: The account contrasts consulting a medium with seeking the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-613af751a0b61608",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 11:4: The Jebusites were living there when David and Israel came.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-95a2ac5dcd6fc0f3",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 11:5-7: The account connects the name with David living in the stronghold.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-7d10bc1d232d387f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 11:8: David built around the city from Millo.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-d9690cde18686793",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 11:9: The account attributes David's growth to the LORD's presence.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-decf9f161ef7d418",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 12:1: The record introduces those who came to help him there.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-d892db179205e674",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 12:16-18: The Spirit came on him, and he spoke of God's help for David.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-457d8670e430ec9b",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 12:19: Some from Manasseh joined David when he went toward Ziklag.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-65507f76e0781fde",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 12:22: The account says the gathering grew into a great company.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-ec1811e011a20400",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 12:23: The gathering was to turn Saul's kingdom over to David.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-c81dc789c901316f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 12:38: The account describes the people as of one heart.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-58e92bf36951c733",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 12:39: Their relatives had supplied provisions.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-e5bb797464e1d813",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 12:40: Neighbors brought provisions on several kinds of pack animals.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-5dabf952b10aec00",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:22: The people also ate and drank before the LORD with gladness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-1c27af5e304bc0eb",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 22:3: David also gathered bronze in abundance for the building.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-b7bae27008408235",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 22:7-8: David related this as the LORD's word concerning the building.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-0ce3947b2b81"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-b3c37486a5f77df1",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 22:14: He also described the gold, silver, timber and stone he had prepared.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-fc2a2a550efca8"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-5e83276e7a6edc64",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 26:32: David appointed these heads for matters concerning God and the king.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-89274b89fd3545aa",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:23: The account says the LORD had promised to increase Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-d56c0822a8ea14a4",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 27:24: The account says Joab began the count but did not finish.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-6633b34c9c3ecd25",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 28:18: David described the cherubim as spreading out to cover the covenant ark.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8716ae62e9dc25fc",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:3: He gave personal gold and silver beyond the materials already prepared.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-759829658080df54",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:6: The account also names commanders and rulers over the king's work.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-chronicles-016-8ade7cfed6ec045f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:11: David said all things in heaven and earth belonged to the LORD.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-ac080491e050"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-81bac051e3b196f4",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:12: David also said riches and honor come from God.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-history-ac080491e050"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-0a25a563294b124a",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:15: He compared their days on earth to a shadow.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-ot-1-chronicles-29-14-16-2695f06cdc"
+    ]
+  },
+  {
+    "id": "pair-chronicles-016-17fdd22c258e656f",
+    "reviewer": "coordinator-chronicles-016-review",
+    "status": "approved",
+    "reason": "WEBP 1 Chronicles 29:25: The account says no previous king in Israel had received such majesty.",
+    "duplicateCheck": "distinct"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ot-isaiah-40-31-5ee37d182e",
+      "factId": "ot-pair-isaiah-40-31-5ee37d182e",
+      "reference": "Isaiah 40:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA40.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic messages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The prophet pictures those who wait for the LORD rising on wings like eagles and continuing without weariness.",
+      "left": "Those who wait for the LORD",
+      "right": "Renewed strength"
+    },
+    "reason": "Repeats the approved quiz on whose strength is renewed in Isaiah 40:31.",
+    "review": {
+      "id": "pair-ot-isaiah-40-31-5ee37d182e",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the approved quiz on whose strength is renewed in Isaiah 40:31."
+    },
+    "previousReview": {
+      "id": "pair-ot-isaiah-40-31-5ee37d182e",
+      "reviewer": "independent-infrastructure-review",
+      "status": "approved",
+      "reason": "WEBP Isaiah 40:31: Renewed strength. The prophet pictures those who wait for the LORD rising on wings like eagles and continuing without weariness.",
+      "duplicateCheck": "distinct"
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-ot-isaiah-58-10-11-14228c40da",
+      "factId": "ot-pair-isaiah-58-10-11-14228c40da",
+      "reference": "Isaiah 58:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA58.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic instruction",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle describes a person who helps the hungry as like a watered garden and unfailing spring.",
+      "left": "The promised image of provision",
+      "right": "A watered garden"
+    },
+    "reason": "Repeats the approved quiz identifying the watered garden in Isaiah 58:11.",
+    "review": {
+      "id": "pair-ot-isaiah-58-10-11-14228c40da",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the approved quiz identifying the watered garden in Isaiah 58:11."
+    },
+    "previousReview": {
+      "id": "pair-ot-isaiah-58-10-11-14228c40da",
+      "reviewer": "independent-infrastructure-review",
+      "status": "approved",
+      "reason": "WEBP Isaiah 58:10-11: A watered garden. The oracle describes a person who helps the hungry as like a watered garden and unfailing spring.",
+      "duplicateCheck": "distinct"
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-matthew-13-31-32-e8d61f634b",
+      "factId": "pair-nt-matthew-13-31-32-e8d61f634b",
+      "reference": "Matthew 13:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT13.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Seed in Jesus' parable of the small seed",
+      "right": "Mustard seed",
+      "explanation": "Jesus compares the kingdom to a mustard seed that grows into a large plant."
+    },
+    "reason": "Repeats the legacy mustard seed parable relationship without a distinct learning objective.",
+    "review": {
+      "id": "pair-nt-matthew-13-31-32-e8d61f634b",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the legacy mustard seed parable relationship without a distinct learning objective."
+    },
+    "previousReview": {
+      "id": "pair-nt-matthew-13-31-32-e8d61f634b",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "approved",
+      "reason": "Jesus compares the kingdom to a mustard seed that grows into a large plant."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-matthew-17-1-4-fb8c947885",
+      "factId": "pair-nt-matthew-17-1-4-fb8c947885",
+      "reference": "Matthew 17:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT17.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Figures seen with Jesus at the transfiguration",
+      "right": "Moses and Elijah",
+      "explanation": "Matthew names Moses and Elijah as speaking with Jesus on the mountain."
+    },
+    "reason": "Repeats the legacy question identifying Moses and Elijah at the Transfiguration.",
+    "review": {
+      "id": "pair-nt-matthew-17-1-4-fb8c947885",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the legacy question identifying Moses and Elijah at the Transfiguration."
+    },
+    "previousReview": {
+      "id": "pair-nt-matthew-17-1-4-fb8c947885",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "approved",
+      "reason": "Matthew names Moses and Elijah as speaking with Jesus on the mountain."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-matthew-26-36-39-a2eb2f3424",
+      "factId": "pair-nt-matthew-26-36-39-a2eb2f3424",
+      "reference": "Matthew 26:36-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT26.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Garden where Jesus prayed before arrest",
+      "right": "Gethsemane",
+      "explanation": "Jesus went with the disciples to Gethsemane and prayed there."
+    },
+    "reason": "Repeats the legacy question about where Jesus prayed before his arrest.",
+    "review": {
+      "id": "pair-nt-matthew-26-36-39-a2eb2f3424",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the legacy question about where Jesus prayed before his arrest."
+    },
+    "previousReview": {
+      "id": "pair-nt-matthew-26-36-39-a2eb2f3424",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "approved",
+      "reason": "Jesus went with the disciples to Gethsemane and prayed there."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-matthew-27-57-60-fad482af74",
+      "factId": "pair-nt-matthew-27-57-60-fad482af74",
+      "reference": "Matthew 27:57-60",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT27.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Person who placed Jesus in his own new tomb",
+      "right": "Joseph of Arimathea",
+      "explanation": "Joseph received Jesus' body from Pilate and laid it in his own new tomb."
+    },
+    "reason": "Repeats the legacy question identifying Joseph of Arimathea as the person who buried Jesus.",
+    "review": {
+      "id": "pair-nt-matthew-27-57-60-fad482af74",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the legacy question identifying Joseph of Arimathea as the person who buried Jesus."
+    },
+    "previousReview": {
+      "id": "pair-nt-matthew-27-57-60-fad482af74",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "approved",
+      "reason": "Joseph received Jesus' body from Pilate and laid it in his own new tomb."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-acts-11-25-26-e6f0d19dda",
+      "factId": "pair-nt-acts-11-25-26-e6f0d19dda",
+      "reference": "Acts 11:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT11.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "City where disciples were first called Christians",
+      "right": "Antioch",
+      "explanation": "Barnabas and Saul taught in Antioch, where the disciples were first called Christians."
+    },
+    "reason": "Repeats the legacy question identifying Antioch as the place disciples were first called Christians.",
+    "review": {
+      "id": "pair-nt-acts-11-25-26-e6f0d19dda",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the legacy question identifying Antioch as the place disciples were first called Christians."
+    },
+    "previousReview": {
+      "id": "pair-nt-acts-11-25-26-e6f0d19dda",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "approved",
+      "reason": "Barnabas and Saul taught in Antioch, where the disciples were first called Christians."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-revelation-1-9-67ae8df114",
+      "factId": "pair-nt-revelation-1-9-67ae8df114",
+      "reference": "Revelation 1:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/REV01.htm",
+      "book": "Revelation",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "left": "Island where John was when he received the revelation",
+      "right": "Patmos",
+      "explanation": "John says he was on Patmos because of God's word and the testimony of Jesus."
+    },
+    "reason": "Repeats the legacy question identifying Patmos as the island where John received the revelation.",
+    "review": {
+      "id": "pair-nt-revelation-1-9-67ae8df114",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the legacy question identifying Patmos as the island where John received the revelation."
+    },
+    "previousReview": {
+      "id": "pair-nt-revelation-1-9-67ae8df114",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "approved",
+      "reason": "John says he was on Patmos because of God's word and the testimony of Jesus."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-colossians-3-1-4-7a5c3280c0",
+      "factId": "pair-nt-colossians-3-1-4-7a5c3280c0",
+      "reference": "Colossians 3:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL03.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "left": "What believers are told to seek",
+      "right": "Things above where Christ is",
+      "explanation": "Paul urges believers raised with Christ to seek the things above."
+    },
+    "reason": "Repeats the legacy question asking what believers should seek in Colossians 3.",
+    "review": {
+      "id": "pair-nt-colossians-3-1-4-7a5c3280c0",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the legacy question asking what believers should seek in Colossians 3."
+    },
+    "previousReview": {
+      "id": "pair-nt-colossians-3-1-4-7a5c3280c0",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "approved",
+      "reason": "Paul urges believers raised with Christ to seek the things above."
+    }
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-john-20-24-29-178373ec66",
+      "factId": "quiz-nt-john-20-24-29-178373ec66",
+      "reference": "John 20:24-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN20.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "type": "multiple_choice",
+      "question": "Which disciple asked to see the marks of the nails before believing the resurrection report?",
+      "options": [
+        "Philip",
+        "Andrew",
+        "Bartholomew",
+        "Thomas"
+      ],
+      "correctIndex": 3,
+      "explanation": "Thomas wanted to see the wounds, and Jesus later invited him to examine them."
+    },
+    "reason": "Repeats the legacy Thomas and doubt relationship in the same resurrection encounter.",
+    "review": {
+      "id": "quiz-nt-john-20-24-29-178373ec66",
+      "reviewer": "coordinator-semantic-audit",
+      "status": "rejected",
+      "duplicateCheck": "duplicate",
+      "reason": "Repeats the legacy Thomas and doubt relationship in the same resurrection encounter."
+    },
+    "previousReview": {
+      "id": "quiz-nt-john-20-24-29-178373ec66",
+      "reviewer": "independent-ot-reviewer-nt-quiz",
+      "status": "approved",
+      "reason": "WEBP John 20:24-29: Thomas wanted to see the wounds, and Jesus later invited him to examine them.",
+      "duplicateCheck": "distinct"
+    }
+  }
+]

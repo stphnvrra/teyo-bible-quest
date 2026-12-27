@@ -1,0 +1,20 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-infra-hosea-51ed56fdedbe",
+      "factId": "prophetic-51ed56fdedbe",
+      "reference": "Hosea 6:4",
+      "sourceUrl": "https://worldenglish.bible/",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hosea compares their fleeting love to the cloud and dew that disappear early.",
+      "left": "Ephraim and Judah's love",
+      "right": "A morning cloud and early dew"
+    },
+    "reason": "Repeats the quiz on Hosea 6:4 and the morning cloud and dew."
+  }
+]

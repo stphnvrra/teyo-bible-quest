@@ -1,0 +1,767 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-41578b6a9ab707aa",
+      "factId": "isaiah-049-41578b6a9ab707aa",
+      "reference": "Isaiah 1:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA1.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The call to cease doing evil includes defending the fatherless and pleading for the widow.",
+      "type": "fill_blank",
+      "question": "Isaiah urges the people to defend the fatherless and plead for the ____.",
+      "options": [
+        "priest",
+        "merchant",
+        "king",
+        "widow"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-049-41578b6a9ab707aa",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the fill without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the fill without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-5ddb8ca292565172",
+      "factId": "isaiah-049-5ddb8ca292565172",
+      "reference": "Isaiah 1:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA1.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The city once housed righteousness, but its princes now seek bribes and neglect the fatherless and widow.",
+      "type": "true_false",
+      "question": "Isaiah says the city's princes love bribes and neglect the fatherless and widow.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-5ddb8ca292565172",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation restates the claim about bribes and neglect without explaining the contrast.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation restates the claim about bribes and neglect without explaining the contrast."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-bc8979515633e885",
+      "factId": "isaiah-049-bc8979515633e885",
+      "reference": "Isaiah 2:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA2.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah contrasts humbled human arrogance with the LORD alone being exalted in that day.",
+      "type": "true_false",
+      "question": "Isaiah says human arrogance will be lowered and the LORD alone exalted.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-bc8979515633e885",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the assertion about arrogance and exaltation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the assertion about arrogance and exaltation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-d495990028cb6573",
+      "factId": "isaiah-049-d495990028cb6573",
+      "reference": "Isaiah 3:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA3.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The verse contrasts former adornment with signs of loss, including a rope in place of a belt.",
+      "type": "fill_blank",
+      "question": "In Isaiah’s reversal of adornment, a ____ takes the place of a belt.",
+      "options": [
+        "rope",
+        "veil",
+        "sash",
+        "crown"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-d495990028cb6573",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the belt/rope exchange without further context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the belt/rope exchange without further context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-f712c65430cc663b",
+      "factId": "isaiah-049-f712c65430cc663b",
+      "reference": "Isaiah 4:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA4.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The passage speaks of the LORD's branch and the fruit of the land in describing the survivors' future.",
+      "type": "multiple_choice",
+      "question": "Besides the LORD’s branch, what is called the beauty and glory of Israel’s survivors?",
+      "options": [
+        "The walls of Babylon",
+        "The fruit of the land",
+        "The spoils of Egypt",
+        "The wealth of Tyre"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-isaiah-049-f712c65430cc663b",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation restates the answer without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation restates the answer without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-a03e0b5956ec4814",
+      "factId": "isaiah-049-a03e0b5956ec4814",
+      "reference": "Isaiah 5:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA5.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The warning connects a bribe with acquitting the guilty while withholding justice from the innocent.",
+      "type": "multiple_choice",
+      "question": "What injustice does Isaiah condemn in those who take bribes?",
+      "options": [
+        "Acquitting the guilty and denying justice to the innocent",
+        "Giving the poor an equal hearing",
+        "Returning property to its owner",
+        "Pleading the cause of the widow"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-a03e0b5956ec4814",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the unjust verdicts in the prompt without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the unjust verdicts in the prompt without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-7c1e5b20c1166d7c",
+      "factId": "isaiah-049-7c1e5b20c1166d7c",
+      "reference": "Isaiah 9:18-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA9.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Wickedness is pictured as a fire that devours briers and kindles the thickets of the forest.",
+      "type": "multiple_choice",
+      "question": "What image describes the spread of wickedness through the land?",
+      "options": [
+        "A fire consuming briers and forest thickets",
+        "A river watering a dry field",
+        "A harvest gathered into a storehouse",
+        "A cloud covering a mountain"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-7c1e5b20c1166d7c",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the fire image without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the fire image without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-361f51a0e683e281",
+      "factId": "isaiah-049-361f51a0e683e281",
+      "reference": "Isaiah 10:24-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA10.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The LORD tells Zion not to fear the Assyrian's rod, saying the indignation will be accomplished and his anger directed toward the oppressor.",
+      "type": "true_false",
+      "question": "The LORD tells Zion that his anger will be directed against the Assyrian after the indignation against his people is accomplished.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-361f51a0e683e281",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation restates the sequence already in the statement.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation restates the sequence already in the statement."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-a2cb26c652eb6202",
+      "factId": "isaiah-049-a2cb26c652eb6202",
+      "reference": "Isaiah 11:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA11.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The Spirit is described in terms of wisdom and understanding, counsel and might, knowledge and fear of the LORD.",
+      "type": "multiple_choice",
+      "question": "Which qualities are associated with the Spirit resting on the shoot from Jesse?",
+      "options": [
+        "Trade, harvest and building skill",
+        "Fame, beauty and long life",
+        "Wisdom, understanding, counsel, might, knowledge and fear of the LORD",
+        "Wealth, military skill and royal ancestry"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-049-a2cb26c652eb6202",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the list of qualities without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the list of qualities without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-697099ad67414b28",
+      "factId": "isaiah-049-697099ad67414b28",
+      "reference": "Isaiah 11:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA11.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The returning remnant is compared with Israel's earlier coming up from Egypt, with a highway made for the journey.",
+      "type": "true_false",
+      "question": "Isaiah compares the remnant's highway from Assyria with Israel's way out of Egypt.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-697099ad67414b28",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the highway comparison without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the highway comparison without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-e4e5e8b3f940af4f",
+      "factId": "isaiah-049-e4e5e8b3f940af4f",
+      "reference": "Isaiah 14:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA14.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The oracle speaks of making Babylon a possession for the porcupine and sweeping it with the broom of destruction.",
+      "type": "fill_blank",
+      "question": "The LORD says he will sweep Babylon with a ____ of destruction.",
+      "options": [
+        "broom",
+        "staff",
+        "plow",
+        "sickle"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-e4e5e8b3f940af4f",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the broom image without explaining the oracle’s context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the broom image without explaining the oracle’s context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-86d8a546c9975ad6",
+      "factId": "isaiah-049-86d8a546c9975ad6",
+      "reference": "Isaiah 26:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA26.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The song describes the way of the just as uprightness and speaks of God leveling their path.",
+      "type": "multiple_choice",
+      "question": "How is the path of the righteous described in Isaiah's song?",
+      "options": [
+        "Made crooked by the needy",
+        "Reserved for the wealthy",
+        "Made level by the Upright One",
+        "Hidden from the faithful"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-049-86d8a546c9975ad6",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation merely restates the description of the path.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation merely restates the description of the path."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-7024f82c0990ac3a",
+      "factId": "isaiah-049-7024f82c0990ac3a",
+      "reference": "Isaiah 28:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA28.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage recalls Mount Perazim and the valley of Gibeon while calling the coming act unusual and extraordinary.",
+      "type": "multiple_choice",
+      "question": "How does Isaiah describe the work the LORD will undertake in the judgment image?",
+      "options": [
+        "An unusual work and extraordinary act",
+        "A harvest at the appointed time",
+        "A work of rebuilding the temple",
+        "A return to ordinary temple service"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-7024f82c0990ac3a",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The answer repeats the verse’s paired adjectives; the explanation supplies no context for the unusual act.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer repeats the verse’s paired adjectives; the explanation supplies no context for the unusual act."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-fae62bf00432947d",
+      "factId": "isaiah-049-fae62bf00432947d",
+      "reference": "Isaiah 32:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA32.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The song describes peace as the work of righteousness and quietness and confidence as its effect.",
+      "type": "true_false",
+      "question": "Isaiah names peace as the work of righteousness.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-fae62bf00432947d",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The effect of righteousness is already tested in the parallel question on Isaiah 32:15–17.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-b1fca510e58bbb7a"
+      ]
+    },
+    "reason": "The effect of righteousness is already tested in the parallel question on Isaiah 32:15–17."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-0cd0c15e7ba0aa44",
+      "factId": "isaiah-049-0cd0c15e7ba0aa44",
+      "reference": "Isaiah 33:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA33.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah promises the people will no longer see the fierce people whose strange speech they cannot understand.",
+      "type": "multiple_choice",
+      "question": "What feature of the fierce people’s speech will the hearers no longer encounter?",
+      "options": [
+        "A strange language they cannot understand",
+        "A song they already know",
+        "A message written in their own language",
+        "A priest reading the law"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-0cd0c15e7ba0aa44",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the question and answer without further context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the question and answer without further context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-2220807510933895",
+      "factId": "isaiah-049-2220807510933895",
+      "reference": "Isaiah 36:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA36.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The officials wanted Aramaic because the people on the wall understood the Jews' language; Rabshakeh then called out in that language.",
+      "type": "multiple_choice",
+      "question": "How did Rabshakeh speak after the officials asked him to use Aramaic?",
+      "options": [
+        "He sent a written message to Isaiah",
+        "He spoke in the language of Egypt",
+        "He called out loudly in the Jews' language",
+        "He continued quietly in Aramaic"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-049-2220807510933895",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The same exchange about the language requested by Judah’s officials is already tested; the reversed phrasing offers little additional learning.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-isaiah-015-688691281f898d64"
+      ]
+    },
+    "reason": "The same exchange about the language requested by Judah’s officials is already tested; the reversed phrasing offers little additional learning."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-5463c9e5b5eaf149",
+      "factId": "isaiah-049-5463c9e5b5eaf149",
+      "reference": "Isaiah 37:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA37.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah asks for rescue so that all the kingdoms of the earth may know the LORD alone is God.",
+      "type": "multiple_choice",
+      "question": "What wider purpose did Hezekiah give for the request for deliverance?",
+      "options": [
+        "That all kingdoms might know the LORD alone is God",
+        "That Judah might rule every kingdom",
+        "That the Assyrians might rebuild Samaria",
+        "That the temple might receive more treasure"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-5463c9e5b5eaf149",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the answer without clarifying the prayer’s setting or significance.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the answer without clarifying the prayer’s setting or significance."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-35a614c1a8623504",
+      "factId": "isaiah-049-35a614c1a8623504",
+      "reference": "Isaiah 39:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA39.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account names Merodach-baladan as the sender and says he had heard of Hezekiah's illness and recovery.",
+      "type": "multiple_choice",
+      "question": "Why did the king of Babylon send letters and a present to Hezekiah?",
+      "options": [
+        "He had heard of a treaty with Assyria",
+        "He wanted to appoint a new priest",
+        "He wanted to purchase a vineyard",
+        "He had heard of Hezekiah's sickness and recovery"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-049-35a614c1a8623504",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the reason already given in the answer; the gift itself is also paired in the existing bank.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-502e30acbfc0"
+      ]
+    },
+    "reason": "The explanation repeats the reason already given in the answer; the gift itself is also paired in the existing bank."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-b9f6e7e2d99cf54e",
+      "factId": "isaiah-049-b9f6e7e2d99cf54e",
+      "reference": "Isaiah 41:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA41.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise says those who strive will be confounded and those sought will be as a nonexistent thing.",
+      "type": "multiple_choice",
+      "question": "What does the LORD say will happen to those who contend against the one he addresses?",
+      "options": [
+        "They will become counselors in Israel",
+        "They will return with gifts",
+        "They will be appointed judges",
+        "They will be sought and not found"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-049-b9f6e7e2d99cf54e",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the predicted disappearance without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the predicted disappearance without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-d28e0caa8d2ea12d",
+      "factId": "isaiah-049-d28e0caa8d2ea12d",
+      "reference": "Isaiah 42:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA42.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The introduction to the servant's calling describes the Creator as giving breath to the people and spirit to those who walk on earth.",
+      "type": "multiple_choice",
+      "question": "What does the LORD give to the people on earth in Isaiah's creation description?",
+      "options": [
+        "Grain and wine",
+        "Law and a king",
+        "Breath and spirit",
+        "Gold and silver"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-049-d28e0caa8d2ea12d",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the two gifts in the answer without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the two gifts in the answer without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-09196f6ae3f7c923",
+      "factId": "isaiah-049-09196f6ae3f7c923",
+      "reference": "Isaiah 42:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA42.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah asks who gave Jacob as plunder and answers that the people had not walked in the LORD's ways or obeyed his law.",
+      "type": "true_false",
+      "question": "Isaiah connects Israel's being given as plunder with disobedience to the LORD's law.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-09196f6ae3f7c923",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the stated reason without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the stated reason without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-90132f3d7fcb9261",
+      "factId": "isaiah-049-90132f3d7fcb9261",
+      "reference": "Isaiah 52:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA52.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise of the LORD going before and guarding behind the people accompanies the instruction to depart in purity.",
+      "type": "multiple_choice",
+      "question": "What assurance explains why the departing people need not go out in haste?",
+      "options": [
+        "The LORD will go before them and be their rear guard",
+        "The road to Jerusalem is already paved",
+        "The king of Babylon will escort them",
+        "Their enemies have all become their guides"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-isaiah-049-90132f3d7fcb9261",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the assurance in the answer without further context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the assurance in the answer without further context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-9de78e02218a1004",
+      "factId": "isaiah-049-9de78e02218a1004",
+      "reference": "Isaiah 55:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA55.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The invitation to hear and live speaks of an everlasting covenant, the sure mercies of David.",
+      "type": "fill_blank",
+      "question": "The everlasting covenant is linked to the sure mercies of ____.",
+      "options": [
+        "Moses",
+        "Abraham",
+        "Isaiah",
+        "David"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-isaiah-049-9de78e02218a1004",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the covenant phrase and the missing name without further context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the covenant phrase and the missing name without further context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-isaiah-049-fee843422d57a350",
+      "factId": "isaiah-049-fee843422d57a350",
+      "reference": "Isaiah 60:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA60.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophecy",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The image of receiving the nations' resources leads to recognition of the LORD as Savior, Redeemer and Mighty One of Jacob.",
+      "type": "multiple_choice",
+      "question": "What does the image of nursing from nations and royal breasts lead Zion to know?",
+      "options": [
+        "The ships have reached their harbor",
+        "The walls no longer need rebuilding",
+        "The LORD is her Savior and Redeemer",
+        "The kings have become her judges"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-isaiah-049-fee843422d57a350",
+      "reviewer": "independent-isaiah-049-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the recognition of the Savior and Redeemer in the prompt.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the recognition of the Savior and Redeemer in the prompt."
+  }
+]

@@ -1,0 +1,2036 @@
+[
+  {
+    "id": "quiz-john-013-bd3c0cd473251985",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:5: The opening describes the light shining in darkness, which has not overcome it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-6dc429792616fb95",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:10: The next line says his own people did not receive him either.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-1832257ee2040466",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:15: John's testimony links the one who comes after him with being before him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-fbba50a97b91941d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:18: The verse contrasts the Son's intimate relationship with the Father and the statement that no one has seen God.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-dd44960013cabc6c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:21: His answers led the delegation to ask what he would say about himself.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-54ce03e375d23d31"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a5fbcd128ed45a58",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:24: John's account identifies the people who asked about his baptizing as sent from the Pharisees.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-67103f65d57120e6",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:28: The place is distinguished by the phrase beyond the Jordan.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-5a208a92eb45585e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:38: The two disciples used the title when asking where Jesus was staying.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-1-35-42-bcc89d5b0a"
+    ]
+  },
+  {
+    "id": "quiz-john-013-d3260c73d871a598",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:39: Jesus had invited them to come and see where he was staying.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-1-35-42-bcc89d5b0a"
+    ]
+  },
+  {
+    "id": "quiz-john-013-ef50fc95ef727695",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 1:44: The city is mentioned just before Philip finds Nathanael.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-1-43-46-d1e32337d4"
+    ]
+  },
+  {
+    "id": "quiz-john-013-e158dc5edcd68232",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:3: She raised the shortage before telling the servants to do whatever Jesus said.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-2-1-11-f9f636b25d"
+    ]
+  },
+  {
+    "id": "quiz-john-013-f6d019c579da974d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:5: The instruction precedes Jesus' direction to fill the water pots.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-2-1-11-f9f636b25d"
+    ]
+  },
+  {
+    "id": "quiz-john-013-53cc7b73fd51890c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:6: John says the pots were there for the Jewish manner of purification.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-2-1-11-f9f636b25d",
+      "quiz-nt-john-2-6-8-421b746887"
+    ]
+  },
+  {
+    "id": "quiz-john-013-025fb1e4740b7396",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:7: They filled them to the brim at Jesus' instruction.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-2-1-11-f9f636b25d",
+      "quiz-nt-john-2-6-8-421b746887"
+    ]
+  },
+  {
+    "id": "quiz-john-013-59f992c8b09e679e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:8: The ruler tasted what had become wine without knowing its source.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-2-1-11-f9f636b25d",
+      "quiz-nt-john-2-6-8-421b746887"
+    ]
+  },
+  {
+    "id": "quiz-john-013-c15dd2de0da1f388",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:9: John distinguishes the servants' knowledge from the ruler's surprise.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-2-1-11-f9f636b25d"
+    ]
+  },
+  {
+    "id": "quiz-john-013-1d9f7b8e4dabe8bc",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:10: The ruler contrasted this with serving the good wine first.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-2-1-11-f9f636b25d"
+    ]
+  },
+  {
+    "id": "quiz-john-013-8aba1fcbb7c707bf",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:12: John says they went to Capernaum and stayed a few days. The account then moves to the Passover in Jerusalem.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-30f26c3d5fd3915e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:17: John records their remembrance of the written words about zeal for God's house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-32333099be2ac4a1",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:20: They contrasted the long construction with Jesus' statement about raising the temple in three days.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-2-19-22-10810840d4"
+    ]
+  },
+  {
+    "id": "quiz-john-013-484aecb884e42491",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 2:24-25: John says Jesus did not entrust himself to them because he knew what was in people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-446c099ffd9ba871",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:2: Nicodemus came by night and began the conversation with this acknowledgment.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-3-1-4-3361697450"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a635d3be6c817169",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:4: His question shows how he understood Jesus' language about a new birth.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-3-1-4-3361697450",
+      "pair-nt-john-3-4-8-43edaf1fe2"
+    ]
+  },
+  {
+    "id": "quiz-john-013-99c6d72ef04f5956",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:8: Jesus noted that one hears the wind's sound without knowing its origin or destination.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-3-4-8-43edaf1fe2"
+    ]
+  },
+  {
+    "id": "quiz-john-013-82b99089e9e75f63",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:10: The question challenges Nicodemus's understanding after the teaching about the Spirit.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-1ab94cc7181f3b85",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:12: He asked how Nicodemus would believe heavenly teaching if he did not believe the earthly things.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-d2cbf2428f977c52",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:18: The statement contrasts believing in the Son with unbelief.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-ce5635810f70f57f",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:25: The dispute is followed by the disciples' report that people were coming to Jesus.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-ae2daaaa60933478",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:27: He answers the report about Jesus' growing following with a statement about what is given from above.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-69e02c568766aea6"
+    ]
+  },
+  {
+    "id": "quiz-john-013-88b46effd34e4079",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:33: The passage connects receiving the testimony with affirming God's truthfulness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-c36e013b871a2b10",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:34: The statement follows the description of the one sent by God speaking God's words.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-03b90bde7e013009",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 3:35: The statement precedes the contrast between believing in the Son and disobeying him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-5a8074cbc352dfa1",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:5: The location of Jacob's well anchors the conversation in the landscape of the patriarchs.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-4-5-8-9dc54d4d0c",
+      "pair-gospels-85a8771bd423"
+    ]
+  },
+  {
+    "id": "quiz-john-013-c41f251891d001dc",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:11: Her question follows Jesus' offer of living water.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-6be3756f3b833406",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:12: She appealed to Jacob's use of the well when asking whether Jesus was greater than he.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-125e498f9396d3f1",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:22: Jesus made the statement while answering the woman's question about worship.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-4-19-24-40da6c8d98"
+    ]
+  },
+  {
+    "id": "quiz-john-013-5160886b4add9225",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:33: Jesus explained his food as doing the will of the one who sent him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-4-31-34-467cb58b71"
+    ]
+  },
+  {
+    "id": "quiz-john-013-7f37758351911922",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:42: Their own hearing followed the woman's testimony about Jesus.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-f7dd1c29e66644d6"
+    ]
+  },
+  {
+    "id": "quiz-john-013-3aef73f70af7ef02",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:45: John notes that the Galileans had also attended the feast.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-a7921c4ad5968a0d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:52: The father connected the timing with Jesus' words that his son lived.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-4-46-53-31f6cda6b1"
+    ]
+  },
+  {
+    "id": "quiz-john-013-392027e93287f461",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 4:54: The earlier sign in Cana had been the changing of water into wine.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-10f43dd4d3826546",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:2: John locates the pool by the sheep gate in Jerusalem.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-5-1-9-8934b5df2c"
+    ]
+  },
+  {
+    "id": "quiz-john-013-f8290d6a43506f96",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:7: He said another person stepped down before him while he was coming.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-5-1-9-8934b5df2c"
+    ]
+  },
+  {
+    "id": "quiz-john-013-23fd8ea8ab1d5161",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:8: Jesus also told him to arise and walk, and the man immediately did so.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-5-1-9-8934b5df2c"
+    ]
+  },
+  {
+    "id": "quiz-john-013-60cf059c5151d994",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:13: The man did not know who healed him because Jesus had withdrawn into the crowd. Jesus later found him in the temple.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f5620b6df08cbe57",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:17: John connects the resulting opposition with the Sabbath and Jesus' description of God as his Father.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-88a97f51396402b0"
+    ]
+  },
+  {
+    "id": "quiz-john-013-8c3be49983f606ee",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:20: The verse describes the Father's affection for the Son and his showing him what he does.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-5-19-23-2b7d814204"
+    ]
+  },
+  {
+    "id": "quiz-john-013-c77f7fee879928d8",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:22: The next verse connects this with honoring the Son as the Father is honored.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-5-19-23-2b7d814204"
+    ]
+  },
+  {
+    "id": "quiz-john-013-bb516bf73e10fcb6",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:26: The comparison begins with the Father having life in himself.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-7b02e20520707a0c"
+    ]
+  },
+  {
+    "id": "quiz-john-013-72803e907c2ddc7f",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:30: He linked the righteousness of his judgment with seeking the Father's will.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-03aa4179ce1773c1",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:35: Jesus had called John a burning and shining lamp.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-0ef0d7d0340ad964"
+    ]
+  },
+  {
+    "id": "quiz-john-013-cfdff0dce959229b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:36: Jesus described the testimony of his works as greater than John's.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-0ef0d7d0340ad964"
+    ]
+  },
+  {
+    "id": "quiz-john-013-0b4c4b55f5842377",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:37: The statement comes after Jesus speaks of the Father's testimony about him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-8fb6678f1e6f6f40",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:41: He said he did not receive glory from people, before questioning the listeners' love for God.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b69769ab9cafe006",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:43: Jesus contrasted their willingness to receive another with their response to him in his Father's name.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-11ed46672dcc0094",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:45: He described Moses as the one in whom the listeners had set their hope.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-72b2bb70a8ea3b14",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 5:46: Jesus argued that believing Moses would lead to believing him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-2f4e0bd588a233a2",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:6: John says Jesus already knew what he would do.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-6-5-13-3a4392c116",
+      "pair-gospels-4f9c658718e2",
+      "pair-gospels-281f1d8e6f47"
+    ]
+  },
+  {
+    "id": "quiz-john-013-dc97a54b8b4b20e3",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:7: Philip's response conveyed the scale of the need before the boy's food was mentioned.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-6-5-13-3a4392c116",
+      "pair-gospels-281f1d8e6f47"
+    ]
+  },
+  {
+    "id": "quiz-john-013-89664219df5cda26",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:12: The disciples gathered twelve baskets from the barley loaves.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-6-5-13-3a4392c116",
+      "pair-gospels-33d1a150b5d9"
+    ]
+  },
+  {
+    "id": "quiz-john-013-874369e115990c7b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:19: John says it was dark and the sea had been stirred by a strong wind.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-6-16-21-b50bddc3ad"
+    ]
+  },
+  {
+    "id": "quiz-john-013-f00b8d9ccf8701bf",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:23: The arrival of the boats is mentioned as the crowd sought Jesus the next day.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-667437356d658665",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:25: Jesus answered by speaking about their motive for seeking him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-7f31c9837fb00ea6",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:31: They cited bread from heaven while asking Jesus for a sign.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-8c4e1c2b6fb8061b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:37: Jesus promised not to cast out anyone who came to him. He connected their coming with the Father giving them to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b4dfb4fc107802ea",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:40: He linked seeing and believing in the Son with eternal life.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b1d2e392a5794feb",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:45: He then said everyone who hears and learns from the Father comes to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-c17c2b8f9ff65bad",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:46: Jesus said only the one from God had seen the Father. He distinguished seeing from hearing and learning.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-ce70ca4f1fd19a8b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:52: John reports their question after Jesus called himself the living bread.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-9600c59e714ffaaa",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:56: The saying appears within the discourse on living bread and eternal life.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-528ef0644774964e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:62: Jesus had asked whether his words caused them to stumble.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-aff75b06d7b65d50"
+    ]
+  },
+  {
+    "id": "quiz-john-013-e31e97d3af04e947",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 6:64: The narrator explains Jesus' awareness of unbelief and the future betrayal.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-3838d81e4cc1ac54",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:5: Their advice to show his works publicly comes despite their unbelief.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-75df3a50b0d0f650"
+    ]
+  },
+  {
+    "id": "quiz-john-013-6038f51e68962604",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:6: He stayed in Galilee when they went up to the feast.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-75df3a50b0d0f650"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a7612e243391a5b7",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:12: John says people were reluctant to speak openly because of fear.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-67899eb940dbd0c9",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:15: Jesus answered that his teaching came from the one who sent him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-8ef001385e179726"
+    ]
+  },
+  {
+    "id": "quiz-john-013-3f48bbd67af931d7",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:17: He contrasted seeking God's glory with speaking from oneself.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-8ef001385e179726"
+    ]
+  },
+  {
+    "id": "quiz-john-013-cbd4f41bb2b6462b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:18: Jesus said the person speaking from himself seeks his own glory. The one seeking the sender’s glory is true.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-8ef001385e179726"
+    ]
+  },
+  {
+    "id": "quiz-john-013-65df08923a1cba20",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:23: He compared this with the objection to making a man completely healthy on the Sabbath.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-5628eb04cf9c112c"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a104ef19ca80e04a",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:27: They contrasted this expectation with their claim to know Jesus' origin.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f2032a3ec77198f7",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:35: Their speculation followed his words that they would seek him and not find him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-4eaf364f7b1abfc6",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:42: They linked the expectation to descent from David and David's village.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-cb05af26d5115ae0"
+    ]
+  },
+  {
+    "id": "quiz-john-013-56dd4d3089791095",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:46: The officers said no man had ever spoken like Jesus. Their answer frustrated the leaders who had sent them.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-7-45-52-0115e24155"
+    ]
+  },
+  {
+    "id": "quiz-john-013-f8a35a08b93002f1",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 7:48: They contrasted those groups with the crowd they said did not know the law.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-7-45-52-0115e24155"
+    ]
+  },
+  {
+    "id": "quiz-john-013-3b7cbf0213b9036a",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:13: Jesus replied that he knew where he came from and where he was going.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-dcbe02adaf05e74b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:14: He offered that knowledge as the reason his testimony was true.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-d8d5d628b1e74b86",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:16: He said he was not alone in judging.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-3cce3cdd27e16f62",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:17: He then named himself and the Father who sent him as witnesses.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f89c73e106922707",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:19: His answer responded to the question about where his Father was.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-46a695c9c5657eda",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:20: John adds that no one arrested him because his hour had not yet come.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-8b20fa30e834f75c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:26: He described the one who sent him as true.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-a39962c19a0ef1fa",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:29: Jesus said the Father had not left him alone because he always did what pleased him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-2f2325bf4334c061",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:37: He said he knew they were Abraham's offspring, yet his word had no place in them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-ed1510a20b671def",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:44: He described the devil as lacking truth and as a liar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-7865d36a4b2a0f2b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:49: He denied having a demon and went on to say he did not seek his own glory.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-3cb33728a2f49dfd",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:54: He contrasted the Father's glorifying him with the worthlessness of glorifying himself.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-74eb4b5bb4499c23",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:55: He said denying that knowledge would make him a liar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-ef78a5bbf68540f2",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 8:58: The statement follows the discussion of Abraham rejoicing to see Jesus' day.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-8-56-58-e81db08b89"
+    ]
+  },
+  {
+    "id": "quiz-john-013-b0598f18fa3b0305",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 9:4: He contrasted the day of work with the coming night when no one can work.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-9-1-7-685ae0e730"
+    ]
+  },
+  {
+    "id": "quiz-john-013-8acd9532a1ad8b98",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 9:16: Others questioned how a sinner could perform such signs, and the group was divided.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-22282df90998fc89"
+    ]
+  },
+  {
+    "id": "quiz-john-013-46398b89e34eb853",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 9:21: They confirmed he was their son and had been born blind, but referred questions about his sight to him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-bb7dc7d1f4e46a72"
+    ]
+  },
+  {
+    "id": "quiz-john-013-9054224ea07d002a",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 9:32: The man said it had never been heard that anyone opened the eyes of someone born blind. He used the healing in his argument about Jesus’ origin.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f55b82d58b72b925",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 9:39: Some Pharisees who heard him asked whether they were also blind.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-29b69edddf249aee",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 9:41: He contrasted their claim to sight with the possibility of being blind.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-008f2fef4b9656bb",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:3: The gatekeeper opens for the shepherd, and the sheep hear his voice.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-10-1-5-f5d379f1c1"
+    ]
+  },
+  {
+    "id": "quiz-john-013-2b78a2ddf2d3e530",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:4: The sheep follow because they know his voice.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-10-1-5-f5d379f1c1"
+    ]
+  },
+  {
+    "id": "quiz-john-013-1c1af720612aa152",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:9: Jesus describes himself as the door and speaks of going in and out.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-fee8884fd9fc4947"
+    ]
+  },
+  {
+    "id": "quiz-john-013-8639963c14b58ba7",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:12: Jesus contrasts the hired hand's response with the good shepherd's care.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-10-11-15-03eb68b449"
+    ]
+  },
+  {
+    "id": "quiz-john-013-2708f7ae7ccac779",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:13: Jesus said the hired hand fled because he did not care for the sheep. He contrasted him with the good shepherd.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-10-11-15-03eb68b449"
+    ]
+  },
+  {
+    "id": "quiz-john-013-c314c27b60519445",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:17: Jesus emphasized that he laid down his life of his own accord.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-5468ba781c694b07",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:18: He said he had authority to lay his life down and take it again.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-742359a0d12415e2",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:23: John places the scene at the Feast of Dedication.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-10-22-23-68931758f3"
+    ]
+  },
+  {
+    "id": "quiz-john-013-4d6b86600c9ad528",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:25: He said he had told them already, but they did not believe.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b9e81b4b737f2dd8",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:35: He cited the words about those called gods to address the objection to his calling himself God's Son.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-4cc361822d9de1cd"
+    ]
+  },
+  {
+    "id": "quiz-john-013-b7332c051665344d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:40: John says Jesus stayed there and many came to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-126b0d1ecfb0d9b5",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 10:41: The people said John had done no sign, but everything he said about Jesus was true. Many believed there.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b4e9ad2e2319305c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:4: He spoke these words when he heard the sisters' message.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-11-1-5-2864821ebc"
+    ]
+  },
+  {
+    "id": "quiz-john-013-00b011aeac236396",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:9: He used walking by day without stumbling as an image.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-11-6-10-031fba09ea"
+    ]
+  },
+  {
+    "id": "quiz-john-013-cdae59e28b10572e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:15: He then told the disciples they would go to Lazarus.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-e6a17242cd589f34"
+    ]
+  },
+  {
+    "id": "quiz-john-013-73bdf22fd8893477",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:18: The distance helps explain why many people from Jerusalem came to console the sisters.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-11-17-19-37bc6b6880"
+    ]
+  },
+  {
+    "id": "quiz-john-013-e0d425419f7ad572",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:30: John says Jesus had not yet entered the village.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-d5a51582b9c1cb1e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:31: They followed her as she went to meet Jesus.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-e1c6924e0e308ccc",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:33: He next asked where Lazarus had been laid.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-ff06068e5884a28e"
+    ]
+  },
+  {
+    "id": "quiz-john-013-2cd7bc35a7f0a97a",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:36: Other onlookers wondered whether he could have kept Lazarus from dying.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-ff06068e5884a28e"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a693a99382b13ce9",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:39: Jesus responded by reminding her about belief and seeing God's glory.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-11-38-44-7e00389f04",
+      "pair-gospels-2df69e97cae9"
+    ]
+  },
+  {
+    "id": "quiz-john-013-84c5009af947b33c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:48: Their fear followed a discussion of the signs Jesus was doing.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-d68b9f51b40c3519"
+    ]
+  },
+  {
+    "id": "quiz-john-013-5cf3392130807c51",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:51-52: John interprets the high priest's words as prophecy about Jesus' death.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-d68b9f51b40c3519"
+    ]
+  },
+  {
+    "id": "quiz-john-013-f890debd0d0d2e31",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 11:54: John places the departure after the leaders began to plot his death.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-6f3be9bae2d2f62c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:1: John places the visit in the village where Lazarus lived.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-12-1-8-f4d7078d74"
+    ]
+  },
+  {
+    "id": "quiz-john-013-1d397c30bf60817e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:2: John distinguishes Lazarus at the table from Martha, who served.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-12-1-8-f4d7078d74"
+    ]
+  },
+  {
+    "id": "quiz-john-013-140d55c5e6598273",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:3: The fragrance filled the house as she wiped Jesus' feet with her hair.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-12-1-8-f4d7078d74"
+    ]
+  },
+  {
+    "id": "quiz-john-013-4b690222fdebd07b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:5: John says Judas' concern for the poor concealed his own stealing from the money box.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-12-1-8-f4d7078d74"
+    ]
+  },
+  {
+    "id": "quiz-john-013-c7fb95389b84e324",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:6: Judas had charge of the money box and took what was put into it.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-12-1-8-f4d7078d74"
+    ]
+  },
+  {
+    "id": "quiz-john-013-b95b6c5359d35761",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:7: Jesus told the others to leave her alone.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-12-1-8-f4d7078d74"
+    ]
+  },
+  {
+    "id": "quiz-john-013-d0578b06e7ef8e67",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:17-18: Those who had witnessed the raising were testifying about it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-042167f08e7d1394",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:19: Their words express frustration at the growing public attention.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-3e53d6a0668ee07c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:29: Some thought it thundered, while others heard an angel speaking. Jesus said the voice came for the listeners’ sake.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-e0264323685058a8",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:34: They asked how Jesus could say the Son of Man must be lifted up.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-cbdbc28543fab48c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:35: He urged the listeners to walk while they had the light.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b216acbe473c0560",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:38: John quotes the question about who had believed the report.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-cf934d950f9ff050",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:42-43: John says they loved human praise more than God's praise.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-020761c19ed61bfe",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:45: The statement belongs to Jesus' account of his mission from the Father.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-01fd6899edb5ed2b",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 12:48: He says the Father who sent him gave him a commandment about what to speak.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f4108eb858195322",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 13:3: John connects this knowledge with Jesus rising from supper to wash the disciples' feet.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-154e7e0f8d1f2989",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 13:10: Jesus added that the disciples were clean, but not all of them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-fbf22af4483d9b8e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 13:11: John explicitly connects the qualification to the coming betrayal.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b6f9ed4ce5aa88e9",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 13:20: He links receiving his messenger with receiving him and the Father.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f25556c7648bd201",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 13:24: The disciple then leaned back and asked Jesus who it was.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-e83666500db065ee"
+    ]
+  },
+  {
+    "id": "quiz-john-013-6e9237dc2ec496ae",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 13:35: Jesus connected this visible mark with the new commandment to love as he had loved them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-e434dd77f08cf421",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 13:37: Jesus answered by predicting Peter's three denials before the rooster crowed.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-3ebf82a5312dd414"
+    ]
+  },
+  {
+    "id": "quiz-john-013-9f3430d66ea6e8c1",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:10: He said the words he spoke were not from himself.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-19139a91d75fe19b"
+    ]
+  },
+  {
+    "id": "quiz-john-013-334ad03f99aebc5a",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:11: He had spoken of being in the Father and the Father in him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-93c63b81fc740dc7",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:12: The promise follows his account of the Father working in him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-2ea559b145216cb4",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:13: Jesus repeats the invitation to ask in his name in the next verse.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-20bd73825236d07d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:20: He connected the promise with his own life and their continuing life.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b66e5ec93d7b40dd",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:21: He went on to speak of the Father's love and revealing himself to that person.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-980fcef90420d5de",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:23: His answer followed Judas's question about revealing himself to the disciples.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-60c8a5ed55fbb076",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:24: Jesus said the word was the Father’s who sent him. He connected keeping his words with love for him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-70998adc47cc061c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:28: He added that the Father is greater than he.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-0d395a4a5b5f0d19",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:29: The explanation follows his words about going away and coming back.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-640c6e83e324a9d1",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 14:31: He linked his action to what the Father had commanded him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-7bbfa16fac527df5",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:2: Jesus contrasts this with taking away a branch that bears no fruit.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-e0a12e202776749a",
+      "pair-nt-john-15-1-5-0ee60a759b"
+    ]
+  },
+  {
+    "id": "quiz-john-013-56ac341c6be5354d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:3: The statement leads into the instruction to remain in him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-15-1-5-0ee60a759b"
+    ]
+  },
+  {
+    "id": "quiz-john-013-dea4e706644ba4e2",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:4: Jesus applies the dependence of branches on the vine to the disciples.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-15-1-5-0ee60a759b"
+    ]
+  },
+  {
+    "id": "quiz-john-013-00488eb8b704ed83",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:5: He linked bearing much fruit with remaining in him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-15-1-5-0ee60a759b"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a213c58afd8ee16f",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:14: He explained that he had made known to them what he heard from the Father.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-b95ca401f19ad1da"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a8f50d8576aa0742",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:21: Jesus said these things would be done for his own name’s sake, because the people did not know the one who sent him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-411b06f990aedeb2",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:23: The saying precedes his explanation that people had seen his works.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-6d8ed027f6c9f34a",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:25: He connects the written words with the hatred he and the Father had received.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-2037cbb2a82ee49c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 15:27: He had just promised that the Spirit of truth would testify about him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-57cd889da9128acc"
+    ]
+  },
+  {
+    "id": "quiz-john-013-279d564ada17f45c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:3: He warned the disciples in advance so they could remember his words.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-ac6fd47bab6031e6",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:4: He now warned them so they could remember when the time came.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-609eb2ca8907e8e4",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:6: Jesus said sorrow had filled their hearts. He then explained why his departure would be to their advantage.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-bafd593bbd6790ea",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:9: He distinguished this from the Spirit's work concerning righteousness and judgment.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-57dff763b6a9e600"
+    ]
+  },
+  {
+    "id": "quiz-john-013-cea9e4b09bc10fe0",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:10: This is the second of the three matters Jesus named.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-57dff763b6a9e600"
+    ]
+  },
+  {
+    "id": "quiz-john-013-07e8272545fac153",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:11: He named judgment alongside sin and righteousness.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-57dff763b6a9e600"
+    ]
+  },
+  {
+    "id": "quiz-john-013-9b8ccf3ecd893a6d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:14: The Spirit would take what belonged to Jesus and declare it to the disciples.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-6c3fd9becb502129"
+    ]
+  },
+  {
+    "id": "quiz-john-013-e0dff6ca161a139c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:15: He used this to explain his statement about the Spirit declaring what was his.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-6c3fd9becb502129"
+    ]
+  },
+  {
+    "id": "quiz-john-013-f152ae53decf6271",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:18: They were puzzling over Jesus saying they would see him again after a little while.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-325ddf870995a1e4",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:24: He said they had until then asked nothing in his name.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-98bf23f2e5d51591"
+    ]
+  },
+  {
+    "id": "quiz-john-013-13820f3d3e723f1c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:25: He contrasted that time with the figures of speech he had used.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-17029be0b7056da3",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:28: He described leaving the world after coming from the Father.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-f180511455d44f24"
+    ]
+  },
+  {
+    "id": "quiz-john-013-073d5e83472b459e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 16:32: He said each disciple would go to his own place.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-f982c8e4d672bf6a"
+    ]
+  },
+  {
+    "id": "quiz-john-013-32c41602d6d397d5",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:2: He connected this authority with giving eternal life to those the Father had given him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-e35d457e4e9d2839",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:3: He spoke of having completed the work the Father gave him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-cd996806c0bdc7f5",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:5: He asked the Father to glorify him with that former glory.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-decd91b652c82083",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:6: He said the people had kept the Father's word.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-e7b5be7329605f7f",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:8: Jesus said the words he gave them came from the Father.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-37329ce51fbd6121",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:13: He said these things while still in the world for their sake.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f7a03c0cf27c9953",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:15: His prayer distinguished protection from taking them out of the world.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-4f7b5ba4a0397409",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:18: He then spoke of sanctifying himself for their sake.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-b47a88f755a100ef",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:24: He connected that glory with the Father's love for him before the world's foundation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-82e58093df9a1524",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 17:26: He also prayed that he himself would be in them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-6971ed87d26d7745",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:8: John connects this request with Jesus' words that he had lost none of those given him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-a7231a3cee7a2aca",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:13: Annas was the father-in-law of Caiaphas, who was high priest that year.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-7159bdc232a96f94",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:16: The other disciple was known to the high priest and had entered earlier.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-9c9bf3fb1fa60df2"
+    ]
+  },
+  {
+    "id": "quiz-john-013-7e0f95e5a9e0863c",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:18: Peter stood and warmed himself with them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f44a5350028d44df",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:23: Jesus contrasted that possibility with the question of why he was struck if he spoke well.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-4b425fd12122936e"
+    ]
+  },
+  {
+    "id": "quiz-john-013-1e5e97d08ae9c16e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:24: John identifies Caiaphas as the high priest.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-764b6fb0f9efb6fe",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:28: They brought Jesus there early, and Pilate went outside to them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-e7c1f0a96351e8de",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:29: The reply claimed they would not have delivered Jesus if he were not an evildoer.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-67fe8a6aa795abf3",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:31: They answered that it was not lawful for them to put anyone to death.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-02064c0714e78582",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:34: Pilate replied by referring to Jesus' own nation and the chief priests.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-18-33-37-8e81d37562"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a1065dd137e783f8",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 18:37: He said everyone who belongs to the truth listens to his voice.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-18-33-37-8e81d37562"
+    ]
+  },
+  {
+    "id": "quiz-john-013-0022202b1d151fe3",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:8: John says Pilate went back into the Praetorium and asked Jesus where he came from.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-a452e430555a6030",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:9: Pilate then spoke of his authority to release or crucify him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-1148190b63ada98f",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:11: Jesus answered Pilate's claim to have authority over his release.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-984cf195a1453318",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:12: Their words connected the claim to kingship with opposition to Caesar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f39c569715cddac3",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:13: Pilate sat on the judgment seat at the place John names.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-983e09af8abb8466",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:14: John identifies the day as the Preparation Day of Passover.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-86caa3892bd686e3",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:15: They answered Pilate's question about crucifying their king.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-fd09d166c6eb8468",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:20: John notes that many people read the inscription because the place was near the city.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-19-19-22-1e10cff293"
+    ]
+  },
+  {
+    "id": "quiz-john-013-ad4fed4042b300bc",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:21: Pilate replied that what he had written, he had written.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-19-19-22-1e10cff293"
+    ]
+  },
+  {
+    "id": "quiz-john-013-0d1e2dee2ba229bb",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:25: John names her among the women standing near Jesus' cross.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-19-25-27-067559d881"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a6c63e946f49be1e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:29: The sponge was held to Jesus' mouth before his final words.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-8b6acf390a2b750a"
+    ]
+  },
+  {
+    "id": "quiz-john-013-eefafa6ee17bd758",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:31: John places the request on the day of Preparation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-f9e4a24aeaeb5c0d"
+    ]
+  },
+  {
+    "id": "quiz-john-013-02c4a9c9c70d2f99",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:39: John identifies him as the one who had first visited Jesus by night.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-19-38-42-43afae055f"
+    ]
+  },
+  {
+    "id": "quiz-john-013-c6da1c798bc9157f",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:40: John describes this as the Jewish custom of burial.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-19-38-42-43afae055f"
+    ]
+  },
+  {
+    "id": "quiz-john-013-f9b1e625f281baaf",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 19:41: John says they laid Jesus there because it was nearby on the day of Preparation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-19-38-42-43afae055f"
+    ]
+  },
+  {
+    "id": "quiz-john-013-340f491680bc93a8",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:1: She then ran to Simon Peter and the other disciple.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-20-1-2-a2656ca806"
+    ]
+  },
+  {
+    "id": "quiz-john-013-24d852350e4ef8d6",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:4: The other disciple looked inside before Peter entered.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-20d9c868b82b121d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:5: John says he had not yet entered the tomb.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-6a5a80a245239c8e",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:7: Peter saw it after entering the tomb.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-9f6749e7ead0ad22",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:8: John adds that they did not yet understand the Scripture about rising from the dead.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-f927597667ba7420",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:12: Their question about her tears precedes her seeing Jesus.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-20-11-18-9ab22bf615"
+    ]
+  },
+  {
+    "id": "quiz-john-013-104426fba9012623",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:29: He addressed Thomas after Thomas had seen him and confessed his faith.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-694ae8a03d4a8a93",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:17: He also spoke of going to his God and their God.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-20-11-18-9ab22bf615"
+    ]
+  },
+  {
+    "id": "quiz-john-013-77c71e20b55384e2",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:19: Jesus greeted them with peace on the evening of the first day of the week.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-8309e9c872e66e26"
+    ]
+  },
+  {
+    "id": "quiz-john-013-e81c9a5a723e384d",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:30: John says not all those signs were written in this book.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-8e07b574bed7a8a5",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:26: The doors were again locked when Jesus stood among them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-fce9f4510545b7dd",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 20:28: Jesus then spoke of the blessing of those who believe without seeing.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-john-013-48f06043ef95fc37",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:2: He was with Peter, Thomas, the sons of Zebedee and two other disciples.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-21-1-6-920571d9f7"
+    ]
+  },
+  {
+    "id": "quiz-john-013-65d5f6ba28112d5a",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:3: Jesus stood on the beach when day came.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-21-1-6-920571d9f7"
+    ]
+  },
+  {
+    "id": "quiz-john-013-84a48d19cbaf14d9",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:4: The disciples did not know it was Jesus when he stood on the beach. He asked whether they had anything to eat.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-21-1-6-920571d9f7"
+    ]
+  },
+  {
+    "id": "quiz-john-013-2b7ab18392c68560",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:8: The disciples came toward shore dragging the net full of fish.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-74eb983cec465cfa"
+    ]
+  },
+  {
+    "id": "quiz-john-013-69451b4f3e8ea815",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:10: They had found a fire of coals with fish and bread already on it.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-21-9-14-0c8f694e57"
+    ]
+  },
+  {
+    "id": "quiz-john-013-a4e697a5d871d989",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:11: John notes that the net was not torn despite the number of fish.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-21-9-14-0c8f694e57"
+    ]
+  },
+  {
+    "id": "quiz-john-013-095b4b44dff34094",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:14: The statement follows the fishing and breakfast scene.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-john-21-9-14-0c8f694e57"
+    ]
+  },
+  {
+    "id": "quiz-john-013-89dbdf2c3a48a8ab",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:17: Peter replied that the Lord knew everything and knew his affection.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-john-21-15-17-56d5aa4e99"
+    ]
+  },
+  {
+    "id": "quiz-john-013-bec029d6e2c4e757",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:23: John clarifies that Jesus had made a conditional statement about the disciple remaining.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-0d426a50760e56e6"
+    ]
+  },
+  {
+    "id": "quiz-john-013-aaffcc01e403b654",
+    "reviewer": "coordinator-john-013-review",
+    "status": "approved",
+    "reason": "WEBP John 21:24: The closing identifies his testimony as true.",
+    "duplicateCheck": "distinct"
+  }
+]

@@ -1,0 +1,655 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-2f58751e37066f0a",
+      "factId": "2-kings-039-2f58751e37066f0a",
+      "reference": "2 Kings 1:5-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI01.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Ahaziah asked why the messengers had returned, and they reported the message given by a man they met.",
+      "type": "multiple_choice",
+      "question": "What surprised Ahaziah when his messengers returned?",
+      "options": [
+        "They had returned with Elijah himself",
+        "They had come back without completing his errand",
+        "They carried a letter from the king of Judah",
+        "They brought an answer from Baal Zebub"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-2-kings-039-2f58751e37066f0a",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "The passage records Ahaziah asking why they returned; it does not say he was surprised, and the proposed answer infers an unfinished errand.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage records Ahaziah asking why they returned; it does not say he was surprised, and the proposed answer infers an unfinished errand."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-b253e5b7601dccc0",
+      "factId": "2-kings-039-b253e5b7601dccc0",
+      "reference": "2 Kings 2:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI02.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The fifty watched from a distance while the two prophets stood by the river.",
+      "type": "multiple_choice",
+      "question": "Where did the fifty sons of the prophets stand as Elijah and Elisha reached the Jordan?",
+      "options": [
+        "On Mount Carmel",
+        "Inside the city of Samaria",
+        "Opposite them at a distance",
+        "Between the two prophets"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-2-kings-039-b253e5b7601dccc0",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "The distance at which the observers stood is incidental staging with little learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The distance at which the observers stood is incidental staging with little learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-831b9397f2ea2771",
+      "factId": "2-kings-039-831b9397f2ea2771",
+      "reference": "2 Kings 2:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI02.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elisha requested a new jar containing salt and took it to the spring when announcing the healing of the water.",
+      "type": "multiple_choice",
+      "question": "What did Elisha ask to have brought before he went to the spring?",
+      "options": [
+        "A basket of firstfruits",
+        "A new jar with salt",
+        "A bowl of meal",
+        "A jar of oil"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-2-kings-039-831b9397f2ea2771",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Direct repeat of the new jar and salt used to heal Jericho's water.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-f225b46de46b"
+      ]
+    },
+    "reason": "Direct repeat of the new jar and salt used to heal Jericho's water."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-8b1ded26642b5a62",
+      "factId": "2-kings-039-8b1ded26642b5a62",
+      "reference": "2 Kings 3:20-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI03.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The sun shone on the water, and the Moabites mistakenly concluded that the kings had struck one another.",
+      "type": "multiple_choice",
+      "question": "How did the Moabites interpret the red appearance of the water in the morning?",
+      "options": [
+        "They thought it was red clay",
+        "They thought it was blood",
+        "They thought it was wine",
+        "They thought it was a fire"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-2-kings-039-8b1ded26642b5a62",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Repeats the same sunrise water looking like blood in the existing Moabite account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-6d03ca8678e65e"
+      ]
+    },
+    "reason": "Repeats the same sunrise water looking like blood in the existing Moabite account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-e13122fb1c9ed48f",
+      "factId": "2-kings-039-e13122fb1c9ed48f",
+      "reference": "2 Kings 4:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI04.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Her son told her there was no other container, and the oil stopped flowing.",
+      "type": "multiple_choice",
+      "question": "When did the oil stop flowing in the widow's account?",
+      "options": [
+        "When the first container was full",
+        "When the sun went down",
+        "When her sons left the house",
+        "When no empty container remained"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-2-kings-039-e13122fb1c9ed48f",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Repeats the widow's containers filling until none remained.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-25b07af7cc4995"
+      ]
+    },
+    "reason": "Repeats the widow's containers filling until none remained."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-2ce7ed33bb2b0db6",
+      "factId": "2-kings-039-2ce7ed33bb2b0db6",
+      "reference": "2 Kings 4:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI04.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "She laid the child on the bed in the man of God's room and then asked for a servant and donkey.",
+      "type": "multiple_choice",
+      "question": "Where did the Shunammite woman lay her son before going to Elisha?",
+      "options": [
+        "On the man of God's bed",
+        "At the city gate",
+        "On her husband's bed",
+        "In the room where oil was stored"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-2-kings-039-2ce7ed33bb2b0db6",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Direct repeat of where the Shunammite laid her son.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-79d6a9a2eb6945"
+      ]
+    },
+    "reason": "Direct repeat of where the Shunammite laid her son."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-589c91dacc0ff1b0",
+      "factId": "2-kings-039-589c91dacc0ff1b0",
+      "reference": "2 Kings 4:29-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI04.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Elisha sent Gehazi with his staff, but Gehazi reported that the child had not awakened.",
+      "type": "multiple_choice",
+      "question": "What did Gehazi take ahead of Elisha to the child?",
+      "options": [
+        "Elisha's staff",
+        "A new jar of salt",
+        "A lampstand",
+        "A measure of meal"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-2-kings-039-589c91dacc0ff1b0",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Repeats Gehazi taking Elisha's staff to the child's bedside.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-c3efa7e7f8642d"
+      ]
+    },
+    "reason": "Repeats Gehazi taking Elisha's staff to the child's bedside."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-e82a4fdb245f708e",
+      "factId": "2-kings-039-e82a4fdb245f708e",
+      "reference": "2 Kings 5:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI05.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Naaman asked for earth and said he would offer sacrifices only to the LORD; he also spoke of his duty in Rimmon's house.",
+      "type": "multiple_choice",
+      "question": "What did Naaman request to carry home after his healing?",
+      "options": [
+        "Two mules' loads of earth",
+        "Two jars of water from the Jordan",
+        "A copy of the law",
+        "A new mantle"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-2-kings-039-e82a4fdb245f708e",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Direct repeat of the two mules' load of earth requested by Naaman.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-bc4573b119fbf6"
+      ]
+    },
+    "reason": "Direct repeat of the two mules' load of earth requested by Naaman."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-83d69f46e1ce1492",
+      "factId": "2-kings-039-83d69f46e1ce1492",
+      "reference": "2 Kings 6:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI06.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The king prepared a great feast and sent the men back to their master; the account says the Syrian raiding bands then ceased.",
+      "type": "multiple_choice",
+      "question": "How did Elisha tell Israel's king to treat the captured company?",
+      "options": [
+        "Ask them to serve at the temple",
+        "Set bread and water before them and send them home",
+        "Hold them until the next feast",
+        "Send them to the king of Judah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-2-kings-039-83d69f46e1ce1492",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Repeats the captives being fed before release in Samaria.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-630e72b48ba7d8"
+      ]
+    },
+    "reason": "Repeats the captives being fed before release in Samaria."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-14b24b7cafa4681b",
+      "factId": "2-kings-039-14b24b7cafa4681b",
+      "reference": "2 Kings 8:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI08.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king appointed an officer to restore what was hers and the produce from the time she left.",
+      "type": "multiple_choice",
+      "question": "What did the king order restored to the Shunammite besides her property?",
+      "options": [
+        "The produce of the land since she left",
+        "The oil from the widow's vessels",
+        "The king's own fields near Samaria",
+        "The silver brought by Naaman"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-2-kings-039-14b24b7cafa4681b",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Repeats the restoration of the Shunammite's land and produce.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-38c55c81d868de07"
+      ]
+    },
+    "reason": "Repeats the restoration of the Shunammite's land and produce."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-d48e87fa0ab0d21c",
+      "factId": "2-kings-039-d48e87fa0ab0d21c",
+      "reference": "2 Kings 8:26-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI08.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Athaliah is named as Omri's daughter, and the account connects Ahaziah's conduct with Ahab's house.",
+      "type": "multiple_choice",
+      "question": "What family connection links Ahaziah of Judah with Ahab's house?",
+      "options": [
+        "His mother Athaliah was a daughter of Omri",
+        "His father was the son of Jehu",
+        "His wife was the daughter of Hazael",
+        "His mother was the sister of Josiah"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-2-kings-039-d48e87fa0ab0d21c",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "The passage identifies Athaliah as Omri's daughter and separately calls Ahaziah a son-in-law of Ahab's house; the answer does not directly state the family link asked for.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage identifies Athaliah as Omri's daughter and separately calls Ahaziah a son-in-law of Ahab's house; the answer does not directly state the family link asked for."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-4c5acc5fcef0e20c",
+      "factId": "2-kings-039-4c5acc5fcef0e20c",
+      "reference": "2 Kings 18:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI18.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Eliakim was over the household, Shebnah was the scribe, and Joah was the recorder.",
+      "type": "multiple_choice",
+      "question": "Which officials came out to meet the Assyrian delegation?",
+      "options": [
+        "Eliakim, Shebnah and Joah",
+        "Hilkiah, Shaphan and Ahikam",
+        "Jehoiada, Zephaniah and Seraiah",
+        "Gehazi, Elisha and Jehonadab"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-2-kings-039-4c5acc5fcef0e20c",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Parallel account repeats the same three officials meeting Rabshakeh.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-isaiah-36-3-592b8350b8"
+      ]
+    },
+    "reason": "Parallel account repeats the same three officials meeting Rabshakeh."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-da08db2cb5f5e24c",
+      "factId": "2-kings-039-da08db2cb5f5e24c",
+      "reference": "2 Kings 19:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI19.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah sent officials and elders of the priests to Isaiah, asking for prayer for the remnant.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah ask Isaiah's visitors to do on behalf of the remnant?",
+      "options": [
+        "Ask the people to leave Jerusalem",
+        "Read the law to the Assyrian officials",
+        "Lift up prayer for those who remained",
+        "Send a gift to Sennacherib"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-2-kings-039-da08db2cb5f5e24c",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "The question asks what Hezekiah asked Isaiah's visitors to do, but the visitors carried a request to Isaiah to pray; the addressee is incorrect.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question asks what Hezekiah asked Isaiah's visitors to do, but the visitors carried a request to Isaiah to pray; the addressee is incorrect."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-a52b28f9e9fc3b26",
+      "factId": "2-kings-039-a52b28f9e9fc3b26",
+      "reference": "2 Kings 19:15-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI19.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah called the LORD the maker of heaven and earth and described the destroyed gods as wood and stone made by human hands.",
+      "type": "multiple_choice",
+      "question": "How did Hezekiah distinguish the LORD from the gods destroyed by Assyria?",
+      "options": [
+        "The LORD lived in Egypt, while the other gods lived in Assyria",
+        "The LORD was one of the gods made of stone",
+        "The LORD depended on the kings to defend his house",
+        "The LORD made heaven and earth, while those gods were human handiwork"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-2-kings-039-a52b28f9e9fc3b26",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Parallel Isaiah account tests the same contrast between human-made gods and the LORD.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-isaiah-37-18-20-4c17c1f93a"
+      ]
+    },
+    "reason": "Parallel Isaiah account tests the same contrast between human-made gods and the LORD."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-60041b58735402f9",
+      "factId": "2-kings-039-60041b58735402f9",
+      "reference": "2 Kings 19:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI19.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The sign describes eating spontaneous growth in the first two years before sowing and reaping in the third.",
+      "type": "multiple_choice",
+      "question": "What would the people eat in the first two years of Isaiah's agricultural sign?",
+      "options": [
+        "What grew of itself and what sprang from it",
+        "Only stored grain from Egypt",
+        "Fruit from newly planted vineyards",
+        "Food brought from Babylon"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-2-kings-039-60041b58735402f9",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "The agricultural sign's spontaneous growth is already tested in Isaiah's parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-isaiah-015-e76211f14303adf8"
+      ]
+    },
+    "reason": "The agricultural sign's spontaneous growth is already tested in Isaiah's parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-bc247add229081ee",
+      "factId": "2-kings-039-bc247add229081ee",
+      "reference": "2 Kings 20:12-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI20.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Hezekiah showed the visitors his storehouses and treasures and told Isaiah that he had withheld nothing.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah tell Isaiah the visitors from Babylon had seen?",
+      "options": [
+        "Everything in his treasures",
+        "Only the temple's outer doors",
+        "Only the city waterworks",
+        "Only the gifts they had brought"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-2-kings-039-bc247add229081ee",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Parallel account asks what the Babylonian visitors saw and gives the same answer.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-isaiah-015-c957af9ec1b18c86"
+      ]
+    },
+    "reason": "Parallel account asks what the Babylonian visitors saw and gives the same answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-455731f0b95f6615",
+      "factId": "2-kings-039-455731f0b95f6615",
+      "reference": "2 Kings 25:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI25.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Nebuzaradan left some of the poorest people in the land to tend vineyards and fields.",
+      "type": "multiple_choice",
+      "question": "What work were the poorest people left in Judah to do?",
+      "options": [
+        "Rebuild the temple's bronze pillars",
+        "Serve in the Babylonian palace",
+        "Carry the royal treasures to Riblah",
+        "Work the vineyards and fields"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-2-kings-039-455731f0b95f6615",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Direct repeat of the poor left in Judah to work vineyards and fields.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-b3fa3d5229cf9b"
+      ]
+    },
+    "reason": "Direct repeat of the poor left in Judah to work vineyards and fields."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-a79c6eeff97496a9",
+      "factId": "2-kings-039-a79c6eeff97496a9",
+      "reference": "2 Kings 20:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI20.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Isaiah's warning extended from the treasures taken to Babylon to some of Hezekiah's own descendants in its palace.",
+      "type": "multiple_choice",
+      "question": "What did Isaiah say would happen to some of Hezekiah's descendants?",
+      "options": [
+        "They would inherit the land of Moab",
+        "They would serve as eunuchs in the Babylonian palace",
+        "They would return to rule Samaria",
+        "They would become priests at Bethel"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-2-kings-039-a79c6eeff97496a9",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Parallel Isaiah account asks the same fate of Hezekiah's descendants.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-isaiah-015-950031374c7bb26d"
+      ]
+    },
+    "reason": "Parallel Isaiah account asks the same fate of Hezekiah's descendants."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-2-kings-039-27ac8e38bb9c1bdf",
+      "factId": "2-kings-039-27ac8e38bb9c1bdf",
+      "reference": "2 Kings 20:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI20.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "2 Kings",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After Isaiah's warning, Hezekiah called the word good and spoke of peace and truth during his lifetime.",
+      "type": "multiple_choice",
+      "question": "What did Hezekiah say about the prospect of peace in his own days?",
+      "options": [
+        "He declared that the city would never face trouble",
+        "He regarded the LORD's word as good and spoke of peace and truth in his days",
+        "He asked to be sent to Babylon immediately",
+        "He promised to hide the royal treasures"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-2-kings-039-27ac8e38bb9c1bdf",
+      "reviewer": "independent-2-kings-039-review",
+      "status": "rejected",
+      "reason": "Parallel Isaiah account asks the same reason Hezekiah called the word good.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-isaiah-015-2d2c2a72e4900340"
+      ]
+    },
+    "reason": "Parallel Isaiah account asks the same reason Hezekiah called the word good."
+  }
+]

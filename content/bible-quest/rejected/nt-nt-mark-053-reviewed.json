@@ -1,0 +1,34 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-mark-053-2865036a55ac4ff0",
+      "factId": "mark-053-2865036a55ac4ff0",
+      "reference": "Mark 6:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK06.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Mark",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark also says Herod knew John to be righteous and holy and kept him safe.",
+      "type": "multiple_choice",
+      "question": "How did Herod respond when he heard John, according to Mark?",
+      "options": [
+        "He understood everything and left at once",
+        "He refused to listen to John again",
+        "He sent John to preach in Galilee",
+        "He was perplexed but heard him gladly"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-mark-053-2865036a55ac4ff0",
+      "reviewer": "coordinator-mark-053",
+      "status": "rejected",
+      "reason": "Perplexity is not stated in the cited passage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Perplexity is not stated in the cited passage."
+  }
+]

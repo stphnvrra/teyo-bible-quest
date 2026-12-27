@@ -1,0 +1,343 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-6191869f89ea67f4",
+      "factId": "lamentations-018-6191869f89ea67f4",
+      "reference": "Lamentations 1:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM01.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The desolate gates and sighing priests accompany the absence of worshipers.",
+      "type": "multiple_choice",
+      "question": "Why do the roads to Zion mourn in the poem?",
+      "options": [
+        "The gates have been rebuilt",
+        "The priests have left for harvest",
+        "No one comes to the solemn assembly",
+        "The roads have been flooded"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-lamentations-018-6191869f89ea67f4",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "The existing pair already asks why the roads to Zion mourn, identifying the absent feastgoers.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-lamentations-1-4-5faadc2c21"
+      ]
+    },
+    "reason": "The existing pair already asks why the roads to Zion mourn, identifying the absent feastgoers."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-f2cafe618f08691b",
+      "factId": "lamentations-018-f2cafe618f08691b",
+      "reference": "Lamentations 1:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM01.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The lament describes the failure of those called lovers to help.",
+      "type": "multiple_choice",
+      "question": "Whom did the speaker call who then deceived her?",
+      "options": [
+        "Her children",
+        "Her gatekeepers",
+        "Her scribes",
+        "Her lovers"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-lamentations-018-f2cafe618f08691b",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "The earlier question on Lamentations 1:2 already tests the betrayal by the city’s former companions. Calling the lovers and being deceived repeats that relationship without a distinct learning objective.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-lamentations-018-21902c677859da1e"
+      ]
+    },
+    "reason": "The earlier question on Lamentations 1:2 already tests the betrayal by the city’s former companions. Calling the lovers and being deceived repeats that relationship without a distinct learning objective."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-d05f80f9c055b991",
+      "factId": "lamentations-018-d05f80f9c055b991",
+      "reference": "Lamentations 1:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM01.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The appeal describes a troubled heart and acknowledges grievous rebellion.",
+      "type": "multiple_choice",
+      "question": "What does the speaker ask the LORD to look upon?",
+      "options": [
+        "Her new dwelling",
+        "Her distress",
+        "Her restored fields",
+        "Her royal treasures"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-lamentations-018-d05f80f9c055b991",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "The question asks only what the distressed speaker asks the LORD to look upon. The answer restates the prompt without testing the verse’s substantive acknowledgment of rebellion.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question asks only what the distressed speaker asks the LORD to look upon. The answer restates the prompt without testing the verse’s substantive acknowledgment of rebellion."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-63f487026fd20558",
+      "factId": "lamentations-018-63f487026fd20558",
+      "reference": "Lamentations 2:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM02.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The poem describes the destruction of strongholds alongside multiplied mourning.",
+      "type": "multiple_choice",
+      "question": "What has multiplied in the daughter of Judah?",
+      "options": [
+        "Trade and tribute",
+        "Songs and dances",
+        "Mourning and lamentation",
+        "Festivals and feasts"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-lamentations-018-63f487026fd20558",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "The question asks for the near-synonymous words “mourning and lamentation” from the verse, without testing their context or significance.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question asks for the near-synonymous words “mourning and lamentation” from the verse, without testing their context or significance."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-26342969893cbe81",
+      "factId": "lamentations-018-26342969893cbe81",
+      "reference": "Lamentations 2:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM02.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The appeal urges prayer for children faint with hunger at the street corners.",
+      "type": "multiple_choice",
+      "question": "When are the hearers urged to pour out their hearts before the Lord?",
+      "options": [
+        "At the morning sacrifice",
+        "At the next new moon",
+        "In the night at the beginning of the watches",
+        "At the end of harvest"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-lamentations-018-26342969893cbe81",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "The existing pair already identifies the night appeal to pour out the heart in Lamentations 2:19. The timing repeats the cue in that relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-bbeda77d05f618"
+      ]
+    },
+    "reason": "The existing pair already identifies the night appeal to pour out the heart in Lamentations 2:19. The timing repeats the cue in that relationship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-fbdaab7daaf548e3",
+      "factId": "lamentations-018-fbdaab7daaf548e3",
+      "reference": "Lamentations 3:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker says peace was far away and prosperity forgotten.",
+      "type": "multiple_choice",
+      "question": "What peaceful condition does the speaker say was forgotten?",
+      "options": [
+        "The past harvest",
+        "The city gates",
+        "The temple song",
+        "Prosperity"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-lamentations-018-fbdaab7daaf548e3",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "Lamentations 3:17 distinguishes distance from peace and forgetting prosperity. Calling prosperity a “peaceful condition” blurs these separate statements.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Lamentations 3:17 distinguishes distance from peace and forgetting prosperity. Calling prosperity a “peaceful condition” blurs these separate statements."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-aecda4c402186d9b",
+      "factId": "lamentations-018-aecda4c402186d9b",
+      "reference": "Lamentations 3:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage moves from recollection to hope, describing mercies as new each morning.",
+      "type": "multiple_choice",
+      "question": "What does the speaker recall as the ground for hope?",
+      "options": [
+        "The strength of the rulers",
+        "The wealth of the city",
+        "The LORD's mercies and faithfulness",
+        "The counsel of the nations"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-lamentations-018-aecda4c402186d9b",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "The existing pair already links the LORD’s mercies to their renewal each morning in Lamentations 3:22–23. This asks for the same ground of hope.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-lamentations-3-22-23-1537140b73"
+      ]
+    },
+    "reason": "The existing pair already links the LORD’s mercies to their renewal each morning in Lamentations 3:22–23. This asks for the same ground of hope."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-9037b03efeef9e1d",
+      "factId": "lamentations-018-9037b03efeef9e1d",
+      "reference": "Lamentations 3:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker declares the LORD to be his portion and therefore hopes in him.",
+      "type": "multiple_choice",
+      "question": "What does the speaker call the LORD in expressing hope?",
+      "options": [
+        "My city",
+        "My portion",
+        "My harvest",
+        "My sheltering wall"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-lamentations-018-9037b03efeef9e1d",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "An existing quiz already asks what the speaker calls his portion in Lamentations 3:21–24, with the LORD as the answer. Reversing the cue tests the same statement.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-lamentations-3-21-24-fe56ea70b5"
+      ]
+    },
+    "reason": "An existing quiz already asks what the speaker calls his portion in Lamentations 3:21–24, with the LORD as the answer. Reversing the cue tests the same statement."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-0e77e5b7ed96e241",
+      "factId": "lamentations-018-0e77e5b7ed96e241",
+      "reference": "Lamentations 3:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse commends hoping and quietly waiting for salvation.",
+      "type": "multiple_choice",
+      "question": "How does the poet describe waiting for the LORD's salvation?",
+      "options": [
+        "Hopeful and quiet",
+        "Hurried and loud",
+        "Fearful and restless",
+        "Proud and certain"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-018-0e77e5b7ed96e241",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "The existing pair already connects quiet waiting with the LORD’s salvation in Lamentations 3:26. This reverses that same relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-8151fc2ea78866"
+      ]
+    },
+    "reason": "The existing pair already connects quiet waiting with the LORD’s salvation in Lamentations 3:26. This reverses that same relationship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-018-1dbd7919783fe79b",
+      "factId": "lamentations-018-1dbd7919783fe79b",
+      "reference": "Lamentations 4:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM04.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The comparison describes people once valued like fine gold being treated like pottery.",
+      "type": "multiple_choice",
+      "question": "What ordinary objects are Zion's precious sons compared with?",
+      "options": [
+        "Silver cups",
+        "Earthen pitchers",
+        "Wooden gates",
+        "Linen garments"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-lamentations-018-1dbd7919783fe79b",
+      "reviewer": "independent-lamentations-018-review",
+      "status": "rejected",
+      "reason": "The existing pair already connects the precious children of Zion with earthen pitchers in Lamentations 4:1–2. This asks for the same comparison.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-prophets-7079d389b18884"
+      ]
+    },
+    "reason": "The existing pair already connects the precious children of Zion with earthen pitchers in Lamentations 4:1–2. This asks for the same comparison."
+  }
+]

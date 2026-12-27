@@ -1,0 +1,792 @@
+[
+  {
+    "id": "quiz-exodus-042-0741e6666df21042",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:2-3 supports the answer. The ordinance distinguishes a man entering alone from one who already had a wife, who went out with him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-3ec2b5267f2e2a60",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:5-6 supports the answer. The servant explicitly declares his love for his master and family before the rite at the doorpost.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-ddaf063045522018",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:7-9 supports the answer. The ordinance says that a woman designated for the master's son should be treated as a daughter.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-685f3e86175fb7b7",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:10-11 supports the answer. The text lists food, clothing and marital rights and says she may leave without paying if they are withheld.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-db12e916faf14063"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-b6d4e86826c914ec",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:13-14 supports the answer. The passage distinguishes an unintentional event from a deliberate attack, for which the altar offers no protection.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-a51d4a536c75a481",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:26-27 supports the answer. The loss of an eye or tooth is named as a reason to release the servant.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-368c580d455fbaf9",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:28-29 supports the answer. The ordinance distinguishes an unforeseen incident from one involving a known habit that the owner failed to control.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-ba0df12d7f37407c",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:33-34 supports the answer. The owner makes restitution to the animal's owner and receives the dead animal.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-a6c4fa15556b7db3"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-3dc6a44853b619c6",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 21:35-36 supports the answer. The known habit makes the owner responsible for replacing the bull, unlike the earlier division of proceeds.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-5a0609bb9293dec8"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-107d3a0841f86003",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 22:1 supports the answer. The ordinance distinguishes fivefold repayment for an ox from fourfold repayment for a sheep.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-e7d7eced0ac09484",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 22:7-9 supports the answer. The passage brings both parties' claims before God and requires double payment from the condemned party.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-9e268d354261d4a0",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 22:12-13 supports the answer. The keeper could present the remains as evidence and need not make good the torn animal.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-256981286d49c437",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 22:16-17 supports the answer. The text says the man must still pay money according to the dowry of virgins.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-17954f4128ed448b",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 22:21 supports the answer. The command recalls Israel's own experience as foreigners in Egypt.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-e1c06c776e891840",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 22:28 supports the answer. The verse pairs the prohibition on blaspheming God with the prohibition on cursing a ruler.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-72cc547f99f22e82",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 22:30 supports the answer. The ordinance sets seven days with the mother and the eighth day for giving the firstborn.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-6691c2689ebdc4de",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 22:31 supports the answer. The command links holiness with avoiding such meat and directs that it be thrown to the dogs.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-f025dc1226c87cda",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 23:3-6 supports the answer. The passage forbids both partiality toward a poor person and denying poor people justice.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-5c946a2e53a2cb1e",
+      "pair-exodus-015-f1492400ecd59435"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-23e1e7b9bdcf0f56",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 23:11 supports the answer. The land was to lie fallow so the poor could eat, and wild animals could eat what remained.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-e3427ebe9437a143"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-6591ec11bfb3a4b4",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 23:16 supports the answer. The feast is associated with gathering in the produce of labor from the field at year's end.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-c983830afde9484e"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-f934d4486cc979b2",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 23:19 supports the answer. The command names the LORD's house as the place to bring the first of the first fruits.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-12581b668eeacb15",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 23:21-22 supports the answer. The instruction to heed the angel is tied to the LORD's name being in him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-6dd389a872115350",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 23:29-30 supports the answer. The LORD explains the gradual pace in terms of avoiding desolation and increasing wild animals until Israel had grown.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-f477ede4b501499f"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-2595059ac81edce7",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 24:8 supports the answer. Moses connects the sprinkling with the covenant made concerning the words just read.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-002fa4a62029a868",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 24:10 supports the answer. The account describes something like sapphire pavement under his feet, clear like the heavens.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-ot-exodus-24-9-11-b1e5a9c2c3"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-ce255efd32a78953",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 1:8-10 supports the answer. The king feared that in wartime the Israelites might join Egypt's enemies and escape.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-1bc674a35f9f4cc2",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 1:12 supports the answer. The account contrasts the intended burden of oppression with the people's continued growth.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-db82f880bcdfd178",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 1:20-21 supports the answer. The account says God dealt well with the midwives and gave them families because they feared him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-285890ebdc7f"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-a9ade402f99219ca",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 2:16-17 supports the answer. Moses stood up for the daughters and then watered their flock.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-36b0abbbbf013ba4"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-dccdb5055b522f08",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 2:19-20 supports the answer. Reuel asked the daughters to call Moses so that he could eat bread with them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-fe6db30c79f24325",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 3:16-18 supports the answer. The LORD told Moses to gather Israel's elders, tell them of his visit, and go with them to the king.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-28c5cf4a9b7b5da8"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-771b25e39fb9b9f8",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 3:19-20 supports the answer. The LORD told Moses that the king would not let the people go without a mighty hand.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-f4aee968e4c1742d",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 4:1 supports the answer. Moses worried that the people would neither believe nor listen, saying the LORD had not appeared to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-cad77b6a6a7069ee",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 5:15-16 supports the answer. The officers protested that no straw was supplied while they were still ordered to make bricks.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-ad99ff1720610267",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 6:12 supports the answer. Moses connected Israel's unwillingness to listen with his fear about speaking to Pharaoh.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-7dd21f799a23362e",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 7:15-16 supports the answer. The LORD instructed Moses to stand by the river as Pharaoh went to the water.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-a7062a180c6c7d7a",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 7:21-23 supports the answer. The text describes the magicians' imitation, Pharaoh's hardened heart, and his return to his house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-594c31c82c8db832",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 8:8-10 supports the answer. Moses asked when he should pray for removal so Pharaoh would know there was no one like the LORD.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-4334bda726433d58"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-4c4deb21b3612507",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 8:20-21 supports the answer. The warning was to be delivered as Pharaoh went out to the water.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-46395f20c7e5090a",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 8:29-32 supports the answer. The LORD removed the swarms, but Pharaoh again hardened his heart and did not let the people go.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-f2f4cb277082865f",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 9:14-16 supports the answer. The LORD said Pharaoh had been raised up so that his power and name might be declared.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-7106cf1c2962cbfd",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 10:16-17 supports the answer. Pharaoh asked for forgiveness and prayer that the locust plague be taken away.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-c6249b9eef3aba0b",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 11:3 supports the answer. The account notes both the people's favor in Egyptian eyes and Moses' standing among Pharaoh's servants and the people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-5354f7c2dbdbc9bc",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 13:17-18 supports the answer. The LORD reasoned that seeing war might make the people change their minds and return to Egypt.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-d5cfdfecf71afe8c"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-a495fbb635d69eb7",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 13:19 supports the answer. Joseph had made the Israelites swear to carry his bones away when God surely visited them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-cfcdf17f44ac420d",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 14:4-5 supports the answer. The king and his servants asked what they had done in letting Israel go from serving them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-182a49011588c061",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 14:15-16 supports the answer. The LORD told Moses to speak to the people so they would go forward, and to stretch his hand over the sea.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-08a5d38ff5ca58cc",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 15:26 supports the answer. The promise about listening and keeping the statutes ends with the LORD identifying himself as healer.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-936aed6fbe876233",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 17:5-6 supports the answer. The LORD told Moses to take elders with him, and Moses acted in their sight.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-7be36b89988dd3ee",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 17:9-10 supports the answer. Moses told Joshua to choose men and go out, while Moses, Aaron and Hur went to the hilltop.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-exodus-17-10-12-17adb4d936"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-5b64d7de0ba799a1",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 18:11 supports the answer. Jethro praised the LORD's deliverance and declared the LORD greater than all gods.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-65621c919f7b0ff9",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 26:9-11 supports the answer. The goats' hair curtains were grouped as five and six and coupled by bronze clasps.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-f977a06f5978673a"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-b7fd57ae2af5cbc9",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 28:10-12 supports the answer. The two onyx stones each bore six names, ordered by birth, and served as memorial stones.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-67c92012fd65"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-d09135337e39a284",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 28:29-30 supports the answer. The names were to be carried on the breastplate over Aaron's heart as a memorial before the LORD.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-07412dabcd6941"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-181c6bdc2303aa98",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 28:35 supports the answer. The bells on the robe's hem were to sound as Aaron ministered, both going in and coming out.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-19f1866b51cb"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-6c08ebd9dfd34bd0",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 29:2-4 supports the answer. The instructions call for unleavened bread, oil-mixed cakes and oil-anointed wafers, brought in a basket.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-26b6dea5b23154a9",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 29:4 supports the answer. The consecration instructions begin by bringing Aaron and his sons to the tent entrance and washing them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-f71de3c6c2ef9dd4",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 29:5-7 supports the answer. After dressing Aaron and placing the crown on his turban, Moses was to pour anointing oil on his head.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-8e06071f8877a894",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 29:29-30 supports the answer. The garments were for Aaron's sons after him, and the succeeding priest wore them for seven days.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-4f797cb1120b9604",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 29:33-34 supports the answer. The food was reserved for those being consecrated, and any remainder until morning was to be burned.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-af64e6a302dd63fb",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 29:35-37 supports the answer. The passage specifies seven days for consecrating the priests and making atonement for the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-07963f7612b65a81",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 29:38-39 supports the answer. The continual daily offering called for a year-old lamb in the morning and another in the evening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-75635c441d0ac095",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 30:7-8 supports the answer. Incense was to be burned morning and evening in connection with tending and lighting the lamps.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-65f8588cc562",
+      "pair-places-9c140e283fd89e"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-d71cf06ec48c5208",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 30:9-10 supports the answer. The instruction excludes those offerings from the incense altar and specifies annual atonement on its horns.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-65f8588cc562"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-86cf3fdb281226e7",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 30:12-15 supports the answer. The instruction fixes the offering at half a sanctuary shekel, with neither the rich nor poor giving a different amount.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-757a9466e74b6cbd",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 30:16 supports the answer. The money was appointed for the service of the Tent of Meeting and as a memorial before the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-22568f2954bf61a1",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 30:19-21 supports the answer. The passage calls for washing hands and feet both on entering and on approaching the altar to serve.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-45b587873938"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-62c5c724d02e308f",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 30:31-33 supports the answer. The LORD calls the oil holy and forbids making a similar composition for ordinary use or applying it to a stranger.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-4d39880dc1ba"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-da456f350e504cf8",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 30:35-37 supports the answer. The incense was to be beaten fine and placed before the covenant, and not reproduced for personal use.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-fa71ee999695"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-1bd41f7651f43514",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 31:3-5 supports the answer. The LORD describes wisdom and knowledge for workmanship in metals, stones and wood.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-exodus-31-1-5-f1e9d39c2a"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-c787d20e495b98d5",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 31:6 supports the answer. The LORD says he put wisdom in the hearts of all who were wise-hearted so they could make the commanded things.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-ot-exodus-31-6-5f7a3d6b94",
+      "pair-ot-exodus-31-6-90a377e25b"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-e15e26a14324c4e5",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 31:13-17 supports the answer. The LORD calls the Sabbath a sign between himself and Israel so that they may know he sanctifies them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-decbcce12121aa6e",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 33:10 supports the answer. The people rose and worshiped at their own tent doors as the pillar stood at the Tent of Meeting.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-6b5cd9132635"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-e26f60f4e988598a",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 33:11 supports the answer. The account distinguishes Moses' return to camp from Joshua's remaining at the tent.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-6e3eb7279e6a2cec",
+      "pair-places-6b5cd9132635"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-a881a1052c91011b",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 33:13 supports the answer. Moses asked to know the LORD's way and recalled that the nation was the LORD's people.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-da923f15e5b9ba79",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 33:15-16 supports the answer. Moses linked the people's distinctiveness and the LORD's favor to his presence going with them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-f89308f606d96d5a",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 33:19-20 supports the answer. The LORD promised to proclaim his name and goodness but said that a person could not see his face and live.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-48e20eba440b"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-8e49d21e4fa9592b",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 34:5-7 supports the answer. The proclamation describes the LORD as merciful and gracious, slow to anger, and abundant in loving kindness and truth.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-9170eccd6cf5de09",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 34:12-16 supports the answer. The warning calls such covenants a snare and describes being drawn to the inhabitants' worship.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-8d72e4b4cf790759",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 34:24 supports the answer. The LORD promised that no one would covet their land when the people went up to appear before him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-bf2c551219820402",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 34:27 supports the answer. The LORD told Moses to write the words because the covenant with Moses and Israel was made in accordance with them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-b3ff86e493d58a8d",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 34:29-30 supports the answer. Moses did not know his face shone from speaking with the LORD, and Aaron and the people were afraid to approach.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-17ef95c07d0c"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-49e1e2eef74ec9d3",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 35:3 supports the answer. Moses restated the day of solemn rest and specifically told the people not to kindle a fire in their homes on the Sabbath.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-9517142bb98ba12a",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 35:7-9 supports the answer. The list names onyx stones and other stones to be set in the ephod and breastplate.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-49bbbdf551b43d77",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 39:32-33 supports the answer. After finishing the work as commanded, they brought the tabernacle and its furniture to Moses.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-009682465dca3164",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 1:17 supports the answer. The account attributes their refusal to obey the king to their fear of God.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-285890ebdc7f"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-2a5eb22a75af2b99",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 2:14 supports the answer. The man's question about Moses' authority and knowledge of the Egyptian's death made Moses afraid.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-ba4d61042b282659",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 11:8 supports the answer. Moses said the servants would bow before him and urge him and his followers to leave.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-e987091e8923aca7",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 12:15-20 supports the answer. The instruction extends beyond eating unleavened bread to removing yeast from the houses for the seven days.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-3025e4d63323ba2a",
+      "pair-places-40138c6d83bd"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-e7afff92e42b656b",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 12:35-36 supports the answer. The LORD gave the people favor with the Egyptians, who let them have the silver, gold and clothing requested.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-aef1d804fdd865e6",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 12:39 supports the answer. The people left in haste and could not wait for their dough to be leavened.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-564488da849eba5e",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 13:9 supports the answer. The sign and memorial are linked to keeping the LORD's law in the people's mouth.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-b62011f6a35eec0d",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 15:25 supports the answer. The account closes the water episode by saying that the LORD made a statute and ordinance and tested them there.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-places-de10a4a34491"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-3e48035c86efb5e5",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 16:29 supports the answer. The LORD's gift of two days' bread was linked to the Sabbath, when the people were to remain in place.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-8ad3467d47141a4e",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 20:20 supports the answer. Moses told the people not to be afraid and explained that the test would foster reverence so they would not sin.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-dcbd7773c1fdbd77",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 29:24-25 supports the answer. The portions were to be waved before the LORD, then taken from their hands and burned on the altar.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-exodus-042-f30972dcbe496448",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 38:21-23 supports the answer. Oholiab is described as an engraver, skillful worker and embroiderer in the colored materials and fine linen.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-exodus-015-b9a0804fbaf60a79"
+    ]
+  },
+  {
+    "id": "quiz-exodus-042-385568e634b5a5a2",
+    "reviewer": "coordinator-exodus-042",
+    "status": "approved",
+    "reason": "WEBP Exodus 40:12-15 supports the answer. Moses was told to wash and clothe Aaron and his sons and to anoint the sons as he anointed their father.",
+    "duplicateCheck": "distinct"
+  }
+]

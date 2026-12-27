@@ -1,0 +1,688 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-c9e5f718db09fb28",
+      "factId": "job-045-c9e5f718db09fb28",
+      "reference": "Job 10:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB10.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job questions why God inquires after his iniquity and searches for his sin.",
+      "type": "multiple_choice",
+      "question": "What does Job ask why God searches for in Job 10:6?",
+      "options": [
+        "His lost possessions",
+        "His friends’ opinions",
+        "His children’s plans",
+        "His iniquity and sin"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-job-045-c9e5f718db09fb28",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The question is grammatically unclear and repeats the same iniquity-and-sin request tested in Job 13:23.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-job-2d94b73b00e03ed3"
+      ]
+    },
+    "reason": "The question is grammatically unclear and repeats the same iniquity-and-sin request tested in Job 13:23."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-f20a5989b85cc579",
+      "factId": "job-045-f20a5989b85cc579",
+      "reference": "Job 10:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB10.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job describes skin and flesh as clothing and bones and sinews as knit together.",
+      "type": "multiple_choice",
+      "question": "What does Job say was knit together in his account of bodily formation?",
+      "options": [
+        "Clay and dust",
+        "Eyes and ears",
+        "Bones and sinews",
+        "Hair and garments"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-job-045-f20a5989b85cc579",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The verse says God knit Job together with bones and sinews; the answer misidentifies what was knit together.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-job-99e0a5829684413f"
+      ]
+    },
+    "reason": "The verse says God knit Job together with bones and sinews; the answer misidentifies what was knit together."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-0ae0711ce651cc72",
+      "factId": "job-045-0ae0711ce651cc72",
+      "reference": "Job 10:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB10.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job recalls life and loving kindness and says God’s visitation preserved his spirit.",
+      "type": "multiple_choice",
+      "question": "What does Job say God granted him along with life?",
+      "options": [
+        "A long explanation",
+        "A place among judges",
+        "Loving kindness",
+        "A royal inheritance"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-job-045-0ae0711ce651cc72",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The isolated phrase “loving kindness” is a low-context recall prompt with implausible distractors.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated phrase “loving kindness” is a low-context recall prompt with implausible distractors."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-f0af2c57810c582a",
+      "factId": "job-045-f0af2c57810c582a",
+      "reference": "Job 10:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB10.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job says wickedness would bring woe, while even righteousness would not let him lift his head amid disgrace.",
+      "type": "multiple_choice",
+      "question": "What contrast does Job make about lifting his head in Job 10:15?",
+      "options": [
+        "Even if righteous, he feels unable to lift it",
+        "If righteous, he can never feel disgrace",
+        "If wicked, he will surely be honored",
+        "His friends can lift it for him"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-job-045-f0af2c57810c582a",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The question asks for a contrast but the answer gives only the righteous half of the contrast in 10:15.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question asks for a contrast but the answer gives only the righteous half of the contrast in 10:15."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-6439f8b6f38ab54c",
+      "factId": "job-045-6439f8b6f38ab54c",
+      "reference": "Job 10:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB10.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job pictures renewed witnesses and increasing indignation against him.",
+      "type": "multiple_choice",
+      "question": "What does Job say God renews against him in Job 10:17?",
+      "options": [
+        "Witnesses",
+        "Promises of rest",
+        "Messages from friends",
+        "Years of strength"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-job-045-6439f8b6f38ab54c",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The single word “witnesses” gives little context for Job’s complaint, and the distractors do not offer comparable images.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The single word “witnesses” gives little context for Job’s complaint, and the distractors do not offer comparable images."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-bef484a0a580657e",
+      "factId": "job-045-bef484a0a580657e",
+      "reference": "Job 12:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB12.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job points to animals, birds, the earth and fish as teachers in his argument.",
+      "type": "multiple_choice",
+      "question": "Which sources does Job invite his friends to ask about God’s work?",
+      "options": [
+        "Merchants, farmers, sailors and builders",
+        "Parents, children, neighbors and elders",
+        "Animals, birds, earth and fish",
+        "Kings, priests, judges and scribes"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-job-045-bef484a0a580657e",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The existing 12:7–10 item already identifies the creatures that speak of God’s work.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-wisdom-job-ce467d6c9c35fd"
+      ]
+    },
+    "reason": "The existing 12:7–10 item already identifies the creatures that speak of God’s work."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-b44850fbcbb3cb32",
+      "factId": "job-045-b44850fbcbb3cb32",
+      "reference": "Job 12:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB12.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job compares the ear’s testing of words with the palate’s tasting of food.",
+      "type": "multiple_choice",
+      "question": "What comparison does Job make about testing words?",
+      "options": [
+        "The ear tests words as the palate tastes food",
+        "The eye tests words as a lamp lights a house",
+        "The heart tests words as a scale weighs gold",
+        "The hand tests words as a farmer tests soil"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-job-045-b44850fbcbb3cb32",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The ear and palate comparison is already paired in Job 34:3, using the same image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-034-cacbddc372ddc3d2"
+      ]
+    },
+    "reason": "The ear and palate comparison is already paired in Job 34:3, using the same image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-69d94ba19c157fc0",
+      "factId": "job-045-69d94ba19c157fc0",
+      "reference": "Job 12:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB12.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job contrasts waters drying up when withheld with their overturning the earth when released.",
+      "type": "multiple_choice",
+      "question": "What happens to the waters in Job’s description when God withholds them?",
+      "options": [
+        "They rise into clouds",
+        "They become sweet",
+        "They flow toward the east",
+        "They dry up"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-job-045-69d94ba19c157fc0",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The existing Job 12:13–16 fill-in already asks what happens when God withholds waters.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-wisdom-job-cebe64f0cea2c2"
+      ]
+    },
+    "reason": "The existing Job 12:13–16 fill-in already asks what happens when God withholds waters."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-e3a50b573d886a0d",
+      "factId": "job-045-e3a50b573d886a0d",
+      "reference": "Job 12:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB12.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job says God uncovers deep things and brings the shadow of death to light.",
+      "type": "multiple_choice",
+      "question": "What does Job say God brings out of darkness?",
+      "options": [
+        "Hidden treasures of kings",
+        "Deep things",
+        "New harvests",
+        "Forgotten songs"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-job-045-e3a50b573d886a0d",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "“Deep things” is an isolated, vague phrase and the answer does not identify what the image teaches.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "“Deep things” is an isolated, vague phrase and the answer does not identify what the image teaches."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-f5650252d2f0bbc2",
+      "factId": "job-045-f5650252d2f0bbc2",
+      "reference": "Job 13:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB13.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job expresses a desire to speak to and reason with the Almighty.",
+      "type": "multiple_choice",
+      "question": "What does Job say he desires to do in Job 13:3?",
+      "options": [
+        "Ask his friends to speak for him",
+        "Return to the city gate",
+        "Leave the discussion without speaking",
+        "Reason with the Almighty"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-job-045-f5650252d2f0bbc2",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The desire to reason with God overlaps the existing Job 23:7 question about reasoning with him.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-job-7e92367f2d89b69d"
+      ]
+    },
+    "reason": "The desire to reason with God overlaps the existing Job 23:7 question about reasoning with him."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-1a7b8ebdfc3c5525",
+      "factId": "job-045-1a7b8ebdfc3c5525",
+      "reference": "Job 13:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB13.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job compares their memorable sayings to proverbs of ashes and their defenses to clay.",
+      "type": "multiple_choice",
+      "question": "What materials picture the weakness of the friends’ defenses in Job 13:12?",
+      "options": [
+        "Stone and cedar",
+        "Wool and linen",
+        "Ashes and clay",
+        "Gold and silver"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-job-045-1a7b8ebdfc3c5525",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The earlier Job 13:12 quiz already asks the material of the friends’ defenses; this repeats the clay image.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-job-20c654bcf2eacf58"
+      ]
+    },
+    "reason": "The earlier Job 13:12 quiz already asks the material of the friends’ defenses; this repeats the clay image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-5684a6f8ce0aec57",
+      "factId": "job-045-5684a6f8ce0aec57",
+      "reference": "Job 13:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB13.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job says he has set his cause in order and believes himself righteous.",
+      "type": "multiple_choice",
+      "question": "How does Job describe the preparation of his case in Job 13:18?",
+      "options": [
+        "He has left it unwritten",
+        "He has withdrawn every claim",
+        "He has set it in order",
+        "He has given it to Eliphaz"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-job-045-5684a6f8ce0aec57",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "Job 23:4 already asks how Job would present his case in order.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-job-05c5460959fa17c3"
+      ]
+    },
+    "reason": "Job 23:4 already asks how Job would present his case in order."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-45d4715ab16e54b6",
+      "factId": "job-045-45d4715ab16e54b6",
+      "reference": "Job 14:13-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB14.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Job imagines an appointed time of remembrance and says he would answer if God called.",
+      "type": "multiple_choice",
+      "question": "What imagined exchange does Job describe after asking to be remembered?",
+      "options": [
+        "Job would call and his friends would answer",
+        "God would write and Job would read",
+        "Job would sing and the elders would listen",
+        "God would call and Job would answer"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-job-045-45d4715ab16e54b6",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The same call-and-answer exchange is already tested by the new Job 13:22 question.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-job-045-7e1b173787225ec8"
+      ]
+    },
+    "reason": "The same call-and-answer exchange is already tested by the new Job 13:22 question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-4506e453c76fbe8b",
+      "factId": "job-045-4506e453c76fbe8b",
+      "reference": "Job 14:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB14.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Job uses water wearing stones and washing soil away to picture the destruction of human hope.",
+      "type": "multiple_choice",
+      "question": "What does Job say water does to stones in Job 14:19?",
+      "options": [
+        "Makes them grow",
+        "Turns them into clay",
+        "Raises them above the river",
+        "Wears them away"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-job-045-4506e453c76fbe8b",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The item asks only the obvious physical effect of water on stone and omits the point of Job’s comparison to lost hope.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The item asks only the obvious physical effect of water on stone and omits the point of Job’s comparison to lost hope."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-fb7d3708097c1da5",
+      "factId": "job-045-fb7d3708097c1da5",
+      "reference": "Job 21:8-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB21.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Job describes the offspring of the prosperous living before them and their children dancing.",
+      "type": "multiple_choice",
+      "question": "What family scene does Job use to question easy accounts of prosperity?",
+      "options": [
+        "Children waiting for their parents to return",
+        "Children established nearby and dancing like a flock",
+        "Children leaving home for a distant land",
+        "Children mourning outside the city gate"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-job-045-fb7d3708097c1da5",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The answer conflates children sent out like a flock with children dancing; the passage states these in separate clauses.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-wisdom-job-49e49ebce08aff"
+      ]
+    },
+    "reason": "The answer conflates children sent out like a flock with children dancing; the passage states these in separate clauses."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-e23f68d5d29369ee",
+      "factId": "job-045-e23f68d5d29369ee",
+      "reference": "Job 21:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB21.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Job contrasts differing experiences of life before saying both lie down in the dust.",
+      "type": "multiple_choice",
+      "question": "What contrast does Job make before describing a common burial?",
+      "options": [
+        "One is remembered and another is forgotten",
+        "One is rich and another is always young",
+        "One dies at ease and another in bitterness",
+        "One is buried in a city and another at sea"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-job-045-e23f68d5d29369ee",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The first person dying at ease appears in Job 21:23–24, outside the supplied reference; the question requires that missing context.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-ot-job-d5a6986a7583ff04"
+      ]
+    },
+    "reason": "The first person dying at ease appears in Job 21:23–24, outside the supplied reference; the question requires that missing context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-bdf4f75686cec75a",
+      "factId": "job-045-bdf4f75686cec75a",
+      "reference": "Job 22:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB22.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Eliphaz urges Job to know God, receive instruction and put away unrighteousness.",
+      "type": "multiple_choice",
+      "question": "What does Eliphaz urge Job to do in connection with peace?",
+      "options": [
+        "Seek a new place among the judges",
+        "Ask the friends to speak less often",
+        "Give up every hope of restoration",
+        "Acquaint himself with God and receive instruction"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-job-045-bdf4f75686cec75a",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The invitation to acquaint oneself with God and receive instruction is already split across the Job 22:21 pair and 22:22 quiz.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-034-118129ab6d3a846a",
+        "quiz-ot-job-a12864b377d853e4"
+      ]
+    },
+    "reason": "The invitation to acquaint oneself with God and receive instruction is already split across the Job 22:21 pair and 22:22 quiz."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-d78cad9f109c8350",
+      "factId": "job-045-d78cad9f109c8350",
+      "reference": "Job 26:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB26.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Job pictures God binding waters in thick clouds and spreading a cloud over the throne.",
+      "type": "multiple_choice",
+      "question": "How does Job describe the thick clouds in his account of God’s works?",
+      "options": [
+        "They bring harvests and hide the sun",
+        "They hold water without bursting and cover the throne",
+        "They dry the earth and hide the mountains",
+        "They carry the stars and cover the sea"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-job-045-d78cad9f109c8350",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The cloud holding water without bursting is already paired in Job 26:8; adding the throne image repeats that tested fact.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-034-c762b3d7e0f05df3"
+      ]
+    },
+    "reason": "The cloud holding water without bursting is already paired in Job 26:8; adding the throne image repeats that tested fact."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-04af4171e4df7cf6",
+      "factId": "job-045-04af4171e4df7cf6",
+      "reference": "Job 33:14-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB33.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Elihu describes God opening ears in dreams to turn people from their purposes and hide pride.",
+      "type": "multiple_choice",
+      "question": "What purpose does Elihu give for God speaking in a night vision?",
+      "options": [
+        "To turn a person from a purpose and hide pride",
+        "To teach a person the names of stars",
+        "To appoint a person as a judge",
+        "To send a person to a distant city"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-job-045-04af4171e4df7cf6",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The existing Job 33:17 item asks the purpose of turning a person from his own purpose; adding pride repeats the same instruction.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-job-99ff3aa2c571c018"
+      ]
+    },
+    "reason": "The existing Job 33:17 item asks the purpose of turning a person from his own purpose; adding pride repeats the same instruction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-job-045-b7d2980b6147ab5b",
+      "factId": "job-045-b7d2980b6147ab5b",
+      "reference": "Job 34:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB34.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Elihu says that if God gathered his spirit and breath to himself, all flesh would perish.",
+      "type": "multiple_choice",
+      "question": "What outcome does Elihu picture if God gathers back spirit and breath?",
+      "options": [
+        "The heavens would become visible to everyone",
+        "All flesh would perish and humanity return to dust",
+        "All nations would gather in Jerusalem",
+        "Only the wicked would lose their strength"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-job-045-b7d2980b6147ab5b",
+      "reviewer": "independent-job-045-review",
+      "status": "rejected",
+      "reason": "The gathering of spirit and breath and return of flesh to dust is already paired in Job 34:14–15.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-034-eeecedf1ffe459ee"
+      ]
+    },
+    "reason": "The gathering of spirit and breath and return of flesh to dust is already paired in Job 34:14–15."
+  }
+]

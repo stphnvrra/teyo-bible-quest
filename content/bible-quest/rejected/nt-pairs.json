@@ -1,0 +1,255 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-matthew-4-21-052466c126",
+      "factId": "pair-nt-matthew-4-21-052466c126",
+      "reference": "Matthew 4:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT04.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "left": "Father of James and John in the boat",
+      "right": "Zebedee",
+      "explanation": "The brothers James and John were mending nets with their father Zebedee."
+    },
+    "review": {
+      "id": "pair-nt-matthew-4-21-052466c126",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the quiz identifying Zebedee as the father in the boat."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-mark-1-9-11-450b669ddb",
+      "factId": "pair-nt-mark-1-9-11-450b669ddb",
+      "reference": "Mark 1:9-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK01.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "left": "River associated with Jesus' baptism in Mark",
+      "right": "Jordan",
+      "explanation": "Mark says John baptized Jesus in the Jordan."
+    },
+    "review": {
+      "id": "pair-nt-mark-1-9-11-450b669ddb",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the quiz about the Jordan as the baptism river."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-mark-10-17-22-4889bf8a64",
+      "factId": "pair-nt-mark-10-17-22-4889bf8a64",
+      "reference": "Mark 10:17-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK10.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "left": "Possessions of the man who asked about eternal life",
+      "right": "Many",
+      "explanation": "Mark says the man went away sad because he had great possessions."
+    },
+    "review": {
+      "id": "pair-nt-mark-10-17-22-4889bf8a64",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "The answer “Many” is vague and does not test a specific detail."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-mark-15-21-e480398b0c",
+      "factId": "pair-nt-mark-15-21-e480398b0c",
+      "reference": "Mark 15:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK15.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Man compelled to carry Jesus' cross in Mark",
+      "right": "Simon of Cyrene",
+      "explanation": "Mark identifies Simon of Cyrene as the man compelled to carry the cross."
+    },
+    "review": {
+      "id": "pair-nt-mark-15-21-e480398b0c",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the quiz identifying Simon of Cyrene as the cross bearer."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-luke-4-38-39-613692eecf",
+      "factId": "pair-nt-luke-4-38-39-613692eecf",
+      "reference": "Luke 4:38-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK04.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "left": "Person healed of a high fever at Simon's house",
+      "right": "Simon's mother-in-law",
+      "explanation": "Jesus rebuked the fever, and Simon's mother-in-law got up and served them."
+    },
+    "review": {
+      "id": "pair-nt-luke-4-38-39-613692eecf",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the quiz about Simon’s mother-in-law being healed of a fever."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-luke-8-40-42-36ad406287",
+      "factId": "pair-nt-luke-8-40-42-36ad406287",
+      "reference": "Luke 8:40-42",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "left": "Father who pleaded for his only daughter",
+      "right": "Jairus",
+      "explanation": "Luke identifies Jairus as a synagogue ruler whose only daughter was dying."
+    },
+    "review": {
+      "id": "pair-nt-luke-8-40-42-36ad406287",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the Mark 5 relationship identifying Jairus as the synagogue ruler with a dying daughter."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-matthew-19-13-15-b034cd01d0",
+      "factId": "pair-nt-matthew-19-13-15-b034cd01d0",
+      "reference": "Matthew 19:13-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT19.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Jesus and the children brought to him",
+      "right": "He laid his hands on them",
+      "explanation": "Matthew says Jesus welcomed the children and laid his hands on them."
+    },
+    "review": {
+      "id": "pair-nt-matthew-19-13-15-b034cd01d0",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the blessing and laying on of hands for children in the reviewed Mark 10:13–16 pair."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-mark-14-3-9-e97f5b4b03",
+      "factId": "pair-nt-mark-14-3-9-e97f5b4b03",
+      "reference": "Mark 14:3-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK14.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "The perfume in Simon's house",
+      "right": "Costly pure nard",
+      "explanation": "Mark describes a woman pouring costly nard on Jesus' head."
+    },
+    "review": {
+      "id": "pair-nt-mark-14-3-9-e97f5b4b03",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the costly ointment used on Jesus’ head in Matthew 26:6–13."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-mark-15-42-47-96fc910b06",
+      "factId": "pair-nt-mark-15-42-47-96fc910b06",
+      "reference": "Mark 15:42-47",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK15.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Joseph's request to Pilate",
+      "right": "Permission to take Jesus' body",
+      "explanation": "Joseph of Arimathea asked Pilate for Jesus' body and placed it in a tomb."
+    },
+    "review": {
+      "id": "pair-nt-mark-15-42-47-96fc910b06",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the Matthew 27:57–60 account of Joseph requesting and burying Jesus’ body."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-luke-6-46-49-7e674bef81",
+      "factId": "pair-nt-luke-6-46-49-7e674bef81",
+      "reference": "Luke 6:46-49",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "left": "The builder who dug deep",
+      "right": "Laid a foundation on rock",
+      "explanation": "Luke's example describes a builder who dug deeply and founded the house on rock."
+    },
+    "review": {
+      "id": "pair-nt-luke-6-46-49-7e674bef81",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the wise builder’s rock foundation in Matthew 7:24–27."
+    }
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nt-luke-20-9-16-d6be26f670",
+      "factId": "pair-nt-luke-20-9-16-d6be26f670",
+      "reference": "Luke 20:9-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK20.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "The tenants of the vineyard",
+      "right": "Rejected the owner's beloved son",
+      "explanation": "Jesus describes tenants who cast out and killed the owner's son."
+    },
+    "review": {
+      "id": "pair-nt-luke-20-9-16-d6be26f670",
+      "reviewer": "coordinator-nt-pair-review",
+      "status": "rejected",
+      "reason": "Repeats the vineyard owner sending his beloved son in Mark 12:1–9."
+    }
+  }
+]

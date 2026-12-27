@@ -1,0 +1,242 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-88899fb4328ec11f",
+      "factId": "jeremiah-041-88899fb4328ec11f",
+      "reference": "Jeremiah 12:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER12.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The question pictures birds of prey around the heritage before calling the animals of the field.",
+      "left": "The bird image for the LORD's heritage",
+      "right": "A speckled bird of prey surrounded by others"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-88899fb4328ec11f",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "The verse asks whether the heritage is like a speckled bird of prey. The answer turns the open comparison into a firm description.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The verse asks whether the heritage is like a speckled bird of prey. The answer turns the open comparison into a firm description."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-69e76ea69d5acc5e",
+      "factId": "jeremiah-041-69e76ea69d5acc5e",
+      "reference": "Jeremiah 14:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER14.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jeremiah asks why Israel's hope should seem like a stranger or traveler who stays only overnight.",
+      "left": "The traveler in Jeremiah's question about the LORD",
+      "right": "A wayfarer lodging for a night"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-69e76ea69d5acc5e",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "The prompt already asks about the traveler and the answer merely calls him a wayfarer. The one-night detail does not make the pairing informative.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt already asks about the traveler and the answer merely calls him a wayfarer. The one-night detail does not make the pairing informative."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-19055224a60b62b4",
+      "factId": "jeremiah-041-19055224a60b62b4",
+      "reference": "Jeremiah 30:12-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER30.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The wound is called incurable, and no medicine or advocate is found in the lament.",
+      "left": "The absent help in Zion's wound lament",
+      "right": "No one to plead her cause"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-19055224a60b62b4",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "The absence of someone to plead the cause is a vague counterpart to the already tested LORD pleading the oppressed people’s cause.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-jeremiah-016-fc41f700c0491c11"
+      ]
+    },
+    "reason": "The absence of someone to plead the cause is a vague counterpart to the already tested LORD pleading the oppressed people’s cause."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-993d53b187c689f9",
+      "factId": "jeremiah-041-993d53b187c689f9",
+      "reference": "Jeremiah 31:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER31.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise adds that their soul will be like a watered garden and they will sorrow no more.",
+      "left": "The watered-garden comparison in the restoration poem",
+      "right": "Their soul would be like a watered garden"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-993d53b187c689f9",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "The prompt supplies the watered-garden image that the answer repeats, leaving little distinct relationship to identify.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt supplies the watered-garden image that the answer repeats, leaving little distinct relationship to identify."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-809d10201b18ec20",
+      "factId": "jeremiah-041-809d10201b18ec20",
+      "reference": "Jeremiah 31:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER31.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD says he will satiate the priests and satisfy his people with his goodness.",
+      "left": "The priests' share in the promised restoration",
+      "right": "Satisfaction with abundance"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-809d10201b18ec20",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "Satisfaction with abundance is a generic paraphrase of the prompt’s promised restoration and does not identify the specific priestly image clearly.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Satisfaction with abundance is a generic paraphrase of the prompt’s promised restoration and does not identify the specific priestly image clearly."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-4889eb4913ab9b80",
+      "factId": "jeremiah-041-4889eb4913ab9b80",
+      "reference": "Jeremiah 36:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER36.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The officials asked how the words were written, and Baruch explained that Jeremiah spoke them aloud.",
+      "left": "The writing method Baruch described to the officials",
+      "right": "Jeremiah dictated and Baruch wrote in ink"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-4889eb4913ab9b80",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "Baruch writing Jeremiah’s dictated words is already tested in Jeremiah 36:1–4. The added ink detail does not change the principal relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-jeremiah-016-49af369682130add"
+      ]
+    },
+    "reason": "Baruch writing Jeremiah’s dictated words is already tested in Jeremiah 36:1–4. The added ink detail does not change the principal relationship."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-a6ff033c59e65be1",
+      "factId": "jeremiah-041-a6ff033c59e65be1",
+      "reference": "Jeremiah 36:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER36.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Baruch wrote the former words at Jeremiah's dictation, and many similar words were added.",
+      "left": "What was added when the scroll was rewritten",
+      "right": "Many similar words"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-a6ff033c59e65be1",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "The additions to the replacement scroll are already tested by the question denying that it contained only the original words.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-jeremiah-016-0f82cb121a39e540"
+      ]
+    },
+    "reason": "The additions to the replacement scroll are already tested by the question denying that it contained only the original words."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-8aacf969af13a604",
+      "factId": "jeremiah-041-8aacf969af13a604",
+      "reference": "Jeremiah 46:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER46.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle tells the daughter of Egypt to seek balm in Gilead, then says the medicines are in vain.",
+      "left": "The result of the medicines sought by Egypt in the lament",
+      "right": "No healing"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-8aacf969af13a604",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "The failed healing repeats the balm and unrecovered health image already used in this batch, now applied to Egypt. The relationship offers little additional learning.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-jeremiah-041-6c010c55bafb2b7e"
+      ]
+    },
+    "reason": "The failed healing repeats the balm and unrecovered health image already used in this batch, now applied to Egypt. The relationship offers little additional learning."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-jeremiah-041-a961365dcc54e8bf",
+      "factId": "jeremiah-041-a961365dcc54e8bf",
+      "reference": "Jeremiah 51:34-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER51.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Zion describes being emptied by Nebuchadnezzar, and the LORD promises to plead her cause.",
+      "left": "The LORD's response to Zion's complaint",
+      "right": "He would plead her cause"
+    },
+    "review": {
+      "id": "pair-jeremiah-041-a961365dcc54e8bf",
+      "reviewer": "independent-jeremiah-041-review",
+      "status": "rejected",
+      "reason": "The LORD pleading the cause of the oppressed is already tested in Jeremiah 50:33–34. This repeats the same plea motif without a sufficiently distinct objective.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-jeremiah-016-fc41f700c0491c11"
+      ]
+    },
+    "reason": "The LORD pleading the cause of the oppressed is already tested in Jeremiah 50:33–34. This repeats the same plea motif without a sufficiently distinct objective."
+  }
+]

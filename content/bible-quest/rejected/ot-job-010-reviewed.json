@@ -1,0 +1,956 @@
+[
+  {
+    "item": {
+      "id": "quiz-ot-job-660be4780e549a6b",
+      "factId": "quiz-ot-job-660be4780e549a6b",
+      "reference": "Job 3:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB03.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job imagines the night removed from the calendar, giving poetic form to his wish that he had never been born.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "In Job's lament, what does he wish were excluded from the count of months?",
+      "options": [
+        "the first day of the year",
+        "the day of harvest",
+        "the night of his conception",
+        "the night of his wedding"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-660be4780e549a6b",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "Job 3:6 says “that night”; the conception reference is in 3:3. Extend the reference to 3:3-6.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Job 3:6 says “that night”; the conception reference is in 3:3. Extend the reference to 3:3-6."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-935f3eb4dca71f32",
+      "factId": "quiz-ot-job-935f3eb4dca71f32",
+      "reference": "Job 3:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB03.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job names kings and counselors among those at rest, placing the powerful within the same image of stillness.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Which groups does Job picture resting together in his lament?",
+      "options": [
+        "farmers and merchants",
+        "priests and musicians",
+        "scribes and shepherds",
+        "kings and counselors"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-job-935f3eb4dca71f32",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the groups and rest without the specific detail that they built up waste places.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the groups and rest without the specific detail that they built up waste places."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-70d5787600a1d2ee",
+      "factId": "quiz-ot-job-70d5787600a1d2ee",
+      "reference": "Job 5:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB05.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Eliphaz places the watering of fields among God's marvelous deeds.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Eliphaz includes watering fields among God’s marvelous deeds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-job-70d5787600a1d2ee",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the statement. Add that the verse pairs rain on earth with water on fields.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the statement. Add that the verse pairs rain on earth with water on fields."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-c9f08e95e736ceaf",
+      "factId": "quiz-ot-job-c9f08e95e736ceaf",
+      "reference": "Job 8:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB08.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Bildad opens by challenging the force of Job's speech, asking how long it will continue.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Bildad compares Job’s words to a gentle breeze.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-job-c9f08e95e736ceaf",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation does not correct the comparison. Bildad describes the words as a mighty wind.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation does not correct the comparison. Bildad describes the words as a mighty wind."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-6e7e67caa8ee174f",
+      "factId": "quiz-ot-job-6e7e67caa8ee174f",
+      "reference": "Job 9:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB09.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job compares the passing days with swift ships and an eagle's descent, continuing his reflection on their speed.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Job compares the passing of his days to swift ships and a swooping eagle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-job-6e7e67caa8ee174f",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the images. Add how Job connects them with the passing of his days.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the images. Add how Job connects them with the passing of his days."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-f8773e6222a55a96",
+      "factId": "quiz-ot-job-f8773e6222a55a96",
+      "reference": "Job 11:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB11.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Zophar uses length and breadth to describe a measure of wisdom beyond ordinary human scale.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Zophar say is broader than the sea?",
+      "options": [
+        "the sky at dawn",
+        "the king's dominion",
+        "the measure of divine wisdom",
+        "the land of Uz"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-f8773e6222a55a96",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "Job 11:8-9 describes the mystery or limits of God. “Divine wisdom” is an imprecise referent for the measure; revise the prompt and reference.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Job 11:8-9 describes the mystery or limits of God. “Divine wisdom” is an imprecise referent for the measure; revise the prompt and reference."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-d89729139f65a93d",
+      "factId": "quiz-ot-job-d89729139f65a93d",
+      "reference": "Job 12:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB12.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job says he is not inferior in understanding, challenging the tone of his companions' counsel.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "How does Job answer the suggestion that his friends possess superior understanding?",
+      "options": [
+        "he praises their age alone",
+        "he refuses to answer",
+        "he asks them to teach him farming",
+        "he says he has understanding too"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-job-d89729139f65a93d",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation restates the response in general terms. Include Job’s challenge that his friends’ observations are common knowledge.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation restates the response in general terms. Include Job’s challenge that his friends’ observations are common knowledge."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-97d6b924db9748f1",
+      "factId": "quiz-ot-job-97d6b924db9748f1",
+      "reference": "Job 12:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB12.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job describes chiefs losing understanding and wandering where there is no path, an image of disorientation.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What place does Job picture leaders wandering in when understanding is removed?",
+      "options": [
+        "a field without seed",
+        "a garden without rain",
+        "a wilderness without a way",
+        "a city without gates"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-97d6b924db9748f1",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation restates the wilderness image. Include who loses understanding and who causes their wandering.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation restates the wilderness image. Include who loses understanding and who causes their wandering."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-a7e2f5b798007cd5",
+      "factId": "quiz-ot-job-a7e2f5b798007cd5",
+      "reference": "Job 13:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB13.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job's sharp reply contrasts his friends' confident speech with the wisdom of silence.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What action does Job suggest might make his friends seem wise?",
+      "options": [
+        "consulting the king",
+        "speaking more often",
+        "writing their arguments",
+        "keeping completely silent"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-job-a7e2f5b798007cd5",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the contrast with silence. Include the surrounding challenge to the friends’ defense of God.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the contrast with silence. Include the surrounding challenge to the friends’ defense of God."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-276f3b7ccb19260b",
+      "factId": "quiz-ot-job-276f3b7ccb19260b",
+      "reference": "Job 13:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB13.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Job asks why God pursues someone as fragile as a windblown leaf or dry stubble.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Job pictures himself as a driven leaf and dry stubble when speaking of pursuit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-job-276f3b7ccb19260b",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the two images. Explain the contrast between Job’s frailty and the pursuit he describes.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the two images. Explain the contrast between Job’s frailty and the pursuit he describes."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-b389e07848c540b6",
+      "factId": "quiz-ot-job-b389e07848c540b6",
+      "reference": "Job 16:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB16.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job challenges his comforters' speech, asking why they keep answering him with words he finds hollow.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Job asks whether his friends’ empty words will ever ____.",
+      "options": [
+        "come to an end",
+        "be recorded",
+        "teach the young",
+        "bring a harvest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-job-b389e07848c540b6",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the complaint. Include Job’s question about what prompts the friends to keep answering.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the complaint. Include Job’s question about what prompts the friends to keep answering."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-3cf7a43ee698fc8f",
+      "factId": "quiz-ot-job-3cf7a43ee698fc8f",
+      "reference": "Job 17:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB17.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job links their lack of understanding with the expectation that God will not exalt them.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Job say has been hidden from the mockers in Job 17:4?",
+      "options": [
+        "their wealth",
+        "their memories",
+        "understanding of heart",
+        "their inheritance"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-3cf7a43ee698fc8f",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The referent of “their” needs context from 17:2-4. The cited verse alone does not identify the mockers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The referent of “their” needs context from 17:2-4. The cited verse alone does not identify the mockers."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-9081da273eba2341",
+      "factId": "quiz-ot-job-9081da273eba2341",
+      "reference": "Job 19:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB19.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job asks how long their words will crush him, showing that their counsel has become another source of distress.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What kind of torment does Job say his friends inflict in Job 19:2?",
+      "options": [
+        "torment through travel",
+        "torment through silence",
+        "torment with words",
+        "torment by withholding food"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-9081da273eba2341",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the torment of words. Add the detail of Job asking how long it will continue.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the torment of words. Add the detail of Job asking how long it will continue."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-dd9077f9b15292a5",
+      "factId": "quiz-ot-job-dd9077f9b15292a5",
+      "reference": "Job 19:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB19.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Job's image of an uprooted tree conveys how completely his hope has been removed.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Job compares his lost hope to a tree pulled up by its roots.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-job-dd9077f9b15292a5",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the uprooted-tree image. Add Job’s description of being broken down on every side.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the uprooted-tree image. Add Job’s description of being broken down on every side."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-356fb6dad79ef049",
+      "factId": "quiz-ot-job-356fb6dad79ef049",
+      "reference": "Job 26:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB26.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job responds to Bildad with pointed questions about the help his counsel has provided.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Job ask whether his friend has offered to someone without wisdom?",
+      "options": [
+        "a meal",
+        "a gift",
+        "counsel",
+        "a welcome"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-356fb6dad79ef049",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The prompt repeats the answer through “counseled.” Ask what kind of help Job sarcastically says his friend has supplied.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt repeats the answer through “counseled.” Ask what kind of help Job sarcastically says his friend has supplied."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-10f8469edfbbf39d",
+      "factId": "quiz-ot-job-10f8469edfbbf39d",
+      "reference": "Job 31:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB31.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job describes the fatherless growing up with him from his youth, in contrast to withholding help from the vulnerable.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "How does Job describe his relationship to the fatherless?",
+      "options": [
+        "like a judge",
+        "like a stranger",
+        "like a king",
+        "like a father"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-job-10f8469edfbbf39d",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The fatherless are identified in 31:17, while 31:18 uses a pronoun. Extend the reference to 31:17-18.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The fatherless are identified in 31:17, while 31:18 uses a pronoun. Extend the reference to 31:17-18."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-bffe60d9f36e4330",
+      "factId": "quiz-ot-job-bffe60d9f36e4330",
+      "reference": "Job 33:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB33.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Elihu follows this question by saying God speaks even when people do not perceive it.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Elihu ask why Job strives against God over?",
+      "options": [
+        "God's gift of riches",
+        "God's choice of a king",
+        "God's delay in sending rain",
+        "God's not giving an account of his matters"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-job-bffe60d9f36e4330",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The prompt’s syntax obscures the question. Ask what complaint Elihu attributes to Job about God’s account of his actions.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt’s syntax obscures the question. Ask what complaint Elihu attributes to Job about God’s account of his actions."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-2551f42c51f86702",
+      "factId": "quiz-ot-job-2551f42c51f86702",
+      "reference": "Job 33:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB33.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elihu summarizes the return from the pit as renewed participation in life.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Elihu call the light that enlightens the restored person?",
+      "options": [
+        "the light of the stars",
+        "the light of the living",
+        "the light of the city",
+        "the light of the altar"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-job-2551f42c51f86702",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "Both items test the restored person seeing light in the account of redemption from the pit.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-job-e6029a1415c2bd9d"
+      ]
+    },
+    "reason": "Both items test the restored person seeing light in the account of redemption from the pit."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-961f15ee740682f6",
+      "factId": "quiz-ot-job-961f15ee740682f6",
+      "reference": "Job 36:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB36.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Elihu presents listening and service as conditions in his account of prosperity.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What two actions does Elihu associate with days of prosperity?",
+      "options": [
+        "listening and serving",
+        "singing and dancing",
+        "traveling and trading",
+        "building and planting"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-job-961f15ee740682f6",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the conditions. Include the promised years in pleasures as well as days in prosperity.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the conditions. Include the promised years in pleasures as well as days in prosperity."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-6caf33de5595f84a",
+      "factId": "quiz-ot-job-6caf33de5595f84a",
+      "reference": "Job 36:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB36.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Elihu's warning about night comes amid his counsel concerning judgment and affliction.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Elihu warns Job not to desire ____.",
+      "options": [
+        "the rain",
+        "the harvest",
+        "the night",
+        "the dawn"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-6caf33de5595f84a",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation gives only a broad description. State that the night is associated with people being cut off in their place.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation gives only a broad description. State that the night is associated with people being cut off in their place."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-ffb0b9a68fc8f546",
+      "factId": "quiz-ot-job-ffb0b9a68fc8f546",
+      "reference": "Job 39:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB39.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God asks about the timing of mountain animals' births, a detail beyond Job's control.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does God ask whether Job can count for the wild goats?",
+      "options": [
+        "their horns",
+        "their steps",
+        "the months of pregnancy",
+        "their tracks"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-ffb0b9a68fc8f546",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The wild goats are named in 39:1. Extend the reference to 39:1-2 to establish the referent.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The wild goats are named in 39:1. Extend the reference to 39:1-2 to establish the referent."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-c676db820432ad28",
+      "factId": "quiz-ot-job-c676db820432ad28",
+      "reference": "Job 39:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB39.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God notes that the young grow strong and leave without returning to their mothers.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Where do the young wild animals grow strong in God's question?",
+      "options": [
+        "in a temple court",
+        "in a city pen",
+        "in a royal stable",
+        "in the open field"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-job-c676db820432ad28",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The animals are identified in 39:1. Extend the reference to 39:1-4 to establish the referent.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The animals are identified in 39:1. Extend the reference to 39:1-4 to establish the referent."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-515b8cf8f26230e2",
+      "factId": "quiz-ot-job-515b8cf8f26230e2",
+      "reference": "Job 39:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB39.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "God asks whether the hawk soars by Job's wisdom, contrasting the bird's flight with human understanding.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "God asks Job whether the hawk stretches its wings toward the north.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-job-515b8cf8f26230e2",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation omits the correction: the verse asks about stretching wings toward the south.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation omits the correction: the verse asks about stretching wings toward the south."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-153adb680794322c",
+      "factId": "quiz-ot-job-153adb680794322c",
+      "reference": "Job 40:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB40.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "God questions whether Job would annul divine judgment in order to justify himself.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does God ask whether Job would condemn to justify himself?",
+      "options": [
+        "his friends",
+        "God",
+        "his household",
+        "the elders"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-job-153adb680794322c",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The intended answer is God, but the prompt is awkwardly constructed. Ask whom God asks whether Job would condemn to justify himself.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The intended answer is God, but the prompt is awkwardly constructed. Ask whom God asks whether Job would condemn to justify himself."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-99f097290de08627",
+      "factId": "quiz-ot-job-99f097290de08627",
+      "reference": "Job 40:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB40.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God describes Behemoth feeding amid the animals of the field, emphasizing its place in the natural world.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Where does God say the mountains produce food for Behemoth?",
+      "options": [
+        "on a royal estate",
+        "where the animals of the field play",
+        "in the sea's depths",
+        "beside the city gate"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-job-99f097290de08627",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The explanation restates feeding among animals. Add a specific detail from the description of Behemoth’s habitat.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation restates feeding among animals. Add a specific detail from the description of Behemoth’s habitat."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-6f84b9abf8398ea8",
+      "factId": "quiz-ot-job-6f84b9abf8398ea8",
+      "reference": "Job 38:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB38.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God pairs lightning's distribution with the scattering of the east wind.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does God ask about the distribution of lightning?",
+      "options": [
+        "the color of its light",
+        "the age of the clouds",
+        "the sound of the sea",
+        "the way it is distributed"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-job-6f84b9abf8398ea8",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The answer and explanation repeat “distribution” without identifying what is asked. Ask what else is scattered alongside lightning’s distribution.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer and explanation repeat “distribution” without identifying what is asked. Ask what else is scattered alongside lightning’s distribution."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-2b035105bed54319",
+      "factId": "quiz-ot-job-2b035105bed54319",
+      "reference": "Job 38:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB38.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "God asks about the womb of ice and the birth of frost, extending the image of natural origins.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does God ask has given birth to in Job 38:29?",
+      "options": [
+        "the rain clouds",
+        "the gray frost of the sky",
+        "the morning light",
+        "the east wind"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-job-2b035105bed54319",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The syntax is unclear. Ask what natural phenomenon God describes as the gray frost of the sky.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The syntax is unclear. Ask what natural phenomenon God describes as the gray frost of the sky."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-60fcad0ba04a3967",
+      "factId": "quiz-ot-job-60fcad0ba04a3967",
+      "reference": "Job 28:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB28.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Job names onyx and sapphire alongside Ophir's gold, contrasting wisdom with prized materials.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Which metal does Job's wisdom poem say cannot value wisdom in Job 28:16?",
+      "options": [
+        "bronze of Egypt",
+        "silver of Tarshish",
+        "gold of Ophir",
+        "iron of Tyre"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-job-60fcad0ba04a3967",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "Both items ask the name of the gold of Ophir, despite different passages.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-job-818a13bbf59de473"
+      ]
+    },
+    "reason": "Both items ask the name of the gold of Ophir, despite different passages."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-88e1111998f8b495",
+      "factId": "quiz-ot-job-88e1111998f8b495",
+      "reference": "Job 31:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB31.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job asks to be weighed in an even balance in the next verse, appealing for a fair assessment of his integrity.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does Job's oath ask about walking and hurrying?",
+      "options": [
+        "whether he walked with falsehood",
+        "whether he walked through fields",
+        "whether he walked with kings",
+        "whether he walked at night"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-job-88e1111998f8b495",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The question asks about walking and hurrying, but the correct option only addresses walking with falsehood. Include hurrying to deceit.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question asks about walking and hurrying, but the correct option only addresses walking with falsehood. Include hurrying to deceit."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-job-8091991dbe56f9ad",
+      "factId": "quiz-ot-job-8091991dbe56f9ad",
+      "reference": "Job 31:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOB31.htm",
+      "book": "Job",
+      "testament": "old",
+      "category": "Job",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Job includes sharing food with the fatherless among his examples of care for vulnerable people.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Whom does Job say must share his morsel in the conditional oath?",
+      "options": [
+        "the merchants",
+        "the fatherless",
+        "the royal guards",
+        "the priests"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-job-8091991dbe56f9ad",
+      "reviewer": "independent-job-010-review",
+      "status": "rejected",
+      "reason": "The conditional oath says the fatherless ate of his morsel; “must share” adds a requirement not stated in the passage.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The conditional oath says the fatherless ate of his morsel; “must share” adds a requirement not stated in the passage."
+  }
+]

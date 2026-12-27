@@ -1,0 +1,407 @@
+[
+  {
+    "id": "quiz-genesis-009-6ee19f4977e7dbd7-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 1:29-30: The food instructions distinguish the seed-bearing plants and fruit given to humans from the green herbs given to land animals, birds and creeping things.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-dea7cae662708685-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 4:6-7: The LORD asks Cain why he is angry and warns that sin desires him, but he is to rule over it.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-12a9d38df95a86d0-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 4:16-17: Cain lived in Nod, east of Eden, and named the city he built for his son Enoch.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-836f8f1d290e5830-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 5:6-9: Enosh was ninety when Kenan was born. The preceding generation identifies Enosh as Seth's son.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-7c4f318c04006c6b-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 5:25-27: Methuselah lived 969 years in all. He was 187 when he became the father of Lamech.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-616929eebd7b2416-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 5:28-29: Lamech connected Noah's name with relief from the toil caused by the cursed ground. His words explain what he hoped his son would bring.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-11e8cadedda01e04-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 6:18-21: Noah was to gather food for himself, his household and the creatures. The instructions also named the members of his family who would enter the ship.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-51c37de420ffa728-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 7:16: After the creatures entered male and female as commanded, the LORD shut Noah in.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-2ba5021ce35e68b3-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 7:17-20: The rising waters lifted the ship until it floated on the surface. As the waters rose higher, the mountains were covered.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-2038fd5573ab56dd-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 8:1-3: As the waters subsided, the fountains of the deep and windows of the sky were closed, and the rain was restrained.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-6a3f2b2386ee8c2d-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 8:21-22: The promise pairs seedtime with harvest, cold with heat, summer with winter, and day with night while the earth remains.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-dbb4a8bcbe010a8e-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 10:6-7: Cush's sons also included Sabtah and Sabteca. Raamah in turn was named as father of Sheba and Dedan.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-d6660f64f46c0152-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 11:29-32: Haran is the settlement where Terah stopped; the other question asks about a person in the genealogy.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-genesis-009-d288ff18893cd74e"
+    ]
+  },
+  {
+    "id": "quiz-genesis-009-98980bf86fb8bc52-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 12:1-4: Abram was seventy-five when he departed Haran in response to the LORD's call. Lot went with him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-65a27be2fde7ac0c-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 12:6-7: At the oak of Moreh, the LORD appeared to Abram and promised the land to his offspring. Abram built an altar there.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-18e3b6c19207abaa-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 12:8: Abram pitched his tent on the mountain east of Bethel, with Bethel west and Ai east. He built an altar there and called on the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-03a6f4b3c349c0d8-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 14:3: The kings gathered in the valley of Siddim, which the account also calls the Salt Sea.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-03caad407241d116-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 14:4-5: The rulers served Chedorlaomer for twelve years and rebelled in the thirteenth. In the fourteenth year, he and the kings with him came against other peoples.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-a2a9509f582ab6cd-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 15:10-11: Abram left the birds undivided when he arranged the other animals. When birds of prey came down on the carcasses, he drove them away.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-f8e5c7cbaccefcd1-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 16:7-8: The angel found Hagar at the fountain on the way to Shur after she fled from Sarai. Hagar said she was fleeing her mistress.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-aafaa06b2b7ced9d-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 16:15-16: Abram was eighty-six when Hagar bore Ishmael. Abram himself gave the child the name Ishmael.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-2c6601a66ea03e06-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 17:12-13: The covenant sign was to be given to male children at eight days old. The instruction also included males born in the household or bought from foreigners.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-7ee7af267967e128-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 17:15-16: The question tests the change from Sarai to Sarah, while the legacy question asks for a spouse.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "legacy:old-testament.json:0d4acc4f-9fbb-46d9-825f-750224e02140"
+    ]
+  },
+  {
+    "id": "quiz-genesis-009-c3ea1bdf5dd0233f-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 17:20-21: Ishmael was promised twelve princes and a great nation. God said the covenant would be established with Isaac, whom Sarah would bear at the appointed time the next year.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-14a1eca47b51737c-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 18:7-8: Abraham set butter, milk and the prepared calf before the visitors. He stood by them under the tree while they ate.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-e21c8a8c1b4606d7-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 18:17-19: The LORD spoke of Abraham teaching his children and household to keep the LORD's way by doing righteousness and justice. The passage also recalls the blessing of the nations through him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-1d86cbe7cf4878aa-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 19:2-3: Lot baked unleavened bread for the feast. The visitors had first proposed staying in the street, but Lot urged them to enter his house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-650e814bdf5e9e0c-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 19:26: Lot's wife became a pillar of salt when she looked back. Earlier, the warning to those leaving the city was to avoid looking behind them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-8bbf640986c01c43-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 19:27-28: Abraham returned early to the place where he had stood before the LORD. Looking toward Sodom and Gomorrah, he saw smoke rising from the plain.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-0f5ef2bd40d44710-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 22:6-8: Isaac noticed the fire and wood and asked where the lamb for the offering was. Abraham answered that God would provide the lamb.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-6eedea239a3a49ba-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 24:31-33: The servant declined the food until he had delivered his message. He then explained Abraham's instruction to seek a wife for his son among his relatives.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-6f009936362facb8-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 25:11: After Abraham died, God blessed Isaac, who lived by Beer Lahai Roi. The next part of the account lists Ishmael's descendants.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-f21c906328da4a82-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 25:12-16: Nebaioth heads the list of Ishmael's sons in birth order. The account describes the twelve sons as princes according to their nations.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-55622299664bbbbf-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 25:29-34: Esau swore to sell his birthright before Jacob gave him bread and lentil stew. The account closes by saying that Esau despised his birthright.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-491bb4ea72751064-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 27:28-29: Isaac's blessing spoke of dew, the richness of the earth, grain and new wine. It also spoke of peoples serving Jacob and his brothers bowing to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-93a8754ddd81aecc-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 28:20-22: Jacob vowed to give a tenth of what God gave him. His vow also spoke of God's protection, food, clothing and a peaceful return to his father's house.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-3bb2dc731f044cec-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 29:13-14: Jacob stayed with Laban for a month before Laban asked what wages he should receive for his service.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-d5e6164398bbf6fe-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 29:16-20: Jacob agreed to serve seven years for Rachel. The account says the years seemed like a few days to him because he loved her.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-57f57026497c066a-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 29:31-32: Leah said the LORD had seen her affliction when she named Reuben. She hoped that her husband would now love her.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-843b853f149d0cbb-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 30:19-21: Leah bore a sixth son, Zebulun, and afterward bore a daughter named Dinah.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-54f38de3c0ab5099-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 30:22-24: Rachel said God had taken away her reproach when Joseph was born. His name was connected with her hope that the LORD would add another son.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-16dc505c461f3935-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 30:25-30: After Joseph's birth, Jacob asked to return to his own country. Laban said he had learned that the LORD had blessed him for Jacob's sake.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-cb4d9a608067bfec-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 31:7-8: Jacob said Laban changed his wages ten times. He described how the flock bore speckled or streaked young according to the terms Laban set.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-d8e19596a441aa13-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 32:1-2: When the angels met Jacob, he called them God's army. He then named the place Mahanaim.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-fe1dfec3e95c34df-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 33:8-11: Jacob said the gifts were meant to find favor with Esau. Esau first said he had enough, but Jacob urged him to accept the gift.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-c46f3848603171ad-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 33:12-14: Jacob explained that the children were tender and the flocks had young. He feared that driving the animals too hard for even one day would kill them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-22cd8fe51f34ff4f-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 33:20: After buying a parcel near Shechem from the children of Hamor, Jacob erected an altar and called it El Elohe Israel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-c7ddd27b61682216-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 35:14-15: Jacob set up a stone pillar where God had spoken with him. He poured a drink offering and oil on it and called the place Bethel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-dc0ce5a44b49565a-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 35:16-18: As Rachel was dying after a difficult labor, she named her son Benoni. His father gave him the name Benjamin.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-ef3691d2c08b91cf-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 36:22-24: The genealogy identifies Anah as a son of Zibeon. It singles him out as the one who found hot springs while tending his father's donkeys.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-31f680e72ef8aa4a-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 38:17-18: Tamar asked for Judah's signet, cord and staff as a pledge. She later sent the items to him so he could identify their owner.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-b79acfecb2cd7fac-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 38:27-30: The midwife tied a scarlet thread on the hand that appeared first. That hand drew back, and Perez was born before his brother Zerah, who bore the thread.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-7e77517fd3fb35b3-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 42:17-20: Joseph held the brothers together for three days. On the third day he told them that one would remain while the others carried grain home and brought back their youngest brother.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-175c1968484d4253-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 42:21-24: After hearing the brothers discuss their guilt, Joseph turned away and wept. He returned and bound Simeon in front of them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-1d33bffb0c362c13-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 42:23: An interpreter stood between Joseph and his brothers, so they did not know he understood them. Joseph turned away and wept after hearing their conversation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-912d808bebdc3c8c-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 43:8-10: Judah offered himself as collateral for Benjamin. He told his father he would bear the blame if he failed to bring Benjamin back.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-genesis-009-ee8f3d97d6a64bb0-r1",
+    "reviewer": "coordinator-genesis-revision-review",
+    "status": "approved",
+    "reason": "WEBP Genesis 43:11-12: Jacob told the brothers to carry double money and return the money found in their sacks. He also sent produce including balm, honey, spices, myrrh, nuts and almonds.",
+    "duplicateCheck": "distinct"
+  }
+]

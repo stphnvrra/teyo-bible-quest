@@ -1,0 +1,80 @@
+[
+  {
+    "item": {
+      "id": "pair-history-033-b211d959852f73a9",
+      "factId": "history-033-b211d959852f73a9",
+      "reference": "Genesis 35:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN35.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob gave the child the name Benjamin.",
+      "kind": "pair",
+      "left": "Rachel's name for her newborn son",
+      "right": "Ben Oni"
+    },
+    "review": {
+      "id": "pair-history-033-b211d959852f73a9",
+      "reviewer": "coordinator-history-033",
+      "status": "rejected",
+      "reason": "Repeats the naming of Rachel’s son already covered by the Benjamin question, which supplies her name.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-genesis-009-dc0ce5a44b49565a-r1"
+      ]
+    },
+    "reason": "Repeats the naming of Rachel’s son already covered by the Benjamin question, which supplies her name."
+  },
+  {
+    "item": {
+      "id": "pair-history-033-4bd3247b1033f01c",
+      "factId": "history-033-4bd3247b1033f01c",
+      "reference": "Genesis 44:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN44.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The silver cup was found in Benjamin's sack at the end.",
+      "kind": "pair",
+      "left": "The order of the search through the brothers' sacks",
+      "right": "From oldest to youngest"
+    },
+    "review": {
+      "id": "pair-history-033-4bd3247b1033f01c",
+      "reviewer": "coordinator-history-033",
+      "status": "rejected",
+      "reason": "Repeats the oldest-to-youngest ordering in the adjacent seating relationship with little additional learning.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the oldest-to-youngest ordering in the adjacent seating relationship with little additional learning."
+  },
+  {
+    "item": {
+      "id": "pair-history-033-cdc9b00821c713e1",
+      "factId": "history-033-cdc9b00821c713e1",
+      "reference": "Genesis 48:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN48.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob remembered her death on the journey from Paddan.",
+      "kind": "pair",
+      "left": "The place Jacob recalled burying Rachel",
+      "right": "On the road to Ephrath, or Bethlehem"
+    },
+    "review": {
+      "id": "pair-history-033-cdc9b00821c713e1",
+      "reviewer": "coordinator-history-033",
+      "status": "rejected",
+      "reason": "Repeats Rachel’s burial location in the existing Ephrath relationship.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats Rachel’s burial location in the existing Ephrath relationship."
+  }
+]

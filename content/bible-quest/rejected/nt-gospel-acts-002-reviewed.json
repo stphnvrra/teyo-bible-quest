@@ -1,0 +1,1146 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-d625c039f6104a48",
+      "factId": "quiz-nt-d625c039f6104a48",
+      "reference": "Acts 5:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT05.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Sapphira knew that Ananias had kept back part of the sale price.",
+      "type": "fill_blank",
+      "question": "Ananias sold a possession with his wife ____.",
+      "options": [
+        "Tabitha",
+        "Sapphira",
+        "Lydia",
+        "Priscilla"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-d625c039f6104a48",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Acts 5:1 identifies Sapphira as Ananias’s wife, but the legacy bank already identifies this couple together.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Acts 5:1 identifies Sapphira as Ananias’s wife, but the legacy bank already identifies this couple together."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-40775e50e60dacb6",
+      "factId": "quiz-nt-40775e50e60dacb6",
+      "reference": "Acts 5:3-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT05.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter described the deception as a lie to God, while acknowledging that the property had been Ananias's to sell.",
+      "type": "fill_blank",
+      "question": "Peter said Ananias had lied to the ____.",
+      "options": [
+        "council",
+        "high priest",
+        "Holy Spirit",
+        "temple captain"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-40775e50e60dacb6",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Acts 5:3 identifies the lie to the Holy Spirit; the legacy bank already asks who lied to the Holy Spirit.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Acts 5:3 identifies the lie to the Holy Spirit; the legacy bank already asks who lied to the Holy Spirit."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-fc809e7c50bf966c",
+      "factId": "quiz-nt-fc809e7c50bf966c",
+      "reference": "Acts 5:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT05.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "She entered without knowing what had happened to Ananias.",
+      "type": "fill_blank",
+      "question": "Sapphira arrived about ____ after her husband died.",
+      "options": [
+        "one hour",
+        "three hours",
+        "a day",
+        "six hours"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-fc809e7c50bf966c",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Acts 5:7 places her arrival about three hours later, following the burial account. The elapsed time from death is not explicitly stated."
+    },
+    "reason": "Acts 5:7 places her arrival about three hours later, following the burial account. The elapsed time from death is not explicitly stated."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-6ee16d17fd70d229",
+      "factId": "quiz-nt-6ee16d17fd70d229",
+      "reference": "Acts 11:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT11.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account traces how the message spread after the persecution.",
+      "type": "fill_blank",
+      "question": "Those scattered after Stephen's persecution traveled as far as Phoenicia, Cyprus and ____.",
+      "options": [
+        "Corinth",
+        "Rome",
+        "Antioch",
+        "Ephesus"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-6ee16d17fd70d229",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing pair already asks how far the believers scattered after Stephen’s persecution (Phoenicia, Cyprus and Antioch).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing pair already asks how far the believers scattered after Stephen’s persecution (Phoenicia, Cyprus and Antioch)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-43df4755cbbce971",
+      "factId": "quiz-nt-43df4755cbbce971",
+      "reference": "Acts 15:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT15.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Their proposal also included circumcision.",
+      "type": "fill_blank",
+      "question": "Some believing Pharisees urged the Gentiles to keep the law of ____.",
+      "options": [
+        "Solomon",
+        "Moses",
+        "Herod",
+        "Ezra"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-43df4755cbbce971",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Acts 15:5 refers to Moses’ law, repeating the adjacent item on circumcision according to Moses’ custom in Acts 15:1.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Acts 15:5 refers to Moses’ law, repeating the adjacent item on circumcision according to Moses’ custom in Acts 15:1."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-be8491655456fd72",
+      "factId": "quiz-nt-be8491655456fd72",
+      "reference": "Acts 15:13-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT15.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "James linked Peter's report with the words of the prophets.",
+      "type": "fill_blank",
+      "question": "After Barnabas and Paul spoke, ____ addressed the assembly.",
+      "options": [
+        "Philip",
+        "Stephen",
+        "James",
+        "Thomas"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-be8491655456fd72",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing pair already asks who addressed the assembly after Barnabas and Paul (James).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing pair already asks who addressed the assembly after Barnabas and Paul (James)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-45c1e2bb86365026",
+      "factId": "quiz-nt-45c1e2bb86365026",
+      "reference": "Acts 15:40-41",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT15.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "They strengthened the assemblies along the way.",
+      "type": "fill_blank",
+      "question": "Paul chose ____ and traveled through Syria and Cilicia.",
+      "options": [
+        "Luke",
+        "Silas",
+        "Timothy",
+        "Titus"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-45c1e2bb86365026",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing pair already asks which companion Paul chose after separating from Barnabas (Silas).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing pair already asks which companion Paul chose after separating from Barnabas (Silas)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-c3a5e065a6982645",
+      "factId": "quiz-nt-c3a5e065a6982645",
+      "reference": "Acts 25:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT25.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He refused to be handed over when the charges were untrue.",
+      "type": "fill_blank",
+      "question": "Paul declared, “I appeal to ____!”",
+      "options": [
+        "Agrippa",
+        "Caesar",
+        "Felix",
+        "Lysias"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-c3a5e065a6982645",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing pair and legacy quiz already ask about Paul’s appeal to Caesar.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing pair and legacy quiz already ask about Paul’s appeal to Caesar."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-a800d8d1d1ce5f54",
+      "factId": "quiz-nt-a800d8d1d1ce5f54",
+      "reference": "Acts 25:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/ACT25.htm",
+      "book": "Acts",
+      "testament": "new",
+      "category": "Early church and journeys",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The decision followed Paul's appeal to Caesar.",
+      "type": "fill_blank",
+      "question": "Festus consulted the council before saying Paul would go to ____.",
+      "options": [
+        "Jerusalem",
+        "Damascus",
+        "Caesar",
+        "Ephesus"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-a800d8d1d1ce5f54",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Repeats the appeal to Caesar in this batch and the existing pair about Paul’s appeal before Festus.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the appeal to Caesar in this batch and the existing pair about Paul’s appeal before Festus."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-5ded14a101de48c5",
+      "factId": "quiz-nt-5ded14a101de48c5",
+      "reference": "Matthew 11:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT11.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John's question asked whether they should look for another.",
+      "type": "fill_blank",
+      "question": "John in prison sent disciples to ask whether Jesus was the one to ____.",
+      "options": [
+        "lead an army",
+        "build a temple",
+        "judge Rome",
+        "come"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-5ded14a101de48c5",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "The blank tests the generic verb “come” rather than the substance of John’s question about Jesus."
+    },
+    "reason": "The blank tests the generic verb “come” rather than the substance of John’s question about Jesus."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-820635bb0d400a5b",
+      "factId": "quiz-nt-820635bb0d400a5b",
+      "reference": "Matthew 11:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT11.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He said the least in the Kingdom of Heaven was greater than John.",
+      "type": "fill_blank",
+      "question": "Jesus contrasted John with the least in the Kingdom of ____.",
+      "options": [
+        "Judah",
+        "Heaven",
+        "Israel",
+        "Rome"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-820635bb0d400a5b",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "The blank asks for the generic completion “heaven” without testing the passage’s comparison between John and the least."
+    },
+    "reason": "The blank asks for the generic completion “heaven” without testing the passage’s comparison between John and the least."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-7a7e1034a077b04b",
+      "factId": "quiz-nt-7a7e1034a077b04b",
+      "reference": "Matthew 11:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT11.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "His prayer contrasts infants with the wise and understanding.",
+      "type": "fill_blank",
+      "question": "Jesus thanked the Father for revealing these things to _____.",
+      "options": [
+        "the rulers",
+        "infants",
+        "the wealthy",
+        "the scribes"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-7a7e1034a077b04b",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "“These things” leaves the teaching being revealed unspecified; the blank depends on vague context."
+    },
+    "reason": "“These things” leaves the teaching being revealed unspecified; the blank depends on vague context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-4bac88040f022ae2",
+      "factId": "quiz-nt-4bac88040f022ae2",
+      "reference": "Matthew 12:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT12.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The hand was restored whole like the other.",
+      "type": "fill_blank",
+      "question": "Jesus told the man with the withered hand to ____ it out.",
+      "options": [
+        "stretch",
+        "hide",
+        "wash",
+        "bind"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-4bac88040f022ae2",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Mark 3 pair already asks what Jesus told the man with the withered hand to do (stretch it out).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Mark 3 pair already asks what Jesus told the man with the withered hand to do (stretch it out)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-eaf70a98e721fe04",
+      "factId": "quiz-nt-eaf70a98e721fe04",
+      "reference": "Matthew 12:39-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT12.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He compared Jonah's time in the fish with the Son of Man's time in the earth.",
+      "type": "fill_blank",
+      "question": "Jesus named the sign of the prophet ____.",
+      "options": [
+        "Isaiah",
+        "Elijah",
+        "Daniel",
+        "Jonah"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-eaf70a98e721fe04",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing pair already connects the sign of Jonah with the three days in the earth; this repeats the same sign identification.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing pair already connects the sign of Jonah with the three days in the earth; this repeats the same sign identification."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-dc58312fe8471d99",
+      "factId": "quiz-nt-dc58312fe8471d99",
+      "reference": "Matthew 15:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT15.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He later explained that such things proceed from the heart.",
+      "type": "fill_blank",
+      "question": "Jesus said what comes ____ of the mouth defiles a person.",
+      "options": [
+        "out",
+        "near",
+        "in",
+        "under"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-dc58312fe8471d99",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "The blank tests the preposition “out” rather than the teaching about defilement."
+    },
+    "reason": "The blank tests the preposition “out” rather than the teaching about defilement."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-737445f00f579e0c",
+      "factId": "quiz-nt-737445f00f579e0c",
+      "reference": "Matthew 15:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT15.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He expressed concern that they might faint on the way home.",
+      "type": "fill_blank",
+      "question": "Jesus said the crowd had been with him for ____ days without food.",
+      "options": [
+        "two",
+        "forty",
+        "seven",
+        "three"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-737445f00f579e0c",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Matthew 15:32 says the crowd had stayed three days and had nothing to eat. It does not explicitly say they went all three days without food."
+    },
+    "reason": "Matthew 15:32 says the crowd had stayed three days and had nothing to eat. It does not explicitly say they went all three days without food."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-80c66bb55dfd96a3",
+      "factId": "quiz-nt-80c66bb55dfd96a3",
+      "reference": "Matthew 16:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT16.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He first asked what people were saying about the Son of Man.",
+      "type": "fill_blank",
+      "question": "Jesus asked his disciples about his identity near Caesarea ____.",
+      "options": [
+        "Philippi",
+        "of Egypt",
+        "of Syria",
+        "Maritima"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-80c66bb55dfd96a3",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Mark 8 pair already asks where Peter identified Jesus as Christ (near Caesarea Philippi).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Mark 8 pair already asks where Peter identified Jesus as Christ (near Caesarea Philippi)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-d21d11ba26d7d510",
+      "factId": "quiz-nt-d21d11ba26d7d510",
+      "reference": "Matthew 16:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT16.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus attributed this revelation to his Father in heaven.",
+      "type": "fill_blank",
+      "question": "Peter confessed Jesus as the Christ, the Son of the living ____.",
+      "options": [
+        "David",
+        "Abraham",
+        "God",
+        "Man"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-d21d11ba26d7d510",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 16 pair already asks for Peter’s confession of Jesus as Christ, Son of the living God.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 16 pair already asks for Peter’s confession of Jesus as Christ, Son of the living God."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-7f2b396812bb7724",
+      "factId": "quiz-nt-7f2b396812bb7724",
+      "reference": "John 13:12-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN13.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He told the disciples that they ought to wash one another's feet, following his example.",
+      "type": "true_false",
+      "question": "Jesus described the foot washing as an example only for the other teachers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-7f2b396812bb7724",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing John 13 pair and legacy question already ask why Jesus washed the disciples’ feet: as an example for them.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 13 pair and legacy question already ask why Jesus washed the disciples’ feet: as an example for them."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-2e22a5f9e028fb56",
+      "factId": "quiz-nt-2e22a5f9e028fb56",
+      "reference": "John 13:34-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN13.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He set his own love for them as the pattern.",
+      "type": "true_false",
+      "question": "Jesus said love for one another would identify his disciples to others.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-2e22a5f9e028fb56",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing John 13 pair already asks about the command to love one another as the mark of disciples.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 13 pair already asks about the command to love one another as the mark of disciples."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-ed5956436971374b",
+      "factId": "quiz-nt-ed5956436971374b",
+      "reference": "John 14:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN14.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He promised to come again and receive them to himself.",
+      "type": "true_false",
+      "question": "Jesus spoke of preparing a place for the disciples in his Father's house.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-ed5956436971374b",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing John 14 pair already asks where Jesus would prepare a place for the disciples (his Father’s house).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 14 pair already asks where Jesus would prepare a place for the disciples (his Father’s house)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-f1544fa5c1d4d827",
+      "factId": "quiz-nt-f1544fa5c1d4d827",
+      "reference": "John 14:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN14.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He invited belief on account of the works if the disciples could not believe his words.",
+      "type": "true_false",
+      "question": "Jesus gave the works he had done as no reason for belief in his relation to the Father.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-f1544fa5c1d4d827",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "The double-negative phrasing “gave the works ... as no reason” is awkward and obscures the question."
+    },
+    "reason": "The double-negative phrasing “gave the works ... as no reason” is awkward and obscures the question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-adb7be04739cda0d",
+      "factId": "quiz-nt-adb7be04739cda0d",
+      "reference": "John 15:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN15.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He used the branch's dependence on the vine to describe the disciples' dependence on him.",
+      "type": "true_false",
+      "question": "Jesus said a branch could bear fruit by itself after leaving the vine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-adb7be04739cda0d",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "The legacy bank already asks what Jesus says about the vine and branches, including inability to bear fruit apart from him.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy bank already asks what Jesus says about the vine and branches, including inability to bear fruit apart from him."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-97b96dfdef979579",
+      "factId": "quiz-nt-97b96dfdef979579",
+      "reference": "John 15:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN15.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He said keeping his commandments was connected with remaining in his love.",
+      "type": "true_false",
+      "question": "Jesus separated remaining in his love from keeping his commandments.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-97b96dfdef979579",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing John 15 pair already connects remaining in Jesus’ love with keeping his commandments.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 15 pair already connects remaining in Jesus’ love with keeping his commandments."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-379bb452c25b59ee",
+      "factId": "quiz-nt-379bb452c25b59ee",
+      "reference": "John 16:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN16.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He said he had been with them.",
+      "type": "true_false",
+      "question": "Jesus said he had not warned the disciples from the beginning because he had forgotten.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-379bb452c25b59ee",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "The invented explanation that Jesus forgot is unsupported and makes the false option trivial; ask about the reason given in the passage."
+    },
+    "reason": "The invented explanation that Jesus forgot is unsupported and makes the false option trivial; ask about the reason given in the passage."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-ab8fe17089a3fd37",
+      "factId": "quiz-nt-ab8fe17089a3fd37",
+      "reference": "John 16:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN16.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He contrasted their coming sorrow with the world's rejoicing.",
+      "type": "true_false",
+      "question": "Jesus said the disciples' sorrow would turn into joy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-ab8fe17089a3fd37",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing John 16 pair already asks about sorrow turning into joy; this repeats that outcome.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 16 pair already asks about sorrow turning into joy; this repeats that outcome."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-22a605ee1b88ee65",
+      "factId": "quiz-nt-22a605ee1b88ee65",
+      "reference": "John 16:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN16.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The joy that a child is born changes the experience of her earlier anguish.",
+      "type": "true_false",
+      "question": "Jesus compared the change from sorrow to joy with a woman who has given birth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-22a605ee1b88ee65",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing John 16 pair already asks about the childbirth illustration of sorrow turning to joy.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing John 16 pair already asks about the childbirth illustration of sorrow turning to joy."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-e6ff2dd8e3b4d872",
+      "factId": "quiz-nt-e6ff2dd8e3b4d872",
+      "reference": "Luke 3:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK03.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He told someone with two coats to share with someone who had none.",
+      "type": "true_false",
+      "question": "John told the crowds to keep both coats if they had two.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-e6ff2dd8e3b4d872",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Luke 3 pair already asks what someone with two tunics should do (share with someone who has none).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 3 pair already asks what someone with two tunics should do (share with someone who has none)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-0b4c946ca1c84c25",
+      "factId": "quiz-nt-0b4c946ca1c84c25",
+      "reference": "Luke 3:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK03.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He answered their question about what repentance required of them.",
+      "type": "true_false",
+      "question": "John told tax collectors to collect no more than the amount appointed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-0b4c946ca1c84c25",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Luke 3 pair already asks what John told tax collectors to collect (no more than authorized).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 3 pair already asks what John told tax collectors to collect (no more than authorized)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-4ed1330a6fa0a5e4",
+      "factId": "quiz-nt-4ed1330a6fa0a5e4",
+      "reference": "Luke 6:31",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction applies the desired treatment to one's own conduct.",
+      "type": "fill_blank",
+      "question": "Jesus told hearers to treat ____ as they would want to be treated.",
+      "options": [
+        "others",
+        "only relatives",
+        "only friends",
+        "only teachers"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-4ed1330a6fa0a5e4",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "The legacy bank already asks for the Golden Rule; the blank repeats the same teaching.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy bank already asks for the Golden Rule; the blank repeats the same teaching."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-302953133d61093e",
+      "factId": "quiz-nt-302953133d61093e",
+      "reference": "Luke 6:41-42",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He said to remove the beam first, then see clearly to help the brother.",
+      "type": "true_false",
+      "question": "Jesus told a person to remove the speck from a brother's eye before addressing the beam in their own.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-302953133d61093e",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Matthew 7 pair already asks what to remove from one’s own eye before helping another (the beam).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Matthew 7 pair already asks what to remove from one’s own eye before helping another (the beam)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-b7e91a03334addf4",
+      "factId": "quiz-nt-b7e91a03334addf4",
+      "reference": "Luke 8:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Luke names Joanna among the women who supported the group from their possessions.",
+      "type": "fill_blank",
+      "question": "Joanna was identified as the wife of ____, Herod's steward.",
+      "options": [
+        "Zebedee",
+        "Chuzas",
+        "Cleopas",
+        "Alphaeus"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-b7e91a03334addf4",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8 pair already asks which woman was the wife of Chuzas (Joanna).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8 pair already asks which woman was the wife of Chuzas (Joanna)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-3df432a7588b6175",
+      "factId": "quiz-nt-3df432a7588b6175",
+      "reference": "Luke 8:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He says they served the group from their own possessions.",
+      "type": "true_false",
+      "question": "Luke says the women traveling with Jesus received payment from the twelve for their support.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-3df432a7588b6175",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Luke 8 pair already asks about Susanna and the women supporting Jesus and the disciples; this reverses the same fact.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Luke 8 pair already asks about Susanna and the women supporting Jesus and the disciples; this reverses the same fact."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-e6f497204e7d4eb7",
+      "factId": "quiz-nt-e6f497204e7d4eb7",
+      "reference": "Luke 8:41-42",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK08.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "His only daughter, about twelve years old, was dying.",
+      "type": "fill_blank",
+      "question": "The synagogue ruler who asked Jesus to come to his house was ____.",
+      "options": [
+        "Nicodemus",
+        "Joseph",
+        "Zacharias",
+        "Jairus"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-e6f497204e7d4eb7",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "An existing Mark 5 pair already asks which synagogue ruler sought Jesus’ help for his daughter (Jairus).",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "An existing Mark 5 pair already asks which synagogue ruler sought Jesus’ help for his daughter (Jairus)."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-0c197071910bcee7",
+      "factId": "quiz-nt-0c197071910bcee7",
+      "reference": "Luke 6:39",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus asked whether both would fall into a pit.",
+      "type": "true_false",
+      "question": "In Jesus' illustration, a blind guide safely leads another blind person past the pit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-0c197071910bcee7",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Repeats the blind-guide-and-pit illustration already asked in this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the blind-guide-and-pit illustration already asked in this batch."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-6971f92129186656",
+      "factId": "quiz-nt-6971f92129186656",
+      "reference": "Luke 6:43-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He contrasted good and rotten trees by the fruit each produces.",
+      "type": "true_false",
+      "question": "Jesus said a good tree can produce rotten fruit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-6971f92129186656",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Repeats the tree-and-fruit principle already tested by the figs and thorns item in this batch.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats the tree-and-fruit principle already tested by the figs and thorns item in this batch."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-d26debc737711b93",
+      "factId": "quiz-nt-d26debc737711b93",
+      "reference": "Luke 6:45",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK06.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel teachings and events",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He pictured good and evil treasure stored within the heart.",
+      "type": "true_false",
+      "question": "Jesus connected a person's speech with the abundance of the heart.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-d26debc737711b93",
+      "reviewer": "independent-nt-gospel-acts-review",
+      "status": "rejected",
+      "reason": "Repeats this batch’s earlier item on the mouth speaking from the abundance of the heart.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Repeats this batch’s earlier item on the mouth speaking from the abundance of the heart."
+  }
+]

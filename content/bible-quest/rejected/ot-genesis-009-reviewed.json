@@ -1,0 +1,2634 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-fe40f917d5d81633",
+      "factId": "genesis-009-fe40f917d5d81633",
+      "reference": "Genesis 1:20-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN01.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The fifth day includes the creation of water creatures and birds. The creatures of the waters and the birds receive a blessing to multiply. (Genesis 1:20-23).",
+      "type": "multiple_choice",
+      "question": "On which day were the creatures of the waters and the birds created?",
+      "options": [
+        "The fifth day",
+        "The third day",
+        "The fourth day",
+        "The sixth day"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-fe40f917d5d81633",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The creation of water creatures and birds on day five is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:events.json:e2c901c6-e72e-43ae-9ba2-85a388ffad1d"
+      ]
+    },
+    "reason": "The creation of water creatures and birds on day five is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-6ee19f4977e7dbd7",
+      "factId": "genesis-009-6ee19f4977e7dbd7",
+      "reference": "Genesis 1:29-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN01.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account gives every green herb for food to animals, birds and creeping things.",
+      "type": "multiple_choice",
+      "question": "What food does God give the animals in the creation account?",
+      "options": [
+        "Only fruit from the garden",
+        "Fish from the sea",
+        "Grain stored in barns",
+        "Every green herb"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-6ee19f4977e7dbd7",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the food given; distinguish the adjacent instructions for humans and animals.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the food given; distinguish the adjacent instructions for humans and animals."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-dc7877d6a7793fae",
+      "factId": "genesis-009-dc7877d6a7793fae",
+      "reference": "Genesis 2:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN02.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God blessed and sanctified the day because he rested from his completed work. The account says rain had not yet fallen and there was no man to till the ground. (Genesis 2:5-6).",
+      "type": "multiple_choice",
+      "question": "Why did God make the seventh day holy in this account?",
+      "options": [
+        "He rested from his work of creation",
+        "He planted the garden",
+        "He formed the animals",
+        "He sent rain on the earth"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-dc7877d6a7793fae",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The seventh-day rest is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:events.json:abfe7887-7404-4162-b827-57b215388837"
+      ]
+    },
+    "reason": "The seventh-day rest is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-dea7cae662708685",
+      "factId": "genesis-009-dea7cae662708685",
+      "reference": "Genesis 4:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN04.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning describes sin as crouching at the door and seeking Cain. Cain brings produce, while Abel brings from the firstborn of his flock. (Genesis 4:2-5).",
+      "type": "multiple_choice",
+      "question": "What did the LORD say was crouching at the door if Cain did not do well?",
+      "options": [
+        "An enemy army",
+        "Sin",
+        "The flood",
+        "A wild animal"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-dea7cae662708685",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note about the offerings does not explain the warning about sin.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note about the offerings does not explain the warning about sin."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-12a9d38df95a86d0",
+      "factId": "genesis-009-12a9d38df95a86d0",
+      "reference": "Genesis 4:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN04.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Cain named the city after his son Enoch. Cain named his city after his son Enoch; later generations include Lamech's household. (Genesis 4:17-22).",
+      "type": "fill_blank",
+      "question": "Cain named the city he built after his son ____.",
+      "options": [
+        "Seth",
+        "Nod",
+        "Irad",
+        "Enoch"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-12a9d38df95a86d0",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The added reference to later generations does not explain the city name.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The added reference to later generations does not explain the city name."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-ee91863840d15c9f",
+      "factId": "genesis-009-ee91863840d15c9f",
+      "reference": "Genesis 4:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN04.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jubal is described as the father of those handling the harp and pipe. Lamech's household is associated with livestock keeping and music through Jabal and Jubal. (Genesis 4:19-22).",
+      "type": "multiple_choice",
+      "question": "Which instruments are associated with Jubal's descendants?",
+      "options": [
+        "Trumpet and drum",
+        "Cymbals and bells",
+        "Flute and lyre only",
+        "Harp and pipe"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-ee91863840d15c9f",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "WEBP describes Jubal as father of those handling instruments. The text does not explicitly identify all players as his descendants.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP describes Jubal as father of those handling instruments. The text does not explicitly identify all players as his descendants."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-836f8f1d290e5830",
+      "factId": "genesis-009-836f8f1d290e5830",
+      "reference": "Genesis 5:6-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN05.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Enosh became the father of Kenan at ninety. The genealogy names Seth as a son in Adam's likeness. (Genesis 5:3-5).",
+      "type": "fill_blank",
+      "question": "Enosh became the father of ____ in Adam's genealogy.",
+      "options": [
+        "Methuselah",
+        "Kenan",
+        "Jared",
+        "Mahalalel"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-836f8f1d290e5830",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note about Seth’s likeness to Adam does not explain Enosh’s place in the genealogy.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note about Seth’s likeness to Adam does not explain Enosh’s place in the genealogy."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-7c4f318c04006c6b",
+      "factId": "genesis-009-7c4f318c04006c6b",
+      "reference": "Genesis 5:25-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN05.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy gives Methuselah 969 years.",
+      "type": "fill_blank",
+      "question": "____ lived 969 years in the genealogy.",
+      "options": [
+        "Mahalalel",
+        "Methuselah",
+        "Jared",
+        "Enosh"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-7c4f318c04006c6b",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats Methuselah’s age. Add a specific genealogical detail.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats Methuselah’s age. Add a specific genealogical detail."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-616929eebd7b2416",
+      "factId": "genesis-009-616929eebd7b2416",
+      "reference": "Genesis 5:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN05.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Lamech linked Noah's name with comfort from the toil of working the cursed ground. Methuselah becomes the father of Lamech, the father of Noah. (Genesis 5:25-29).",
+      "type": "multiple_choice",
+      "question": "What did Lamech hope Noah would bring?",
+      "options": [
+        "A new city east of Eden",
+        "A return to the garden",
+        "An end to the flood already past",
+        "Comfort from the toil of the ground"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-616929eebd7b2416",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note about Methuselah’s lineage does not explain Lamech’s hope for Noah.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note about Methuselah’s lineage does not explain Lamech’s hope for Noah."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-11e8cadedda01e04",
+      "factId": "genesis-009-11e8cadedda01e04",
+      "reference": "Genesis 6:18-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN06.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction says to gather food for Noah and the creatures. The covenant instruction includes Noah's household, living creatures and food provisions. (Genesis 6:18-21).",
+      "type": "multiple_choice",
+      "question": "What else was Noah to gather for the animals and his household?",
+      "options": [
+        "Food",
+        "Building stones",
+        "Olive branches",
+        "Musical instruments"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-11e8cadedda01e04",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the food instruction. Add a specific detail about the provisions.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the food instruction. Add a specific detail about the provisions."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-302ce85cc364dd7f",
+      "factId": "genesis-009-302ce85cc364dd7f",
+      "reference": "Genesis 7:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN07.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account directs seven pairs of clean animals and a male and female of unclean kinds. The instruction distinguishes clean and unclean animals and gives a seven-day warning. (Genesis 7:1-5).",
+      "type": "multiple_choice",
+      "question": "How did the instruction distinguish clean from unclean animals?",
+      "options": [
+        "Seven pairs of clean animals and a pair of unclean ones",
+        "Two pairs of each kind",
+        "Seven single clean animals and no unclean ones",
+        "Only clean animals were named"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-302ce85cc364dd7f",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The seven pairs of clean animals are already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:events.json:bc662aed-79c8-42ec-85ec-bc7bf72c22de"
+      ]
+    },
+    "reason": "The seven pairs of clean animals are already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-824db1745d14d5f2",
+      "factId": "genesis-009-824db1745d14d5f2",
+      "reference": "Genesis 7:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN07.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account places the flood in Noah's six hundredth year. Noah was six hundred when the flood came, and the rain lasted forty days and nights. (Genesis 7:6-12).",
+      "type": "multiple_choice",
+      "question": "How old was Noah when the flood came?",
+      "options": [
+        "500 years",
+        "700 years",
+        "120 years",
+        "600 years"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-824db1745d14d5f2",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Noah’s age at the flood is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:events.json:3000c104-4406-4a4e-bc5a-e669da963fc4"
+      ]
+    },
+    "reason": "Noah’s age at the flood is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-51c37de420ffa728",
+      "factId": "genesis-009-51c37de420ffa728",
+      "reference": "Genesis 7:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN07.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says the LORD shut him in.",
+      "type": "multiple_choice",
+      "question": "Who shut Noah in after the creatures entered?",
+      "options": [
+        "Japheth",
+        "The LORD",
+        "Shem",
+        "Noah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-51c37de420ffa728",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the answer. Add context about who had entered the ship.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the answer. Add context about who had entered the ship."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-2ba5021ce35e68b3",
+      "factId": "genesis-009-2ba5021ce35e68b3",
+      "reference": "Genesis 7:17-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN07.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The rising waters lifted the ship and it floated on the surface. As the waters increase, the ship floats above the earth. (Genesis 7:17-20).",
+      "type": "multiple_choice",
+      "question": "What happened to the ship as the waters increased?",
+      "options": [
+        "It remained on dry land",
+        "It sank beneath the waters",
+        "It came to rest immediately",
+        "It rose and floated above the earth"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-2ba5021ce35e68b3",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both sentences restate the ship floating as waters rise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both sentences restate the ship floating as waters rise."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-2038fd5573ab56dd",
+      "factId": "genesis-009-2038fd5573ab56dd",
+      "reference": "Genesis 8:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN08.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account connects the wind with the subsiding waters.",
+      "type": "true_false",
+      "question": "God made a wind pass over the earth as the waters subsided.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-2038fd5573ab56dd",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the statement. Add a detail about the closing of the deep or restrained rain.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the statement. Add a detail about the closing of the deep or restrained rain."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-df8afc1c1de2af94",
+      "factId": "genesis-009-df8afc1c1de2af94",
+      "reference": "Genesis 8:7-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN08.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The raven went back and forth while the first dove returned because she found no resting place.",
+      "type": "multiple_choice",
+      "question": "How did the raven's movement differ from the first dove's return?",
+      "options": [
+        "The raven never left the ship",
+        "The raven rested on Noah's hand",
+        "The raven went back and forth",
+        "The raven brought an olive leaf"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-df8afc1c1de2af94",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The prompt asks for a comparison, but the answer describes only the raven. Include the first dove’s return in the answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt asks for a comparison, but the answer describes only the raven. Include the first dove’s return in the answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-31982dcc417bfeda",
+      "factId": "genesis-009-31982dcc417bfeda",
+      "reference": "Genesis 8:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN08.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The olive leaf told Noah that the waters had receded. The raven goes back and forth, while the dove first returns without a resting place. (Genesis 8:6-12).",
+      "type": "fill_blank",
+      "question": "The dove brought back a freshly plucked ____ leaf.",
+      "options": [
+        "olive",
+        "myrtle",
+        "fig",
+        "palm"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-31982dcc417bfeda",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The olive leaf returned by the dove is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:events.json:74f91d29-dd82-47ad-bb41-3f037b6c21e2"
+      ]
+    },
+    "reason": "The olive leaf returned by the dove is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-6a3f2b2386ee8c2d",
+      "factId": "genesis-009-6a3f2b2386ee8c2d",
+      "reference": "Genesis 8:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN08.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise lists seedtime and harvest along with other recurring cycles.",
+      "type": "multiple_choice",
+      "question": "Which pair of cycles did the LORD say would not cease while earth remains?",
+      "options": [
+        "Building and rebuilding",
+        "Seedtime and harvest",
+        "Flood and drought",
+        "Exile and return"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-6a3f2b2386ee8c2d",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation mentions unspecified cycles. Name other cycles in the promise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation mentions unspecified cycles. Name other cycles in the promise."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-131c4e499ebebb36",
+      "factId": "genesis-009-131c4e499ebebb36",
+      "reference": "Genesis 9:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN09.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The rainbow is named as the sign of the covenant with the earth.",
+      "type": "multiple_choice",
+      "question": "What sign did God place in the cloud?",
+      "options": [
+        "His rainbow",
+        "A pillar of fire",
+        "A cloud shaped like a ship",
+        "A bright star"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-131c4e499ebebb36",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The rainbow as covenant sign is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:events.json:07f4c70d-65cc-4df4-957e-f45f5e887f40"
+      ]
+    },
+    "reason": "The rainbow as covenant sign is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-dbb4a8bcbe010a8e",
+      "factId": "genesis-009-dbb4a8bcbe010a8e",
+      "reference": "Genesis 10:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN10.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy lists these among Cush's sons.",
+      "type": "multiple_choice",
+      "question": "Which of Ham's sons was father of Seba, Havilah and Raamah?",
+      "options": [
+        "Cush",
+        "Canaan",
+        "Put",
+        "Mizraim"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-dbb4a8bcbe010a8e",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation restates the family relationship. Add a relevant genealogy detail.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation restates the family relationship. Add a relevant genealogy detail."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-d6660f64f46c0152",
+      "factId": "genesis-009-d6660f64f46c0152",
+      "reference": "Genesis 11:29-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN11.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The family came to Haran and lived there. Terah's family leaves Ur for Canaan but settles in Haran. (Genesis 11:27-32).",
+      "type": "multiple_choice",
+      "question": "Where did Terah's household settle after leaving Ur for Canaan?",
+      "options": [
+        "Bethel",
+        "Hebron",
+        "Haran",
+        "Shechem"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-d6660f64f46c0152",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the settlement in Haran. Add a distinct detail about the journey’s intended destination.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the settlement in Haran. Add a distinct detail about the journey’s intended destination."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-98980bf86fb8bc52",
+      "factId": "genesis-009-98980bf86fb8bc52",
+      "reference": "Genesis 12:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN12.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Abram was seventy-five when he departed from Haran. The call to Abram includes a promise that the families of the earth will be blessed through him. (Genesis 12:1-4).",
+      "type": "multiple_choice",
+      "question": "How old was Abram when he left Haran?",
+      "options": [
+        "75 years",
+        "70 years",
+        "80 years",
+        "99 years"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-98980bf86fb8bc52",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The promise of blessing does not clarify Abram’s age at departure.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The promise of blessing does not clarify Abram’s age at departure."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-65a27be2fde7ac0c",
+      "factId": "genesis-009-65a27be2fde7ac0c",
+      "reference": "Genesis 12:6-7",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN12.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abram passed to the oak of Moreh, where the LORD appeared to him. The call to Abram includes a promise that the families of the earth will be blessed through him. (Genesis 12:1-4).",
+      "type": "fill_blank",
+      "question": "Abram reached the oak of ____ at Shechem.",
+      "options": [
+        "Shur",
+        "Lahai Roi",
+        "Moreh",
+        "Mamre"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-65a27be2fde7ac0c",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The general call to Abram does not explain the oak of Moreh. Mention the appearance or altar there.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The general call to Abram does not explain the oak of Moreh. Mention the appearance or altar there."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-18e3b6c19207abaa",
+      "factId": "genesis-009-18e3b6c19207abaa",
+      "reference": "Genesis 12:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN12.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abram pitched his tent east of Bethel, with Ai to the east. Abram builds altars at places where he travels through Canaan. (Genesis 12:6-9).",
+      "type": "multiple_choice",
+      "question": "How was Abram's tent positioned near Bethel and Ai?",
+      "options": [
+        "Both towns south",
+        "Bethel west and Ai east",
+        "Ai west and Bethel east",
+        "Both towns north"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-18e3b6c19207abaa",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The general statement about altars does not explain the tent’s position.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The general statement about altars does not explain the tent’s position."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-472b5a5fa4cbfbe3",
+      "factId": "genesis-009-472b5a5fa4cbfbe3",
+      "reference": "Genesis 13:10-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN13.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Lot chose the Jordan plain and moved his tent toward Sodom. The herdsmen quarrel when the land cannot support both households together. (Genesis 13:5-9).",
+      "type": "multiple_choice",
+      "question": "Which area did Lot choose after surveying the well-watered land?",
+      "options": [
+        "The wilderness of Shur",
+        "The plain of the Jordan",
+        "The hill country by Bethel",
+        "The oaks of Mamre"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-472b5a5fa4cbfbe3",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Lot’s choice of the Jordan plain is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-b6a8ea8604b4"
+      ]
+    },
+    "reason": "Lot’s choice of the Jordan plain is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-03a6f4b3c349c0d8",
+      "factId": "genesis-009-03a6f4b3c349c0d8",
+      "reference": "Genesis 14:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN14.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account identifies the valley of Siddim with the Salt Sea.",
+      "type": "multiple_choice",
+      "question": "What other name is given for the valley of Siddim?",
+      "options": [
+        "The Valley of Beracah",
+        "The plain of Mamre",
+        "The Salt Sea",
+        "The King's Valley"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-03a6f4b3c349c0d8",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the alternate name. Add context about the kings gathering there.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the alternate name. Add context about the kings gathering there."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-03caad407241d116",
+      "factId": "genesis-009-03caad407241d116",
+      "reference": "Genesis 14:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN14.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "They served twelve years and rebelled in the thirteenth. The rulers had served Chedorlaomer for twelve years before rebelling. (Genesis 14:1-4).",
+      "type": "multiple_choice",
+      "question": "In what year did the rulers rebel against Chedorlaomer after serving him twelve years?",
+      "options": [
+        "The fourteenth year",
+        "The twentieth year",
+        "The thirteenth year",
+        "The seventh year"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-03caad407241d116",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both sentences repeat the same twelve-year service and rebellion.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both sentences repeat the same twelve-year service and rebellion."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-7ff4a4a16dcab920",
+      "factId": "genesis-009-7ff4a4a16dcab920",
+      "reference": "Genesis 14:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN14.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The messenger found Abram living by the oaks of Mamre. Lot's capture prompts Abram to pursue and recover people and goods. (Genesis 14:12-16).",
+      "type": "multiple_choice",
+      "question": "Where was Abram living when a fugitive came to tell him about Lot?",
+      "options": [
+        "By the oaks of Mamre",
+        "At the gates of Sodom",
+        "Beside the Euphrates",
+        "In the city of Salem"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-7ff4a4a16dcab920",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both items test Abram’s residence by the oaks of Mamre.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-genesis-009-4bfa50f839011f2f"
+      ]
+    },
+    "reason": "Both items test Abram’s residence by the oaks of Mamre."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-eef85fb40d609e15",
+      "factId": "genesis-009-eef85fb40d609e15",
+      "reference": "Genesis 14:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN14.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Melchizedek, king of Salem and priest of God Most High, brought bread and wine. Abram makes an exception to his refusal of goods for what his men ate and his allies' portions. (Genesis 14:21-24).",
+      "type": "multiple_choice",
+      "question": "What did Melchizedek bring when he met Abram?",
+      "options": [
+        "Bread and wine",
+        "Silver and gold",
+        "Oil and grain",
+        "A robe and a ring"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-eef85fb40d609e15",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "What Melchizedek brought to Abram is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-461f5183862e"
+      ]
+    },
+    "reason": "What Melchizedek brought to Abram is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-a2a9509f582ab6cd",
+      "factId": "genesis-009-a2a9509f582ab6cd",
+      "reference": "Genesis 15:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN15.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abram divided the animals but did not divide the birds. The birds are left undivided when Abram arranges the animals. (Genesis 15:9-11).",
+      "type": "true_false",
+      "question": "Abram divided the birds into halves along with the larger animals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-a2a9509f582ab6cd",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the correction. Add the detail about birds of prey and Abram driving them away.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the correction. Add the detail about birds of prey and Abram driving them away."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-f8e5c7cbaccefcd1",
+      "factId": "genesis-009-f8e5c7cbaccefcd1",
+      "reference": "Genesis 16:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN16.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The angel found her by a wilderness fountain on the way to Shur. Sarai gives Hagar to Abram after years without a child. (Genesis 16:1-6).",
+      "type": "multiple_choice",
+      "question": "Where did the LORD's angel find Hagar?",
+      "options": [
+        "At the well near Hebron",
+        "Beside the Jordan at Jericho",
+        "At the gate of Salem",
+        "At a fountain on the way to Shur"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-f8e5c7cbaccefcd1",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on Sarai giving Hagar to Abram does not explain why Hagar was at the fountain.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on Sarai giving Hagar to Abram does not explain why Hagar was at the fountain."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-aafaa06b2b7ced9d",
+      "factId": "genesis-009-aafaa06b2b7ced9d",
+      "reference": "Genesis 16:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN16.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account gives Abram's age as eighty-six when Ishmael was born. Hagar names the God who sees, and Abram names her son Ishmael. (Genesis 16:13-16).",
+      "type": "fill_blank",
+      "question": "Abram was ____ years old when Hagar bore Ishmael.",
+      "options": [
+        "ninety-nine",
+        "one hundred",
+        "eighty-six",
+        "seventy-five"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-aafaa06b2b7ced9d",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The added divine-name note does not explain Abram’s age. Consider the earlier timing of Hagar’s pregnancy.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The added divine-name note does not explain Abram’s age. Consider the earlier timing of Hagar’s pregnancy."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-432f6eea243b88f0",
+      "factId": "genesis-009-432f6eea243b88f0",
+      "reference": "Genesis 17:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN17.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The name Abraham is connected in the account with becoming father of a multitude. The covenant announcement connects Abraham with fatherhood of many nations. (Genesis 17:1-6).",
+      "type": "multiple_choice",
+      "question": "What new name did God give Abram in connection with many nations?",
+      "options": [
+        "Edom",
+        "Abraham",
+        "Israel",
+        "Isaac"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-432f6eea243b88f0",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The Abram/Abraham name change is already tested in reverse.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:characters.json:3e9df842-450f-4eec-a0ee-b654b418e262"
+      ]
+    },
+    "reason": "The Abram/Abraham name change is already tested in reverse."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-2c6601a66ea03e06",
+      "factId": "genesis-009-2c6601a66ea03e06",
+      "reference": "Genesis 17:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN17.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Both household-born males and those bought from foreigners were included. The covenant sign is required of males born in the household and those bought with money. (Genesis 17:10-14).",
+      "type": "true_false",
+      "question": "The covenant instruction included males born in the household and those bought with money.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-2c6601a66ea03e06",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both sentences repeat the included groups. Add context about the covenant sign.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both sentences repeat the included groups. Add context about the covenant sign."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-7ee7af267967e128",
+      "factId": "genesis-009-7ee7af267967e128",
+      "reference": "Genesis 17:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN17.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God told Abraham to call his wife Sarah rather than Sarai.",
+      "type": "fill_blank",
+      "question": "Sarai's new name was ____.",
+      "options": [
+        "Rachel",
+        "Sarah",
+        "Keturah",
+        "Rebekah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-7ee7af267967e128",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the name change. Add the promise of a son through Sarah.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the name change. Add the promise of a son through Sarah."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-c3ea1bdf5dd0233f",
+      "factId": "genesis-009-c3ea1bdf5dd0233f",
+      "reference": "Genesis 17:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN17.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise of twelve princes is distinguished from the covenant established with Isaac. God promises Sarah a son and distinguishes Isaac's covenant from the blessing of Ishmael. (Genesis 17:15-21).",
+      "type": "true_false",
+      "question": "God promised Ishmael twelve princes while naming Isaac as the covenant heir.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-c3ea1bdf5dd0233f",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both sentences repeat the distinction. Add the promised timing of Isaac’s birth.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both sentences repeat the distinction. Add the promised timing of Isaac’s birth."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-14a1eca47b51737c",
+      "factId": "genesis-009-14a1eca47b51737c",
+      "reference": "Genesis 18:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN18.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account lists butter, milk and the prepared calf. Abraham welcomes the visitors with water and an offer of bread. (Genesis 18:1-5).",
+      "type": "multiple_choice",
+      "question": "What did Abraham set before the visitors besides the prepared calf?",
+      "options": [
+        "Bread and olives",
+        "Wine and dates",
+        "Honey and figs",
+        "Butter and milk"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-14a1eca47b51737c",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The added offer of water and bread does not explain the meal served. Add a detail about the visitors eating.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The added offer of water and bread does not explain the meal served. Add a detail about the visitors eating."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-e21c8a8c1b4606d7",
+      "factId": "genesis-009-e21c8a8c1b4606d7",
+      "reference": "Genesis 18:17-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN18.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD named righteousness and justice in describing Abraham’s household.",
+      "type": "true_false",
+      "question": "The LORD spoke of Abraham directing his household to do righteousness and justice.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-e21c8a8c1b4606d7",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation restates the proposition. Add the link to Abraham’s household keeping the LORD’s way.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation restates the proposition. Add the link to Abraham’s household keeping the LORD’s way."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-1d86cbe7cf4878aa",
+      "factId": "genesis-009-1d86cbe7cf4878aa",
+      "reference": "Genesis 19:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN19.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Lot prepared a feast and baked unleavened bread. Lot receives the visitors and prepares a meal for them. (Genesis 19:1-3).",
+      "type": "multiple_choice",
+      "question": "What did Lot bake for the visitors' meal?",
+      "options": [
+        "Barley loaves with yeast",
+        "A grain offering",
+        "Unleavened bread",
+        "Honey cakes"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-1d86cbe7cf4878aa",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The second sentence repeats the meal preparation. Add a detail about the visitors accepting the invitation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The second sentence repeats the meal preparation. Add a detail about the visitors accepting the invitation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-94133e7f974066b5",
+      "factId": "genesis-009-94133e7f974066b5",
+      "reference": "Genesis 19:18-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN19.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Lot asked to flee to the little city called Zoar, and the request was granted. Lot asks to flee to a nearby small city, which the account names Zoar. (Genesis 19:18-22).",
+      "type": "fill_blank",
+      "question": "Lot asked permission to flee to the small city of ____.",
+      "options": [
+        "Hebron",
+        "Zoar",
+        "Bela's neighboring city Sodom",
+        "Gomorrah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-94133e7f974066b5",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The town Lot escaped to is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-67c8b2a9c388"
+      ]
+    },
+    "reason": "The town Lot escaped to is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-650e814bdf5e9e0c",
+      "factId": "genesis-009-650e814bdf5e9e0c",
+      "reference": "Genesis 19:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN19.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says Lot's wife looked back and became a pillar of salt.",
+      "type": "multiple_choice",
+      "question": "What did Lot's wife become after looking back?",
+      "options": [
+        "A tree beside the road",
+        "A cloud over the plain",
+        "A pillar of salt",
+        "A stone at the gate"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-650e814bdf5e9e0c",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the answer. Add the surrounding account of Lot’s escape.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the answer. Add the surrounding account of Lot’s escape."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-8bbf640986c01c43",
+      "factId": "genesis-009-8bbf640986c01c43",
+      "reference": "Genesis 19:27-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN19.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abraham saw smoke rising from the land like smoke from a furnace. Abraham sees smoke over the plain after the cities are overthrown. (Genesis 19:26-29).",
+      "type": "multiple_choice",
+      "question": "What did Abraham see when he looked toward the plain the next morning?",
+      "options": [
+        "The Jordan flowing backward",
+        "Smoke rising like a furnace",
+        "The returning visitors",
+        "A rainbow over the valley"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-8bbf640986c01c43",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both sentences repeat the smoke observation. Add the earlier place where Abraham stood before the LORD.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both sentences repeat the smoke observation. Add the earlier place where Abraham stood before the LORD."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-e3cbf92f4d2398be",
+      "factId": "genesis-009-e3cbf92f4d2398be",
+      "reference": "Genesis 21:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN21.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "God named Isaac while also promising to make a nation of the servant's son.",
+      "type": "multiple_choice",
+      "question": "Through whom did God say Abraham's offspring would be named?",
+      "options": [
+        "Eliezer",
+        "Isaac",
+        "Ishmael",
+        "Lot"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-e3cbf92f4d2398be",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Abraham’s covenant line through Isaac is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:old-testament.json:002ca3da-5045-4107-9102-ea03ed815030:0"
+      ]
+    },
+    "reason": "Abraham’s covenant line through Isaac is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-f8314a7c41329933",
+      "factId": "genesis-009-f8314a7c41329933",
+      "reference": "Genesis 21:27-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN21.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Abraham set the lambs apart as a witness that he dug the well. Abimelech and Abraham make a covenant at Beersheba after discussing the disputed well. (Genesis 21:22-32).",
+      "type": "multiple_choice",
+      "question": "What did the seven ewe lambs witness in Abraham's agreement?",
+      "options": [
+        "That Abraham owned Gerar",
+        "That Sarah had traveled to Egypt",
+        "That Isaac had been born",
+        "That Abraham had dug the well"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-f8314a7c41329933",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The seven ewe lambs as witness to the well are already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-b6fe9a901ff3"
+      ]
+    },
+    "reason": "The seven ewe lambs as witness to the well are already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-d8f9696d1d64e4f1",
+      "factId": "genesis-009-d8f9696d1d64e4f1",
+      "reference": "Genesis 22:2-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN22.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God directed Abraham to the land of Moriah. Abraham and Isaac travel together after the young men are left with the donkey. (Genesis 22:3-8).",
+      "type": "multiple_choice",
+      "question": "In what land was Abraham told to take Isaac?",
+      "options": [
+        "Shinar",
+        "Edom",
+        "Gilead",
+        "Moriah"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-d8f9696d1d64e4f1",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Moriah as the destination for Isaac’s offering is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:characters.json:9aab6787-9ddd-4221-b6d1-720dddbbdc31"
+      ]
+    },
+    "reason": "Moriah as the destination for Isaac’s offering is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-0f5ef2bd40d44710",
+      "factId": "genesis-009-0f5ef2bd40d44710",
+      "reference": "Genesis 22:6-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN22.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Isaac noted the fire and wood and asked about the lamb. Abraham and Isaac travel together after the young men are left with the donkey. (Genesis 22:3-8).",
+      "type": "multiple_choice",
+      "question": "What question did Isaac ask while carrying the wood?",
+      "options": [
+        "Who will tend the donkey?",
+        "Where is the city gate?",
+        "Where is the lamb for the burnt offering?",
+        "Where is the well of water?"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-0f5ef2bd40d44710",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the question without explaining Isaac’s observation. Include that Abraham said God would provide.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the question without explaining Isaac’s observation. Include that Abraham said God would provide."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-6eedea239a3a49ba",
+      "factId": "genesis-009-6eedea239a3a49ba",
+      "reference": "Genesis 24:31-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN24.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He said he would not eat until he had told his message. After learning her family identity, the servant bows and thanks the LORD for his guidance. (Genesis 24:22-27).",
+      "type": "multiple_choice",
+      "question": "When did the servant agree to eat the food set before him?",
+      "options": [
+        "Before entering the house",
+        "After returning to Abraham",
+        "Before meeting Laban",
+        "After telling his message"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-6eedea239a3a49ba",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The added note about worship after learning the family identity does not explain delaying the meal. Add the servant’s mission.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The added note about worship after learning the family identity does not explain delaying the meal. Add the servant’s mission."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-6f009936362facb8",
+      "factId": "genesis-009-6f009936362facb8",
+      "reference": "Genesis 25:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN25.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says Isaac lived by Beer Lahai Roi. Isaac and Ishmael bury Abraham at Machpelah with Sarah. (Genesis 25:7-11).",
+      "type": "multiple_choice",
+      "question": "Where did Isaac live after Abraham's death?",
+      "options": [
+        "By Beer Lahai Roi",
+        "At the oak of Moreh",
+        "In the plain of Shinar",
+        "At the gate of Salem"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-6f009936362facb8",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on Abraham’s burial does not explain Isaac’s residence. Include God’s blessing of Isaac after Abraham died.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on Abraham’s burial does not explain Isaac’s residence. Include God’s blessing of Isaac after Abraham died."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-f21c906328da4a82",
+      "factId": "genesis-009-f21c906328da4a82",
+      "reference": "Genesis 25:12-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN25.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nebaioth heads the list of twelve princes descended from Ishmael. Isaac and Ishmael bury Abraham at Machpelah with Sarah. (Genesis 25:7-11).",
+      "type": "fill_blank",
+      "question": "Ishmael's firstborn in the genealogy was ____.",
+      "options": [
+        "Nebaioth",
+        "Kedar",
+        "Massa",
+        "Tema"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-f21c906328da4a82",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on Abraham’s burial does not illuminate Ishmael’s firstborn. Add the list of twelve princes.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on Abraham’s burial does not illuminate Ishmael’s firstborn. Add the list of twelve princes."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-55622299664bbbbf",
+      "factId": "genesis-009-55622299664bbbbf",
+      "reference": "Genesis 25:29-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN25.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob gave Esau bread and lentil stew after Esau swore to sell the birthright. Esau is associated with the field, while Jacob is described as a quiet man living in tents. (Genesis 25:25-28).",
+      "type": "multiple_choice",
+      "question": "What food did Jacob give Esau after the birthright agreement?",
+      "options": [
+        "Roasted meat and wine",
+        "Figs and honey",
+        "Bread and lentil stew",
+        "Barley cakes and milk"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-55622299664bbbbf",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on the brothers’ occupations does not explain the birthright meal. Add the terms of the exchange.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on the brothers’ occupations does not explain the birthright meal. Add the terms of the exchange."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-72d0bfb6e95511b7",
+      "factId": "genesis-009-72d0bfb6e95511b7",
+      "reference": "Genesis 26:21-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN26.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Isaac named it Rehoboth and said the LORD had made room for them. At Beersheba the LORD reassures Isaac, who builds an altar and pitches his tent. (Genesis 26:23-25).",
+      "type": "multiple_choice",
+      "question": "Which well did Isaac name when no one argued over it?",
+      "options": [
+        "Rehoboth",
+        "Esek",
+        "Sitnah",
+        "Shibah"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-72d0bfb6e95511b7",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The uncontested well Rehoboth is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-251aef236804"
+      ]
+    },
+    "reason": "The uncontested well Rehoboth is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-491bb4ea72751064",
+      "factId": "genesis-009-491bb4ea72751064",
+      "reference": "Genesis 27:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN27.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Isaac's blessing named the dew of heaven, fatness of earth, grain and new wine. Isaac hears Jacob's voice but feels hands like Esau's before blessing him. (Genesis 27:18-29).",
+      "type": "multiple_choice",
+      "question": "What agricultural blessings did Isaac speak over Jacob?",
+      "options": [
+        "A harvest of flax and barley only",
+        "Dew, fertile earth, grain and new wine",
+        "Only olive trees and figs",
+        "Rain for forty days"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-491bb4ea72751064",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on voice and hands does not clarify the agricultural blessings. Add the other words of the blessing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on voice and hands does not clarify the agricultural blessings. Add the other words of the blessing."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-0ac46f46c44befec",
+      "factId": "genesis-009-0ac46f46c44befec",
+      "reference": "Genesis 27:41-43",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN27.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Rebekah told Jacob to go to her brother Laban in Haran. Esau returns after the blessing, and Rebekah urges Jacob to leave for Haran. (Genesis 27:30-43).",
+      "type": "multiple_choice",
+      "question": "Where did Rebekah tell Jacob to flee?",
+      "options": [
+        "To Laban in Haran",
+        "To Lot in Zoar",
+        "To Ishmael in Paran",
+        "To Abimelech in Gerar"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-0ac46f46c44befec",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Jacob’s flight to Haran is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:characters.json:31e9e1ca-89ff-4571-b57d-1f438eade5ad"
+      ]
+    },
+    "reason": "Jacob’s flight to Haran is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-93a8754ddd81aecc",
+      "factId": "genesis-009-93a8754ddd81aecc",
+      "reference": "Genesis 28:20-22",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN28.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob promised a tenth of what God gave him. Jacob sets up the stone as a pillar and vows a tenth of what God gives him. (Genesis 28:16-22).",
+      "type": "multiple_choice",
+      "question": "What did Jacob vow to give if God kept him and brought him home in peace?",
+      "options": [
+        "A tenth of all God gave him",
+        "All his camels",
+        "A field at Haran",
+        "Seven lambs each year"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-93a8754ddd81aecc",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both sentences repeat the tenth. Add the conditions of Jacob’s vow.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both sentences repeat the tenth. Add the conditions of Jacob’s vow."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-3bb2dc731f044cec",
+      "factId": "genesis-009-3bb2dc731f044cec",
+      "reference": "Genesis 29:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN29.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account says Jacob stayed with Laban a month. Rachel brings her father's sheep, and Jacob tells her of his relationship to the family. (Genesis 29:9-14).",
+      "type": "multiple_choice",
+      "question": "How long did Jacob stay with Laban before the wage discussion?",
+      "options": [
+        "Three months",
+        "A year",
+        "A month",
+        "A week"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-3bb2dc731f044cec",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on meeting Rachel does not explain the month with Laban. Add the wage discussion that followed.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on meeting Rachel does not explain the month with Laban. Add the wage discussion that followed."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-d5e6164398bbf6fe",
+      "factId": "genesis-009-d5e6164398bbf6fe",
+      "reference": "Genesis 29:16-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN29.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jacob offered seven years of service for Rachel. Rachel brings her father's sheep, and Jacob tells her of his relationship to the family. (Genesis 29:9-14).",
+      "type": "multiple_choice",
+      "question": "How long did Jacob agree to serve for Rachel?",
+      "options": [
+        "Ten years",
+        "Fourteen years",
+        "Seven years",
+        "Four years"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-d5e6164398bbf6fe",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on meeting Rachel does not explain the service agreement. Add how the seven years seemed to Jacob.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on meeting Rachel does not explain the service agreement. Add how the seven years seemed to Jacob."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-57f57026497c066a",
+      "factId": "genesis-009-57f57026497c066a",
+      "reference": "Genesis 29:31-32",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN29.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Leah connected Reuben's birth with the LORD seeing her affliction. Laban brings Leah first and gives Rachel after Leah's week, with further service agreed. (Genesis 29:21-30).",
+      "type": "multiple_choice",
+      "question": "What did Leah say when she named her first son Reuben?",
+      "options": [
+        "God had heard her voice",
+        "She would praise the LORD",
+        "God had granted her a good dowry",
+        "The LORD had looked at her affliction"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-57f57026497c066a",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on the marriage arrangement does not explain Reuben’s name. Add Leah’s hope that Jacob would love her.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on the marriage arrangement does not explain Reuben’s name. Add Leah’s hope that Jacob would love her."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-843b853f149d0cbb",
+      "factId": "genesis-009-843b853f149d0cbb",
+      "reference": "Genesis 30:19-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN30.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account names Leah's daughter Dinah. The mandrakes become part of an agreement between Leah and Rachel. (Genesis 30:14-21).",
+      "type": "multiple_choice",
+      "question": "What was the name of Leah's daughter?",
+      "options": [
+        "Dinaia",
+        "Dinah",
+        "Tamar",
+        "Asenath"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-843b853f149d0cbb",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The mandrake agreement does not explain Dinah’s name. Add the surrounding account of Leah’s children.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The mandrake agreement does not explain Dinah’s name. Add the surrounding account of Leah’s children."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-54f38de3c0ab5099",
+      "factId": "genesis-009-54f38de3c0ab5099",
+      "reference": "Genesis 30:22-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN30.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Rachel connected Joseph's name with her hope for another son. The mandrakes become part of an agreement between Leah and Rachel. (Genesis 30:14-21).",
+      "type": "multiple_choice",
+      "question": "What did Rachel say when she named Joseph?",
+      "options": [
+        "God has made me a stranger",
+        "May the LORD add another son to me",
+        "The LORD has given me rest",
+        "I will praise the LORD"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-54f38de3c0ab5099",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The mandrake agreement does not explain Joseph’s name. Add Rachel’s statement about God removing her reproach.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The mandrake agreement does not explain Joseph’s name. Add Rachel’s statement about God removing her reproach."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-16dc505c461f3935",
+      "factId": "genesis-009-16dc505c461f3935",
+      "reference": "Genesis 30:25-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN30.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Laban said he had learned the LORD blessed him for Jacob’s sake. Rachel names Joseph with a hope for another son, and Jacob then asks to return home. (Genesis 30:22-30).",
+      "type": "true_false",
+      "question": "Laban attributed his blessing to Jacob's presence.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-16dc505c461f3935",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on Joseph’s name does not explain Laban’s attribution of blessing. Add Jacob’s observation about the flocks.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on Joseph’s name does not explain Laban’s attribution of blessing. Add Jacob’s observation about the flocks."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-cb4d9a608067bfec",
+      "factId": "genesis-009-cb4d9a608067bfec",
+      "reference": "Genesis 31:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN31.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jacob told Rachel and Leah that Laban had changed his wages ten times. The LORD tells Jacob to return, recalling the pillar and vow at Bethel. (Genesis 31:1-13).",
+      "type": "multiple_choice",
+      "question": "How many times did Jacob say Laban changed his wages?",
+      "options": [
+        "Three",
+        "Seven",
+        "Twenty",
+        "Ten"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-cb4d9a608067bfec",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on returning to Bethel does not explain the changes in wages. Add Jacob’s examples of the marked animals.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on returning to Bethel does not explain the changes in wages. Add Jacob’s examples of the marked animals."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-ffd1a696e18d1ea0",
+      "factId": "genesis-009-ffd1a696e18d1ea0",
+      "reference": "Genesis 31:44-48",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN31.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob set up a pillar, and the relatives gathered stones to make a witnessing heap. The heap and pillar mark a covenant between Jacob and Laban. (Genesis 31:44-55).",
+      "type": "multiple_choice",
+      "question": "What did Jacob and Laban build as a witness between them?",
+      "options": [
+        "A stone city",
+        "A wooden altar only",
+        "A well at the border",
+        "A heap of stones"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-ffd1a696e18d1ea0",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both the pillar and the heap were set up as witnesses. Specify the heap or ask what the relatives gathered.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both the pillar and the heap were set up as witnesses. Specify the heap or ask what the relatives gathered."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-d8e19596a441aa13",
+      "factId": "genesis-009-d8e19596a441aa13",
+      "reference": "Genesis 32:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN32.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob called the place Mahanaim after seeing God's army. After hearing that Esau approaches with four hundred men, Jacob divides his company. (Genesis 32:1-8).",
+      "type": "multiple_choice",
+      "question": "What did Jacob name the place where angels of God met him?",
+      "options": [
+        "Peniel",
+        "Bethel",
+        "Beersheba",
+        "Mahanaim"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-d8e19596a441aa13",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on Esau’s approach does not explain Mahanaim. Add the meeting with God’s angels.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on Esau’s approach does not explain Mahanaim. Add the meeting with God’s angels."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-d99b385e1623e4dd",
+      "factId": "genesis-009-d99b385e1623e4dd",
+      "reference": "Genesis 32:29-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN32.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob named the place Peniel and passed it as the sun rose. Jacob crosses the Jabbok, wrestles through the night and names the place Peniel. (Genesis 32:22-31).",
+      "type": "multiple_choice",
+      "question": "What did Jacob call the place where he said he had seen God face to face?",
+      "options": [
+        "Shiloh",
+        "Peniel",
+        "Galeed",
+        "Mizpah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-d99b385e1623e4dd",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The place named Peniel is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-d2e8deed7abe"
+      ]
+    },
+    "reason": "The place named Peniel is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-fe1dfec3e95c34df",
+      "factId": "genesis-009-fe1dfec3e95c34df",
+      "reference": "Genesis 33:8-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN33.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob explained that the company of gifts was to find favor with his lord. Jacob offers gifts and explains that the children and young livestock need a gentle pace. (Genesis 33:8-14).",
+      "type": "multiple_choice",
+      "question": "Why did Jacob say he had sent the gifts to Esau?",
+      "options": [
+        "To buy land in Seir",
+        "To repay a debt to Laban",
+        "To mark the boundary at Gilead",
+        "To find favor in Esau's sight"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-fe1dfec3e95c34df",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on the pace of travel does not explain the gifts. Add Esau’s initial response to the gift.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on the pace of travel does not explain the gifts. Add Esau’s initial response to the gift."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-c46f3848603171ad",
+      "factId": "genesis-009-c46f3848603171ad",
+      "reference": "Genesis 33:12-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN33.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob explained that driving them too hard would endanger the flocks. Jacob offers gifts and explains that the children and young livestock need a gentle pace. (Genesis 33:8-14).",
+      "type": "true_false",
+      "question": "Jacob asked to travel at the pace of the children and young livestock.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-c46f3848603171ad",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The second sentence repeats the gentle pace. Add the reason young livestock could not be driven hard.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The second sentence repeats the gentle pace. Add the reason young livestock could not be driven hard."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-22cd8fe51f34ff4f",
+      "factId": "genesis-009-22cd8fe51f34ff4f",
+      "reference": "Genesis 33:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN33.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account names the altar El Elohe Israel. Jacob stops at Succoth before reaching Shechem, where he buys land and builds an altar. (Genesis 33:16-20).",
+      "type": "multiple_choice",
+      "question": "What did Jacob call the altar he erected near Shechem?",
+      "options": [
+        "Beer Lahai Roi",
+        "El Beth El",
+        "The LORD Will Provide",
+        "El Elohe Israel"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-22cd8fe51f34ff4f",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on travel and land does not explain the altar’s name. Add the circumstances of the land purchase.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on travel and land does not explain the altar’s name. Add the circumstances of the land purchase."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-c7ddd27b61682216",
+      "factId": "genesis-009-c7ddd27b61682216",
+      "reference": "Genesis 35:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN35.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob poured a drink offering and oil on the pillar. Deborah is buried under an oak, and Jacob later sets up a pillar at Bethel. (Genesis 35:8-15).",
+      "type": "multiple_choice",
+      "question": "What did Jacob pour on the stone pillar at Bethel?",
+      "options": [
+        "Water and wine only",
+        "Flour and salt",
+        "Blood and water",
+        "A drink offering and oil"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-c7ddd27b61682216",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note on Deborah’s burial does not explain the offerings on the pillar. Add the naming of Bethel.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note on Deborah’s burial does not explain the offerings on the pillar. Add the naming of Bethel."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-dc0ce5a44b49565a",
+      "factId": "genesis-009-dc0ce5a44b49565a",
+      "reference": "Genesis 35:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN35.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "As Rachel died she named the child Benoni, but his father called him Benjamin. Deborah is buried under an oak, and Jacob later sets up a pillar at Bethel. (Genesis 35:8-15).",
+      "type": "multiple_choice",
+      "question": "What name did Jacob give the son Rachel called Benoni?",
+      "options": [
+        "Benjamin",
+        "Joseph",
+        "Reuben",
+        "Naphtali"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-dc0ce5a44b49565a",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The added note and citation concern Deborah and the pillar, not Benjamin’s naming. Use Genesis 35:16-18.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The added note and citation concern Deborah and the pillar, not Benjamin’s naming. Use Genesis 35:16-18."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-9c15846994839777",
+      "factId": "genesis-009-9c15846994839777",
+      "reference": "Genesis 35:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN35.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Zilpah, Leah's servant, is listed as mother of Gad and Asher. The genealogy groups Jacob's sons by Leah, Rachel, Bilhah and Zilpah. (Genesis 35:23-26).",
+      "type": "multiple_choice",
+      "question": "Which two sons are listed under Zilpah?",
+      "options": [
+        "Dan and Naphtali",
+        "Simeon and Levi",
+        "Joseph and Benjamin",
+        "Gad and Asher"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-9c15846994839777",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both items test that Zilpah bore Gad and Asher.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-genesis-009-184e1e4d5118a9a1"
+      ]
+    },
+    "reason": "Both items test that Zilpah bore Gad and Asher."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-5384a09c1de2fe5f",
+      "factId": "genesis-009-5384a09c1de2fe5f",
+      "reference": "Genesis 36:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN36.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The genealogy identifies Eliphaz as Esau's son by Adah. Esau moves to Seir because the land cannot support both households' livestock. (Genesis 36:6-8).",
+      "type": "multiple_choice",
+      "question": "Whose son was Eliphaz in the account of Edom?",
+      "options": [
+        "Esau and Adah's",
+        "Jacob and Rachel's",
+        "Isaac and Rebekah's",
+        "Ishmael and Hagar's"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-5384a09c1de2fe5f",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The intended parentage is Esau and Adah, but the possessive answer is grammatically incomplete.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The intended parentage is Esau and Adah, but the possessive answer is grammatically incomplete."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-ef3691d2c08b91cf",
+      "factId": "genesis-009-ef3691d2c08b91cf",
+      "reference": "Genesis 36:22-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN36.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says Anah found hot springs while feeding his father's donkeys. Anah is remembered in the account for finding hot springs while tending donkeys. (Genesis 36:22-24).",
+      "type": "multiple_choice",
+      "question": "What did Anah find while feeding Zibeon's donkeys?",
+      "options": [
+        "A grove of cedars",
+        "A field of grain",
+        "Hot springs in the wilderness",
+        "A well at Shechem"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-ef3691d2c08b91cf",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both sentences repeat the hot-springs account. Add the family relationship to Zibeon.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both sentences repeat the hot-springs account. Add the family relationship to Zibeon."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-1714ec228da5fe8d",
+      "factId": "genesis-009-1714ec228da5fe8d",
+      "reference": "Genesis 38:1-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN38.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account names Hirah the Adullamite as Judah's friend. Judah's household includes Er, Onan and Shelah, and Tamar is brought to Er as wife. (Genesis 38:1-6).",
+      "type": "multiple_choice",
+      "question": "Who was Judah's Adullamite friend?",
+      "options": [
+        "Hirah",
+        "Hamor",
+        "Ephron",
+        "Phicol"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-1714ec228da5fe8d",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Genesis 38:1 names Hirah as an Adullamite Judah visited. The explicit description of him as a friend occurs in Genesis 38:12; extend the reference or adjust the question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Genesis 38:1 names Hirah as an Adullamite Judah visited. The explicit description of him as a friend occurs in Genesis 38:12; extend the reference or adjust the question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-31f680e72ef8aa4a",
+      "factId": "genesis-009-31f680e72ef8aa4a",
+      "reference": "Genesis 38:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN38.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Tamar asked for the signet, cord and staff as a pledge. Tamar's pledge from Judah is identified by its signet, cord and staff. (Genesis 38:17-26).",
+      "type": "multiple_choice",
+      "question": "What pledge did Tamar ask Judah to leave with her?",
+      "options": [
+        "His cloak and sandals",
+        "His sheep and tent",
+        "His signet, cord and staff",
+        "His ring and cup"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-31f680e72ef8aa4a",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "Both sentences repeat the pledge. Add how the items later identified Judah.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Both sentences repeat the pledge. Add how the items later identified Judah."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-b79acfecb2cd7fac",
+      "factId": "genesis-009-b79acfecb2cd7fac",
+      "reference": "Genesis 38:27-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN38.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The midwife tied a scarlet thread on the hand; the child later named Perez was born first. Tamar's pledge from Judah is identified by its signet, cord and staff. (Genesis 38:17-26).",
+      "type": "multiple_choice",
+      "question": "What did the midwife tie on the hand that first appeared at Tamar's delivery?",
+      "options": [
+        "A gold ring",
+        "A blue cord",
+        "A scarlet thread",
+        "A linen band"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-genesis-009-b79acfecb2cd7fac",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The pledge note is unrelated and cites the wrong verses. Explain the distinction between the first hand and Perez’s birth using Genesis 38:27-30.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The pledge note is unrelated and cites the wrong verses. Explain the distinction between the first hand and Perez’s birth using Genesis 38:27-30."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-7e77517fd3fb35b3",
+      "factId": "genesis-009-7e77517fd3fb35b3",
+      "reference": "Genesis 42:17-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN42.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Joseph put them in custody for three days before giving further instructions. Joseph recognizes his brothers, who do not recognize him, and asks them to bring their youngest brother. (Genesis 42:6-16).",
+      "type": "multiple_choice",
+      "question": "How long did Joseph keep the brothers together in custody?",
+      "options": [
+        "Forty days",
+        "Three days",
+        "Seven days",
+        "Ten days"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-7e77517fd3fb35b3",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The added note repeats the test but does not explain the custody period. Add what Joseph instructed on the third day.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The added note repeats the test but does not explain the custody period. Add what Joseph instructed on the third day."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-175c1968484d4253",
+      "factId": "genesis-009-175c1968484d4253",
+      "reference": "Genesis 42:21-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN42.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joseph took Simeon after turning away to weep. Joseph has the brothers' money returned in their sacks along with provisions for the journey. (Genesis 42:25-28).",
+      "type": "multiple_choice",
+      "question": "Which brother did Joseph take from the group and bind?",
+      "options": [
+        "Simeon",
+        "Reuben",
+        "Judah",
+        "Levi"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-genesis-009-175c1968484d4253",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note about returned money concerns a later event. Add why Joseph was able to understand the brothers or cite Genesis 42:21-24.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note about returned money concerns a later event. Add why Joseph was able to understand the brothers or cite Genesis 42:21-24."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-1d33bffb0c362c13",
+      "factId": "genesis-009-1d33bffb0c362c13",
+      "reference": "Genesis 42:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN42.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The brothers did not know Joseph understood because an interpreter was between them. Joseph keeps Simeon while the others are allowed to carry grain home. (Genesis 42:17-24).",
+      "type": "multiple_choice",
+      "question": "Why did the brothers think Joseph could not understand them?",
+      "options": [
+        "They were speaking to Jacob",
+        "An interpreter was between them",
+        "They spoke only Egyptian",
+        "Joseph had left the room"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-1d33bffb0c362c13",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note about Simeon does not explain the interpreter. Add that Joseph understood their conversation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note about Simeon does not explain the interpreter. Add that Joseph understood their conversation."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-912d808bebdc3c8c",
+      "factId": "genesis-009-912d808bebdc3c8c",
+      "reference": "Genesis 43:8-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN43.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Judah offered himself as collateral to his father for Benjamin. Judah offers to bear the blame for Benjamin, and Jacob sends gifts and money. (Genesis 43:8-14).",
+      "type": "multiple_choice",
+      "question": "Which brother pledged to bear the blame if Benjamin did not return?",
+      "options": [
+        "Reuben",
+        "Simeon",
+        "Levi",
+        "Judah"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-genesis-009-912d808bebdc3c8c",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The note repeats Judah’s pledge and shifts to gifts. Add how Judah offered to bear blame if Benjamin did not return.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The note repeats Judah’s pledge and shifts to gifts. Add how Judah offered to bear blame if Benjamin did not return."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-ee8f3d97d6a64bb0",
+      "factId": "genesis-009-ee8f3d97d6a64bb0",
+      "reference": "Genesis 43:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN43.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jacob told them to take double money and bring back the money found in their sacks. Judah offers to bear the blame for Benjamin, and Jacob sends gifts and money. (Genesis 43:8-14).",
+      "type": "multiple_choice",
+      "question": "What did Jacob tell the brothers to take besides a gift of local produce?",
+      "options": [
+        "Seven ewe lambs",
+        "Double money and the returned money",
+        "Only the empty sacks",
+        "A letter from Pharaoh"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-ee8f3d97d6a64bb0",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The added note repeats the money instruction. Name the produce or explain Jacob’s concern about the returned money.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The added note repeats the money instruction. Name the produce or explain Jacob’s concern about the returned money."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-genesis-009-feb375d62ba6be15",
+      "factId": "genesis-009-feb375d62ba6be15",
+      "reference": "Genesis 26:19-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/GEN26.htm",
+      "book": "Genesis",
+      "testament": "old",
+      "category": "Patriarchs and origins",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The herdsmen of Gerar claimed the water, so Isaac called the well Esek. Isaac's harvest prospers, and he reopens wells that the Philistines had stopped. (Genesis 26:12-18).",
+      "type": "fill_blank",
+      "question": "Isaac named the disputed well ____.",
+      "options": [
+        "It was the first well in Egypt",
+        "Esek",
+        "He found no water there",
+        "He built an altar there"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-genesis-009-feb375d62ba6be15",
+      "reviewer": "independent-genesis-009-review",
+      "status": "rejected",
+      "reason": "The explanation identifies Esek correctly but the added citation Genesis 26:12-18 omits the dispute in 26:19-20. Cite the correct verses.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation identifies Esek correctly but the added citation Genesis 26:12-18 omits the dispute in 26:19-20. Cite the correct verses."
+  }
+]

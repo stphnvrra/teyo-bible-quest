@@ -14,7 +14,7 @@ import { useGameAudio } from '@/hooks/use-game-audio';
 
 type Item = { id: string; text: string };
 type Session = { kind?: string; matches?: Record<string, string>; level: number; totalXp: number; sessionId: string; session: { totalPairs: number }; leftItems: Item[]; rightItems: Item[] };
-type Match = { matched: boolean; xpEarned?: number; totalXp?: number };
+type Match = { matched: boolean; xpEarned?: number; totalXp?: number; explanation?: string; reference?: string };
 type Result = { nextLevel?: number; passed?: boolean; totalXp?: number; score: number; pairsMatched: number; totalPairs: number; xpEarned: number; completionBonus?: number; achievementXp?: number };
 
 async function request(url: string, method: string, body: unknown) {
@@ -42,6 +42,7 @@ function Matching() {
   const [error, setError] = useState('');
   const [miss, setMiss] = useState<string[]>([]);
   const [status, setStatus] = useState('');
+  const [feedback, setFeedback] = useState<{ explanation: string; reference?: string } | null>(null);
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [round, setRound] = useState(0);
@@ -57,7 +58,7 @@ function Matching() {
     queueMicrotask(() => {
       if (!active) return;
       setEarned(0); setLoading(true); setError(''); setStatus(''); setSession(null); setResult(null);
-      setLeft(null); setRight(null); setMatches({});
+      setLeft(null); setRight(null); setMatches({}); setFeedback(null);
     });
     // A round start is a mutation, so share it across development effect replays.
     const key = JSON.stringify([pairCount, topic, level, attemptId, round]);
@@ -73,7 +74,7 @@ function Matching() {
 
   async function attempt(leftId: string, rightId: string) {
     if (!session || lock.current) return;
-    lock.current = true; setBusy(true); setError(''); setMiss([]); setStatus('Checking pair…');
+    lock.current = true; setBusy(true); setError(''); setMiss([]); setFeedback(null); setStatus('Checking pair…');
     try {
       const data: Match = await request('/api/matching', 'PATCH', {
         sessionId: session.sessionId, leftId, rightId, timeSpentMs: 0,
@@ -81,6 +82,7 @@ function Matching() {
       if (typeof data.totalXp === 'number') setXp(data.totalXp);
       setReward(data.matched && data.xpEarned ? { id: leftId, amount: data.xpEarned } : null);
       if (data.matched) {
+        if (data.explanation) setFeedback({ explanation: data.explanation, reference: data.reference });
         setEarned(n => n + (data.xpEarned || 0));
         setMatches(prev => ({ ...prev, [leftId]: rightId }));
         setStatus(data.xpEarned ? `Matched! +${data.xpEarned} XP` : 'Matched!');
@@ -95,13 +97,13 @@ function Matching() {
 
   function chooseLeft(id: string) {
     if (lock.current || matches[id]) return;
-    setMiss([]); setStatus(''); audio.playClick();
+    setMiss([]); setStatus(''); setFeedback(null); audio.playClick();
     if (left === id) { setLeft(null); return; }
     setLeft(id); if (right) void attempt(id, right);
   }
   function chooseRight(id: string) {
     if (lock.current || Object.values(matches).includes(id)) return;
-    setMiss([]); setStatus(''); audio.playClick();
+    setMiss([]); setStatus(''); setFeedback(null); audio.playClick();
     if (right === id) { setRight(null); return; }
     setRight(id); if (left) void attempt(left, id);
   }
@@ -155,6 +157,7 @@ function Matching() {
           {miss.length > 0 && <XCircle className="inline" size={18} aria-hidden="true" />}
           {status || (left || right ? 'Selected · ' + (session.leftItems.find(item => item.id === left)?.text ?? session.rightItems.find(item => item.id === right)?.text) : 'Select one item from each column.')}
         </p>
+        {feedback && <div className={styles.matchFeedback}><p>{feedback.explanation}</p>{feedback.reference && <p><strong>{feedback.reference}</strong></p>}</div>}
         <div className={`${styles.matchGrid} mt-4`}>
           {[{ items: session.leftItems, side: 'left' }, { items: session.rightItems, side: 'right' }].map(({ items, side }) =>
             <div key={side} className={styles.matchColumn} role="group" aria-label={side === 'left' ? 'First list' : 'Second list'}>

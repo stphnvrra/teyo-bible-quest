@@ -1,0 +1,382 @@
+[
+  {
+    "id": "quiz-1chron-041-2e7aa9e2ee7ff791",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The account describes building from Millo around the city. (WEBP, 1 Chronicles 11:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-a16b4340b0ca27e3",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David contrasted peaceful help with betrayal in his greeting. (WEBP, 1 Chronicles 12:17).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-463cb642a1c16295",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Benjamin was related to Saul, and most had previously kept allegiance to his house. (WEBP, 1 Chronicles 12:29).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-b823278a1670c2cb",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Their brothers provided food, and nearby tribes brought provisions. (WEBP, 1 Chronicles 12:39-40).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-5f1b27683edfce26",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The earlier pair identifies Chenaniah; this asks why he was given responsibility.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-chronicles-016-a3083bfcb14f0848"
+    ]
+  },
+  {
+    "id": "quiz-1chron-041-499dbdc1eecdf884",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The account describes seven bulls and seven rams. (WEBP, 1 Chronicles 15:26).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-2bc61502aad5239d",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The prior pair asks what David said; this asks his physical response.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-chronicles-016-194131de9cd9583a"
+    ]
+  },
+  {
+    "id": "quiz-1chron-041-484df102e99ca519",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The prior pair asks the cities supplying bronze; this asks what Solomon made.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-chronicles-016-2ab9c61cb0d4688c"
+    ]
+  },
+  {
+    "id": "quiz-1chron-041-6902da20bb026d88",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Joab questioned the purpose, but the king\u2019s word prevailed. (WEBP, 1 Chronicles 21:2-4).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-3cb427b905210618",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David confessed that he had sinned greatly and acted foolishly. (WEBP, 1 Chronicles 21:8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-459074739a926b8f",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The LORD spoke to Gad, who brought the choices to David. (WEBP, 1 Chronicles 21:9-13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-bb39a6e8032feb00",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David appealed to the greatness of the LORD\u2019s mercies. (WEBP, 1 Chronicles 21:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-6db4174a4aecc89b",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Ornan was threshing wheat when he saw the angel. (WEBP, 1 Chronicles 21:20-22).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-a1ebb7b12b99aa5c",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David refused to offer a sacrifice that cost him nothing. (WEBP, 1 Chronicles 21:23-24).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-9cb6b14580c950e8",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Chronicles places Moses\u2019 tabernacle and the burnt-offering altar at Gibeon. (WEBP, 1 Chronicles 21:26-29).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-a44c317f621f75f7",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David gathered the foreigners and set masons to prepare dressed stones. (WEBP, 1 Chronicles 22:2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-e52bd13b7c86a121",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Chronicles credits the people of Sidon and Tyre with bringing cedar. (WEBP, 1 Chronicles 22:4).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-684bf0e3f6a018e9",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David wanted to prepare for the magnificent house Solomon would build. (WEBP, 1 Chronicles 22:5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-010d3defd4e3ec9a",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David describes Solomon as a man of peace and says Israel would have peace in his days. (WEBP, 1 Chronicles 22:9-10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-552d1b087b539ddf",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David linked prosperity with keeping the statutes and ordinances given to Israel. (WEBP, 1 Chronicles 22:12-13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-62f5d877a5ae56ce",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David called the leaders to help Solomon and build the sanctuary. (WEBP, 1 Chronicles 22:17-19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-ddc989811bc016b4",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David gathered the leaders of Israel with the priests and Levites. (WEBP, 1 Chronicles 23:1-2).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-a884563a4255e5fe",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The count assigns four thousand to praise with instruments. (WEBP, 1 Chronicles 23:4-5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-fa857fb13534ec9e",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Aaron\u2019s line was set apart for holy service, incense and blessing. (WEBP, 1 Chronicles 23:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-4a28767addf4c9fc",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The text names Rehabiah as Eliezer\u2019s son and describes his many descendants. (WEBP, 1 Chronicles 23:15-17).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-cc3fb1dead1a82f2",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The later count included Levites aged twenty and older. (WEBP, 1 Chronicles 23:24-27).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-c01623e0a75d2058",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David explained that the LORD had given rest and the tabernacle no longer needed to be carried. (WEBP, 1 Chronicles 23:25-26).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-78a6b7316042bf94",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The divisions of Eleazar and Ithamar were arranged by lot. (WEBP, 1 Chronicles 24:3-5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-a63b8d62be988c69",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Shemaiah son of Nethanel, a Levite scribe, wrote down the divisions. (WEBP, 1 Chronicles 24:6).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-bdcdd0d9a9c7b6d2",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The eighth lot fell to Abijah. (WEBP, 1 Chronicles 24:10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-a799003c50a5efe2",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The list ends with the twenty-fourth lot for Maaziah. (WEBP, 1 Chronicles 24:18-19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-d7ed54b6c9bf27b2",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The lots included both teachers and students, small and great. (WEBP, 1 Chronicles 25:7-8).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-7df9d712da2d5685",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The list of eight sons closes by saying God blessed him. (WEBP, 1 Chronicles 26:4-5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-083a37e53f4ae277",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Hosah made Shimri chief even though he was not the firstborn. (WEBP, 1 Chronicles 26:10).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-440e5de8ef2d5bf6",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The doorkeepers cast lots for every gate. (WEBP, 1 Chronicles 26:13).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-9150f98d292e6342",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The sons of Jehieli are named over the treasures of the LORD\u2019s house. (WEBP, 1 Chronicles 26:20-22).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-e1e7ef8304c3c490",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "They were appointed to the outward business as officers and judges. (WEBP, 1 Chronicles 26:29).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-3b0b3464cf4d8517",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Each division serving month by month numbered twenty-four thousand. (WEBP, 1 Chronicles 27:1).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-c5d8156b4d0a329f",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Benaiah son of Jehoiada led the third month\u2019s division. (WEBP, 1 Chronicles 27:5-6).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-30c459a9a8c17a14",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The explanation points to the promise of an increase like the stars. (WEBP, 1 Chronicles 27:23).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-dc7eca2878410d4f",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Ezri son of Chelub oversaw those who worked the fields. (WEBP, 1 Chronicles 27:25-26).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-406b3d5618611605",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Joash was over the oil cellars, while Zabdi oversaw the wine-cellar produce. (WEBP, 1 Chronicles 27:27-28).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-5a778e53b935d69c",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "Hushai is called the king\u2019s friend. (WEBP, 1 Chronicles 27:32-33).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-4bf56286d118b8a3",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David called for wholehearted, willing service and said God searches hearts. (WEBP, 1 Chronicles 28:9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-7f8a315704e2e37f",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David gave Solomon plans for the temple spaces, courts and treasuries. (WEBP, 1 Chronicles 28:11-12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-3cc4572852f60b3d",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The plans included weights for gold and silver vessels and lampstands. (WEBP, 1 Chronicles 28:14-16).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-e189dd7b96edcfbb",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David said the LORD had given him understanding in writing. (WEBP, 1 Chronicles 28:19).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-d363a6619120be57",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David distinguished the house for God from a palace for a person. (WEBP, 1 Chronicles 29:1-3).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-a6fcb0be7f5cfb31",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David offered from his personal treasure because of his affection for God\u2019s house. (WEBP, 1 Chronicles 29:3-5).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-fe6ac289d09704ff",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The people and David rejoiced because the offerings were willing. (WEBP, 1 Chronicles 29:6-9).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-9f8b78bb6d66bda3",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David attributes riches and honor to God, who rules over all. (WEBP, 1 Chronicles 29:11-12).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-05720cf781b7fe70",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "David says God tests the heart and delights in uprightness. (WEBP, 1 Chronicles 29:17-18).",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-1chron-041-9ada73412112ba96",
+    "reviewer": "independent-1-chronicles-041-review",
+    "status": "approved",
+    "reason": "The assembly anointed Solomon before the LORD, and he then sat on the throne. (WEBP, 1 Chronicles 29:22-23).",
+    "duplicateCheck": "distinct"
+  }
+]

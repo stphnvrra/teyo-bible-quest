@@ -1,0 +1,469 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-aeb02aea761257f2",
+      "factId": "lamentations-029-aeb02aea761257f2",
+      "reference": "Lamentations 2:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM02.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse contrasts the lost sanctuary with the noise the enemy makes in the LORD's house.",
+      "type": "true_false",
+      "question": "The lament says the Lord kept his altar and welcomed the enemy into the sanctuary.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-lamentations-029-aeb02aea761257f2",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The statement combines two different reversals and obscures who made noise in the house.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-lamentations-018-290b941813f1976b"
+      ]
+    },
+    "reason": "The statement combines two different reversals and obscures who made noise in the house."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-e8273adc768e3592",
+      "factId": "lamentations-029-e8273adc768e3592",
+      "reference": "Lamentations 2:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM02.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The question gives voice to the children's hunger amid the city's destruction.",
+      "type": "fill_blank",
+      "question": "As children swoon in the streets, they ask their mothers, “Where is grain and ____?”",
+      "options": [
+        "wine",
+        "oil",
+        "bread",
+        "water"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-e8273adc768e3592",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The short quotation blank tests a paired word without meaningful context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The short quotation blank tests a paired word without meaningful context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-b99cd26961be4fa5",
+      "factId": "lamentations-029-b99cd26961be4fa5",
+      "reference": "Lamentations 2:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM02.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The taunt claims they have swallowed the city up and finally seen the day they wanted.",
+      "type": "true_false",
+      "question": "The enemies say the day they had looked for has finally come.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-b99cd26961be4fa5",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The statement repeats the enemies’ words without testing a distinct idea.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The statement repeats the enemies’ words without testing a distinct idea."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-5cc375cfa9ff5e22",
+      "factId": "lamentations-029-5cc375cfa9ff5e22",
+      "reference": "Lamentations 3:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The opening describes walking in darkness and not in light.",
+      "type": "true_false",
+      "question": "The speaker says he was led to walk in light rather than darkness.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-lamentations-029-5cc375cfa9ff5e22",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "A simple reversal of light and darkness adds little to the existing darkness imagery.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "A simple reversal of light and darkness adds little to the existing darkness imagery."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-78492dfec7255a17",
+      "factId": "lamentations-029-78492dfec7255a17",
+      "reference": "Lamentations 3:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "This expression of despair precedes the renewed hope described when the speaker recalls the LORD's mercies.",
+      "type": "true_false",
+      "question": "The speaker says his strength has perished along with his expectation from the LORD.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-78492dfec7255a17",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The true/false statement directly repeats the verse with little explanatory task.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The true/false statement directly repeats the verse with little explanatory task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-4109ff52049402c3",
+      "factId": "lamentations-029-4109ff52049402c3",
+      "reference": "Lamentations 3:52",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The comparison introduces images of confinement in a dungeon and waters flowing over the speaker's head.",
+      "type": "true_false",
+      "question": "The speaker compares relentless pursuit by enemies without cause to the hunting of a bird.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-4109ff52049402c3",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The statement reproduces the bird comparison without requiring the learner to identify its meaning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The statement reproduces the bird comparison without requiring the learner to identify its meaning."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-43cbfb68ca4681d1",
+      "factId": "lamentations-029-43cbfb68ca4681d1",
+      "reference": "Lamentations 3:54",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The water image precedes the account of calling on the LORD from the lowest dungeon.",
+      "type": "fill_blank",
+      "question": "When waters flowed over his head, the speaker said, “I am ____. ”",
+      "options": [
+        "comforted",
+        "cut off",
+        "at rest",
+        "safe"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-lamentations-029-43cbfb68ca4681d1",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The isolated quotation blank offers little context for interpreting the water image.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The isolated quotation blank offers little context for interpreting the water image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-2416833a29b31b28",
+      "factId": "lamentations-029-2416833a29b31b28",
+      "reference": "Lamentations 3:58",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM03.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The verse recalls the Lord's intervention before the speaker asks him to judge the cause.",
+      "type": "true_false",
+      "question": "The speaker says the Lord pleaded the causes of his soul and redeemed his life.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-2416833a29b31b28",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The true/false statement repeats the verse without a distinct learning task.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The true/false statement repeats the verse without a distinct learning task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-4e127366739b35cd",
+      "factId": "lamentations-029-4e127366739b35cd",
+      "reference": "Lamentations 4:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM04.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The next line pictures young children asking for bread with no one breaking it for them.",
+      "type": "fill_blank",
+      "question": "The nursing child's tongue clings to the roof of his mouth for ____.",
+      "options": [
+        "cold",
+        "sleep",
+        "thirst",
+        "hunger"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-lamentations-029-4e127366739b35cd",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "Overlaps the existing children’s hunger item and tests only an isolated word.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-lamentations-018-54a7b033f09180fd"
+      ]
+    },
+    "reason": "Overlaps the existing children’s hunger item and tests only an isolated word."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-6d9c47ec183b6d92",
+      "factId": "lamentations-029-6d9c47ec183b6d92",
+      "reference": "Lamentations 4:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM04.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The call is followed by the report that the wanderers could no longer live there.",
+      "type": "true_false",
+      "question": "The poem reports people crying, “Unclean! Go away!” to those who then fled and wandered.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-6d9c47ec183b6d92",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The quotation-based true/false item adds little beyond the words already in the prompt.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The quotation-based true/false item adds little beyond the words already in the prompt."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-f7e9de4279b63a54",
+      "factId": "lamentations-029-f7e9de4279b63a54",
+      "reference": "Lamentations 5:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM05.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The image of family loss follows the statement that the inheritance and houses have passed to strangers.",
+      "type": "true_false",
+      "question": "The prayer describes the people as fatherless and their mothers as being like widows.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-f7e9de4279b63a54",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The true/false item restates the verse without asking the learner to interpret the image.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The true/false item restates the verse without asking the learner to interpret the image."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-723e3e70db02c0d5",
+      "factId": "lamentations-029-723e3e70db02c0d5",
+      "reference": "Lamentations 5:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM05.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image of the fallen crown is joined to a confession of sin.",
+      "type": "true_false",
+      "question": "After saying the crown has fallen from their head, the speakers admit that they have sinned.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-723e3e70db02c0d5",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The true/false item repeats the admission directly rather than testing its context.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The true/false item repeats the admission directly rather than testing its context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-86f19e4fda12ad6a",
+      "factId": "lamentations-029-86f19e4fda12ad6a",
+      "reference": "Lamentations 5:17-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM05.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The next line pictures foxes walking on the desolate mountain.",
+      "type": "multiple_choice",
+      "question": "What does the prayer name as desolate after describing faint hearts and dim eyes?",
+      "options": [
+        "The wilderness of Edom",
+        "The hills of Moab",
+        "Mount Zion",
+        "The land of Uz"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-lamentations-029-86f19e4fda12ad6a",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "Overlaps the existing question about the desolate mountain and foxes.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-lamentations-018-5dbf0b1113fd5f07"
+      ]
+    },
+    "reason": "Overlaps the existing question about the desolate mountain and foxes."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-047df57607a81941",
+      "factId": "lamentations-029-047df57607a81941",
+      "reference": "Lamentations 5:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM05.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The question about being forsaken is followed by the request to turn the people back to the LORD.",
+      "type": "true_false",
+      "question": "The prayer asks why the LORD has forgotten the people for so long.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-047df57607a81941",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The statement directly repeats the question in the prayer without a distinct task.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The statement directly repeats the question in the prayer without a distinct task."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-lamentations-029-358fcdb3de558aa2",
+      "factId": "lamentations-029-358fcdb3de558aa2",
+      "reference": "Lamentations 5:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/LAM05.htm",
+      "book": "Lamentations",
+      "testament": "old",
+      "category": "Lamentations",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The final line follows the appeal for renewed days and leaves the tension of the lament visible.",
+      "type": "true_false",
+      "question": "The closing line speaks of being utterly rejected and of the LORD's great anger.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-lamentations-029-358fcdb3de558aa2",
+      "reviewer": "coordinator-lamentations-029",
+      "status": "rejected",
+      "reason": "The true/false statement repeats the closing line without distinguishing it from the preceding appeal.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The true/false statement repeats the closing line without distinguishing it from the preceding appeal."
+  }
+]

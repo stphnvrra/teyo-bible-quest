@@ -1,0 +1,419 @@
+[
+  {
+    "item": {
+      "id": "pair-nt-letters-041-eb4ee12df585e42d",
+      "factId": "nt-letters-041-eb4ee12df585e42d",
+      "reference": "1 John 1:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1JN01.htm",
+      "book": "1 John",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "John distinguishes this claim from confessing sins and receiving forgiveness.",
+      "kind": "pair",
+      "left": "The consequence of claiming never to have sinned in John's warning",
+      "right": "Making God a liar"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-eb4ee12df585e42d",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The same claim of having no sin is already tested in 1 John 1:8\u201310; the consequence is another part of that warning.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-1jn-218d6911332d"
+      ]
+    },
+    "reason": "The same claim of having no sin is already tested in 1 John 1:8\u201310; the consequence is another part of that warning."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-3b128daa5f368961",
+      "factId": "nt-letters-041-3b128daa5f368961",
+      "reference": "1 John 5:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1JN05.htm",
+      "book": "1 John",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "John connects love for God's children with love for God and obedience.",
+      "kind": "pair",
+      "left": "How John says we know we love God's children",
+      "right": "By loving God and keeping his commands"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-3b128daa5f368961",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The legacy question asks exactly how we know we love God\u2019s children.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:verses.json:4ae5584a-1605-4050-9a3d-f1c572c1e92c"
+      ]
+    },
+    "reason": "The legacy question asks exactly how we know we love God\u2019s children."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-f67a1a0108ebf6ff",
+      "factId": "nt-letters-041-f67a1a0108ebf6ff",
+      "reference": "Colossians 2:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/COL02.htm",
+      "book": "Colossians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul connects knowing the mystery with hearts knit together in love.",
+      "kind": "pair",
+      "left": "The treasures Paul says are hidden in Christ",
+      "right": "Wisdom and knowledge"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-f67a1a0108ebf6ff",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The legacy question already identifies Christ as the location of the treasures of wisdom.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:be49af94-4b2b-4f51-b267-1cacc4432425"
+      ]
+    },
+    "reason": "The legacy question already identifies Christ as the location of the treasures of wisdom."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-3ffcdf843350be50",
+      "factId": "nt-letters-041-3ffcdf843350be50",
+      "reference": "2 Peter 1:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE01.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Peter denies that prophecy came by human will.",
+      "kind": "pair",
+      "left": "The source of scriptural prophecy in Peter's contrast",
+      "right": "People speaking from God as moved by the Holy Spirit"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-3ffcdf843350be50",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The legacy question already contrasts human will with the Spirit moving God\u2019s speakers.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:f4d266dc-e555-4235-abce-bf75d1359246"
+      ]
+    },
+    "reason": "The legacy question already contrasts human will with the Spirit moving God\u2019s speakers."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-e0e49c357725668b",
+      "factId": "nt-letters-041-e0e49c357725668b",
+      "reference": "2 Peter 3:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE03.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter says his reminders point to earlier prophetic words and the apostles' commandment.",
+      "kind": "pair",
+      "left": "The two groups whose words Peter urges readers to remember",
+      "right": "The holy prophets and the apostles"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-e0e49c357725668b",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The existing question already identifies the apostles in this verse; the paired answer repeats that relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-004-070a06652ec6"
+      ]
+    },
+    "reason": "The existing question already identifies the apostles in this verse; the paired answer repeats that relationship."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-2ff5f1baade00c40",
+      "factId": "nt-letters-041-2ff5f1baade00c40",
+      "reference": "James 1:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/JAS01.htm",
+      "book": "James",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "James includes both active care and personal conduct in his description of pure religion.",
+      "kind": "pair",
+      "left": "The personal conduct paired with care for widows and orphans",
+      "right": "Keeping oneself unstained by the world"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-2ff5f1baade00c40",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The legacy question already includes remaining unstained by the world in James\u2019s description of religion.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:7c2cb158-5490-4cca-a455-9db6bd266861"
+      ]
+    },
+    "reason": "The legacy question already includes remaining unstained by the world in James\u2019s description of religion."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-def75200427a1429",
+      "factId": "nt-letters-041-def75200427a1429",
+      "reference": "1 Peter 1:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE01.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter places this inheritance after his description of living hope through Christ's resurrection.",
+      "kind": "pair",
+      "left": "The qualities of the inheritance reserved in heaven",
+      "right": "Incorruptible, undefiled and unfading"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-def75200427a1429",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The existing question gives the same three qualities of the heavenly inheritance.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:cf335a22-6c51-42f0-bbe8-f7c1e2cf2217"
+      ]
+    },
+    "reason": "The existing question gives the same three qualities of the heavenly inheritance."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-b91752361811489b",
+      "factId": "nt-letters-041-b91752361811489b",
+      "reference": "1 Peter 2:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE02.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter contrasts those who stumble at the word with those who believe and receive honor.",
+      "kind": "pair",
+      "left": "The response to the word associated with stumbling over the stone",
+      "right": "Disobedience"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-b91752361811489b",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The answer merely restates the disobedience in the question and gives little independent learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer merely restates the disobedience in the question and gives little independent learning value."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-6c73a28f9c9a02f9",
+      "factId": "nt-letters-041-6c73a28f9c9a02f9",
+      "reference": "1 Peter 5:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/1PE05.htm",
+      "book": "1 Peter",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter urges elders to oversee the flock voluntarily and to be examples rather than domineer.",
+      "kind": "pair",
+      "left": "The motive contrasted with dishonest gain in shepherding",
+      "right": "Willing service"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-6c73a28f9c9a02f9",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The existing item already tests willing oversight rather than compulsion, the same contrast in this verse.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-1pe-d637af06420c"
+      ]
+    },
+    "reason": "The existing item already tests willing oversight rather than compulsion, the same contrast in this verse."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-14b98fe033e9f04d",
+      "factId": "nt-letters-041-14b98fe033e9f04d",
+      "reference": "1 Thessalonians 4:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH04.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul describes the Lord descending from heaven before the dead in Christ rise.",
+      "kind": "pair",
+      "left": "The sounds accompanying the Lord's descent in Paul's account",
+      "right": "A shout, an archangel's voice and God's trumpet"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-14b98fe033e9f04d",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The legacy question already asks for the sounds accompanying the Lord\u2019s coming.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:d85d9d8b-58ff-4aa8-b46f-139f81ffcf88"
+      ]
+    },
+    "reason": "The legacy question already asks for the sounds accompanying the Lord\u2019s coming."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-4cdeecbc3a3891fb",
+      "factId": "nt-letters-041-4cdeecbc3a3891fb",
+      "reference": "2 Thessalonians 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH02.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul mentions the falling away and the revealing of the lawless figure when addressing claims about the day.",
+      "kind": "pair",
+      "left": "The event Paul says must come before the day in his warning",
+      "right": "The falling away"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-4cdeecbc3a3891fb",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The existing question already asks what must happen before the day, including the rebellion.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:new-testament.json:0ba3d4da-f8fe-4605-97ac-9a41b7b9ead9"
+      ]
+    },
+    "reason": "The existing question already asks what must happen before the day, including the rebellion."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-99a5fd182e121f5d",
+      "factId": "nt-letters-041-99a5fd182e121f5d",
+      "reference": "2 Thessalonians 2:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH02.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul invokes these gifts in his prayer for the readers' encouragement.",
+      "kind": "pair",
+      "left": "The gifts Paul attributes to the Father through grace",
+      "right": "Eternal comfort and good hope"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-99a5fd182e121f5d",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The existing item already contrasts the Father\u2019s eternal comfort and hope with a different basis for them.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-7c4d9702aa58c3"
+      ]
+    },
+    "reason": "The existing item already contrasts the Father\u2019s eternal comfort and hope with a different basis for them."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-a24abf89d4d0da64",
+      "factId": "nt-letters-041-a24abf89d4d0da64",
+      "reference": "2 Thessalonians 3:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/2TH03.htm",
+      "book": "2 Thessalonians",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Paul distinguishes choosing to work from lacking the right to receive support.",
+      "kind": "pair",
+      "left": "The reason Paul gives for not using his right to support",
+      "right": "To offer the community an example to imitate"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-a24abf89d4d0da64",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The existing pair connects Paul\u2019s manual labor with the example he set for the community.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-2910f9695564d3"
+      ]
+    },
+    "reason": "The existing pair connects Paul\u2019s manual labor with the example he set for the community."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-75030a0f223b54db",
+      "factId": "nt-letters-041-75030a0f223b54db",
+      "reference": "1 John 3:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/1JN03.htm",
+      "book": "1 John",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John asks how God's love remains in someone who sees a brother's need and closes his heart.",
+      "kind": "pair",
+      "left": "The test of love in John's example of someone with worldly goods",
+      "right": "Whether he has compassion on a brother in need"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-75030a0f223b54db",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The existing pair\u2019s explanation already includes sharing with the needy in the same passage.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-letters-10bb6be552f523"
+      ]
+    },
+    "reason": "The existing pair\u2019s explanation already includes sharing with the needy in the same passage."
+  },
+  {
+    "item": {
+      "id": "pair-nt-letters-041-88413294b5ed21b8",
+      "factId": "nt-letters-041-88413294b5ed21b8",
+      "reference": "2 Peter 1:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2PE01.htm",
+      "book": "2 Peter",
+      "testament": "new",
+      "category": "Christian teaching",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter recalls the heavenly declaration in his account of Christ receiving honor and glory from God the Father.",
+      "kind": "pair",
+      "left": "The honor Christ received when the voice came from the Majestic Glory",
+      "right": "The Father called him his beloved Son"
+    },
+    "review": {
+      "id": "pair-nt-letters-041-88413294b5ed21b8",
+      "reviewer": "independent-nt-letters-pairs-041-review",
+      "status": "rejected",
+      "reason": "The existing transfiguration pair\u2019s explanation identifies Jesus as the beloved Son in the same heavenly declaration.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-nt-mark-9-2-8-7f084c5b39"
+      ]
+    },
+    "reason": "The existing transfiguration pair\u2019s explanation identifies Jesus as the beloved Son in the same heavenly declaration."
+  }
+]

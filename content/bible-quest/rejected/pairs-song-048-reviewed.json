@@ -1,0 +1,83 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-song-048-c05d0c06363cb94e",
+      "factId": "song-048-c05d0c06363cb94e",
+      "reference": "Song of Solomon 1:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG01.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetic imagery",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The lover praises the beloved’s eyes by comparing them to doves.",
+      "left": "The comparison for the beloved’s eyes in the first chapter",
+      "right": "Doves"
+    },
+    "review": {
+      "id": "pair-song-048-c05d0c06363cb94e",
+      "reviewer": "independent-song-048-review",
+      "status": "rejected",
+      "reason": "Repeats the beloved’s eyes compared with doves, retained in the more specific 5:12 pair.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-song-048-1173fa91066a407f"
+      ]
+    },
+    "reason": "Repeats the beloved’s eyes compared with doves, retained in the more specific 5:12 pair."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-song-048-4095a3bb8e7d02bc",
+      "factId": "song-048-4095a3bb8e7d02bc",
+      "reference": "Song of Solomon 6:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG06.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetic imagery",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The figure is described as beautiful as the moon and clear as the sun.",
+      "left": "The two lights used alongside the morning in the description",
+      "right": "The moon and the sun"
+    },
+    "review": {
+      "id": "pair-song-048-4095a3bb8e7d02bc",
+      "reviewer": "independent-song-048-review",
+      "status": "rejected",
+      "reason": "Repeats the 6:10 comparison with the moon already tested in quiz-wisdom-song-6e713cb149dbc4.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-wisdom-song-6e713cb149dbc4"
+      ]
+    },
+    "reason": "Repeats the 6:10 comparison with the moon already tested in quiz-wisdom-song-6e713cb149dbc4."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-song-048-349efb8589071698",
+      "factId": "song-048-349efb8589071698",
+      "reference": "Song of Solomon 8:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/SNG08.htm",
+      "book": "Song of Solomon",
+      "testament": "old",
+      "category": "Poetic imagery",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The speaker distinguishes the thousand for Solomon from two hundred for those tending the fruit.",
+      "left": "The payment mentioned for those tending the vineyard’s fruit",
+      "right": "Two hundred for the keepers"
+    },
+    "review": {
+      "id": "pair-song-048-349efb8589071698",
+      "reviewer": "independent-song-048-review",
+      "status": "rejected",
+      "reason": "8:12 allots two hundred to those tending the fruit without explicitly calling it payment.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "8:12 allots two hundred to those tending the fruit without explicitly calling it payment."
+  }
+]

@@ -1,0 +1,477 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-908bcadc359d4bc1",
+      "factId": "samuel-036-908bcadc359d4bc1",
+      "reference": "2 Samuel 5:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA05.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David recognized that the LORD had established his kingdom for the sake of his people Israel.",
+      "type": "multiple_choice",
+      "question": "For whose sake did David understand his kingdom had been exalted?",
+      "options": [
+        "For the sake of Hiram",
+        "For the sake of Israel",
+        "For the sake of the Philistines",
+        "For the sake of the Jebusites"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-036-908bcadc359d4bc1",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The parallel pairing already asks why David understood his kingdom had been exalted.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-c07159d7e3f4eca8"
+      ]
+    },
+    "reason": "The parallel pairing already asks why David understood his kingdom had been exalted."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-67e33314df5fe8c0",
+      "factId": "samuel-036-67e33314df5fe8c0",
+      "reference": "2 Samuel 5:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA05.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David described the LORD breaking through his enemies like a breach of waters.",
+      "type": "multiple_choice",
+      "question": "What image did David use in naming Baal Perazim?",
+      "options": [
+        "A breach of waters",
+        "A cloud on a mountain",
+        "A field of grain",
+        "A lamp in the night"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-036-67e33314df5fe8c0",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The parallel pairing already asks about the waters image at Baal Perazim.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-7dcb1128b0946d9e"
+      ]
+    },
+    "reason": "The parallel pairing already asks about the waters image at Baal Perazim."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-2a5f7085de55828c",
+      "factId": "samuel-036-2a5f7085de55828c",
+      "reference": "2 Samuel 5:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA05.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says the Philistines left their images there, and David's men took them away.",
+      "type": "multiple_choice",
+      "question": "What did David and his men take away after the Philistines left them behind?",
+      "options": [
+        "Their household records",
+        "Their harvest baskets",
+        "Their camp standards",
+        "Their images"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-036-2a5f7085de55828c",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The explanation only restates that David’s men took the images, without explaining the context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only restates that David’s men took the images, without explaining the context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-6c178dd716c54c7b",
+      "factId": "samuel-036-6c178dd716c54c7b",
+      "reference": "2 Samuel 7:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA07.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David went in and sat before the LORD, asking who he and his house were to have been brought so far.",
+      "type": "multiple_choice",
+      "question": "What did David do before speaking his prayer after Nathan's message?",
+      "options": [
+        "Gathered the elders at Hebron",
+        "Sent for Hiram's craftsmen",
+        "Went in and sat before the LORD",
+        "Returned to the field"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-036-6c178dd716c54c7b",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The parallel account already tests David’s initial response to Nathan; this repeats the same event.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-194131de9cd9583a"
+      ]
+    },
+    "reason": "The parallel account already tests David’s initial response to Nathan; this repeats the same event."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-e6e371b312273db3",
+      "factId": "samuel-036-e6e371b312273db3",
+      "reference": "2 Samuel 7:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA07.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David praises God for redeeming Israel out of Egypt as his people.",
+      "type": "multiple_choice",
+      "question": "From where did David say God had redeemed Israel?",
+      "options": [
+        "Moab",
+        "Egypt",
+        "Tyre",
+        "Zobah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-036-e6e371b312273db3",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The question asks only for the familiar location of the exodus, and the explanation repeats it without context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question asks only for the familiar location of the exodus, and the explanation repeats it without context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-0a8ec46f1adba2aa",
+      "factId": "samuel-036-0a8ec46f1adba2aa",
+      "reference": "2 Samuel 8:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA08.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The summary says David executed justice and righteousness for all his people.",
+      "type": "multiple_choice",
+      "question": "How does the account describe David's rule over his people?",
+      "options": [
+        "Justice and righteousness",
+        "Trade and tribute",
+        "Prayer and fasting",
+        "Harvest and sowing"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-036-0a8ec46f1adba2aa",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The parallel pairing already asks about the character of David’s rule.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-5a1dd91b686e13a0"
+      ]
+    },
+    "reason": "The parallel pairing already asks about the character of David’s rule."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-558da0c4450a5c8f",
+      "factId": "samuel-036-558da0c4450a5c8f",
+      "reference": "2 Samuel 8:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA08.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list of officials identifies Jehoshaphat son of Ahilud as recorder.",
+      "type": "multiple_choice",
+      "question": "Who served as recorder during David's reign?",
+      "options": [
+        "Seraiah",
+        "Zadok",
+        "Joram",
+        "Jehoshaphat son of Ahilud"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-036-558da0c4450a5c8f",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The existing pairing already associates Jehoshaphat son of Ahilud with the recorder’s office in the parallel royal administration.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-kings-014-5387445b71e0c1d5"
+      ]
+    },
+    "reason": "The existing pairing already associates Jehoshaphat son of Ahilud with the recorder’s office in the parallel royal administration."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-86fa86487b54807f",
+      "factId": "samuel-036-86fa86487b54807f",
+      "reference": "2 Samuel 8:17",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA08.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Seraiah is named as scribe in the list of David's officials.",
+      "type": "multiple_choice",
+      "question": "Who is named as David's scribe?",
+      "options": [
+        "Jehoshaphat",
+        "Zadok",
+        "Seraiah",
+        "Toi"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-036-86fa86487b54807f",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The parallel pairing already asks for David’s scribe, using the Chronicles name Shavsha.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-fc2752df2078af91"
+      ]
+    },
+    "reason": "The parallel pairing already asks for David’s scribe, using the Chronicles name Shavsha."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-e1538c9643905153",
+      "factId": "samuel-036-e1538c9643905153",
+      "reference": "2 Samuel 9:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA09.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account of Ziba's work for Mephibosheth notes his fifteen sons and twenty servants.",
+      "type": "multiple_choice",
+      "question": "How many sons and servants did Ziba have?",
+      "options": [
+        "Twenty sons and fifteen servants",
+        "Fifteen sons and twenty servants",
+        "Twelve sons and ten servants",
+        "Ten sons and twelve servants"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-036-e1538c9643905153",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The explanation only repeats the two numbers, without connecting Ziba’s household to its assignment.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only repeats the two numbers, without connecting Ziba’s household to its assignment."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-1ccf7a9825d3f34e",
+      "factId": "samuel-036-1ccf7a9825d3f34e",
+      "reference": "2 Samuel 10:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA10.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David says he will show kindness to Hanun as Hanun's father had shown kindness to him.",
+      "type": "multiple_choice",
+      "question": "Why did David want to show kindness to Hanun?",
+      "options": [
+        "Hanun's father had shown kindness to David",
+        "Hanun had built David's house",
+        "Hanun had brought the ark to Jerusalem",
+        "Hanun had served as David's scribe"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-036-1ccf7a9825d3f34e",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The parallel account already asks why David sent comforters to Hanun.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-ec2ad965ec218f83"
+      ]
+    },
+    "reason": "The parallel account already asks why David sent comforters to Hanun."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-14def4d0d021ce7b",
+      "factId": "samuel-036-14def4d0d021ce7b",
+      "reference": "2 Samuel 10:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA10.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The princes questioned the messengers' intentions and suggested they had come to search and spy out the city.",
+      "type": "multiple_choice",
+      "question": "What did the Ammonite princes suspect David's messengers were doing?",
+      "options": [
+        "Delivering cedar for a house",
+        "Collecting a marriage gift",
+        "Seeking a place for worship",
+        "Spying out the city"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-036-14def4d0d021ce7b",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The parallel account already asks what the Ammonite princes suspected.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-b3f1e99ed01b9962"
+      ]
+    },
+    "reason": "The parallel account already asks what the Ammonite princes suspected."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-d7f607028c57cd43",
+      "factId": "samuel-036-d7f607028c57cd43",
+      "reference": "2 Samuel 10:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA10.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David told the servants to wait at Jericho until their beards had grown, then return.",
+      "type": "multiple_choice",
+      "question": "Where did David tell his embarrassed servants to wait until their beards grew?",
+      "options": [
+        "Hebron",
+        "Jerusalem",
+        "Jericho",
+        "Bethlehem"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-036-d7f607028c57cd43",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The parallel account already asks where David told the envoys to wait.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-a6d4b1893d3d6f72"
+      ]
+    },
+    "reason": "The parallel account already asks where David told the envoys to wait."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-5513fc456f26503f",
+      "factId": "samuel-036-5513fc456f26503f",
+      "reference": "2 Samuel 11:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA11.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David asked how Joab and the people were doing and how the war was progressing.",
+      "type": "multiple_choice",
+      "question": "What did David ask Uriah about when he arrived?",
+      "options": [
+        "Joab, the people and the progress of the war",
+        "Nathan, the priests and the temple",
+        "Hiram, the craftsmen and the cedar",
+        "Ziba, the servants and the harvest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-036-5513fc456f26503f",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the three subjects in the question without adding context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the three subjects in the question without adding context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-036-56657a37acaca26b",
+      "factId": "samuel-036-56657a37acaca26b",
+      "reference": "2 Samuel 11:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA11.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David told Uriah to remain another day and said he would send him away the next day.",
+      "type": "multiple_choice",
+      "question": "What did David tell Uriah to do before departing?",
+      "options": [
+        "Go to Hebron immediately",
+        "Send for his family",
+        "Stay that day also",
+        "Return to Joab that night"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-036-56657a37acaca26b",
+      "reviewer": "independent-samuel-036-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the short instruction without conveying its significance to the narrative.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the short instruction without conveying its significance to the narrative."
+  }
+]

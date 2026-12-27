@@ -1,0 +1,168 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-numbers-017-911d317a9798fa1b",
+      "factId": "numbers-017-911d317a9798fa1b",
+      "reference": "Numbers 8:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM08.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The lamp stand was beaten work of gold, made according to the pattern shown to Moses.",
+      "type": "multiple_choice",
+      "question": "What material does Numbers name for the worked lamp stand?",
+      "options": [
+        "Bronze",
+        "Gold",
+        "Silver",
+        "Acacia wood"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-numbers-017-911d317a9798fa1b",
+      "reviewer": "independent-numbers-017-review",
+      "status": "rejected",
+      "reason": "The worked gold lampstand repeats the material and workmanship of the Exodus 25:31-36 lampstand pair.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-443701e1f885"
+      ]
+    },
+    "reason": "The worked gold lampstand repeats the material and workmanship of the Exodus 25:31-36 lampstand pair."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-numbers-017-8067a08e6a3ab23a",
+      "factId": "numbers-017-8067a08e6a3ab23a",
+      "reference": "Numbers 12:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM12.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "They asked whether the LORD had also spoken through them.",
+      "type": "multiple_choice",
+      "question": "What did Miriam and Aaron question about the LORD's speaking?",
+      "options": [
+        "Whether Moses had seen the cloud",
+        "Whether Aaron had served at the Tent",
+        "Whether Israel had left Egypt",
+        "Whether the LORD had spoken only through Moses"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-numbers-017-8067a08e6a3ab23a",
+      "reviewer": "independent-numbers-017-review",
+      "status": "rejected",
+      "reason": "Numbers 12:1 describes the complaint about Moses’ Cushite wife. The question about whether the LORD spoke only through Moses occurs in verse 2, outside the cited reference.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Numbers 12:1 describes the complaint about Moses’ Cushite wife. The question about whether the LORD spoke only through Moses occurs in verse 2, outside the cited reference."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-numbers-017-7f30a78331aeb3f4",
+      "factId": "numbers-017-7f30a78331aeb3f4",
+      "reference": "Numbers 17:8-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM17.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After the people saw the rods, each man took his rod.",
+      "type": "multiple_choice",
+      "question": "What did Moses do with the rods after showing them to the Israelites?",
+      "options": [
+        "Each man took his own rod",
+        "He sent all the rods to Egypt",
+        "He burned every rod",
+        "He gave them all to Aaron"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-numbers-017-7f30a78331aeb3f4",
+      "reviewer": "independent-numbers-017-review",
+      "status": "rejected",
+      "reason": "Numbers 17:8-9 says Moses brought out the rods and each man took his own. The question asks what Moses did after showing them, but the answer describes what the men did.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Numbers 17:8-9 says Moses brought out the rods and each man took his own. The question asks what Moses did after showing them, but the answer describes what the men did."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-numbers-017-b396888a5b116e54",
+      "factId": "numbers-017-b396888a5b116e54",
+      "reference": "Numbers 18:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM18.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage sets the price at five sanctuary shekels, each of twenty gerahs.",
+      "type": "multiple_choice",
+      "question": "How much was the stated redemption price for a firstborn person from a month old?",
+      "options": [
+        "Two shekels of the sanctuary",
+        "Ten shekels of the sanctuary",
+        "Five shekels of the sanctuary",
+        "Twenty shekels of the sanctuary"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-numbers-017-b396888a5b116e54",
+      "reviewer": "independent-numbers-017-review",
+      "status": "rejected",
+      "reason": "Numbers 18:16 gives the five-shekel price for those to be redeemed; the identification of the firstborn appears in verse 15, outside the cited reference.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Numbers 18:16 gives the five-shekel price for those to be redeemed; the identification of the firstborn appears in verse 15, outside the cited reference."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-numbers-017-1ed7c4593b7e33c7",
+      "factId": "numbers-017-1ed7c4593b7e33c7",
+      "reference": "Numbers 33:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM33.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The itinerary records twelve springs of water and seventy palm trees at Elim.",
+      "type": "multiple_choice",
+      "question": "What natural features are named at Elim?",
+      "options": [
+        "Seven springs and twelve palms",
+        "Three springs and forty palms",
+        "Seventy springs and twelve palms",
+        "Twelve springs and seventy palms"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-numbers-017-1ed7c4593b7e33c7",
+      "reviewer": "independent-numbers-017-review",
+      "status": "rejected",
+      "reason": "The twelve springs and seventy palms at Elim repeat the Exodus 15:27 pair exactly.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-exodus-015-b76f8f88df68cc77"
+      ]
+    },
+    "reason": "The twelve springs and seventy palms at Elim repeat the Exodus 15:27 pair exactly."
+  }
+]

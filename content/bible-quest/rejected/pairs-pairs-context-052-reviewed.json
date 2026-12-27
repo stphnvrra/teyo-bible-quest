@@ -1,0 +1,27 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-context-052-2fec967321747441",
+      "factId": "context-052-2fec967321747441",
+      "reference": "2 Samuel 20:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA20.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "Biblical narratives",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David urged pursuit because he feared Sheba would gain refuge in fortified cities.",
+      "left": "David's concern about Sheba's escape",
+      "right": "Sheba might reach fortified cities and disappear from view"
+    },
+    "review": {
+      "id": "pair-context-052-2fec967321747441",
+      "reviewer": "coordinator-context-052",
+      "status": "rejected",
+      "reason": "The answer adds an imprecise inference about disappearing from view.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer adds an imprecise inference about disappearing from view."
+  }
+]

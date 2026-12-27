@@ -1,0 +1,1883 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-cbedd6048f2d5ee6",
+      "factId": "1chron-041-cbedd6048f2d5ee6",
+      "reference": "1 Chronicles 11:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH11.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The elders came to David at Hebron, where they anointed him king.",
+      "type": "multiple_choice",
+      "question": "At which city did Israel\u2019s elders make a covenant with David?",
+      "options": [
+        "Gibeon",
+        "Hebron",
+        "Jerusalem",
+        "Ziklag"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-cbedd6048f2d5ee6",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel account already tests the covenant at Hebron.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-samuel-030-3994d3f9b6887dee"
+      ]
+    },
+    "reason": "The parallel account already tests the covenant at Hebron."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-cfb65f37063d0be0",
+      "factId": "1chron-041-cfb65f37063d0be0",
+      "reference": "1 Chronicles 11:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH11.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The account identifies Jerusalem as Jebus when David and Israel went there.",
+      "type": "multiple_choice",
+      "question": "What earlier name does Chronicles give Jerusalem?",
+      "options": [
+        "Hebron",
+        "Jebus",
+        "Ramah",
+        "Mizpah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-cfb65f37063d0be0",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The earlier name Jebus is already paired with Jerusalem.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-613af751a0b61608"
+      ]
+    },
+    "reason": "The earlier name Jebus is already paired with Jerusalem."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-fedb859d4e887562",
+      "factId": "1chron-041-fedb859d4e887562",
+      "reference": "1 Chronicles 11:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH11.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Chronicles connects the name with David\u2019s residence in the stronghold.",
+      "type": "multiple_choice",
+      "question": "Why was the stronghold called the city of David?",
+      "options": [
+        "David was born there",
+        "David held court there as a child",
+        "David lived there",
+        "David built the first altar there"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-fedb859d4e887562",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The name City of David is already tested in the parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-74402b2ffba2dc"
+      ]
+    },
+    "reason": "The name City of David is already tested in the parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-f1987d1066ece76d",
+      "factId": "1chron-041-f1987d1066ece76d",
+      "reference": "1 Chronicles 11:17-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH11.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "David regarded the men\u2019s risk as too great to drink the water and poured it out to the LORD.",
+      "type": "multiple_choice",
+      "question": "What did David do with the water brought from Bethlehem?",
+      "options": [
+        "Drank it at once",
+        "Sent it to the elders",
+        "Kept it in the tent",
+        "Poured it out to the LORD"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-f1987d1066ece76d",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel account already asks what David did with the water.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-033-64175c3c4d5ba0fe"
+      ]
+    },
+    "reason": "The parallel account already asks what David did with the water."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-3b67d8afda419062",
+      "factId": "1chron-041-3b67d8afda419062",
+      "reference": "1 Chronicles 12:16-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH12.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Amasai, chief of the thirty, declared their loyalty to David.",
+      "type": "multiple_choice",
+      "question": "Who spoke for the men who came to David at the stronghold?",
+      "options": [
+        "Zebedee",
+        "Amasai",
+        "Joash",
+        "Ezer"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-3b67d8afda419062",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Amasai is already paired with the greeting.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-d892db179205e674"
+      ]
+    },
+    "reason": "Amasai is already paired with the greeting."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-d9a6bc6701ba7896",
+      "factId": "1chron-041-d9a6bc6701ba7896",
+      "reference": "1 Chronicles 12:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH12.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The leaders feared David would defect to Saul during the conflict.",
+      "type": "multiple_choice",
+      "question": "Why did the Philistine leaders send David away?",
+      "options": [
+        "They lacked provisions",
+        "They wanted him to visit Hebron",
+        "They had promised him land",
+        "They feared he might return to Saul"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-d9a6bc6701ba7896",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The reason the Philistine leaders sent David away is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-457d8670e430ec9b"
+      ]
+    },
+    "reason": "The reason the Philistine leaders sent David away is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-4f5afada838aae4a",
+      "factId": "1chron-041-4f5afada838aae4a",
+      "reference": "1 Chronicles 12:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH12.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Chronicles emphasizes the daily arrival of helpers.",
+      "type": "multiple_choice",
+      "question": "How did the gathering around David grow?",
+      "options": [
+        "David sent the helpers away",
+        "Men came to help day by day",
+        "Only one tribe came once a year",
+        "The men all arrived from Egypt"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-4f5afada838aae4a",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The daily arrival of helpers is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-65507f76e0781fde"
+      ]
+    },
+    "reason": "The daily arrival of helpers is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-56bc58584786ae0a",
+      "factId": "1chron-041-56bc58584786ae0a",
+      "reference": "1 Chronicles 12:38-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH12.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "They stayed three days, with provisions supplied by their relatives.",
+      "type": "multiple_choice",
+      "question": "How long did those who came to make David king stay with him?",
+      "options": [
+        "One month",
+        "Forty days",
+        "Three days",
+        "Seven days"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-56bc58584786ae0a",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The three-day stay is already tested.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-58e92bf36951c733"
+      ]
+    },
+    "reason": "The three-day stay is already tested."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-025a8bc2041e60de",
+      "factId": "1chron-041-025a8bc2041e60de",
+      "reference": "1 Chronicles 13:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH13.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "David called the place Perez Uzza after the LORD broke out against Uzza.",
+      "type": "multiple_choice",
+      "question": "What name did David give the place associated with Uzza\u2019s death?",
+      "options": [
+        "Mount Gilboa",
+        "Jebus",
+        "Perez Uzza",
+        "Baal Perazim"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-025a8bc2041e60de",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel account already identifies Perez Uzzah.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-d711f035c0a1cb"
+      ]
+    },
+    "reason": "The parallel account already identifies Perez Uzzah."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-18a021ec5fd749c2",
+      "factId": "1chron-041-18a021ec5fd749c2",
+      "reference": "1 Chronicles 13:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH13.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Chronicles says the LORD blessed Obed-Edom\u2019s household during the ark\u2019s stay.",
+      "type": "multiple_choice",
+      "question": "What happened during the ark\u2019s three months with Obed-Edom?",
+      "options": [
+        "His household was blessed",
+        "Solomon became king",
+        "The temple was dedicated",
+        "The people moved to Gibeon"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-18a021ec5fd749c2",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The blessing of Obed-Edom\u2019s house is already the answer in the parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-860d99a872be94f1"
+      ]
+    },
+    "reason": "The blessing of Obed-Edom\u2019s house is already the answer in the parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-e6e2ca6259a132a8",
+      "factId": "1chron-041-e6e2ca6259a132a8",
+      "reference": "1 Chronicles 14:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH14.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Hiram of Tyre sent cedar and skilled builders.",
+      "type": "multiple_choice",
+      "question": "What did Hiram send to help build David\u2019s house?",
+      "options": [
+        "A tent and priests",
+        "Olive trees and shepherds",
+        "Cedar, masons and carpenters",
+        "Gold vessels and singers"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-e6e2ca6259a132a8",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel account already pairs Hiram with the cedar and craftsmen he sent.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-ff56184a9037"
+      ]
+    },
+    "reason": "The parallel account already pairs Hiram with the cedar and craftsmen he sent."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-b4bbae60481dc0d2",
+      "factId": "1chron-041-b4bbae60481dc0d2",
+      "reference": "1 Chronicles 14:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH14.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "David compared God\u2019s action to waters breaking out.",
+      "type": "multiple_choice",
+      "question": "What image explains the name Baal Perazim in David\u2019s account?",
+      "options": [
+        "Waters breaking out",
+        "A tree taking root",
+        "A lamp burning all night",
+        "A flock crossing a field"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-b4bbae60481dc0d2",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The water-breaking-out comparison is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-7dcb1128b0946d9e"
+      ]
+    },
+    "reason": "The water-breaking-out comparison is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-8d94f805def2811f",
+      "factId": "1chron-041-8d94f805def2811f",
+      "reference": "1 Chronicles 14:14-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH14.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "God told David to act when he heard marching in the treetops.",
+      "type": "multiple_choice",
+      "question": "What signal did David receive on his second inquiry about the Philistines?",
+      "options": [
+        "A cloud over the ark",
+        "A trumpet at the temple",
+        "A messenger from Hiram",
+        "A sound of marching in the mulberry trees"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-8d94f805def2811f",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The item focuses on a battlefield signal for action; omit tactical material.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The item focuses on a battlefield signal for action; omit tactical material."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-89e1991e9c7e0ae0",
+      "factId": "1chron-041-89e1991e9c7e0ae0",
+      "reference": "1 Chronicles 15:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH15.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "David prepared a place and pitched a tent for the ark.",
+      "type": "multiple_choice",
+      "question": "What did David prepare in his city for the ark?",
+      "options": [
+        "A stone temple and court",
+        "A palace and vineyard",
+        "A new city gate",
+        "A place and a tent"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-89e1991e9c7e0ae0",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The ark\u2019s tent in David\u2019s city is already tested in the parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-5a059d865aa6db29"
+      ]
+    },
+    "reason": "The ark\u2019s tent in David\u2019s city is already tested in the parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-cb2957c472332d62",
+      "factId": "1chron-041-cb2957c472332d62",
+      "reference": "1 Chronicles 15:13-15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH15.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The Levites bore the ark on their shoulders with its poles, following Moses\u2019 command.",
+      "type": "multiple_choice",
+      "question": "How did the Levites carry the ark on the later journey?",
+      "options": [
+        "By hand without poles",
+        "On their shoulders with poles",
+        "On a cart drawn by oxen",
+        "In a wagon pulled by horses"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-cb2957c472332d62",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The corrected shoulder-and-poles transport is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-9c92cab0fe8748"
+      ]
+    },
+    "reason": "The corrected shoulder-and-poles transport is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-07d4f1d7910758b4",
+      "factId": "1chron-041-07d4f1d7910758b4",
+      "reference": "1 Chronicles 15:19-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH15.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The three singers were given bronze cymbals to sound aloud.",
+      "type": "multiple_choice",
+      "question": "Which instruments were assigned to Heman, Asaph and Ethan?",
+      "options": [
+        "Tambourines",
+        "Bronze cymbals",
+        "Silver trumpets",
+        "Harps only"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-07d4f1d7910758b4",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The bronze cymbals for Heman, Asaph and Ethan are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-5aae8316f318b7b0"
+      ]
+    },
+    "reason": "The bronze cymbals for Heman, Asaph and Ethan are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-290f6561d7af49bc",
+      "factId": "1chron-041-290f6561d7af49bc",
+      "reference": "1 Chronicles 15:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH15.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David wore an ephod of linen alongside the description of his fine linen robe.",
+      "type": "multiple_choice",
+      "question": "What additional garment does the account mention David wearing?",
+      "options": [
+        "A purple mantle",
+        "A golden breastplate",
+        "A woolen cloak",
+        "A linen ephod"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-290f6561d7af49bc",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "David\u2019s linen ephod is already tested in the parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-c2a92784335d"
+      ]
+    },
+    "reason": "David\u2019s linen ephod is already tested in the parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-f23d8c48ed6a638b",
+      "factId": "1chron-041-f23d8c48ed6a638b",
+      "reference": "1 Chronicles 16:2-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH16.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Each Israelite received bread, a portion of meat and a cake of raisins.",
+      "type": "multiple_choice",
+      "question": "What food did David distribute after blessing the people?",
+      "options": [
+        "Manna, quail and olives",
+        "Barley cakes and dates only",
+        "Bread, meat and raisin cakes",
+        "Figs, fish and honey"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-f23d8c48ed6a638b",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The food distributed at the celebration is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-997533f827f5c13b"
+      ]
+    },
+    "reason": "The food distributed at the celebration is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-a8c99cb0de025a67",
+      "factId": "1chron-041-a8c99cb0de025a67",
+      "reference": "1 Chronicles 16:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH16.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The appointed Levites were to commemorate, thank and praise the LORD.",
+      "type": "multiple_choice",
+      "question": "What service did David appoint Levites to perform before the ark?",
+      "options": [
+        "Remembering, thanking and praising the LORD",
+        "Collecting tribute",
+        "Teaching carpentry",
+        "Counting the tribes"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-a8c99cb0de025a67",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The Levites\u2019 remembering, thanking and praising are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-5f1ba6aa1df6a1dc"
+      ]
+    },
+    "reason": "The Levites\u2019 remembering, thanking and praising are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-70fad5f7123ea843",
+      "factId": "1chron-041-70fad5f7123ea843",
+      "reference": "1 Chronicles 16:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH16.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David entrusted the thanksgiving to Asaph and his brothers.",
+      "type": "multiple_choice",
+      "question": "Through whom did David first appoint thanksgiving that day?",
+      "options": [
+        "Asaph and his brothers",
+        "Nathan and his sons",
+        "Zadok and Hiram",
+        "Joab and Abishai"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-70fad5f7123ea843",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Asaph and his brothers are already paired with thanksgiving.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-024c1f5d3f4389b5"
+      ]
+    },
+    "reason": "Asaph and his brothers are already paired with thanksgiving."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-8d3f49d7e3080424",
+      "factId": "1chron-041-8d3f49d7e3080424",
+      "reference": "1 Chronicles 16:15-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH16.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song recalls the covenant and the promise of Canaan.",
+      "type": "multiple_choice",
+      "question": "Which land is named as the inheritance in the song\u2019s covenant reminder?",
+      "options": [
+        "Moab",
+        "Edom",
+        "Egypt",
+        "Canaan"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-8d3f49d7e3080424",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Canaan as the land of inheritance is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-7fb80a3abc1c2754"
+      ]
+    },
+    "reason": "Canaan as the land of inheritance is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-72fab5f677d538f0",
+      "factId": "1chron-041-72fab5f677d538f0",
+      "reference": "1 Chronicles 16:31-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH16.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The song pictures the forest trees singing before the LORD.",
+      "type": "multiple_choice",
+      "question": "What part of creation is pictured singing for joy?",
+      "options": [
+        "The animals in the desert",
+        "The fish in the deep",
+        "The trees of the forest",
+        "The stars of the sky"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-72fab5f677d538f0",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The forest trees singing are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-c052a3525ee64087"
+      ]
+    },
+    "reason": "The forest trees singing are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-904961945bf7fd8e",
+      "factId": "1chron-041-904961945bf7fd8e",
+      "reference": "1 Chronicles 16:37-38",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH16.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David left Asaph and his brothers to serve before the ark as each day required.",
+      "type": "multiple_choice",
+      "question": "Who was left to minister continually before the ark?",
+      "options": [
+        "Asaph and his brothers",
+        "Zadok and Hiram",
+        "Nathan and Joab",
+        "Solomon and his sons"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-904961945bf7fd8e",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The continual ministry before the ark is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-4b6dd52b59efff81"
+      ]
+    },
+    "reason": "The continual ministry before the ark is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-67cbfc9c35734b86",
+      "factId": "1chron-041-67cbfc9c35734b86",
+      "reference": "1 Chronicles 16:39-40",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH16.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Zadok and his fellow priests served at the high place in Gibeon.",
+      "type": "multiple_choice",
+      "question": "Where did Zadok and the priests serve before the tabernacle?",
+      "options": [
+        "Bethlehem",
+        "Gibeon",
+        "Hebron",
+        "Jericho"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-67cbfc9c35734b86",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Zadok\u2019s service at Gibeon is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-848a786476dd"
+      ]
+    },
+    "reason": "Zadok\u2019s service at Gibeon is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-1a47275c3be2d291",
+      "factId": "1chron-041-1a47275c3be2d291",
+      "reference": "1 Chronicles 17:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH17.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David observed that he lived in a cedar house while the ark was in a tent.",
+      "type": "multiple_choice",
+      "question": "What contrast did David bring to Nathan?",
+      "options": [
+        "His palace and Solomon\u2019s house",
+        "His tent and the priests\u2019 homes",
+        "His cedar house and the ark\u2019s tent",
+        "His vineyard and the temple court"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-1a47275c3be2d291",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel account already tests David\u2019s cedar house and the ark\u2019s shelter.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-2-samuel-7-1-3-b8c9b34a2b"
+      ]
+    },
+    "reason": "The parallel account already tests David\u2019s cedar house and the ark\u2019s shelter."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-e74b7363c2b5945f",
+      "factId": "1chron-041-e74b7363c2b5945f",
+      "reference": "1 Chronicles 17:3-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH17.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The message describes the LORD going from tent to tent with Israel.",
+      "type": "multiple_choice",
+      "question": "What did God\u2019s message to Nathan recall about the ark\u2019s earlier dwelling?",
+      "options": [
+        "It had been housed in Solomon\u2019s temple",
+        "It had moved from tent to tent",
+        "It had always stood in a cedar house",
+        "It had been kept only in Egypt"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-e74b7363c2b5945f",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The movement from tent to tent is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-9b396c1152b6165a"
+      ]
+    },
+    "reason": "The movement from tent to tent is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-633ac7bb3cd0a0b5",
+      "factId": "1chron-041-633ac7bb3cd0a0b5",
+      "reference": "1 Chronicles 17:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH17.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The message recalls David being taken from following the sheep.",
+      "type": "multiple_choice",
+      "question": "From what work had David been called to lead Israel?",
+      "options": [
+        "Making cedar beams",
+        "Tending sheep",
+        "Keeping the temple treasury",
+        "Serving as a scribe"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-633ac7bb3cd0a0b5",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel account already tests David\u2019s earlier work following sheep.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-2-samuel-7-8-2ec55e089d"
+      ]
+    },
+    "reason": "The parallel account already tests David\u2019s earlier work following sheep."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-7b03f12851bc57f2",
+      "factId": "1chron-041-7b03f12851bc57f2",
+      "reference": "1 Chronicles 17:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH17.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise reverses David\u2019s proposal by saying the LORD would build David a house.",
+      "type": "multiple_choice",
+      "question": "Who would build a house for David in the sense of a royal line?",
+      "options": [
+        "Joab",
+        "The LORD",
+        "Hiram",
+        "Nathan"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-7b03f12851bc57f2",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The LORD building David a house is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-77f88f96cd2cc0e0"
+      ]
+    },
+    "reason": "The LORD building David a house is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-962e41ba75a03f99",
+      "factId": "1chron-041-962e41ba75a03f99",
+      "reference": "1 Chronicles 17:11-12",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH17.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise looks beyond David\u2019s lifetime to an offspring whose kingdom God would establish.",
+      "type": "multiple_choice",
+      "question": "When would God raise up David\u2019s offspring in this promise?",
+      "options": [
+        "During David\u2019s first visit to Gibeon",
+        "Before David met Nathan",
+        "When David\u2019s days were fulfilled",
+        "Before David came to Hebron"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-962e41ba75a03f99",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The timing of the promised offspring is already paired in the parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-2samuel-038-237b0c99898ba3c7"
+      ]
+    },
+    "reason": "The timing of the promised offspring is already paired in the parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-a839d1389950fe8b",
+      "factId": "1chron-041-a839d1389950fe8b",
+      "reference": "1 Chronicles 17:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH17.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "God promises to be a father to the royal offspring.",
+      "type": "multiple_choice",
+      "question": "What relationship does God use to describe his promise to David\u2019s offspring?",
+      "options": [
+        "Father and son",
+        "Teacher and scribe",
+        "Shepherd and flock",
+        "Host and guest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-a839d1389950fe8b",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The father-son promise is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-2efae9de1e2fb467"
+      ]
+    },
+    "reason": "The father-son promise is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-5e20538c5d2ce623",
+      "factId": "1chron-041-5e20538c5d2ce623",
+      "reference": "1 Chronicles 17:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH17.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David says there is no one like the LORD and no God besides him.",
+      "type": "multiple_choice",
+      "question": "What does David affirm about God in his prayer?",
+      "options": [
+        "The LORD is known only in Judah",
+        "The LORD had forgotten Israel",
+        "There is no one like the LORD",
+        "The LORD needs a cedar house"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-5e20538c5d2ce623",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "God\u2019s uniqueness in David\u2019s prayer is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-cda1c1097fa128ee"
+      ]
+    },
+    "reason": "God\u2019s uniqueness in David\u2019s prayer is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-c804bd1a81b7cac5",
+      "factId": "1chron-041-c804bd1a81b7cac5",
+      "reference": "1 Chronicles 17:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH17.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David asks that God establish the word spoken concerning his house.",
+      "type": "multiple_choice",
+      "question": "What does David ask concerning the promise about his house?",
+      "options": [
+        "That the spoken word be established forever",
+        "That it be written on a cedar door",
+        "That it be delayed until a census",
+        "That Nathan appoint a new king"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-c804bd1a81b7cac5",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "David\u2019s request to confirm the promise is already paired in the parallel account.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-samuel-030-81d581e196c5b1dc"
+      ]
+    },
+    "reason": "David\u2019s request to confirm the promise is already paired in the parallel account."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-1632a06a7a91fbe5",
+      "factId": "1chron-041-1632a06a7a91fbe5",
+      "reference": "1 Chronicles 18:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH18.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Tou sent his son Hadoram with vessels to greet and bless David.",
+      "type": "multiple_choice",
+      "question": "Whom did Tou send to greet David?",
+      "options": [
+        "Nathan the prophet",
+        "Joab his captain",
+        "Hadoram his son",
+        "Zadok the priest"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-1632a06a7a91fbe5",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Hadoram\u2019s visit is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-0bc6e0cd062062cc"
+      ]
+    },
+    "reason": "Hadoram\u2019s visit is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-bd6a658853d10a54",
+      "factId": "1chron-041-bd6a658853d10a54",
+      "reference": "1 Chronicles 18:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH18.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The summary says David administered justice and righteousness for his people.",
+      "type": "multiple_choice",
+      "question": "What qualities characterize David\u2019s rule in the summary?",
+      "options": [
+        "Trade and diplomacy",
+        "Music and prophecy",
+        "Taxation and building",
+        "Justice and righteousness"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-bd6a658853d10a54",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "David\u2019s justice and righteousness are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-5a1dd91b686e13a0"
+      ]
+    },
+    "reason": "David\u2019s justice and righteousness are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-a891006e8fd9e688",
+      "factId": "1chron-041-a891006e8fd9e688",
+      "reference": "1 Chronicles 18:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH18.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The list names Jehoshaphat as recorder and Shavsha as scribe.",
+      "type": "multiple_choice",
+      "question": "What office did Jehoshaphat son of Ahilud hold?",
+      "options": [
+        "Recorder",
+        "Scribe",
+        "Priest",
+        "Chief musician"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-a891006e8fd9e688",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel list already pairs Jehoshaphat with the recorder\u2019s office.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-2samuel-038-a277a5841a7e7c56"
+      ]
+    },
+    "reason": "The parallel list already pairs Jehoshaphat with the recorder\u2019s office."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-db991df64e0393bd",
+      "factId": "1chron-041-db991df64e0393bd",
+      "reference": "1 Chronicles 19:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH19.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David wanted to show kindness to Hanun because Nahash had shown him kindness.",
+      "type": "multiple_choice",
+      "question": "Why did David send comforters to Hanun?",
+      "options": [
+        "Hanun had sent David a census",
+        "His father had shown David kindness",
+        "Hanun had built the temple",
+        "His father had anointed David"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-db991df64e0393bd",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "David\u2019s reason for comforting Hanun is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-ec2ad965ec218f83"
+      ]
+    },
+    "reason": "David\u2019s reason for comforting Hanun is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-085a9865de913988",
+      "factId": "1chron-041-085a9865de913988",
+      "reference": "1 Chronicles 19:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH19.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David told them to stay at Jericho until their beards grew.",
+      "type": "multiple_choice",
+      "question": "Where did David tell his humiliated messengers to stay?",
+      "options": [
+        "Jericho",
+        "Hebron",
+        "Gibeon",
+        "Ramah"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-085a9865de913988",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The messengers\u2019 stay in Jericho is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-a6d4b1893d3d6f72"
+      ]
+    },
+    "reason": "The messengers\u2019 stay in Jericho is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-0c0e696d7fb0fec2",
+      "factId": "1chron-041-0c0e696d7fb0fec2",
+      "reference": "1 Chronicles 19:10-11",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH19.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joab divided the people and placed the rest under Abishai.",
+      "type": "multiple_choice",
+      "question": "Whom did Joab entrust with the remaining people facing Ammon?",
+      "options": [
+        "Abishai his brother",
+        "Benaiah son of Jehoiada",
+        "Nathan the prophet",
+        "Zadok the priest"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-0c0e696d7fb0fec2",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel account already tests Joab and Abishai\u2019s division of responsibilities.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-2samuel-038-42526ed7e944f65c"
+      ]
+    },
+    "reason": "The parallel account already tests Joab and Abishai\u2019s division of responsibilities."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-4e0be638d5ef91ea",
+      "factId": "1chron-041-4e0be638d5ef91ea",
+      "reference": "1 Chronicles 19:12-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH19.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joab and Abishai were to support one another as needed.",
+      "type": "multiple_choice",
+      "question": "What did Joab propose if either force faced greater strength?",
+      "options": [
+        "They would send for Hiram",
+        "They would wait at Gibeon",
+        "The brothers would help each other",
+        "Both would return to Jerusalem"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-4e0be638d5ef91ea",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The brothers\u2019 agreement to help each other is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-2samuel-038-42526ed7e944f65c"
+      ]
+    },
+    "reason": "The brothers\u2019 agreement to help each other is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-5d96be9f373ee00f",
+      "factId": "1chron-041-5d96be9f373ee00f",
+      "reference": "1 Chronicles 21:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH21.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joab did not count Levi and Benjamin because the king\u2019s command displeased him.",
+      "type": "multiple_choice",
+      "question": "Which tribes did Joab leave out of his count?",
+      "options": [
+        "Judah and Simeon",
+        "Dan and Naphtali",
+        "Reuben and Gad",
+        "Levi and Benjamin"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-5d96be9f373ee00f",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The omitted tribes Levi and Benjamin are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-cd664351338a5d9f"
+      ]
+    },
+    "reason": "The omitted tribes Levi and Benjamin are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-38c7085f4feeb9ad",
+      "factId": "1chron-041-38c7085f4feeb9ad",
+      "reference": "1 Chronicles 23:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH23.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David divided the Levites according to Gershon, Kohath and Merari.",
+      "type": "multiple_choice",
+      "question": "Which three sons of Levi gave names to the divisions?",
+      "options": [
+        "Gershon, Kohath and Merari",
+        "Reuben, Simeon and Judah",
+        "Aaron, Moses and Joshua",
+        "Nadab, Abihu and Ithamar"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-38c7085f4feeb9ad",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The three Levite divisions are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-88f6e2ac20809c80"
+      ]
+    },
+    "reason": "The three Levite divisions are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-dd63f0d7bab68e93",
+      "factId": "1chron-041-dd63f0d7bab68e93",
+      "reference": "1 Chronicles 23:28-30",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH23.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Their duties included thanking and praising the LORD each morning and evening.",
+      "type": "multiple_choice",
+      "question": "When were Levites to stand and thank the LORD?",
+      "options": [
+        "Only at the new moon",
+        "Once each year",
+        "Only at midday",
+        "Morning and evening"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-dd63f0d7bab68e93",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Morning and evening praise is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-943108b341f132"
+      ]
+    },
+    "reason": "Morning and evening praise is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-f7a9903d903ead7a",
+      "factId": "1chron-041-f7a9903d903ead7a",
+      "reference": "1 Chronicles 25:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH25.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The musical service was assigned to sons of Asaph, Heman and Jeduthun.",
+      "type": "multiple_choice",
+      "question": "Which three leaders\u2019 sons were set apart for musical service?",
+      "options": [
+        "Samuel, Gad and Saul",
+        "Asaph, Heman and Jeduthun",
+        "Zadok, Nathan and Joab",
+        "Gershon, Kohath and Merari"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-f7a9903d903ead7a",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The three musical families are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-history-0c883bc98093"
+      ]
+    },
+    "reason": "The three musical families are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-8ccaedaa0043d580",
+      "factId": "1chron-041-8ccaedaa0043d580",
+      "reference": "1 Chronicles 25:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH25.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Jeduthun is described as prophesying with the harp in thanksgiving and praise.",
+      "type": "multiple_choice",
+      "question": "What accompanied Jeduthun\u2019s thanksgiving and praise?",
+      "options": [
+        "A harp",
+        "A flute",
+        "A trumpet",
+        "A drum"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-8ccaedaa0043d580",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Jeduthun\u2019s harp is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-6f177c1e7b329c11"
+      ]
+    },
+    "reason": "Jeduthun\u2019s harp is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-31d22ba9d9fbbc90",
+      "factId": "1chron-041-31d22ba9d9fbbc90",
+      "reference": "1 Chronicles 25:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH25.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account names fourteen sons and three daughters.",
+      "type": "multiple_choice",
+      "question": "How many sons and daughters does the account say Heman had?",
+      "options": [
+        "Twelve sons and two daughters",
+        "Six sons and four daughters",
+        "Seven sons and seven daughters",
+        "Fourteen sons and three daughters"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-31d22ba9d9fbbc90",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Heman\u2019s fourteen sons and three daughters are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-c2ff304e7f22efd9"
+      ]
+    },
+    "reason": "Heman\u2019s fourteen sons and three daughters are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-9f7ad66394d62465",
+      "factId": "1chron-041-9f7ad66394d62465",
+      "reference": "1 Chronicles 26:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH26.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Shebuel, son of Gershom and grandson of Moses, ruled over the treasuries.",
+      "type": "multiple_choice",
+      "question": "Who was ruler over the treasuries among Moses\u2019 descendants?",
+      "options": [
+        "Joram",
+        "Shebuel",
+        "Rehabiah",
+        "Eliezer"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-9f7ad66394d62465",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Shebuel\u2019s oversight of the treasuries is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-b37cbc1cbaa3376e"
+      ]
+    },
+    "reason": "Shebuel\u2019s oversight of the treasuries is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-cf7f30117e3dbc36",
+      "factId": "1chron-041-cf7f30117e3dbc36",
+      "reference": "1 Chronicles 27:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH27.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The list places Obil the Ishmaelite over the camels.",
+      "type": "multiple_choice",
+      "question": "Who was responsible for the camels?",
+      "options": [
+        "Shaphat son of Adlai",
+        "Obil the Ishmaelite",
+        "Jehdeiah the Meronothite",
+        "Jaziz the Hagrite"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-cf7f30117e3dbc36",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Obil\u2019s oversight of the camels is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-d366741305eee224"
+      ]
+    },
+    "reason": "Obil\u2019s oversight of the camels is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-1cb4da7dc27b2191",
+      "factId": "1chron-041-1cb4da7dc27b2191",
+      "reference": "1 Chronicles 28:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH28.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "David recalls Judah\u2019s selection and his own place in his father\u2019s house.",
+      "type": "multiple_choice",
+      "question": "Which tribe does David say God chose for leadership?",
+      "options": [
+        "Judah",
+        "Levi",
+        "Benjamin",
+        "Ephraim"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-1cb4da7dc27b2191",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "Judah\u2019s selection for leadership is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-6b96165543844f9b"
+      ]
+    },
+    "reason": "Judah\u2019s selection for leadership is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-0a4a2043de8aa854",
+      "factId": "1chron-041-0a4a2043de8aa854",
+      "reference": "1 Chronicles 28:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH28.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "David urged the assembly to seek and keep the LORD\u2019s commandments.",
+      "type": "multiple_choice",
+      "question": "What did David urge the assembly to seek and observe?",
+      "options": [
+        "The wealth of Tyre",
+        "The records of Egypt",
+        "The commandments of the LORD",
+        "The plans of neighboring kings"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-1chron-041-0a4a2043de8aa854",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The question tests a general call to keep commandments with little distinctive context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question tests a general call to keep commandments with little distinctive context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-bcdb07d7bd0dd60a",
+      "factId": "1chron-041-bcdb07d7bd0dd60a",
+      "reference": "1 Chronicles 28:20-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH28.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "David pointed to willing, skilled workers and the divisions of priests and Levites.",
+      "type": "multiple_choice",
+      "question": "Who was available to help Solomon with skilled work?",
+      "options": [
+        "Willing people skilled in service",
+        "Only David\u2019s sons",
+        "Only visiting merchants",
+        "Only the tribal census officers"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-bcdb07d7bd0dd60a",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The willing skilled workers available to Solomon are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-0eeed67d9eaf7a8b"
+      ]
+    },
+    "reason": "The willing skilled workers available to Solomon are already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-6dd0ce8b4d1b2902",
+      "factId": "1chron-041-6dd0ce8b4d1b2902",
+      "reference": "1 Chronicles 29:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH29.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "David describes earthly days as a shadow.",
+      "type": "multiple_choice",
+      "question": "What image does David use for human days on earth?",
+      "options": [
+        "A cedar tree",
+        "A river",
+        "A lamp",
+        "A shadow"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-1chron-041-6dd0ce8b4d1b2902",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The shadow image for human days is already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-edecda6bd12f96ff"
+      ]
+    },
+    "reason": "The shadow image for human days is already paired."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-b062adaeb1b35430",
+      "factId": "1chron-041-b062adaeb1b35430",
+      "reference": "1 Chronicles 29:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH29.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "David prays that Solomon will keep God\u2019s commandments and build the house.",
+      "type": "multiple_choice",
+      "question": "What does David ask God to give Solomon?",
+      "options": [
+        "A perfect heart to keep the commandments",
+        "A longer journey to Tyre",
+        "A larger personal estate",
+        "A new group of singers"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-b062adaeb1b35430",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "This largely repeats the instruction to Solomon to serve with a whole heart in 28:9, and the answers do not distinguish the two tasks well.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "This largely repeats the instruction to Solomon to serve with a whole heart in 28:9, and the answers do not distinguish the two tasks well."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-4b2dea4e0238432d",
+      "factId": "1chron-041-4b2dea4e0238432d",
+      "reference": "1 Chronicles 29:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH29.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account gives seven years in Hebron and thirty-three in Jerusalem.",
+      "type": "multiple_choice",
+      "question": "How was David\u2019s forty-year reign divided between the two cities?",
+      "options": [
+        "Three years in Hebron and thirty-seven in Jerusalem",
+        "Seven years in Hebron and thirty-three in Jerusalem",
+        "Thirty years in Hebron and ten in Jerusalem",
+        "Twenty years in each city"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1chron-041-4b2dea4e0238432d",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The parallel account already tests the thirty-three years in Jerusalem.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-samuel-030-af5acbb30f667d29"
+      ]
+    },
+    "reason": "The parallel account already tests the thirty-three years in Jerusalem."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1chron-041-1c4bcb4b842382e1",
+      "factId": "1chron-041-1c4bcb4b842382e1",
+      "reference": "1 Chronicles 29:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/1CH29.htm",
+      "book": "1 Chronicles",
+      "testament": "old",
+      "category": "1 Chronicles",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The closing account names Samuel, Nathan and Gad as sources for David\u2019s acts.",
+      "type": "multiple_choice",
+      "question": "Which three seers or prophets are named in the records of David\u2019s acts?",
+      "options": [
+        "Samuel, Nathan and Gad",
+        "Moses, Aaron and Joshua",
+        "Asaph, Heman and Jeduthun",
+        "Zadok, Abiathar and Hiram"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-1chron-041-1c4bcb4b842382e1",
+      "reviewer": "independent-1-chronicles-041-review",
+      "status": "rejected",
+      "reason": "The three records of David\u2019s acts are already paired.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-chronicles-016-2ea14159de9ef12f"
+      ]
+    },
+    "reason": "The three records of David\u2019s acts are already paired."
+  }
+]

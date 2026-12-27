@@ -1,0 +1,52 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-064881ecb63e96dc",
+      "factId": "kings-014-064881ecb63e96dc",
+      "reference": "1 Kings 7:23-25",
+      "sourceUrl": "https://www.ebible.org/engwebp/1KI07.htm",
+      "book": "1 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oxen faced outward in groups of three toward the four directions.",
+      "left": "Support beneath the bronze sea",
+      "right": "Twelve oxen"
+    },
+    "review": {
+      "id": "pair-kings-014-064881ecb63e96dc",
+      "reviewer": "normalized-duplicate-check",
+      "status": "rejected",
+      "reason": "Exact normalized relationship duplicates pair-history-6f193c4ea30a.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Exact normalized relationship duplicates pair-history-6f193c4ea30a."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-kings-014-33019d8ac2314029",
+      "factId": "kings-014-33019d8ac2314029",
+      "reference": "2 Kings 4:42-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/2KI04.htm",
+      "book": "2 Kings",
+      "testament": "old",
+      "category": "Kings of Israel and Judah",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "A man brought twenty barley loaves and fresh grain, and the people ate with some left over.",
+      "left": "Bread brought from Baal Shalishah",
+      "right": "Twenty barley loaves"
+    },
+    "review": {
+      "id": "pair-kings-014-33019d8ac2314029",
+      "reviewer": "normalized-duplicate-check",
+      "status": "rejected",
+      "reason": "Exact normalized relationship duplicates pair-history-33019d8ac231.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Exact normalized relationship duplicates pair-history-33019d8ac231."
+  }
+]

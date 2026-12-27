@@ -1,0 +1,71 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1th-033-bcde501b1d0a3638",
+      "factId": "1th-033-bcde501b1d0a3638",
+      "reference": "1 Thessalonians 2:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH02.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "1 Thessalonians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul denies using flattering words or a pretext for covetousness, and calls God as witness.",
+      "type": "true_false",
+      "question": "Paul says they used flattery as a cloak for covetousness.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1th-033-bcde501b1d0a3638",
+      "reviewer": "coordinator-1-thessalonians-033",
+      "status": "rejected",
+      "reason": "The wording conflates the denial of flattery with the separate denial of a cloak for covetousness.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-1th-5099c19a9c90"
+      ]
+    },
+    "reason": "The wording conflates the denial of flattery with the separate denial of a cloak for covetousness."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-1th-033-7941c8ae84e9de9d",
+      "factId": "1th-033-7941c8ae84e9de9d",
+      "reference": "1 Thessalonians 5:22",
+      "sourceUrl": "https://www.ebible.org/engwebp/1TH05.htm",
+      "book": "1 Thessalonians",
+      "testament": "new",
+      "category": "1 Thessalonians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul places abstaining from every form of evil after urging believers to test things and hold firmly to what is good.",
+      "type": "multiple_choice",
+      "question": "What does Paul tell believers to abstain from?",
+      "options": [
+        "Every unfamiliar teaching",
+        "Every form of evil",
+        "Every public gathering",
+        "Every form of work"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-1th-033-7941c8ae84e9de9d",
+      "reviewer": "coordinator-1-thessalonians-033",
+      "status": "rejected",
+      "reason": "Repeats the adjacent instruction to distinguish good from evil without enough additional context.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-1th-102b00d94a41",
+        "pair-letters-97173002d83f77"
+      ]
+    },
+    "reason": "Repeats the adjacent instruction to distinguish good from evil without enough additional context."
+  }
+]

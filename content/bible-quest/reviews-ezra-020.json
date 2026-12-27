@@ -1,0 +1,164 @@
+[
+  {
+    "id": "pair-ezra-020-2c3bea694808242f",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 3:3: The account says they set the altar on its base despite that fear.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-44d63901db27a7af",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 3:6: The people began offerings on the first day of the seventh month.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-274bf3a0ad29203c",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 3:7: Food, drink and oil were also given to people of Sidon and Tyre for cedar transport.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-55f8ff4c5621304b",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 4:2: They claimed to seek the same God and referred to the days of Esar Haddon.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-6fe17ec61c68881b",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 4:5: The account places this opposition across the period from Cyrus to Darius.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-923189ae9df1d108",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 4:18-19: He said the search found past rebellion in Jerusalem.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-318cd4e9db6d033f",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 5:11: They explained that they were rebuilding the house that an earlier king had completed.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-ba5715bb9a0f4c59",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 5:14: The report says Cyrus entrusted the temple vessels to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-4995218ed6d29510",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 5:17: The requested verification concerned whether Cyrus issued a decree. The existing question asks where to search.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-644120406388b761"
+    ]
+  },
+  {
+    "id": "pair-ezra-020-7ae9c2065579a74b",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 6:9: The priests in Jerusalem were to specify what was needed.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-eb7761217ef7a8c0",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 6:16: Priests, Levites and the other returned exiles took part.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-e875c567c65b657f",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 6:22: The returned community kept it for seven days with joy.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-7b93e8015869ee8b",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 7:14: The inquiry was to be according to the law of Ezra's God.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-325abdb4c3f5d868",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 7:25: Ezra was instructed both to appoint judges and to teach those who did not know the law. This includes the teaching duty.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-6dcd20d6a144386e"
+    ]
+  },
+  {
+    "id": "pair-ezra-020-df5feef47159ce8e",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 7:27: Ezra blessed God for the favor shown before the king and his counselors.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-1b0998461fd756fc",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 8:17: The delegation sought ministers for the house of God. The existing question asks where it was sent.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-0c234c4ccb98ba6f"
+    ]
+  },
+  {
+    "id": "pair-ezra-020-1ccc46717317e6fd",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 8:24-25: Twelve chief priests were set apart. The existing question asks which treasures were entrusted.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-1c3111e01df0b332"
+    ]
+  },
+  {
+    "id": "pair-ezra-020-131b314a768726bc",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 9:3: The account also describes his pulling hair from his head and beard.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-abb8063c1808e30d",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 9:9: He acknowledged continued bondage while recalling this help.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-059652f59d74467a",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 10:13-14: The proposal called for city elders and judges to accompany those summoned.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-ezra-020-cba60f6b47298233",
+    "reviewer": "independent-ezra-020-review",
+    "status": "approved",
+    "reason": "WEBP Ezra 10:16-17: The examination began on the first of the tenth month and ended on the first of the first month. The existing question tests only the beginning.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-restoration-9f989b3ff29afe77"
+    ]
+  }
+]

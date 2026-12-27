@@ -1,0 +1,196 @@
+[
+  {
+    "id": "pair-song-048-c1798ed5aed3beec",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "1:5 compares the speaker’s dark appearance to Kedar’s tents and Solomon’s curtains.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-40e9856957d5e22b",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "1:6 says her mother’s sons were angry and made her keep the vineyards.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-b93989fde633ff1f",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "1:11 proposes gold earrings with silver studs.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-7f0ecd1baded2aa9",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "1:12 identifies the speaker’s perfume as giving fragrance while the king sits at the table.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-749fd9c4c6263214",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "1:17 names cedars for the beams and firs for the rafters.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-8da5aad6fa8bda7a",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "2:2 compares the beloved among the daughters to a lily among thorns.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-3edd3426bedaa5a8",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "2:3 uses an apple tree among the trees of the wood for the beloved among the sons.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-baa84459964debcf",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "2:6 puts the left hand under the speaker’s head and the right in an embrace.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-ae7c65cda3035f86",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "3:10 distinguishes the carriage’s gold bottom from its purple seat.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-wisdom-song-eaefb28e7eb5b2"
+    ]
+  },
+  {
+    "id": "pair-song-048-1a8f6f4571c7710a",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "4:2 compares the teeth to a newly shorn flock coming up from washing.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-02f77b080ba338ba",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "4:12 uses the locked garden and sealed fountain as images of the bride.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-7433c79024c2b1bc",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "4:13–14 lists pomegranates, henna and spikenard among the garden’s plants.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-b9617ed7d5db9e84",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "5:1 describes gathering myrrh and spice after entering the garden.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-bb1891339a5adb4a",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "5:2–3 links the hesitation to having removed the robe and washed the feet.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-acab7158c36d2641",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "5:4–5 describes the beloved putting his hand through the latch opening.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-0731355d86158f3d",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "5:11 compares the beloved’s black hair to a raven.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-wisdom-song-ad1b68c4e8d0e7"
+    ]
+  },
+  {
+    "id": "pair-song-048-1173fa91066a407f",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "5:12 specifically compares the eyes to doves beside water brooks.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-486220daa55cfd50",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "5:13 compares cheeks to a bed of spices and lips to lilies dripping myrrh.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-009007bb67070478",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "5:14 names beryl in the comparison of the hands to gold rings.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-wisdom-song-06e8e5cf8d7985"
+    ]
+  },
+  {
+    "id": "pair-song-048-c7ac7a64a78ed217",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "6:4 compares the beloved’s beauty with Tirzah and Jerusalem.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-3eb2523d18b42ad9",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "6:7 compares the temples behind the veil to a piece of pomegranate.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-3109bfc52b9b514f",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "7:2 compares the waist to a heap of wheat and the body to a round goblet.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-e687c041bed5faaa",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "7:4 compares the nose to the tower of Lebanon facing Damascus.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-wisdom-song-44dca48c6fe11c"
+    ]
+  },
+  {
+    "id": "pair-song-048-2b75d8faecd3fa71",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "7:11–12 invites the beloved to the field, villages and vineyards.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-5e3080ea111d38a7",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "8:2 describes spiced wine made with the juice of pomegranate.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-song-048-ed52352652eb7931",
+    "reviewer": "independent-song-048-review",
+    "status": "approved",
+    "reason": "8:8–9 contrasts a silver turret for a wall with cedar boards for a door.",
+    "duplicateCheck": "distinct"
+  }
+]

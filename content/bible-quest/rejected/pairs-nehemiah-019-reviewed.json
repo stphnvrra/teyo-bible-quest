@@ -1,0 +1,304 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-f2f6432fad54f89f",
+      "factId": "nehemiah-019-f2f6432fad54f89f",
+      "reference": "Nehemiah 2:16",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH02.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Those who did not yet know about the inspection",
+      "right": "The rulers",
+      "explanation": "Nehemiah had not told the Jews, priests, nobles, rulers or other workers."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-f2f6432fad54f89f",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Nehemiah 2:16 says the rulers did not know, but also lists Jews, priests, nobles and other workers as uninformed. The left side cannot uniquely identify the rulers.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Nehemiah 2:16 says the rulers did not know, but also lists Jews, priests, nobles and other workers as uninformed. The left side cannot uniquely identify the rulers."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-2a21aa37a8d25f8a",
+      "factId": "nehemiah-019-2a21aa37a8d25f8a",
+      "reference": "Nehemiah 5:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH05.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Who witnessed the lenders' promise under oath",
+      "right": "The priests",
+      "explanation": "Nehemiah called the priests and took an oath that the lenders would restore what was owed."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-2a21aa37a8d25f8a",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Nehemiah 5:12 says Nehemiah called the priests and took an oath. It does not explicitly identify the priests as witnesses to the lenders’ promise.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Nehemiah 5:12 says Nehemiah called the priests and took an oath. It does not explicitly identify the priests as witnesses to the lenders’ promise."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-6510d642c5818869",
+      "factId": "nehemiah-019-6510d642c5818869",
+      "reference": "Nehemiah 5:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH05.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Why Nehemiah did not demand the governor's pay",
+      "right": "The burden on the people was heavy",
+      "explanation": "Even while providing for those at his table he declined the governor's pay."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-6510d642c5818869",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about why Nehemiah did not demand the governor’s pay.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-355ffc9352f7872c"
+      ]
+    },
+    "reason": "Repeats the existing question about why Nehemiah did not demand the governor’s pay."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-113423d6af3c2102",
+      "factId": "nehemiah-019-113423d6af3c2102",
+      "reference": "Nehemiah 6:5-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH06.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Form of Sanballat's fifth message",
+      "right": "An open letter",
+      "explanation": "It alleged that Nehemiah intended rebellion and kingship."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-113423d6af3c2102",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about the open letter in Sanballat’s fifth message.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-nehemiah-6-5-8-18a87cdcde"
+      ]
+    },
+    "reason": "Repeats the existing question about the open letter in Sanballat’s fifth message."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-2b8724fdec4cb8fd",
+      "factId": "nehemiah-019-2b8724fdec4cb8fd",
+      "reference": "Nehemiah 6:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH06.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Time taken to finish Jerusalem's wall",
+      "right": "Fifty-two days",
+      "explanation": "The wall was completed on the twenty-fifth day of Elul."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-2b8724fdec4cb8fd",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about the fifty-two days required to finish the wall.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-nehemiah-6-15-d690893c12"
+      ]
+    },
+    "reason": "Repeats the existing question about the fifty-two days required to finish the wall."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-52beb512a7552852",
+      "factId": "nehemiah-019-52beb512a7552852",
+      "reference": "Nehemiah 8:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Date of Ezra's public reading",
+      "right": "First day of the seventh month",
+      "explanation": "The assembly included men, women and those able to understand."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-52beb512a7552852",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about the date of Ezra’s public reading.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-b24c85b41ce839bf"
+      ]
+    },
+    "reason": "Repeats the existing question about the date of Ezra’s public reading."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-2db4ec158a93145f",
+      "factId": "nehemiah-019-2db4ec158a93145f",
+      "reference": "Nehemiah 8:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "The people's response when Ezra opened the book",
+      "right": "They stood up",
+      "explanation": "Ezra was visible above the assembled people."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-2db4ec158a93145f",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about the people standing when Ezra opened the book.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-2f800aa439b16e42"
+      ]
+    },
+    "reason": "Repeats the existing question about the people standing when Ezra opened the book."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-b39b4161cb6f1dd9",
+      "factId": "nehemiah-019-b39b4161cb6f1dd9",
+      "reference": "Nehemiah 8:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Why the leaders told the people not to mourn",
+      "right": "The day was holy to the LORD",
+      "explanation": "The people had wept when they heard the law."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-b39b4161cb6f1dd9",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about why the leaders told the people not to mourn.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-6bb5a0682b1754f5"
+      ]
+    },
+    "reason": "Repeats the existing question about why the leaders told the people not to mourn."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-95e5b5b8d254691d",
+      "factId": "nehemiah-019-95e5b5b8d254691d",
+      "reference": "Nehemiah 8:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH08.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Gathering after the seven days of the feast",
+      "right": "A solemn assembly on the eighth day",
+      "explanation": "The law was read daily during the feast."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-95e5b5b8d254691d",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "The eighth-day solemn assembly after the seven-day feast repeats the Leviticus 23:34-36 quiz objective.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-leviticus-017-11ca5322b32b0197"
+      ]
+    },
+    "reason": "The eighth-day solemn assembly after the seven-day feast repeats the Leviticus 23:34-36 quiz objective."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-8d22463b130b74d6",
+      "factId": "nehemiah-019-8d22463b130b74d6",
+      "reference": "Nehemiah 9:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH09.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "The guides described for day and night",
+      "right": "Cloud by day and fire by night",
+      "explanation": "The prayer recalls guidance in the wilderness."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-8d22463b130b74d6",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "Repeats the existing Nehemiah question about the pillar of cloud by day and fire by night.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-restoration-14226bf588525f6d"
+      ]
+    },
+    "reason": "Repeats the existing Nehemiah question about the pillar of cloud by day and fire by night."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-nehemiah-019-66d0de8ba4ea5c3e",
+      "factId": "nehemiah-019-66d0de8ba4ea5c3e",
+      "reference": "Nehemiah 9:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/NEH09.htm",
+      "book": "Nehemiah",
+      "testament": "old",
+      "category": "Restoration",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "left": "Length of wilderness provision recalled in the prayer",
+      "right": "Forty years",
+      "explanation": "The prayer says the people lacked nothing and their clothes did not grow old."
+    },
+    "review": {
+      "id": "pair-nehemiah-019-66d0de8ba4ea5c3e",
+      "reviewer": "independent-nehemiah-019-review",
+      "status": "rejected",
+      "reason": "The length of Israel’s wilderness provision repeats the Exodus 16:35 manna-provision relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-fbcf3024270f"
+      ]
+    },
+    "reason": "The length of Israel’s wilderness provision repeats the Exodus 16:35 manna-provision relationship."
+  }
+]

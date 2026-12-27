@@ -1,0 +1,485 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-aebad329522d53c7",
+      "factId": "samuel-032-aebad329522d53c7",
+      "reference": "2 Samuel 12:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA12.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David confessed his sin to the LORD.",
+      "type": "multiple_choice",
+      "question": "What did David acknowledge when Nathan confronted him?",
+      "options": [
+        "He had forgotten his vow",
+        "He had sinned against the LORD",
+        "He had lost the throne",
+        "He had misheard Nathan"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-032-aebad329522d53c7",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The legacy question already asks David’s response to Nathan.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:characters.json:a4ccbe9e-41b7-44e2-909e-fad0785c5c49"
+      ]
+    },
+    "reason": "The legacy question already asks David’s response to Nathan."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-2fdf9b8d3368f81a",
+      "factId": "samuel-032-2fdf9b8d3368f81a",
+      "reference": "2 Samuel 12:23",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA12.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David explained that he had hoped for God's gracious intervention while the child lived.",
+      "type": "multiple_choice",
+      "question": "Why did David say he had fasted while the child was alive?",
+      "options": [
+        "He was preparing for a feast",
+        "He was following a command from Joab",
+        "He hoped the LORD might let the child live",
+        "He hoped Nathan would leave"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-032-2fdf9b8d3368f81a",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The reason David fasted is stated in 12:22, not in the cited 12:23.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The reason David fasted is stated in 12:22, not in the cited 12:23."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-d5f4fb637dff4bfd",
+      "factId": "samuel-032-d5f4fb637dff4bfd",
+      "reference": "2 Samuel 12:25",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA12.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nathan gave Solomon the name Jedidiah for the LORD's sake.",
+      "type": "multiple_choice",
+      "question": "What additional name did Nathan give Solomon on the LORD's behalf?",
+      "options": [
+        "Nathan",
+        "Jedidiah",
+        "Rehoboam",
+        "Adonijah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-032-d5f4fb637dff4bfd",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the naming fact without adding context; 12:25 connects the name to the LORD’s sake.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the naming fact without adding context; 12:25 connects the name to the LORD’s sake."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-e1ca6fda4b8d744e",
+      "factId": "samuel-032-e1ca6fda4b8d744e",
+      "reference": "2 Samuel 13:37-38",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA13.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account says Absalom remained in Geshur for three years.",
+      "type": "multiple_choice",
+      "question": "For how long did Absalom stay in Geshur after fleeing there?",
+      "options": [
+        "Two years",
+        "Four years",
+        "Three years",
+        "Seven years"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-032-e1ca6fda4b8d744e",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation only repeats the duration in the answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only repeats the duration in the answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-1902687dc8b3ac43",
+      "factId": "samuel-032-1902687dc8b3ac43",
+      "reference": "2 Samuel 14:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA14.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "She said the family would extinguish her remaining coal and leave no name or heir for her husband.",
+      "type": "multiple_choice",
+      "question": "In the wise woman's account, what did she fear losing if her surviving son died?",
+      "options": [
+        "Her father's land in Hebron",
+        "Her remaining heir",
+        "Her position as queen",
+        "Her servants in Jerusalem"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-032-1902687dc8b3ac43",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The answer restates the son’s death as loss of the heir and misses the woman’s stated concern for her husband’s name and remainder.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer restates the son’s death as loss of the heir and misses the woman’s stated concern for her husband’s name and remainder."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-fc38c62542afdaf8",
+      "factId": "samuel-032-fc38c62542afdaf8",
+      "reference": "2 Samuel 14:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA14.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king swore that not one hair of her son would fall to the earth.",
+      "type": "multiple_choice",
+      "question": "What assurance did David give the woman about her son?",
+      "options": [
+        "Not one hair would fall to the earth",
+        "He would become a royal servant",
+        "He would receive his brother's land",
+        "He would live in the palace"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-032-fc38c62542afdaf8",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation only repeats the assurance in the answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only repeats the assurance in the answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-bf2ded89c8c8fb79",
+      "factId": "samuel-032-bf2ded89c8c8fb79",
+      "reference": "2 Samuel 14:28",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA14.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Absalom spent two full years in Jerusalem without seeing David.",
+      "type": "multiple_choice",
+      "question": "How long did Absalom live in Jerusalem without seeing the king?",
+      "options": [
+        "Two full years",
+        "One full year",
+        "Three full years",
+        "Seven full years"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-032-bf2ded89c8c8fb79",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the question and answer without additional context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the question and answer without additional context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-475483fa0880aab1",
+      "factId": "samuel-032-475483fa0880aab1",
+      "reference": "2 Samuel 14:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA14.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Absalom told his servants that Joab had barley in the nearby field.",
+      "type": "multiple_choice",
+      "question": "What crop was growing in Joab's field near Absalom's?",
+      "options": [
+        "Wheat",
+        "Flax",
+        "Grapes",
+        "Barley"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-032-475483fa0880aab1",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation merely repeats the crop; the field’s role in Absalom’s appeal is missing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation merely repeats the crop; the field’s role in Absalom’s appeal is missing."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-b9b30c67702de5cb",
+      "factId": "samuel-032-b9b30c67702de5cb",
+      "reference": "2 Samuel 15:7-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA15.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He asked to go to Hebron to pay the vow he said he had made.",
+      "type": "multiple_choice",
+      "question": "Where did Absalom say he wanted to fulfill his vow to the LORD?",
+      "options": [
+        "Jerusalem",
+        "Hebron",
+        "Geshur",
+        "Giloh"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-032-b9b30c67702de5cb",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation merely repeats the destination and purpose already supplied in the question.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation merely repeats the destination and purpose already supplied in the question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-36585bfc991e0b6a",
+      "factId": "samuel-032-36585bfc991e0b6a",
+      "reference": "2 Samuel 15:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA15.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Two hundred men went in their simplicity, unaware of the conspiracy.",
+      "type": "multiple_choice",
+      "question": "How many invited men went with Absalom from Jerusalem without knowing his plans?",
+      "options": [
+        "Two hundred",
+        "Fifty",
+        "Six hundred",
+        "Twelve hundred"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-samuel-032-36585bfc991e0b6a",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the count and lack of knowledge without additional context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the count and lack of knowledge without additional context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-8317e3afe6d4ca7b",
+      "factId": "samuel-032-8317e3afe6d4ca7b",
+      "reference": "2 Samuel 15:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA15.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "David went up weeping, with his head covered and his feet bare.",
+      "type": "multiple_choice",
+      "question": "How did David go up the Mount of Olives?",
+      "options": [
+        "Riding with a crown",
+        "Barefoot with his head covered",
+        "Carrying the ark",
+        "Dressed in a priestly robe"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-032-8317e3afe6d4ca7b",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation repeats the answer without adding the weeping or the companions’ response in 15:30.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation repeats the answer without adding the weeping or the companions’ response in 15:30."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-fd5c1fc8ebc6063d",
+      "factId": "samuel-032-fd5c1fc8ebc6063d",
+      "reference": "2 Samuel 16:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA16.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Ziba explained that the wine was for those who were faint in the wilderness.",
+      "type": "multiple_choice",
+      "question": "What did Ziba say the wine was for?",
+      "options": [
+        "The priests to pour out in Jerusalem",
+        "The king to use at a coronation",
+        "Those faint in the wilderness to drink",
+        "The gatekeepers to store"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-032-fd5c1fc8ebc6063d",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation only repeats the wine’s intended recipients.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only repeats the wine’s intended recipients."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-6ffb9d50d746042c",
+      "factId": "samuel-032-6ffb9d50d746042c",
+      "reference": "2 Samuel 16:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA16.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Shimei of Saul's house came out as David reached Bahurim.",
+      "type": "multiple_choice",
+      "question": "At what place did Shimei come out to meet David?",
+      "options": [
+        "Giloh",
+        "Bahurim",
+        "Mahanaim",
+        "Tekoa"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-samuel-032-6ffb9d50d746042c",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation only repeats the place in the answer.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation only repeats the place in the answer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-b8964cfcefa22107",
+      "factId": "samuel-032-b8964cfcefa22107",
+      "reference": "2 Samuel 17:24",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA17.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The narrative says David came to Mahanaim.",
+      "type": "multiple_choice",
+      "question": "To what place did David come after crossing the Jordan?",
+      "options": [
+        "Giloh",
+        "Hebron",
+        "Gath",
+        "Mahanaim"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-samuel-032-b8964cfcefa22107",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation merely repeats the destination.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation merely repeats the destination."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-samuel-032-4bff2f69a6b04b7b",
+      "factId": "samuel-032-4bff2f69a6b04b7b",
+      "reference": "2 Samuel 17:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/2SA17.htm",
+      "book": "2 Samuel",
+      "testament": "old",
+      "category": "David narrative",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Absalom and the men of Israel camped in Gilead.",
+      "type": "multiple_choice",
+      "question": "In what land did Absalom and Israel camp?",
+      "options": [
+        "Judah",
+        "Moab",
+        "Gilead",
+        "Edom"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-samuel-032-4bff2f69a6b04b7b",
+      "reviewer": "independent-samuel-032-review",
+      "status": "rejected",
+      "reason": "The explanation merely repeats the camp location.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation merely repeats the camp location."
+  }
+]

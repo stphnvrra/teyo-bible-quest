@@ -1,0 +1,52 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-035-1e65f0ce53f561dd",
+      "factId": "numbers-035-1e65f0ce53f561dd",
+      "reference": "Numbers 1:53",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM01.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Wilderness camp and service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Their surrounding camp was connected to responsibility for the sanctuary.",
+      "left": "The Levites' position around the tabernacle",
+      "right": "Encamped around it"
+    },
+    "review": {
+      "id": "pair-numbers-035-1e65f0ce53f561dd",
+      "reviewer": "independent-numbers-035-review",
+      "status": "rejected",
+      "reason": "The prompt already supplies the location and the answer repeats it. The reason for the encampment in 1:53 would provide a meaningful distinction.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt already supplies the location and the answer repeats it. The reason for the encampment in 1:53 would provide a meaningful distinction."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-035-7541b5e41a4a1d24",
+      "factId": "numbers-035-7541b5e41a4a1d24",
+      "reference": "Numbers 3:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM03.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Wilderness camp and service",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Eleazar is called chief over the leaders of the Levites with oversight of sanctuary duties.",
+      "left": "Eleazar's oversight among the Levites",
+      "right": "Those responsible for the sanctuary"
+    },
+    "review": {
+      "id": "pair-numbers-035-7541b5e41a4a1d24",
+      "reviewer": "independent-numbers-035-review",
+      "status": "rejected",
+      "reason": "The answer broadly repeats the idea of sanctuary responsibility and does not identify Eleazar’s distinctive oversight of the Levite leaders, 3:32.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer broadly repeats the idea of sanctuary responsibility and does not identify Eleazar’s distinctive oversight of the Levite leaders, 3:32."
+  }
+]

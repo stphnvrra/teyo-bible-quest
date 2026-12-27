@@ -1,0 +1,392 @@
+[
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-2b0f1936c7832a00",
+      "factId": "numbers-046-2b0f1936c7832a00",
+      "reference": "Numbers 26:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM26.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The LORD speaks to Moses and Eleazar about counting the congregation by fathers’ houses.",
+      "left": "The priests and leaders addressed for the census after the plague",
+      "right": "Moses and Eleazar"
+    },
+    "review": {
+      "id": "pair-numbers-046-2b0f1936c7832a00",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The prompt calls the addressees “priests and leaders,” which can imply both Moses and Eleazar were priests. The passage names Moses and Eleazar the priest.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The prompt calls the addressees “priests and leaders,” which can imply both Moses and Eleazar were priests. The passage names Moses and Eleazar the priest."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-696cc43c18b31f53",
+      "factId": "numbers-046-696cc43c18b31f53",
+      "reference": "Numbers 26:28-33",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM26.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The census names these five daughters and notes that Zelophehad had no sons.",
+      "left": "The five daughters named for Zelophehad",
+      "right": "Mahlah, Noah, Hoglah, Milcah and Tirzah"
+    },
+    "review": {
+      "id": "pair-numbers-046-696cc43c18b31f53",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The complete list of Zelophehad’s five daughters is already tested in Joshua 17:3.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-joshua-judges-011-f464f2ec0c027d76"
+      ]
+    },
+    "reason": "The complete list of Zelophehad’s five daughters is already tested in Joshua 17:3."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-80ccc33e229453ce",
+      "factId": "numbers-046-80ccc33e229453ce",
+      "reference": "Numbers 28:3-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM28.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instructions prescribe two year-old lambs each day, one at each time.",
+      "left": "The timing of the continual daily offering",
+      "right": "One lamb in the morning and one in the evening"
+    },
+    "review": {
+      "id": "pair-numbers-046-80ccc33e229453ce",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The morning and evening daily lambs are already tested in Exodus 29:38–39.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-exodus-042-07963f7612b65a81"
+      ]
+    },
+    "reason": "The morning and evening daily lambs are already tested in Exodus 29:38–39."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-ba3b35a521c8beec",
+      "factId": "numbers-046-ba3b35a521c8beec",
+      "reference": "Numbers 28:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM28.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The first month’s fourteenth day is Passover, followed by seven days of unleavened bread beginning on the fifteenth.",
+      "left": "The dates separating Passover and the unleavened feast",
+      "right": "Passover on the fourteenth, feast on the fifteenth"
+    },
+    "review": {
+      "id": "pair-numbers-046-ba3b35a521c8beec",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The dates of Passover and the following feast are already covered in Leviticus 23:5–6.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-leviticus-23-5-6-51ff60be4a"
+      ]
+    },
+    "reason": "The dates of Passover and the following feast are already covered in Leviticus 23:5–6."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-589cd989aed49b4a",
+      "factId": "numbers-046-589cd989aed49b4a",
+      "reference": "Numbers 28:26",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM28.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The first-fruits day in the feast of weeks was to be a holy assembly without regular work.",
+      "left": "The feast linked with the new meal offering of first fruits",
+      "right": "The feast of weeks"
+    },
+    "review": {
+      "id": "pair-numbers-046-589cd989aed49b4a",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The Feast of Weeks and its first-fruits harvest are already paired in Exodus 34:22.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-exodus-015-0660d948bb934330"
+      ]
+    },
+    "reason": "The Feast of Weeks and its first-fruits harvest are already paired in Exodus 34:22."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-b199a7a61e36a778",
+      "factId": "numbers-046-b199a7a61e36a778",
+      "reference": "Numbers 29:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM29.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction calls for a holy convocation and a day of blowing trumpets.",
+      "left": "The first day of the seventh month in the festival calendar",
+      "right": "A holy assembly and a day of trumpet blowing"
+    },
+    "review": {
+      "id": "pair-numbers-046-b199a7a61e36a778",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The first day of the seventh month is already paired with trumpet blasts in Leviticus 23:24.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-76aea19ba2383f"
+      ]
+    },
+    "reason": "The first day of the seventh month is already paired with trumpet blasts in Leviticus 23:24."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-aa3cee0ad8cf09d3",
+      "factId": "numbers-046-aa3cee0ad8cf09d3",
+      "reference": "Numbers 29:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM29.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The instruction calls for a holy assembly, afflicting the soul and refraining from work.",
+      "left": "The tenth day of the seventh month in the festival calendar",
+      "right": "Afflicting the soul and doing no work"
+    },
+    "review": {
+      "id": "pair-numbers-046-aa3cee0ad8cf09d3",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The tenth-day atonement observance and its self-humbling and rest are already covered in Leviticus 16:29–31.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-73998df726425f"
+      ]
+    },
+    "reason": "The tenth-day atonement observance and its self-humbling and rest are already covered in Leviticus 16:29–31."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-93a6f3282e80749c",
+      "factId": "numbers-046-93a6f3282e80749c",
+      "reference": "Numbers 29:35-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM29.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The eighth day is set apart for a solemn assembly with no regular work.",
+      "left": "The gathering after the seven days of the feast",
+      "right": "A solemn assembly on the eighth day"
+    },
+    "review": {
+      "id": "pair-numbers-046-93a6f3282e80749c",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The solemn assembly on the eighth day after seven days of the feast is already tested in Leviticus 23:34–36.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-leviticus-017-11ca5322b32b0197"
+      ]
+    },
+    "reason": "The solemn assembly on the eighth day after seven days of the feast is already tested in Leviticus 23:34–36."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-60f2c665da364ae2",
+      "factId": "numbers-046-60f2c665da364ae2",
+      "reference": "Numbers 30:6-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM30.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage says the vow stands when the husband hears and says nothing that day.",
+      "left": "A husband’s silence on the day he hears a vow already binding his wife",
+      "right": "Her vow stands"
+    },
+    "review": {
+      "id": "pair-numbers-046-60f2c665da364ae2",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The answer repeats the same “her vow stands” response used for a father’s silence earlier in this batch. The two cards would be ambiguous together.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-numbers-046-fc765eeeb4722596"
+      ]
+    },
+    "reason": "The answer repeats the same “her vow stands” response used for a father’s silence earlier in this batch. The two cards would be ambiguous together."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-c5b7d094b1804dbe",
+      "factId": "numbers-046-c5b7d094b1804dbe",
+      "reference": "Numbers 32:34-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM32.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account lists towns built by Gad and describes fortified cities and folds for sheep.",
+      "left": "The two kinds of construction named for Gad’s settlements",
+      "right": "Fortified cities and sheepfolds"
+    },
+    "review": {
+      "id": "pair-numbers-046-c5b7d094b1804dbe",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "Reuben and Gad’s proposal to build sheepfolds and towns already tests the same construction pairing in Numbers 32:16–19.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-numbers-017-be41711d62dbadc1"
+      ]
+    },
+    "reason": "Reuben and Gad’s proposal to build sheepfolds and towns already tests the same construction pairing in Numbers 32:16–19."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-c24f9764f507d83d",
+      "factId": "numbers-046-c24f9764f507d83d",
+      "reference": "Numbers 32:41",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM32.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The account says Jair took villages and called them Havvoth Jair.",
+      "left": "The villages named by Jair in Numbers 32",
+      "right": "Havvoth Jair"
+    },
+    "review": {
+      "id": "pair-numbers-046-c24f9764f507d83d",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "Jair’s naming of the territory Havvoth Jair is already tested in Deuteronomy 3:14.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-deuteronomy-038-2312b830ff5f5458"
+      ]
+    },
+    "reason": "Jair’s naming of the territory Havvoth Jair is already tested in Deuteronomy 3:14."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-b2995c4643c36134",
+      "factId": "numbers-046-b2995c4643c36134",
+      "reference": "Numbers 35:6-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM35.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The instructions name six refuge cities and forty-two other cities, with pasture lands.",
+      "left": "The full number of cities allocated to the Levites",
+      "right": "Forty-eight including six cities of refuge"
+    },
+    "review": {
+      "id": "pair-numbers-046-b2995c4643c36134",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The total Levitical allotment of forty-eight cities is already paired in Joshua 21:40–42, and the six-of-forty-eight relation is already in the refuge-city pair.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-judges-0475d139b434e9",
+        "pair-places-cca5df93a1ab35"
+      ]
+    },
+    "reason": "The total Levitical allotment of forty-eight cities is already paired in Joshua 21:40–42, and the six-of-forty-eight relation is already in the refuge-city pair."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-707df035aa0772e8",
+      "factId": "numbers-046-707df035aa0772e8",
+      "reference": "Numbers 35:22-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM35.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The congregation was to judge between the person responsible and the avenger according to the ordinances.",
+      "left": "The body appointed to judge the case described in Numbers 35",
+      "right": "The congregation"
+    },
+    "review": {
+      "id": "pair-numbers-046-707df035aa0772e8",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "Numbers 35:22–25 already asks which body judges this case, with the same answer, the congregation.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-numbers-017-d4172901f541db5e"
+      ]
+    },
+    "reason": "Numbers 35:22–25 already asks which body judges this case, with the same answer, the congregation."
+  },
+  {
+    "item": {
+      "kind": "pair",
+      "id": "pair-numbers-046-b144cd9c16ef890a",
+      "factId": "numbers-046-b144cd9c16ef890a",
+      "reference": "Numbers 35:26-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/NUM35.htm",
+      "book": "Numbers",
+      "testament": "old",
+      "category": "Numbers",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The person was to remain in the refuge city until the high priest died, then return to his possession.",
+      "left": "The boundary on returning to one’s own land after refuge",
+      "right": "The death of the high priest"
+    },
+    "review": {
+      "id": "pair-numbers-046-b144cd9c16ef890a",
+      "reviewer": "independent-numbers-046-review",
+      "status": "rejected",
+      "reason": "The resident remaining until the high priest’s death is already paired in Numbers 35:25.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-5b218d24cb1bb4"
+      ]
+    },
+    "reason": "The resident remaining until the high priest’s death is already paired in Numbers 35:25."
+  }
+]

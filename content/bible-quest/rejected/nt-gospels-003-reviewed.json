@@ -1,0 +1,1409 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-265fa9e4902989f9",
+      "factId": "quiz-nt-265fa9e4902989f9",
+      "reference": "Mark 1:43-44",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK01.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus instructed the man to show himself to the priest and offer what Moses commanded.",
+      "type": "multiple_choice",
+      "question": "After cleansing the man with leprosy, whom did Jesus tell him to show himself to?",
+      "options": [
+        "John the Baptizer",
+        "The governor",
+        "The priest",
+        "The synagogue ruler"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-265fa9e4902989f9",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "Matthew 8:2-4 already asks whom the healed man was told to show himself to.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Matthew 8:2-4 already asks whom the healed man was told to show himself to."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-e85511d4314cc196",
+      "factId": "quiz-nt-e85511d4314cc196",
+      "reference": "Mark 5:10-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The spirits begged to enter the pigs, and Jesus gave them permission.",
+      "type": "multiple_choice",
+      "question": "What did the unclean spirits ask permission to enter?",
+      "options": [
+        "A flock of sheep",
+        "A herd of pigs",
+        "A group of birds",
+        "A herd of cattle"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-e85511d4314cc196",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Matthew 8:28-32 pair already identifies the pigs as the demons' requested destination.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Matthew 8:28-32 pair already identifies the pigs as the demons' requested destination."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-66733aae2a777f4f",
+      "factId": "quiz-nt-66733aae2a777f4f",
+      "reference": "Mark 5:25-26",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark says her affliction lasted twelve years and that treatment had left her worse.",
+      "type": "multiple_choice",
+      "question": "How long had the woman suffered from a discharge of blood?",
+      "options": [
+        "Twelve years",
+        "Three years",
+        "Seven years",
+        "Forty years"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-66733aae2a777f4f",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "Matthew 9:18-22 already tests the twelve years of the same woman's bleeding.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Matthew 9:18-22 already tests the twelve years of the same woman's bleeding."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-9ce14bc79df40321",
+      "factId": "quiz-nt-9ce14bc79df40321",
+      "reference": "Mark 5:40-43",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK05.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "After the girl rose and walked, Jesus commanded that she be given something to eat.",
+      "type": "multiple_choice",
+      "question": "What did Jesus tell the family to give the girl after she rose?",
+      "options": [
+        "A temple offering",
+        "A new garment",
+        "A written testimony",
+        "Something to eat"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-9ce14bc79df40321",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "Luke 8:54-55 already tests Jesus' instruction to give the risen girl food.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Luke 8:54-55 already tests Jesus' instruction to give the risen girl food."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-2b78aa33ed3e41ea",
+      "factId": "quiz-nt-2b78aa33ed3e41ea",
+      "reference": "Mark 7:6-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK07.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The quotation contrasts outward honor with a heart far from God.",
+      "type": "multiple_choice",
+      "question": "What contrast did Jesus quote from Isaiah about worship?",
+      "options": [
+        "Giving openly while hiding food",
+        "Honoring with lips while the heart is far away",
+        "Praying together while walking alone",
+        "Speaking softly while working hard"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-2b78aa33ed3e41ea",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "Matthew 15:7-9 already tests the same contrast between outward honor and the distant heart.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Matthew 15:7-9 already tests the same contrast between outward honor and the distant heart."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-f9bdd02c4d959f15",
+      "factId": "quiz-nt-f9bdd02c4d959f15",
+      "reference": "Mark 9:2-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK09.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark names Elijah and Moses as the figures who appeared with Jesus.",
+      "type": "multiple_choice",
+      "question": "Who appeared talking with Jesus at the transfiguration?",
+      "options": [
+        "Aaron and Joshua",
+        "Abraham and David",
+        "Samuel and Isaiah",
+        "Elijah and Moses"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-f9bdd02c4d959f15",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The legacy Matthew 17:3 question already asks who appeared at the Transfiguration.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy Matthew 17:3 question already asks who appeared at the Transfiguration."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-6e4e8f69e212f0a1",
+      "factId": "quiz-nt-6e4e8f69e212f0a1",
+      "reference": "Mark 12:18-27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK12.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark identifies the Sadducees as those who say there is no resurrection.",
+      "type": "multiple_choice",
+      "question": "Which group questioned Jesus about resurrection while denying it?",
+      "options": [
+        "The Sadducees",
+        "The Herodians",
+        "The Pharisees",
+        "The Zealots"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-6e4e8f69e212f0a1",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "Luke 20:27-40 already asks which group questioned Jesus about resurrection.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Luke 20:27-40 already asks which group questioned Jesus about resurrection."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-c11a308ce9a8c601",
+      "factId": "quiz-nt-c11a308ce9a8c601",
+      "reference": "Mark 13:28-29",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus used the leaves as a sign that summer is near.",
+      "type": "multiple_choice",
+      "question": "What does the fig tree's tender branch and leaves indicate in Jesus' comparison?",
+      "options": [
+        "Winter has begun",
+        "The fruit is ripe",
+        "Summer is near",
+        "A storm has passed"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-c11a308ce9a8c601",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "Matthew 24:32-35 already tests the fig leaves as a sign of approaching summer.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Matthew 24:32-35 already tests the fig leaves as a sign of approaching summer."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-fd03b0f9dd16619a",
+      "factId": "quiz-nt-fd03b0f9dd16619a",
+      "reference": "Mark 14:3-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK14.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Mark describes an alabaster jar of costly pure nard poured over Jesus' head.",
+      "type": "multiple_choice",
+      "question": "What did the woman pour over Jesus' head in Simon's house?",
+      "options": [
+        "Ordinary cooking oil",
+        "A measure of wine",
+        "Costly pure nard",
+        "A jar of water"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-fd03b0f9dd16619a",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "Matthew 26:6-13 already asks what the woman poured on Jesus' head.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Matthew 26:6-13 already asks what the woman poured on Jesus' head."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-44ab4ab52bc57a91",
+      "factId": "quiz-nt-44ab4ab52bc57a91",
+      "reference": "Luke 11:11-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK11.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus asked whether a father would give a serpent instead of the fish his son requested.",
+      "type": "true_false",
+      "question": "True or false? Jesus compared a father's response to a request for fish with giving a serpent instead.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-44ab4ab52bc57a91",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Luke 11:9-13 pair already tests the father not giving a snake in place of fish.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Luke 11:9-13 pair already tests the father not giving a snake in place of fish."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-9e7fa0b0f2f15aa0",
+      "factId": "quiz-nt-9e7fa0b0f2f15aa0",
+      "reference": "Luke 12:35-38",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK12.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus described servants with waistbands ready and lamps burning as they awaited their lord.",
+      "type": "multiple_choice",
+      "question": "What were servants to do while waiting for their lord to return?",
+      "options": [
+        "Put out every lamp",
+        "Go to the marketplace",
+        "Keep their lamps burning",
+        "Lock the house and leave"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-9e7fa0b0f2f15aa0",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Luke 12:35-38 pair already asks what waiting servants should do with their lamps.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Luke 12:35-38 pair already asks what waiting servants should do with their lamps."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-5767e9bf85f155a6",
+      "factId": "quiz-nt-5767e9bf85f155a6",
+      "reference": "Luke 13:6-9",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK13.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The worker asked for another year to dig around the tree and fertilize it.",
+      "type": "multiple_choice",
+      "question": "What did the vineyard worker propose doing for the barren fig tree?",
+      "options": [
+        "Cutting its branches immediately",
+        "Digging around it and adding fertilizer",
+        "Moving it beside a well",
+        "Planting vines over it"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-5767e9bf85f155a6",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Luke 13:6-9 pair already tests the gardener's proposal to dig and fertilize.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Luke 13:6-9 pair already tests the gardener's proposal to dig and fertilize."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-837ce379b29733a9",
+      "factId": "quiz-nt-837ce379b29733a9",
+      "reference": "Luke 14:12-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK14.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus named the poor, maimed, lame and blind as guests who could not repay the invitation.",
+      "type": "multiple_choice",
+      "question": "Whom did Jesus say to invite when giving a feast?",
+      "options": [
+        "Only wealthy neighbors",
+        "Only close relatives",
+        "The poor and those with disabilities",
+        "Only teachers of the law"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-837ce379b29733a9",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Luke 14:12-14 pair already asks whom the host should invite.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Luke 14:12-14 pair already asks whom the host should invite."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-58fea83b258ba23a",
+      "factId": "quiz-nt-58fea83b258ba23a",
+      "reference": "Luke 21:34-36",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK21.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus urged watchfulness and prayer lest the day come suddenly.",
+      "type": "fill_blank",
+      "question": "Jesus warned that hearts could be weighed down by carousing, drunkenness and the ____ of life.",
+      "options": [
+        "songs",
+        "cares",
+        "harvests",
+        "journeys"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-58fea83b258ba23a",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The isolated word 'cares' is a generic completion that bypasses the warning to remain watchful."
+    },
+    "reason": "The isolated word 'cares' is a generic completion that bypasses the warning to remain watchful."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-ddd48fd906253793",
+      "factId": "quiz-nt-ddd48fd906253793",
+      "reference": "Luke 24:44-49",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK24.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus referred to the law of Moses, the prophets and the psalms.",
+      "type": "multiple_choice",
+      "question": "Which three groups of Scripture did Jesus name as concerning him?",
+      "options": [
+        "The law of Moses, prophets and psalms",
+        "The psalms, songs and genealogies",
+        "Proverbs, judges and kings",
+        "The law, the temple and the priests"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-ddd48fd906253793",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Luke 24:44-47 pair already names the three groups of Scripture.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Luke 24:44-47 pair already names the three groups of Scripture."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-7035ccb3b2706f33",
+      "factId": "quiz-nt-7035ccb3b2706f33",
+      "reference": "John 1:24-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN01.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John told the delegation that he baptized in water and pointed to one already among them.",
+      "type": "fill_blank",
+      "question": "John said he baptized in ____.",
+      "options": [
+        "oil",
+        "wine",
+        "water",
+        "dust"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-7035ccb3b2706f33",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The isolated word 'water' is an obvious completion and omits John's distinction between his baptism and the coming one."
+    },
+    "reason": "The isolated word 'water' is an obvious completion and omits John's distinction between his baptism and the coming one."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-7f0fd7d6fa3763a8",
+      "factId": "quiz-nt-7f0fd7d6fa3763a8",
+      "reference": "John 3:31-34",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN03.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John connects the one sent by God with speaking God's words and the Spirit given without measure.",
+      "type": "fill_blank",
+      "question": "John says the one God sent speaks the ____ of God.",
+      "options": [
+        "commands",
+        "names",
+        "words",
+        "secrets"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-7f0fd7d6fa3763a8",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The generic word 'words' is a thin completion that omits the Spirit and testimony in the passage."
+    },
+    "reason": "The generic word 'words' is a thin completion that omits the Spirit and testimony in the passage."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-4816c8babc5161f0",
+      "factId": "quiz-nt-4816c8babc5161f0",
+      "reference": "John 5:45-47",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN05.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told his listeners that Moses, on whom they had set their hope, would accuse them.",
+      "type": "multiple_choice",
+      "question": "Whom did Jesus name as the accuser of those who set their hope on him?",
+      "options": [
+        "Elijah",
+        "John",
+        "Moses",
+        "Abraham"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-4816c8babc5161f0",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The pronoun 'him' can suggest Jesus rather than Moses as the person on whom the listeners set their hope."
+    },
+    "reason": "The pronoun 'him' can suggest Jesus rather than Moses as the person on whom the listeners set their hope."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-627c658868ab7191",
+      "factId": "quiz-nt-627c658868ab7191",
+      "reference": "John 11:45-53",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN11.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The chief priests and Pharisees feared Roman action against their place and nation.",
+      "type": "fill_blank",
+      "question": "The council feared the Romans would take away their place and their ____.",
+      "options": [
+        "boats",
+        "nation",
+        "treasury",
+        "harvest"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-627c658868ab7191",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The isolated word 'nation' tests a phrase rather than the council's reasoning about Roman action."
+    },
+    "reason": "The isolated word 'nation' tests a phrase rather than the council's reasoning about Roman action."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-71a80df469f87cb0",
+      "factId": "quiz-nt-71a80df469f87cb0",
+      "reference": "John 17:1-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN17.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus described eternal life in terms of knowing the Father and the one he sent.",
+      "type": "fill_blank",
+      "question": "Jesus spoke of eternal life as knowing the only true God and Jesus Christ whom he had ____.",
+      "options": [
+        "written",
+        "sent",
+        "named",
+        "judged"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-71a80df469f87cb0",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The generic word 'sent' gives little insight into the definition of eternal life."
+    },
+    "reason": "The generic word 'sent' gives little insight into the definition of eternal life."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-e4ca7beaccc367b9",
+      "factId": "quiz-nt-e4ca7beaccc367b9",
+      "reference": "John 18:1-3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN18.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John places the garden across the Kidron, where Judas knew Jesus often met the disciples.",
+      "type": "multiple_choice",
+      "question": "What lay across the brook Kidron where Jesus entered with his disciples?",
+      "options": [
+        "A garden",
+        "A synagogue",
+        "A marketplace",
+        "A harbor"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-e4ca7beaccc367b9",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The legacy John 18:1 question already identifies the garden across the Kidron.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy John 18:1 question already identifies the garden across the Kidron."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-22545d661d6605d2",
+      "factId": "quiz-nt-22545d661d6605d2",
+      "reference": "John 18:12-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN18.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "John says the arresting party led Jesus first to Annas, whose son-in-law Caiaphas was high priest that year.",
+      "type": "true_false",
+      "question": "True or false? Jesus was first taken to Caiaphas, the father-in-law of Annas.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-22545d661d6605d2",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The statement reverses both the order and the family relationship, making the true/false test ambiguous about which error matters."
+    },
+    "reason": "The statement reverses both the order and the family relationship, making the true/false test ambiguous about which error matters."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-ded4a2db9a787280",
+      "factId": "quiz-nt-ded4a2db9a787280",
+      "reference": "John 18:15-18",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN18.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John describes a fire of coals because it was cold, with Peter standing nearby.",
+      "type": "fill_blank",
+      "question": "The servants and officers stood around a fire of ____ to warm themselves.",
+      "options": [
+        "wood shavings",
+        "coals",
+        "incense",
+        "straw"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-ded4a2db9a787280",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The coals are an incidental detail in the courtyard scene, and the blank does not test the reason for the gathering."
+    },
+    "reason": "The coals are an incidental detail in the courtyard scene, and the blank does not test the reason for the gathering."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-f149b4992dbfac84",
+      "factId": "quiz-nt-f149b4992dbfac84",
+      "reference": "John 19:13-14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN19.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John gives Gabbatha as the Hebrew name for the Pavement.",
+      "type": "fill_blank",
+      "question": "The judgment seat stood at a place called the Pavement, or ____ in Hebrew.",
+      "options": [
+        "Golgotha",
+        "Gennesaret",
+        "Bethesda",
+        "Gabbatha"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-f149b4992dbfac84",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The isolated transliteration Gabbatha tests a place-name spelling without exploring the judgment scene."
+    },
+    "reason": "The isolated transliteration Gabbatha tests a place-name spelling without exploring the judgment scene."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-50e9158b6789543f",
+      "factId": "quiz-nt-50e9158b6789543f",
+      "reference": "John 20:3-8",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN20.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Peter saw the head cloth lying separately from the other linen cloths.",
+      "type": "fill_blank",
+      "question": "The cloth that had been on Jesus' head was rolled up in a place ____.",
+      "options": [
+        "outside",
+        "on the door",
+        "under a stone",
+        "by itself"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-50e9158b6789543f",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The generic phrase 'by itself' is an arbitrary wording completion with little learning value."
+    },
+    "reason": "The generic phrase 'by itself' is an arbitrary wording completion with little learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-906bdb3f22cc7b04",
+      "factId": "quiz-nt-906bdb3f22cc7b04",
+      "reference": "John 20:30-31",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN20.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John states that the written signs aim to bring belief that Jesus is the Christ, the Son of God.",
+      "type": "fill_blank",
+      "question": "John says the signs were written so readers might believe Jesus is the ____.",
+      "options": [
+        "Christ",
+        "priest",
+        "governor",
+        "scribe"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-906bdb3f22cc7b04",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved John 20:30-31 question already asks the purpose of the recorded signs.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved John 20:30-31 question already asks the purpose of the recorded signs."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-c0946a9c78bcef76",
+      "factId": "quiz-nt-c0946a9c78bcef76",
+      "reference": "Matthew 17:9-13",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT17.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus linked the timing of telling the vision to his resurrection.",
+      "type": "fill_blank",
+      "question": "Jesus told the three not to tell the vision until the Son of Man had risen from the ____.",
+      "options": [
+        "crowd",
+        "dead",
+        "mountain",
+        "sea"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-c0946a9c78bcef76",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The routine phrase 'risen from the dead' gives away the blank and does not test the reason for the instruction."
+    },
+    "reason": "The routine phrase 'risen from the dead' gives away the blank and does not test the reason for the instruction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-f63d45bea20810dd",
+      "factId": "quiz-nt-f63d45bea20810dd",
+      "reference": "Matthew 18:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT18.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus set a little child among them and spoke about becoming humble like children.",
+      "type": "multiple_choice",
+      "question": "What did Jesus place among the disciples when they asked about greatness?",
+      "options": [
+        "A little child",
+        "A bowl of grain",
+        "A scroll",
+        "A lamp"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-f63d45bea20810dd",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Mark 9:35-37 question already asks whom Jesus placed among the disciples.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Mark 9:35-37 question already asks whom Jesus placed among the disciples."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-8f68f7e90aabb7bc",
+      "factId": "quiz-nt-8f68f7e90aabb7bc",
+      "reference": "Matthew 20:17-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT20.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus took the twelve aside on the way and spoke of what would happen in Jerusalem.",
+      "type": "fill_blank",
+      "question": "Jesus told the twelve they were going up to ____.",
+      "options": [
+        "Nazareth",
+        "Bethany",
+        "Jerusalem",
+        "Capernaum"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-8f68f7e90aabb7bc",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The destination Jerusalem is already strongly cued by the familiar prediction context; the blank omits the substance of the prediction."
+    },
+    "reason": "The destination Jerusalem is already strongly cued by the familiar prediction context; the blank omits the substance of the prediction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-a3a59e84ae507ff9",
+      "factId": "quiz-nt-a3a59e84ae507ff9",
+      "reference": "Matthew 23:37-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT23.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus used the image of a hen gathering her chicks under her wings.",
+      "type": "fill_blank",
+      "question": "Jesus compared his desire to gather Jerusalem's children to a hen gathering chicks under her ____.",
+      "options": [
+        "nest",
+        "wings",
+        "feet",
+        "tail"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-a3a59e84ae507ff9",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The same hen-and-wings completion is already present in this batch at Luke 13:34.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same hen-and-wings completion is already present in this batch at Luke 13:34."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-90f82b027a1acc20",
+      "factId": "quiz-nt-90f82b027a1acc20",
+      "reference": "Matthew 26:17-19",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT26.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Matthew says the disciples did as Jesus commanded and prepared the Passover.",
+      "type": "true_false",
+      "question": "True or false? The disciples ignored Jesus’ directions and prepared the Passover on their own.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-90f82b027a1acc20",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The statement only negates the disciples' obedience and adds an unsupported 'on their own' contrast."
+    },
+    "reason": "The statement only negates the disciples' obedience and adds an unsupported 'on their own' contrast."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-8e2e067ba07744d1",
+      "factId": "quiz-nt-8e2e067ba07744d1",
+      "reference": "Matthew 26:30-35",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT26.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus told Peter he would deny him three times before the rooster crowed.",
+      "type": "fill_blank",
+      "question": "Jesus predicted Peter would deny him three times before the rooster ____.",
+      "options": [
+        "slept",
+        "crowed",
+        "fed",
+        "flew"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-8e2e067ba07744d1",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The obvious verb 'crowed' completes a familiar phrase without testing the substance of the prediction."
+    },
+    "reason": "The obvious verb 'crowed' completes a familiar phrase without testing the substance of the prediction."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-4302dfaa0595502e",
+      "factId": "quiz-nt-4302dfaa0595502e",
+      "reference": "Matthew 28:16-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT28.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus commissioned the eleven to make disciples of all nations, baptizing and teaching them.",
+      "type": "true_false",
+      "question": "True or false? Jesus told the eleven to make disciples only among the people of Israel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-4302dfaa0595502e",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The legacy Great Commission question already tests the commission to make disciples of all nations.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The legacy Great Commission question already tests the commission to make disciples of all nations."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-25e71281cf7d7c9c",
+      "factId": "quiz-nt-25e71281cf7d7c9c",
+      "reference": "Mark 3:27",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK03.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jesus used the image of binding a strong man before plundering his house.",
+      "type": "true_false",
+      "question": "True or false? In the strong-man comparison, the intruder plunders the house before binding its owner.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-25e71281cf7d7c9c",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Matthew 12:29 question already tests binding the strong man before plundering.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Matthew 12:29 question already tests binding the strong man before plundering."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-b79c714f12f9fdd5",
+      "factId": "quiz-nt-b79c714f12f9fdd5",
+      "reference": "Mark 4:16-17",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK04.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus explained that the rocky-ground hearers had no root and stumbled when persecution came.",
+      "type": "fill_blank",
+      "question": "The rocky-ground listeners received the word with joy but had no ____ in themselves.",
+      "options": [
+        "seed",
+        "grain",
+        "root",
+        "light"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-b79c714f12f9fdd5",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "Luke 8:13 already tests the rocky-ground hearers' lack of root.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "Luke 8:13 already tests the rocky-ground hearers' lack of root."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-4cca28d5688484fb",
+      "factId": "quiz-nt-4cca28d5688484fb",
+      "reference": "Mark 13:32",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK13.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus said neither the angels nor the Son knew the hour, but only the Father.",
+      "type": "fill_blank",
+      "question": "Jesus said only the ____ knows the day or hour he was speaking of.",
+      "options": [
+        "angel",
+        "doorkeeper",
+        "prophet",
+        "Father"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-nt-4cca28d5688484fb",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The same Father-only knowledge of the day and hour is tested in this batch at Matthew 24:36.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The same Father-only knowledge of the day and hour is tested in this batch at Matthew 24:36."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-dd0f78b829bcdfd9",
+      "factId": "quiz-nt-dd0f78b829bcdfd9",
+      "reference": "Mark 14:18-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/MRK14.htm",
+      "book": "Mark",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus described the betrayer as one of the twelve who dipped with him in the dish.",
+      "type": "fill_blank",
+      "question": "Jesus said the betrayer was one who dipped with him in the ____.",
+      "options": [
+        "dish",
+        "river",
+        "basin",
+        "cup"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-dd0f78b829bcdfd9",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The generic object 'dish' is a wording-only completion rather than a test of the identification sign."
+    },
+    "reason": "The generic object 'dish' is a wording-only completion rather than a test of the identification sign."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-54d711810ce24628",
+      "factId": "quiz-nt-54d711810ce24628",
+      "reference": "Luke 14:15-20",
+      "sourceUrl": "https://www.ebible.org/engwebp/LUK14.htm",
+      "book": "Luke",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "In the supper parable the first guest said he needed to go and see his field.",
+      "type": "fill_blank",
+      "question": "One invited guest excused himself because he had bought a field and needed to ____ it.",
+      "options": [
+        "measure",
+        "sell",
+        "see",
+        "plant"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-54d711810ce24628",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The verb 'see' is an obvious generic completion that does not test the meaning of the supper excuses."
+    },
+    "reason": "The verb 'see' is an obvious generic completion that does not test the meaning of the supper excuses."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-3e5b016f307a617d",
+      "factId": "quiz-nt-3e5b016f307a617d",
+      "reference": "John 1:43-45",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN01.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Philip spoke of the one written about in the law of Moses and the prophets.",
+      "type": "fill_blank",
+      "question": "Philip told Nathanael they had found the one Moses wrote about in the ____ and the prophets.",
+      "options": [
+        "law",
+        "temple",
+        "harvest",
+        "city"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-nt-3e5b016f307a617d",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The isolated word 'law' is strongly cued by 'Moses' and 'prophets' and adds little context."
+    },
+    "reason": "The isolated word 'law' is strongly cued by 'Moses' and 'prophets' and adds little context."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-03a817001d3fcde3",
+      "factId": "quiz-nt-03a817001d3fcde3",
+      "reference": "John 2:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN02.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "John describes the Cana sign as the beginning of Jesus' signs and says it revealed his glory.",
+      "type": "true_false",
+      "question": "True or false? John calls the Cana event the second of Jesus’ signs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-03a817001d3fcde3",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved legacy question already identifies Cana as the first sign in John's Gospel.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved legacy question already identifies Cana as the first sign in John's Gospel."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-0b994272d967a654",
+      "factId": "quiz-nt-0b994272d967a654",
+      "reference": "John 7:37-39",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN07.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John says Jesus spoke about the Spirit whom believers were to receive.",
+      "type": "fill_blank",
+      "question": "John explains Jesus' image of rivers of living water as referring to the ____.",
+      "options": [
+        "law",
+        "river",
+        "Spirit",
+        "temple"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-0b994272d967a654",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved John 7:37-39 question already asks what the living water signifies.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved John 7:37-39 question already asks what the living water signifies."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-bed874bcfa0b4ab6",
+      "factId": "quiz-nt-bed874bcfa0b4ab6",
+      "reference": "John 9:18-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN09.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "His parents affirmed his identity and blindness from birth, then told the questioners to ask him about the healing.",
+      "type": "true_false",
+      "question": "True or false? The man’s parents denied that he was their son.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-bed874bcfa0b4ab6",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The implausible denial of their son's identity creates an obvious reversal rather than testing the parents' fear."
+    },
+    "reason": "The implausible denial of their son's identity creates an obvious reversal rather than testing the parents' fear."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-6a6d9b7cb2829c4b",
+      "factId": "quiz-nt-6a6d9b7cb2829c4b",
+      "reference": "John 10:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/JHN10.htm",
+      "book": "John",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "John places the Feast of Dedication in winter and Jesus walking in Solomon's porch.",
+      "type": "fill_blank",
+      "question": "John says it was ____ at the Feast of Dedication.",
+      "options": [
+        "summer",
+        "winter",
+        "spring",
+        "autumn"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-6a6d9b7cb2829c4b",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The season is an incidental detail of the festival setting; the blank tests trivia rather than the event."
+    },
+    "reason": "The season is an incidental detail of the festival setting; the blank tests trivia rather than the event."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-5d962e56bc44794c",
+      "factId": "quiz-nt-5d962e56bc44794c",
+      "reference": "Matthew 23:23-24",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT23.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus named justice, mercy and faith while criticizing neglect of weightier matters.",
+      "type": "fill_blank",
+      "question": "Jesus named justice, mercy and ____ as weightier matters of the law.",
+      "options": [
+        "ceremony",
+        "wealth",
+        "faith",
+        "silence"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-nt-5d962e56bc44794c",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Matthew 23:23-24 pair already names justice, mercy and faith.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Matthew 23:23-24 pair already names justice, mercy and faith."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-nt-4b87499f71ef8280",
+      "factId": "quiz-nt-4b87499f71ef8280",
+      "reference": "Matthew 26:40-41",
+      "sourceUrl": "https://www.ebible.org/engwebp/MAT26.htm",
+      "book": "Matthew",
+      "testament": "new",
+      "category": "Gospel accounts",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jesus urged them to watch and pray against entering temptation.",
+      "type": "fill_blank",
+      "question": "Jesus told the disciples to watch and pray so they would not enter into ____.",
+      "options": [
+        "the city",
+        "temptation",
+        "the feast",
+        "the temple"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-nt-4b87499f71ef8280",
+      "reviewer": "independent-nt-gospels-review",
+      "status": "rejected",
+      "reason": "The approved Mark 14:37-40 pair already tests the instruction to watch and pray in Gethsemane.",
+      "duplicateCheck": "duplicate"
+    },
+    "reason": "The approved Mark 14:37-40 pair already tests the instruction to watch and pray in Gethsemane."
+  }
+]

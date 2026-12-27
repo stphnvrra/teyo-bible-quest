@@ -1,0 +1,640 @@
+[
+  {
+    "id": "quiz-gec-043-2bb2fc32deca6f9e",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 1:1 supports the answer. Paul contrasts his commission through Jesus Christ and the Father with appointment by human beings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-d0408f7e43770865",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 1:8 supports the answer. The warning applies even to an angel who would preach a message different from the one the Galatians received.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-b34b200baf286dc8",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 1:15 supports the answer. Paul connects his setting apart from the womb with God's gracious call.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-7db3f8e5a7404a"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-03c3a207fd6a1c45",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 1:16 supports the answer. Paul says he did not immediately confer with flesh and blood after God revealed his Son in him.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-7db3f8e5a7404a"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-9f5eb09367af030b",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 1:18 supports the answer. Paul places the visit after three years and says he stayed with Peter fifteen days.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-galatians-1-17-18-69cebaf1e6",
+      "pair-letters-f54ba6cd80d863"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-f212d980c0538c00",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 1:22 supports the answer. The Judean assemblies knew the report of Paul’s changed preaching, but he says they did not know him by face.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-e095fc913aa5"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-467f5db8f78d8d7d",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 1:24 supports the answer. They had heard that the former persecutor was now preaching the faith.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-e095fc913aa5"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-add60b6eac677568",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 2:1 supports the answer. Paul introduces this later journey with a period of fourteen years.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-4a59458b786d"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-ad8a580524aaa80a",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 2:4-5 supports the answer. Paul says they entered secretly to spy on freedom in Christ and that he did not yield to them.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-1b4e2f3b399dc7"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-366425144ddeafad",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 2:6 supports the answer. Paul says God does not show partiality and that those regarded as important imparted nothing to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-54aee713cf3b5908",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 2:9 supports the answer. Paul describes the gesture as recognition of the grace given to him and of their fields of service.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-003-6ce24cf1a809"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-566254afc5df7fb8",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 3:1 supports the answer. Paul recalls the message they received while challenging their departure from the truth.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-5590dbf37e1c"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-ae164fc07ad893ad",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 3:4 supports the answer. The question follows his challenge about beginning by the Spirit and trying to finish by the flesh.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-5590dbf37e1c"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-ea87689aa8a50085",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 3:15 supports the answer. Paul uses the analogy to explain why the later law does not annul God's prior promise.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-caaef7f94e51d8aa",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 3:18 supports the answer. Paul contrasts law and promise, saying God granted the inheritance to Abraham by promise.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-47ce9645038ca024",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 3:21 supports the answer. Paul presents this as a hypothetical while denying that the law opposes God's promises.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-01e242094bcfd14b",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 3:22 supports the answer. Paul says Scripture confined all under sin so that the promise might be given to believers.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-ef3b9f93aec65cf3",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 4:4 supports the answer. He adds that the Son was born of a woman and under the law.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-296651fdf323",
+      "pair-letters-147d9d871a233f"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-95938b3b74f6aeda",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 4:8 supports the answer. Paul describes their former bondage as service to beings that are not gods by nature.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-d31cb0d80d035cb6",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 4:9 supports the answer. Paul says they have come to know God, or rather to be known by God, before questioning their return to bondage.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-8b824323720d453a",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 4:15 supports the answer. Paul uses the expression to recall their warm reception, describing it as a possibility.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-bad47230a768"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-63a876453cd6da52",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 4:20 supports the answer. His wish follows the image of labor pains until Christ is formed in them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-02cd640e5e5a1c5e",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 4:27 supports the answer. The quotation contrasts the desolate woman's children with those of the woman who has a husband.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-7898b5bcdc8b43ec",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 5:11 supports the answer. Paul points to his continuing persecution when questioning the claim that he still preaches circumcision.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-64f748ec1b760d69",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 5:15 supports the answer. He uses the image to warn against destructive conduct in the community.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-684e6928c250"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-b167523bb1b343d7",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 6:3 supports the answer. The warning leads into the instruction to examine one's own work.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-9236ff3f124c14c8",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 6:5 supports the answer. Paul says each will bear his own burden, shortly after instructing readers to carry one another’s burdens.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-794a0f7cc1d04a09",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 6:14 supports the answer. Paul contrasts this boast with the motives he attributes to those pressing circumcision.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-e8eb0fda45f2"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-7e8b8c33042184ce",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 1:4 supports the answer. Paul places holiness and blamelessness within his description of God's choice before creation.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-5cb0eeb2a2e5"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-c87ae79bd634869e",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 1:11 supports the answer. Paul connects the inheritance in Christ with God's purpose and counsel.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-3b502efb3673ba3a",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 1:13 supports the answer. Paul describes hearing the Good News and believing before mentioning the promised Spirit's seal.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-0467bcaf6417"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-f260aa6fba9e95da",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 1:18 supports the answer. In the same prayer Paul asks that believers know the hope of God's calling and the riches of his inheritance in the saints.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-6c676d338690",
+      "pair-letters-040-cfc0fe93f22bb3de"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-8d234964b8a74ff6",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 1:19-20 supports the answer. Paul connects the power directed toward believers with God's action in raising Christ.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-6c676d338690",
+      "pair-nt-2cor-gal-eph-040-9ba539ddb929df0f"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-fe21a7a34b6a6f51",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 2:4-5 supports the answer. Paul names God's mercy and love while describing people as dead through trespasses.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-fa9af5d4781b94e7",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 2:11 supports the answer. The verse distinguishes these labels with reference to circumcision in the flesh.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-19e5dca79c18"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-0a87f5ab39e9702a",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 2:12 supports the answer. Paul also describes separation from Christ and alienation from Israel's commonwealth and covenants.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-19e5dca79c18",
+      "pair-letters-040-524739e9cdb75a52"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-028710aa0746428c",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 2:15 supports the answer. Paul connects this new humanity with the making of peace.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-letters-0148626f6f9bc6"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-69bd67af29985a76",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 3:5 supports the answer. Paul says it has now been revealed to holy apostles and prophets in the Spirit.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-9e7cca9cf639"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-52a23acc2fe6f6b6",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 3:15 supports the answer. The statement follows Paul's reference to the Father of the Lord Jesus Christ.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-123ee3c90d47"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-6af11e50929e0f66",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 3:17 supports the answer. The image follows his request that Christ dwell in their hearts through faith.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-123ee3c90d47"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-61008fc3548c09fe",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 3:19 supports the answer. Paul links knowing Christ's love, which surpasses knowledge, with being filled with God's fullness.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-123ee3c90d47",
+      "pair-nt-2cor-gal-eph-040-52f61efd844d0052"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-6872f564ba6d119a",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 4:3 supports the answer. The instruction follows his appeal for humility, patience and loving forbearance.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-edcfb99c5a4d"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-c63dddfc00452e85",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 4:7 supports the answer. Paul moves from the shared unity of believers to grace given to each one.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-dd92706c80f0"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-68214934556fb12f",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 4:16 supports the answer. Paul describes the body as growing from Christ the head through the contribution of its parts.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-ephesians-4-11-16-9c472a9bfa",
+      "pair-letters-6442ff2593e6c8"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-5af973a2e89630fa",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 4:24 supports the answer. Paul contrasts the new person with the old person corrupted by deceitful desires.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-ed6f65b22042"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-f0d2a6b402094e52",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 4:29 supports the answer. Paul says speech should build others up according to their need.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-97d2001d6146"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-546869b9bab91901",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 5:1 supports the answer. The appeal introduces his instruction to walk in love.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-915869e4a8f4285f",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 5:11 supports the answer. Paul tells readers to avoid sharing in such deeds and instead reprove them.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-bdcc412db21f"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-241c405fb9528f7f",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 5:22 supports the answer. This instruction appears within the passage relating marriage to Christ and the assembly.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-95162800cb1b6a72",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 5:33 supports the answer. Paul pairs this instruction with the husband's obligation to love his wife as himself.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-36b379ad63e53b43",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 6:9 supports the answer. Paul tells masters to give up threatening because both they and their servants have a Master in heaven, with whom there is no partiality.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-2cor-gal-eph-040-7cf9fc669358f956"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-d0be51bec8877e1c",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 6:20 supports the answer. Paul asks for prayer that he may speak boldly about the mystery of the Good News.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-56797aba4c27",
+      "pair-letters-3b51119d4427a2"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-b3215a4be69f9bd4",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 3:10 supports the answer. Paul cites the warning about not continuing in all that is written in the book of the law.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-926ce845572c2e02",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 3:12 supports the answer. Paul says the law is not of faith and quotes the saying that the one who does its commands will live by them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-ac8df753eda19863",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 6:12 supports the answer. Paul connects their pressure on the Galatians with avoiding persecution.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-e8eb0fda45f2",
+      "pair-nt-2cor-gal-eph-040-9acb67aea0b47b72"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-e426c14480fd918e",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Galatians 6:13 supports the answer. Paul says those pressing circumcision do not themselves keep the law, but want to boast in the Galatians’ circumcision.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-gal-e8eb0fda45f2",
+      "pair-nt-2cor-gal-eph-040-9acb67aea0b47b72"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-e6f1814eb38ac47d",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 2:2 supports the answer. He also describes a spirit at work in the children of disobedience.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "quiz-gec-043-fc995ee97e025c01",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Ephesians 4:8 supports the answer. Paul introduces the quotation before explaining the connection between descent and ascent.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-eph-dd92706c80f0"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-b04bdfd58b9984c0",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 1:12 supports the answer. The thanksgiving introduces his description of rescue from darkness into the Son's kingdom.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-150b657f0f19",
+      "quiz-nt-letters-005-593195f0c30076"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-60a83253ad6dad03",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 1:18 supports the answer. Paul places Christ's resurrection within his description of Christ as head of the assembly.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-4b6e6e857f9b"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-5b66c17ed84102a8",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 1:20 supports the answer. Paul describes peace made through the blood of Christ's cross.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-4b6e6e857f9b",
+      "pair-letters-fb9be3f0173c28"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-4daa97c7475c24c7",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 2:1 supports the answer. Paul also includes people who had not seen him face to face.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-72d8e1adee923c"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-db077365583c60fb",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 2:5 supports the answer. He contrasts his bodily absence with his spiritual presence and joy in their faith.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-005-ca638b0dd8d3b7"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-b1c9fa0c6613c4b1",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 2:16 supports the answer. Paul tells readers not to let anyone judge them over food, drink, festivals, new moons or Sabbaths, which he calls a shadow of things to come.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-a63a43f35226"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-7a9f4f0bd900b849",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 2:20 supports the answer. Paul asks why those who died with Christ from the world’s elemental spirits submit to human ordinances, giving rules about handling and tasting as examples.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-nt-letters-041-8f4fd62d25d59826"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-50a77bee77d3aa2f",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 3:6 supports the answer. Paul adds that the readers once walked in those things when they lived in them.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-eb8f3035e72b"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-45131878e1053171",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 3:12 supports the answer. Paul also names lowliness, humility and perseverance in the same instruction.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-colossians-3-12-15-3f292bf8c5"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-7ce1cba2f0ed6102",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:6 supports the answer. He describes speech as seasoned with salt.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-6b8ef8f0e0ee"
+    ]
+  },
+  {
+    "id": "quiz-gec-043-411e538c679eb77a",
+    "reviewer": "coordinator-gal-eph-col-043",
+    "status": "approved",
+    "reason": "WEBP Colossians 4:8 supports the answer. Paul also says Tychicus will make his own affairs known to them.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-col-bf5397589659",
+      "pair-nt-colossians-4-7-9-c0b408a471",
+      "pair-letters-bad7bd4917c726"
+    ]
+  }
+]

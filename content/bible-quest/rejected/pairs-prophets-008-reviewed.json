@@ -1,0 +1,152 @@
+[
+  {
+    "item": {
+      "id": "pair-prophets-45d44deaeecd93",
+      "factId": "prophets-45d44deaeecd93",
+      "reference": "Jeremiah 40:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER40.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "Johanan warned Gedaliah of Ishmael’s plan, but Gedaliah did not believe him. After Jerusalem fell, Gedaliah was appointed over those who remained in the land.",
+      "kind": "pair",
+      "left": "Johanan’s warning to Gedaliah",
+      "right": "An accusation against Ishmael"
+    },
+    "review": {
+      "id": "pair-prophets-45d44deaeecd93",
+      "reviewer": "independent-prophets-008-review",
+      "status": "rejected",
+      "reason": "The answer is too vague to distinguish the accusation from other warnings in the account.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer is too vague to distinguish the accusation from other warnings in the account."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-42a02da5668d26",
+      "factId": "prophets-42a02da5668d26",
+      "reference": "Jeremiah 42:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/JER42.htm",
+      "book": "Jeremiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jeremiah warned that the sword and famine they feared would reach them in Egypt. The remnant promised to obey the answer before Jeremiah received it.",
+      "kind": "pair",
+      "left": "The remnant’s proposed refuge in Egypt",
+      "right": "The dangers they feared would follow them"
+    },
+    "review": {
+      "id": "pair-prophets-42a02da5668d26",
+      "reviewer": "independent-prophets-008-review",
+      "status": "rejected",
+      "reason": "Excluded as a danger-list prompt focused on weapons; a more useful nonviolent context can be written.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Excluded as a danger-list prompt focused on weapons; a more useful nonviolent context can be written."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-a6af7a35dcc697",
+      "factId": "prophets-a6af7a35dcc697",
+      "reference": "Ezekiel 47:21-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/EZK47.htm",
+      "book": "Ezekiel",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The instruction gives resident foreigners who have children an inheritance within the tribe where they live. The river vision is followed by instructions for dividing the land among the tribes.",
+      "kind": "pair",
+      "left": "The foreign residents in the land allotment",
+      "right": "Receive inheritance among the tribes"
+    },
+    "review": {
+      "id": "pair-prophets-a6af7a35dcc697",
+      "reviewer": "independent-prophets-008-review",
+      "status": "rejected",
+      "reason": "The inheritance instruction specifically describes resident foreigners who have children; the left side omits that condition.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The inheritance instruction specifically describes resident foreigners who have children; the left side omits that condition."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-9528e463afea6e",
+      "factId": "prophets-9528e463afea6e",
+      "reference": "Isaiah 29:22-23",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA29.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage describes Jacob’s children honoring the Holy One when they are seen among the people. The oracle contrasts outward honor with a distant heart and promises that those who err will gain understanding.",
+      "kind": "pair",
+      "left": "Jacob seeing his children",
+      "right": "Sanctifies the name of the Holy One"
+    },
+    "review": {
+      "id": "pair-prophets-9528e463afea6e",
+      "reviewer": "independent-prophets-008-review",
+      "status": "rejected",
+      "reason": "The wording leaves unclear whether Jacob or his children sanctify the name; the passage attributes the action to the children.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The wording leaves unclear whether Jacob or his children sanctify the name; the passage attributes the action to the children."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-692095f738b8a6",
+      "factId": "prophets-692095f738b8a6",
+      "reference": "Isaiah 48:21",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA48.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage recalls water flowing from the rock when the people were led through the desert. The LORD describes revealing events beforehand so that the people cannot credit their idols.",
+      "kind": "pair",
+      "left": "Water during the desert journey",
+      "right": "Gushed from the split rock"
+    },
+    "review": {
+      "id": "pair-prophets-692095f738b8a6",
+      "reviewer": "independent-prophets-008-review",
+      "status": "rejected",
+      "reason": "The explanation adds unrelated material about idols without explaining the remembered desert provision.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The explanation adds unrelated material about idols without explaining the remembered desert provision."
+  },
+  {
+    "item": {
+      "id": "pair-prophets-fe1ae36d5e9762",
+      "factId": "prophets-fe1ae36d5e9762",
+      "reference": "Isaiah 57:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/ISA57.htm",
+      "book": "Isaiah",
+      "testament": "old",
+      "category": "Prophetic passages",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage says the gathered things cannot deliver the people when the wind takes them. The chapter contrasts false worship with the LORD’s care for the contrite and humble.",
+      "kind": "pair",
+      "left": "The gathered objects in the warning",
+      "right": "Carried away by the wind"
+    },
+    "review": {
+      "id": "pair-prophets-fe1ae36d5e9762",
+      "reviewer": "independent-prophets-008-review",
+      "status": "rejected",
+      "reason": "The passage speaks of those gathered; it does not identify them as objects in this wording.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The passage speaks of those gathered; it does not identify them as objects in this wording."
+  }
+]

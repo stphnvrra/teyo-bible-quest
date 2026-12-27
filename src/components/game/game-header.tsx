@@ -1,82 +1,35 @@
 'use client';
 
-import Link from 'next/link';
-import Image from 'next/image';
-import { Settings } from 'lucide-react';
 import { cn, getInitials } from '@/lib/utils';
+import { XpCoin } from '@/components/icons/game-icons';
 
 export interface GameHeaderProps {
   displayName: string;
   avatarUrl?: string | null;
   level: number;
-  title?: string;
+  xp: number;
   className?: string;
 }
 
-/**
- * Reusable Game HUD / Player Header inspired by mobile quiz game UI.
- * Displays player profile, level, and settings link
- * using the shared TEYO BIBLE QUEST design system.
- */
-export function GameHeader({
-  displayName,
-  avatarUrl,
-  level,
-  title,
-  className,
-}: GameHeaderProps) {
+export function GameHeader({ displayName, avatarUrl, level, xp, className }: GameHeaderProps) {
   return (
-    <header
-      className={cn(
-        'w-full bg-white border border-border-light rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 shadow-sm flex items-center justify-between gap-2',
-        className
-      )}
-    >
-      {/* Left: Clickable Player Profile */}
-      <Link
-        href="/settings"
-        className="flex items-center gap-2.5 min-w-0 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2879D8] rounded-xl pr-1"
-        aria-label={`Player profile: ${displayName}, Level ${level}`}
-      >
+    <header className={cn('flex w-full items-center justify-between gap-2 rounded-2xl border border-border-light bg-white px-3 py-2.5 shadow-sm sm:px-4 sm:py-3', className)}>
+      <div className="flex min-w-0 items-center gap-2.5">
         <div className="relative shrink-0">
           {avatarUrl ? (
-            <img
-              src={avatarUrl}
-              alt=""
-              className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl object-cover border-2 border-[#2879D8]"
-            />
+            <img src={avatarUrl} alt="" className="h-10 w-10 rounded-xl border-2 border-[#17264A] object-cover sm:h-11 sm:w-11" />
           ) : (
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-primary text-primary-foreground font-display font-bold text-sm sm:text-base flex items-center justify-center border-2 border-[#17264A]">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl border-2 border-[#17264A] bg-primary font-display text-sm font-bold text-primary-foreground sm:h-11 sm:w-11">
               {getInitials(displayName || 'Player')}
             </div>
           )}
-          <span className="absolute -bottom-1.5 -right-1.5 bg-[#17264A] text-[#FFD43B] text-[10px] font-display font-bold px-1.5 py-0.5 rounded-md border border-white leading-none">
-            Lv.{level}
-          </span>
+          <span className="absolute -bottom-1.5 -right-1.5 rounded-md border border-white bg-[#17264A] px-1.5 py-0.5 font-display text-[10px] font-bold leading-none text-[#FFD43B]">Lv.{level}</span>
         </div>
-
-        <div className="min-w-0">
-          <p className="font-display font-bold text-sm sm:text-base text-[#17264A] truncate group-hover:text-[#2879D8] transition-colors">
-            {displayName || 'Player'}
-          </p>
-          {title ? (
-            <p className="text-[11px] sm:text-xs font-semibold text-[#43516B] truncate">
-              {title}
-            </p>
-          ) : null}
-        </div>
-      </Link>
-
-      {/* Right: Settings */}
-      <div className="flex items-center gap-2 shrink-0">
-
-        <Link
-          href="/settings"
-          className="w-11 h-11 rounded-xl bg-background hover:bg-[#e3efff] border border-border text-[#17264A] flex items-center justify-center transition-colors"
-          aria-label="Settings"
-        >
-          <Settings className="w-5 h-5" aria-hidden="true" />
-        </Link>
+        <p className="truncate font-display text-sm font-bold text-[#17264A] sm:text-base">{displayName || 'Player'}</p>
+      </div>
+      <div className="inline-flex shrink-0 items-center gap-1 rounded-xl border-2 border-[#b88920] bg-[#fff1bd] px-2 py-1.5 font-display text-sm font-bold text-[#17264A] sm:gap-2 sm:px-3">
+        <XpCoin size={22} aria-hidden="true" />
+        <span>{xp.toLocaleString()} XP</span>
       </div>
     </header>
   );

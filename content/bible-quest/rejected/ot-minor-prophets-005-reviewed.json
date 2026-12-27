@@ -1,0 +1,1387 @@
+[
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-a25cb1712059d18e",
+      "factId": "quiz-ot-minor-prophets-a25cb1712059d18e",
+      "reference": "Nahum 1:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/NAM01.htm",
+      "book": "Nahum",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Nahum describes a figure who devises evil and counsels wickedness.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The person who went out from the city is said to devise ____ against the LORD.",
+      "options": [
+        "a treaty",
+        "a new law",
+        "a pilgrimage",
+        "evil"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-a25cb1712059d18e",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Nahum 1:11 — The prompt asks for the generic word “evil” in a near-verbatim phrase and gives little context for the figure.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Nahum 1:11 — The prompt asks for the generic word “evil” in a near-verbatim phrase and gives little context for the figure."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-b57fdc825d4add77",
+      "factId": "quiz-ot-minor-prophets-b57fdc825d4add77",
+      "reference": "Habakkuk 2:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB02.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse contrasts the proud soul with the righteous who live by faith.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Habakkuk contrasts a puffed-up soul with the righteous living by ____.",
+      "options": [
+        "faith",
+        "authority",
+        "wealth",
+        "wisdom"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-b57fdc825d4add77",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats the established key verse answer that the righteous live by faith.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:2b79412a-02fe-4b3c-b39f-dd90da71771a"
+      ]
+    },
+    "reason": "Repeats the established key verse answer that the righteous live by faith."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-17ac7453561925e1",
+      "factId": "quiz-ot-minor-prophets-17ac7453561925e1",
+      "reference": "Habakkuk 2:19",
+      "sourceUrl": "https://www.ebible.org/engwebp/HAB02.htm",
+      "book": "Habakkuk",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The image is overlaid with gold and silver yet has no breath.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The overlaid idol has no ____ within it.",
+      "options": [
+        "breath",
+        "silver",
+        "gold",
+        "shape"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-17ac7453561925e1",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Repeats item 39’s criticism that the carved idol is mute and lifeless.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-95e8e3223f208887"
+      ]
+    },
+    "reason": "Repeats item 39’s criticism that the carved idol is mute and lifeless."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-75a436b4a92c54c2",
+      "factId": "quiz-ot-minor-prophets-75a436b4a92c54c2",
+      "reference": "Jonah 1:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JON01.htm",
+      "book": "Jonah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jonah paid the fare and boarded the ship to Tarshish.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What did Jonah pay after finding a ship for Tarshish?",
+      "options": [
+        "A royal tax",
+        "A temple offering",
+        "The fare",
+        "A grain debt"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-75a436b4a92c54c2",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Jonah 1:3 — Asking what Jonah paid after finding a ship only elicits the ordinary word “fare,” with little learning value.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Jonah 1:3 — Asking what Jonah paid after finding a ship only elicits the ordinary word “fare,” with little learning value."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-670a766252c38053",
+      "factId": "quiz-ot-minor-prophets-670a766252c38053",
+      "reference": "Jonah 2:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/JON02.htm",
+      "book": "Jonah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "His prayer describes the flood around him and the waves and billows passing over him.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Jonah says the waves and ____ passed over him.",
+      "options": [
+        "birds",
+        "stones",
+        "billows",
+        "clouds"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-670a766252c38053",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Jonah 2:3 — The missing synonym “billows” tests a poetic word in isolation, without explaining the image.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Jonah 2:3 — The missing synonym “billows” tests a poetic word in isolation, without explaining the image."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-5f14e6a71876c8b0",
+      "factId": "quiz-ot-minor-prophets-5f14e6a71876c8b0",
+      "reference": "Jonah 4:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/JON04.htm",
+      "book": "Jonah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD challenges Jonah with the question, “Is it right for you to be angry?”",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The LORD asks Jonah whether it is ____ for him to be angry.",
+      "options": [
+        "possible",
+        "wise",
+        "right",
+        "usual"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-5f14e6a71876c8b0",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Jonah 4:4 — The blank asks only for the generic word “right” and does not assess Jonah’s response or the question’s significance.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Jonah 4:4 — The blank asks only for the generic word “right” and does not assess Jonah’s response or the question’s significance."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-88680209515905f2",
+      "factId": "quiz-ot-minor-prophets-88680209515905f2",
+      "reference": "Jonah 4:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JON04.htm",
+      "book": "Jonah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jonah sat east of the city under a booth while he waited to see what would happen.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Jonah built his booth on the ____ side of the city.",
+      "options": [
+        "west",
+        "south",
+        "north",
+        "east"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-88680209515905f2",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "The existing Jonah question already gives the booth’s east-of-Nineveh location in its prompt.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-jonah-4-5-6-7136b1ef9a"
+      ]
+    },
+    "reason": "The existing Jonah question already gives the booth’s east-of-Nineveh location in its prompt."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-c953e388ab53f654",
+      "factId": "quiz-ot-minor-prophets-c953e388ab53f654",
+      "reference": "Hosea 4:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS04.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The people stumble by day and the prophet with them at night.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "When is the prophet said to stumble alongside the people?",
+      "options": [
+        "At harvest",
+        "At dawn",
+        "At noon",
+        "At night"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-c953e388ab53f654",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 4:5 — The isolated time word “night” gives little context for the paired stumbling image.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 4:5 — The isolated time word “night” gives little context for the paired stumbling image."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-e361d14c3e8a05b7",
+      "factId": "quiz-ot-minor-prophets-e361d14c3e8a05b7",
+      "reference": "Hosea 4:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS04.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage contrasts the LORD's instruction with consultation of wood.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The people consult a wooden idol or ____ for an answer.",
+      "options": [
+        "stone tablet",
+        "stick",
+        "scroll",
+        "priestly garment"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-e361d14c3e8a05b7",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 4:12 — The prompt merely substitutes “stick” for the wood of the idol and adds little to the accusation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 4:12 — The prompt merely substitutes “stick” for the wood of the idol and adds little to the accusation."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-e42443f149ed9e59",
+      "factId": "quiz-ot-minor-prophets-e42443f149ed9e59",
+      "reference": "Hosea 4:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS04.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage names oaks, poplars and terebinths and says their shade was good.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The trees chosen for sacrifice are described as providing good ____.",
+      "options": [
+        "shade",
+        "timber",
+        "soil",
+        "fruit"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-e42443f149ed9e59",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 4:13 — The question asks for the generic word “shade” without assessing the warning about worship on the hills.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 4:13 — The question asks for the generic word “shade” without assessing the warning about worship on the hills."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-2e2dd00179b8f63d",
+      "factId": "quiz-ot-minor-prophets-2e2dd00179b8f63d",
+      "reference": "Hosea 4:18",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS04.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage says their drink had become sour.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What had happened to the people's drink?",
+      "options": [
+        "It had been stored away",
+        "It had become oil",
+        "It had been poured out",
+        "It had become sour"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-2e2dd00179b8f63d",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 4:18 — The isolated description of sour drink is difficult to interpret and gives little context for the rebuke.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 4:18 — The isolated description of sour drink is difficult to interpret and gives little context for the rebuke."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-fffec9bd423d467f",
+      "factId": "quiz-ot-minor-prophets-fffec9bd423d467f",
+      "reference": "Hosea 5:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS05.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse explains that the LORD had withdrawn himself.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The LORD compares his effect on Ephraim to a ____.",
+      "options": [
+        "lion",
+        "moth",
+        "dove",
+        "sheep"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-fffec9bd423d467f",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 5:6 — Hosea 5:6 says the LORD withdrew; the moth image appears in 5:12. Correct the reference before use.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 5:6 — Hosea 5:6 says the LORD withdrew; the moth image appears in 5:12. Correct the reference before use."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-e80cd685be723e83",
+      "factId": "quiz-ot-minor-prophets-e80cd685be723e83",
+      "reference": "Hosea 5:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS05.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse compares Judah's princes with those who move a boundary marker.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The people's appeal says they will be raised up on the ____ day.",
+      "options": [
+        "fortieth",
+        "third",
+        "first",
+        "seventh"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-e80cd685be723e83",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 5:10 — Hosea 5:10 describes moving a landmark and wrath. The third-day promise is in 6:2.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 5:10 — Hosea 5:10 describes moving a landmark and wrath. The third-day promise is in 6:2."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-6bc8c42295ffed6e",
+      "factId": "quiz-ot-minor-prophets-6bc8c42295ffed6e",
+      "reference": "Hosea 5:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS05.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The text uses a moth for Ephraim and rottenness for Judah.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The covenant breaking is compared to that of ____ in WEBP's wording.",
+      "options": [
+        "Abraham",
+        "Adam",
+        "David",
+        "Moses"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-6bc8c42295ffed6e",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 5:12 — Hosea 5:12 uses the moth and rottenness images. The comparison to Adam occurs in 6:7; the wording also calls for care across translations.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 5:12 — Hosea 5:12 uses the moth and rottenness images. The comparison to Adam occurs in 6:7; the wording also calls for care across translations."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-ec0b800f5d5933ca",
+      "factId": "quiz-ot-minor-prophets-ec0b800f5d5933ca",
+      "reference": "Hosea 6:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS06.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The WEBP wording compares the people's breach of covenant to Adam's.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The people are said to consider that the LORD remembers their wickedness.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-ec0b800f5d5933ca",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 6:7 — Hosea 6:7 concerns covenant breaking. The statement about failing to consider remembered wickedness belongs to 7:2.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 6:7 — Hosea 6:7 concerns covenant breaking. The statement about failing to consider remembered wickedness belongs to 7:2."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-eef418f6461050cf",
+      "factId": "quiz-ot-minor-prophets-eef418f6461050cf",
+      "reference": "Hosea 6:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS06.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The verse addresses Judah in the promise about restoring the people's fortunes.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The king is made glad with wickedness and the princes with lies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-eef418f6461050cf",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 6:11 — Hosea 6:11 addresses Judah’s harvest. The king and princes being gladdened by wickedness and lies is in 7:3.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 6:11 — Hosea 6:11 addresses Judah’s harvest. The king and princes being gladdened by wickedness and lies is in 7:3."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-cde9c107e3ac6a5a",
+      "factId": "quiz-ot-minor-prophets-cde9c107e3ac6a5a",
+      "reference": "Hosea 7:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS07.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The passage says their own deeds surround them before the LORD's face.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The LORD pictures bringing the wanderers down like ____.",
+      "options": [
+        "trees of the field",
+        "birds of the sky",
+        "fish of the sea",
+        "sheep of the fold"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-cde9c107e3ac6a5a",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "The birds brought down comparison is tested again in item 121, which cites the correct verse.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-5d6c7cfaa611a9cb"
+      ]
+    },
+    "reason": "The birds brought down comparison is tested again in item 121, which cites the correct verse."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-ab1058ea991a1c4f",
+      "factId": "quiz-ot-minor-prophets-ab1058ea991a1c4f",
+      "reference": "Hosea 7:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS07.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The verse says they make the king glad with wickedness and princes with lies.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The people assemble for grain and wine but do not cry to the LORD from the heart.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-ab1058ea991a1c4f",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 7:3 — Hosea 7:3 concerns the king and princes. The people’s appeal and gathering for grain and wine occurs in 7:14.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 7:3 — Hosea 7:3 concerns the king and princes. The people’s appeal and gathering for grain and wine occurs in 7:14."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-ea18d471ac0ad127",
+      "factId": "quiz-ot-minor-prophets-ea18d471ac0ad127",
+      "reference": "Hosea 8:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS08.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The warning cites covenant breaking and rebellion against the LORD's law.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The calf of Samaria is described as a workman’s product.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-ea18d471ac0ad127",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Item 125 already asks who made the calf. This item also cites the wrong verse.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-f2a08ac8cf0c8b78"
+      ]
+    },
+    "reason": "Item 125 already asks who made the calf. This item also cites the wrong verse."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-26dc60287045ded9",
+      "factId": "quiz-ot-minor-prophets-26dc60287045ded9",
+      "reference": "Hosea 8:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS08.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The verse says they made idols from their silver and gold.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "Israel's journey to Assyria is compared to a wild donkey wandering alone.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-26dc60287045ded9",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "Item 126 already asks for the wild-donkey comparison. This item also cites the wrong verse.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-minor-prophets-53333842fd55c3b7"
+      ]
+    },
+    "reason": "Item 126 already asks for the wild-donkey comparison. This item also cites the wrong verse."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-46ed3ba3907d1816",
+      "factId": "quiz-ot-minor-prophets-46ed3ba3907d1816",
+      "reference": "Hosea 9:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS09.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning says neither the threshing floor nor wine press will feed them.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The places that would not feed the people were the threshing floor and the wine ____.",
+      "options": [
+        "press",
+        "cellar",
+        "market",
+        "cup"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-46ed3ba3907d1816",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 9:2 — The blank only supplies “press” after “wine,” leaving the warning about failing crops unassessed.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 9:2 — The blank only supplies “press” after “wine,” leaving the warning about failing crops unassessed."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-50a2ba786f74384f",
+      "factId": "quiz-ot-minor-prophets-50a2ba786f74384f",
+      "reference": "Hosea 10:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/HOS10.htm",
+      "book": "Hosea",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning pictures thorns and thistles rising on the altars.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Thorns and ____ will grow on the condemned altars.",
+      "options": [
+        "thistles",
+        "figs",
+        "barley",
+        "olives"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-50a2ba786f74384f",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Hosea 10:8 — The isolated companion word “thistles” adds little to understanding the condemned high places.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Hosea 10:8 — The isolated companion word “thistles” adds little to understanding the condemned high places."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-f431e708df5b0aa8",
+      "factId": "quiz-ot-minor-prophets-f431e708df5b0aa8",
+      "reference": "Joel 1:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOL01.htm",
+      "book": "Joel",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The heading identifies Joel as the son of Pethuel.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Joel is identified in the heading as the son of ____.",
+      "options": [
+        "Hilkiah",
+        "Pethuel",
+        "Beeri",
+        "Amittai"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-f431e708df5b0aa8",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Joel 1:1 — The isolated name Pethuel in the heading is a low-value recall detail without context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joel 1:1 — The isolated name Pethuel in the heading is a low-value recall detail without context."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-60beb4eaa362a9e3",
+      "factId": "quiz-ot-minor-prophets-60beb4eaa362a9e3",
+      "reference": "Joel 1:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOL01.htm",
+      "book": "Joel",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Joel calls it strong and without number and compares its teeth to a lion's.",
+      "kind": "quiz",
+      "type": "true_false",
+      "question": "The advancing nation is compared in number and strength to a single tame animal.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-60beb4eaa362a9e3",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Joel 1:6 — The invented “single tame animal” contrast is arbitrary and gives away the answer; the passage uses lion imagery for a numerous nation.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joel 1:6 — The invented “single tame animal” contrast is arbitrary and gives away the answer; the passage uses lion imagery for a numerous nation."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-9ebaa10814b719c2",
+      "factId": "quiz-ot-minor-prophets-9ebaa10814b719c2",
+      "reference": "Joel 1:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOL01.htm",
+      "book": "Joel",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning describes the day as destruction coming from the Almighty.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The day of the LORD comes as destruction from the ____.",
+      "options": [
+        "wilderness",
+        "king",
+        "mountain",
+        "Almighty"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-9ebaa10814b719c2",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Joel 1:15 — The missing title “Almighty” is a generic quotation completion without assessing the day-of-the-LORD warning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joel 1:15 — The missing title “Almighty” is a generic quotation completion without assessing the day-of-the-LORD warning."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-6cb01d6911a4e357",
+      "factId": "quiz-ot-minor-prophets-6cb01d6911a4e357",
+      "reference": "Joel 2:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOL02.htm",
+      "book": "Joel",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The appeal hopes for a blessing that includes offerings to the LORD.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "If the LORD relents, he may leave a blessing of meal and ____ offerings.",
+      "options": [
+        "drink",
+        "grain",
+        "festival",
+        "royal"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-6cb01d6911a4e357",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Joel 2:14 — The blank merely completes the familiar term “drink offering” without examining the hoped-for blessing.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joel 2:14 — The blank merely completes the familiar term “drink offering” without examining the hoped-for blessing."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-ad1c8605ad7c1d97",
+      "factId": "quiz-ot-minor-prophets-ad1c8605ad7c1d97",
+      "reference": "Joel 2:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOL02.htm",
+      "book": "Joel",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The promise describes removing the northern army into a barren land.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The northern army would be driven into a barren and ____ land.",
+      "options": [
+        "fruitful",
+        "royal",
+        "mountainous",
+        "desolate"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-ad1c8605ad7c1d97",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Joel 2:20 — The missing synonym “desolate” adds little to the promised removal of the northern army.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joel 2:20 — The missing synonym “desolate” adds little to the promised removal of the northern army."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-8f28d069193ec43b",
+      "factId": "quiz-ot-minor-prophets-8f28d069193ec43b",
+      "reference": "Joel 2:29",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOL02.htm",
+      "book": "Joel",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Joel includes servants and handmaids in the promise of the Spirit.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The promise of the Spirit includes servants and ____.",
+      "options": [
+        "scribes",
+        "handmaids",
+        "kings",
+        "judges"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-8f28d069193ec43b",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "The existing Joel 2 prophecy question already assesses the outpouring on all flesh; this is a narrow quotation variant.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "legacy:78ec55c8-660d-4a91-a18f-5cc3e9688c2f"
+      ]
+    },
+    "reason": "The existing Joel 2 prophecy question already assesses the outpouring on all flesh; this is a narrow quotation variant."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-83c9827b17cd5ab7",
+      "factId": "quiz-ot-minor-prophets-83c9827b17cd5ab7",
+      "reference": "Joel 3:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/JOL03.htm",
+      "book": "Joel",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The charge names silver, gold and treasures taken into the nations' temples.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The nations had carried the LORD's treasures into their ____.",
+      "options": [
+        "ships",
+        "temples",
+        "vineyards",
+        "fields"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-83c9827b17cd5ab7",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Joel 3:5 — The blank only asks for a generic destination, “temples,” without assessing the charge about stolen treasures.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Joel 3:5 — The blank only asks for a generic destination, “temples,” without assessing the charge about stolen treasures."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-29ee793a8f4e154d",
+      "factId": "quiz-ot-minor-prophets-29ee793a8f4e154d",
+      "reference": "Amos 1:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/AMO01.htm",
+      "book": "Amos",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The oracle turns the LORD's hand against Ekron.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Alongside Ashdod and Ashkelon, the oracle names ____.",
+      "options": [
+        "Ekron",
+        "Gath",
+        "Rabbah",
+        "Joppa"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-29ee793a8f4e154d",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Amos 1:8 — The isolated place name in a list of Philistine cities gives little context for the oracle.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Amos 1:8 — The isolated place name in a list of Philistine cities gives little context for the oracle."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-997dc2024d2ad219",
+      "factId": "quiz-ot-minor-prophets-997dc2024d2ad219",
+      "reference": "Amos 1:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/AMO01.htm",
+      "book": "Amos",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The verse names the palaces of Bozrah in the oracle against Edom.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Alongside Teman, the oracle against Edom names ____.",
+      "options": [
+        "Ramah",
+        "Samaria",
+        "Hebron",
+        "Bozrah"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-997dc2024d2ad219",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Amos 1:12 — The blank asks for an isolated city name in the oracle against Edom, with little explanatory context.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Amos 1:12 — The blank asks for an isolated city name in the oracle against Edom, with little explanatory context."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-1b014239b701f254",
+      "factId": "quiz-ot-minor-prophets-1b014239b701f254",
+      "reference": "Amos 3:10",
+      "sourceUrl": "https://www.ebible.org/engwebp/AMO03.htm",
+      "book": "Amos",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse says those who do not know right hoard plunder and loot.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The palaces are said to hoard plunder and ____.",
+      "options": [
+        "incense",
+        "scrolls",
+        "grain",
+        "loot"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-1b014239b701f254",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Amos 3:10 — The missing synonym “loot” adds little to the statement about the palaces hoarding plunder.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Amos 3:10 — The missing synonym “loot” adds little to the statement about the palaces hoarding plunder."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-c81c66b590a3050c",
+      "factId": "quiz-ot-minor-prophets-c81c66b590a3050c",
+      "reference": "Amos 4:9",
+      "sourceUrl": "https://www.ebible.org/engwebp/AMO04.htm",
+      "book": "Amos",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The LORD recalls locusts devouring fig and olive trees despite the warning.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The locusts consumed the fig and ____ trees.",
+      "options": [
+        "olive",
+        "cedar",
+        "palm",
+        "cypress"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-c81c66b590a3050c",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Amos 4:9 — The isolated crop name is weakly contextualized; the warning that the people did not return is the substantive point.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Amos 4:9 — The isolated crop name is weakly contextualized; the warning that the people did not return is the substantive point."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-310498e243495ae7",
+      "factId": "quiz-ot-minor-prophets-310498e243495ae7",
+      "reference": "Micah 1:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC01.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The verse contrasts waiting for good with disaster reaching Jerusalem.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What does the inhabitant of Maroth await anxiously?",
+      "options": [
+        "A king",
+        "The harvest",
+        "Good",
+        "Rain"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-310498e243495ae7",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 1:12 — The answer “good” is a generic word from the verse and does not clarify the contrast with the approaching disaster.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 1:12 — The answer “good” is a generic word from the verse and does not clarify the contrast with the approaching disaster."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-f9b8c5771f220d69",
+      "factId": "quiz-ot-minor-prophets-f9b8c5771f220d69",
+      "reference": "Micah 1:14",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC01.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The lament speaks of giving a parting gift to Moresheth Gath.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "A parting gift is given to ____.",
+      "options": [
+        "Beth Aven",
+        "Moresheth Gath",
+        "Mount Zion",
+        "Bethlehem Ephrathah"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-f9b8c5771f220d69",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 1:14 — The prompt asks only for a place name and loses the wordplay in the lament.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 1:14 — The prompt asks only for a place name and loses the wordplay in the lament."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-8a9d08f52e823ad7",
+      "factId": "quiz-ot-minor-prophets-8a9d08f52e823ad7",
+      "reference": "Micah 1:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC01.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "hard",
+      "reviewStatus": "pending",
+      "explanation": "The verse names Adullam after addressing the inhabitants of Mareshah.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The glory of Israel will come to ____.",
+      "options": [
+        "Gilead",
+        "Adullam",
+        "Gilgal",
+        "Bethel"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-8a9d08f52e823ad7",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 1:15 — The isolated place-name recall omits the context of the lament about Mareshah.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 1:15 — The isolated place-name recall omits the context of the lament about Mareshah."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-106457a65a3ea370",
+      "factId": "quiz-ot-minor-prophets-106457a65a3ea370",
+      "reference": "Micah 4:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC04.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The address calls it the tower of the flock and speaks of returning dominion.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The hill is addressed as the tower of the ____.",
+      "options": [
+        "city",
+        "harvest",
+        "king",
+        "flock"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-106457a65a3ea370",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 4:8 — The blank only completes “tower of the flock,” without examining the promise of returning dominion.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 4:8 — The blank only completes “tower of the flock,” without examining the promise of returning dominion."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-d6988e0995c1cea2",
+      "factId": "quiz-ot-minor-prophets-d6988e0995c1cea2",
+      "reference": "Micah 6:2",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC06.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The mountains and enduring foundations are summoned as witnesses to the indictment.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The mountains and enduring ____ of the earth are summoned to hear the case.",
+      "options": [
+        "rivers",
+        "forests",
+        "foundations",
+        "cities"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-d6988e0995c1cea2",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 6:2 — The blank asks for a generic word in the address to the earth, without assessing the LORD’s case against Israel.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 6:2 — The blank asks for a generic word in the address to the earth, without assessing the LORD’s case against Israel."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-4d387a9a5783c176",
+      "factId": "quiz-ot-minor-prophets-4d387a9a5783c176",
+      "reference": "Micah 6:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC06.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The rhetorical questions escalate from calves to thousands of rams and rivers of oil.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The speaker asks about thousands of rams and rivers of ____.",
+      "options": [
+        "milk",
+        "water",
+        "wine",
+        "oil"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-4d387a9a5783c176",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 6:7 — The missing word “oil” does not assess the rhetorical escalation of the questions about offerings.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 6:7 — The missing word “oil” does not assess the rhetorical escalation of the questions about offerings."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-8ad2bd01e3047f1e",
+      "factId": "quiz-ot-minor-prophets-8ad2bd01e3047f1e",
+      "reference": "Micah 6:15",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC06.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The warning pictures sowing without reaping and crushing grapes without drinking wine.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "After crushing grapes, the people would not drink the ____.",
+      "options": [
+        "milk",
+        "water",
+        "oil",
+        "wine"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-8ad2bd01e3047f1e",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 6:15 — The obvious pairing of grapes and wine does not assess the warning about labor without enjoyment.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 6:15 — The obvious pairing of grapes and wine does not assess the warning about labor without enjoyment."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-7d5084975dcbd734",
+      "factId": "quiz-ot-minor-prophets-7d5084975dcbd734",
+      "reference": "Micah 7:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC07.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker pictures a fruit gatherer with no cluster to eat and longs for an early fig.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The speaker longs to eat an early ____.",
+      "options": [
+        "olive",
+        "pomegranate",
+        "date",
+        "fig"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-7d5084975dcbd734",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 7:1 — The isolated word “fig” leaves the lament’s image of fruitlessness unexamined.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 7:1 — The isolated word “fig” leaves the lament’s image of fruitlessness unexamined."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-d400471d92b91d8a",
+      "factId": "quiz-ot-minor-prophets-d400471d92b91d8a",
+      "reference": "Micah 7:4",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC07.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The lament compares the best to a brier and the upright to a thorn hedge.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "Even the best are compared to a brier and a thorn ____.",
+      "options": [
+        "flower",
+        "tree",
+        "hedge",
+        "root"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-d400471d92b91d8a",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 7:4 — The word “hedge” completes a phrase without assessing the comparison of the best people to thorns.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 7:4 — The word “hedge” completes a phrase without assessing the comparison of the best people to thorns."
+  },
+  {
+    "item": {
+      "id": "quiz-ot-minor-prophets-7c3b27a17221244f",
+      "factId": "quiz-ot-minor-prophets-7c3b27a17221244f",
+      "reference": "Micah 7:7",
+      "sourceUrl": "https://www.ebible.org/engwebp/MIC07.htm",
+      "book": "Micah",
+      "testament": "old",
+      "category": "Minor Prophets",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The speaker looks to the LORD and waits for the God of his salvation.",
+      "kind": "quiz",
+      "type": "fill_blank",
+      "question": "The speaker waits for the God of his ____.",
+      "options": [
+        "harvest",
+        "salvation",
+        "kingdom",
+        "wisdom"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-ot-minor-prophets-7c3b27a17221244f",
+      "reviewer": "independent-minor-prophets-quiz-review",
+      "status": "rejected",
+      "reason": "WEBP Micah 7:7 — The blank only completes the phrase “God of my salvation” without testing the speaker’s posture of waiting.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "WEBP Micah 7:7 — The blank only completes the phrase “God of my salvation” without testing the speaker’s posture of waiting."
+  }
+]

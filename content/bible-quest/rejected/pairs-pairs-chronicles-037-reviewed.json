@@ -1,0 +1,177 @@
+[
+  {
+    "item": {
+      "id": "pair-chronicles-037-3f7374358624fa64",
+      "factId": "chronicles-037-3f7374358624fa64",
+      "reference": "2 Chronicles 12:9-10",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH12.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Rehoboam entrusted the replacements to the captains of the royal guard.",
+      "kind": "pair",
+      "left": "The replacements for Solomon’s gold shields",
+      "right": "Bronze shields"
+    },
+    "review": {
+      "id": "pair-chronicles-037-3f7374358624fa64",
+      "reviewer": "coordinator-chronicles-037",
+      "status": "rejected",
+      "reason": "Ceremonial shield detail is outside this learning batch’s focus.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Ceremonial shield detail is outside this learning batch’s focus."
+  },
+  {
+    "item": {
+      "id": "pair-chronicles-037-3ad78aea1a74c808",
+      "factId": "chronicles-037-3ad78aea1a74c808",
+      "reference": "2 Chronicles 12:11",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH12.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The guards carried the ceremonial items on the king’s visits.",
+      "kind": "pair",
+      "left": "The guard’s routine when the king entered the LORD’s house",
+      "right": "Carried the shields and returned them to the guard room"
+    },
+    "review": {
+      "id": "pair-chronicles-037-3ad78aea1a74c808",
+      "reviewer": "coordinator-chronicles-037",
+      "status": "rejected",
+      "reason": "Ceremonial shield handling is outside this learning batch’s focus.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "Ceremonial shield handling is outside this learning batch’s focus."
+  },
+  {
+    "item": {
+      "id": "pair-chronicles-037-9a12eece8e13323c",
+      "factId": "chronicles-037-9a12eece8e13323c",
+      "reference": "2 Chronicles 23:4-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "Jehoiada divided the entrants among the thresholds, the king’s house and the gate of the foundation.",
+      "kind": "pair",
+      "left": "The Sabbath entrants’ first assignment in Jehoiada’s plan",
+      "right": "Gatekeeping at the thresholds"
+    },
+    "review": {
+      "id": "pair-chronicles-037-9a12eece8e13323c",
+      "reviewer": "coordinator-chronicles-037",
+      "status": "rejected",
+      "reason": "The detailed security assignments are omitted.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The detailed security assignments are omitted."
+  },
+  {
+    "item": {
+      "id": "pair-chronicles-037-243ad6eff460dc74",
+      "factId": "chronicles-037-243ad6eff460dc74",
+      "reference": "2 Chronicles 23:8",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Jehoiada did not dismiss the outgoing shift during the changeover.",
+      "kind": "pair",
+      "left": "The two shifts retained by Jehoiada",
+      "right": "Those coming in and going out on the Sabbath"
+    },
+    "review": {
+      "id": "pair-chronicles-037-243ad6eff460dc74",
+      "reviewer": "coordinator-chronicles-037",
+      "status": "rejected",
+      "reason": "The detailed shift assignments are omitted.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The detailed shift assignments are omitted."
+  },
+  {
+    "item": {
+      "id": "pair-chronicles-037-5134766c5c6b0298",
+      "factId": "chronicles-037-5134766c5c6b0298",
+      "reference": "2 Chronicles 23:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The account describes the people rejoicing and the singers leading praise when Athaliah arrived.",
+      "kind": "pair",
+      "left": "The place where Athaliah saw the young king",
+      "right": "By his pillar at the entrance"
+    },
+    "review": {
+      "id": "pair-chronicles-037-5134766c5c6b0298",
+      "reviewer": "coordinator-chronicles-037",
+      "status": "rejected",
+      "reason": "The location during the royal confrontation is omitted.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The location during the royal confrontation is omitted."
+  },
+  {
+    "item": {
+      "id": "pair-chronicles-037-d3cad82214b5a985",
+      "factId": "chronicles-037-d3cad82214b5a985",
+      "reference": "2 Chronicles 23:20",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The leaders and people accompanied the king from the LORD’s house to the royal throne.",
+      "kind": "pair",
+      "left": "The route bringing the king to his house",
+      "right": "Through the upper gate"
+    },
+    "review": {
+      "id": "pair-chronicles-037-d3cad82214b5a985",
+      "reviewer": "coordinator-chronicles-037",
+      "status": "rejected",
+      "reason": "The route during the royal confrontation is omitted.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The route during the royal confrontation is omitted."
+  },
+  {
+    "item": {
+      "id": "pair-chronicles-037-47e35014ca4c1c53",
+      "factId": "chronicles-037-47e35014ca4c1c53",
+      "reference": "2 Chronicles 23:6",
+      "sourceUrl": "https://www.ebible.org/engwebp/2CH23.htm",
+      "book": "2 Chronicles",
+      "testament": "old",
+      "category": "Biblical history",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The people were to follow the LORD’s instructions while the consecrated ministers entered.",
+      "kind": "pair",
+      "left": "Those permitted inside the LORD’s house during the plan",
+      "right": "The priests and ministering Levites"
+    },
+    "review": {
+      "id": "pair-chronicles-037-47e35014ca4c1c53",
+      "reviewer": "coordinator-chronicles-037",
+      "status": "rejected",
+      "reason": "The access restrictions during the royal confrontation are omitted.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The access restrictions during the royal confrontation are omitted."
+  }
+]

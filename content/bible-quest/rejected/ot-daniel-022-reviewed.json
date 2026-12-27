@@ -1,0 +1,451 @@
+[
+  {
+    "item": {
+      "id": "quiz-daniel-022-adf9db513114dc94",
+      "factId": "daniel-022-adf9db513114dc94",
+      "reference": "Daniel 1:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN01.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel places the vessels in Shinar, in the treasure house of the Babylonian king's god.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "To what land were the temple vessels carried after Jerusalem was besieged?",
+      "options": [
+        "Moab",
+        "Edom",
+        "Ammon",
+        "Shinar"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-daniel-022-adf9db513114dc94",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already asks where the temple vessels were taken, identifying Shinar.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-daniel-1-2-40e3aa0b39"
+      ]
+    },
+    "reason": "The existing pair already asks where the temple vessels were taken, identifying Shinar."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-b0fcd941b95a7d37",
+      "factId": "daniel-022-b0fcd941b95a7d37",
+      "reference": "Daniel 1:3-5",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN01.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king ordered that the youths be taught Chaldean learning and language.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What were the selected youths to learn at the Babylonian court?",
+      "options": [
+        "The learning and language of the Chaldeans",
+        "The laws of the Medes",
+        "The songs of Egypt",
+        "The customs of Tyre"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-daniel-022-b0fcd941b95a7d37",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already identifies the learning and language of the Chaldeans as the youths’ education.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-coordinator-dan-9345f485a880"
+      ]
+    },
+    "reason": "The existing pair already identifies the learning and language of the Chaldeans as the youths’ education."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-891daedea8afc958",
+      "factId": "daniel-022-891daedea8afc958",
+      "reference": "Daniel 1:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN01.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king appointed daily provisions and three years of training before they stood before him.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "How long was the court's appointed training period for the youths?",
+      "options": [
+        "One year",
+        "Seven years",
+        "Ten years",
+        "Three years"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-daniel-022-891daedea8afc958",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already states that the youths underwent three years of training.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-ot-daniel-1-4-5-f96e191a67"
+      ]
+    },
+    "reason": "The existing pair already states that the youths underwent three years of training."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-ca48f1ad4e7b2588",
+      "factId": "daniel-022-ca48f1ad4e7b2588",
+      "reference": "Daniel 2:15-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN02.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel asked why the decree was urgent before requesting time from the king.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What did Daniel ask Arioch about the royal decree?",
+      "options": [
+        "Who had written the dream",
+        "How much the king would pay",
+        "Why it was so urgent",
+        "Where the king had gone"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-daniel-022-ca48f1ad4e7b2588",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The answer restates the question about urgency without conveying what made the decree urgent. The passage supplies Arioch’s explanation in context, which the question does not test.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The answer restates the question about urgency without conveying what made the decree urgent. The passage supplies Arioch’s explanation in context, which the question does not test."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-4245ccd89b107269",
+      "factId": "daniel-022-4245ccd89b107269",
+      "reference": "Daniel 2:44",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN02.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel says this kingdom will stand forever and its sovereignty will not pass to another people.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What distinguishes the kingdom God sets up in Daniel's interpretation?",
+      "options": [
+        "It will be handed to another people",
+        "It will be stronger only because of gold",
+        "It will never be destroyed",
+        "It will last only one generation"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-daniel-022-4245ccd89b107269",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing legacy question identifies the stone as God’s eternal kingdom. This tests the same kingdom’s permanence without a distinct learning objective.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "6f5084cb-34a0-40ab-80f9-3d9b73127094"
+      ]
+    },
+    "reason": "The existing legacy question identifies the stone as God’s eternal kingdom. This tests the same kingdom’s permanence without a distinct learning objective."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-08423cb0558add30",
+      "factId": "daniel-022-08423cb0558add30",
+      "reference": "Daniel 2:48-49",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN02.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "At Daniel's request the king appointed the three companions over provincial affairs while Daniel remained at the king's gate.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Whom did Daniel request for the affairs of Babylon's province?",
+      "options": [
+        "Shadrach, Meshach and Abednego",
+        "Arioch, Darius and Cyrus",
+        "Ashpenaz, Gabriel and Michael",
+        "Belshazzar, Darius and Arioch"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-daniel-022-08423cb0558add30",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already connects Daniel’s three companions with appointment over Babylon’s provincial affairs. This reverses the same relationship.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-coordinator-dan-b5bf26f17bde"
+      ]
+    },
+    "reason": "The existing pair already connects Daniel’s three companions with appointment over Babylon’s provincial affairs. This reverses the same relationship."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-4c1b018e0117e6ac",
+      "factId": "daniel-022-4c1b018e0117e6ac",
+      "reference": "Daniel 4:13-16",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN04.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The watcher ordered that the stump of the roots remain in the earth with a band of iron and bronze.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What was to remain in the ground when the tree was cut down?",
+      "options": [
+        "The stump bound with iron and bronze",
+        "Only its scattered fruit",
+        "A heap of ashes",
+        "The birds' nests"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-daniel-022-4c1b018e0117e6ac",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The prior quiz already tests the fact that the stump was left rather than uprooted. This repeats that detail, adding its band only in the answer.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-ot-prophets-c3390e9394f350dd"
+      ]
+    },
+    "reason": "The prior quiz already tests the fact that the stump was left rather than uprooted. This repeats that detail, adding its band only in the answer."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-eebedae01e35a8dd",
+      "factId": "daniel-022-eebedae01e35a8dd",
+      "reference": "Daniel 5:1-4",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN05.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "The king ordered the temple vessels brought so that he and his guests could drink from them.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What did Belshazzar order brought to his feast?",
+      "options": [
+        "The instruments from Dura",
+        "The crown of Cyrus",
+        "The vessels taken from Jerusalem's temple",
+        "The books of Jeremiah"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-daniel-022-eebedae01e35a8dd",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already identifies the Jerusalem temple vessels used at Belshazzar’s feast.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-5b0dd8ee228b"
+      ]
+    },
+    "reason": "The existing pair already identifies the Jerusalem temple vessels used at Belshazzar’s feast."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-4378dc61e74dbbb2",
+      "factId": "daniel-022-4378dc61e74dbbb2",
+      "reference": "Daniel 5:18-21",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN05.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel recalled how Nebuchadnezzar was humbled until he acknowledged the Most High's rule.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What earlier ruler's humiliation did Daniel recount to Belshazzar?",
+      "options": [
+        "Jehoiakim's",
+        "Nebuchadnezzar's",
+        "Cyrus's",
+        "Darius's"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-daniel-022-4378dc61e74dbbb2",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The question asks only for the name of a ruler whose humiliation was already covered in this batch. It does not test the point of Daniel’s retrospective warning.",
+      "duplicateCheck": "distinct"
+    },
+    "reason": "The question asks only for the name of a ruler whose humiliation was already covered in this batch. It does not test the point of Daniel’s retrospective warning."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-4dfac44b39c4f88c",
+      "factId": "daniel-022-4dfac44b39c4f88c",
+      "reference": "Daniel 5:25-28",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN05.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel interprets PERES as the kingdom being divided and given to the Medes and Persians.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "To whom was the divided kingdom to be given, according to Daniel's reading?",
+      "options": [
+        "The Egyptians and Syrians",
+        "The Greeks and Romans",
+        "The Moabites and Ammonites",
+        "The Medes and Persians"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-daniel-022-4dfac44b39c4f88c",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already links PERES with the kingdom divided to the Medes and Persians. This asks for the same recipients.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-coordinator-dan-a3624d694f84"
+      ]
+    },
+    "reason": "The existing pair already links PERES with the kingdom divided to the Medes and Persians. This asks for the same recipients."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-e5b3ea65c68134d2",
+      "factId": "daniel-022-e5b3ea65c68134d2",
+      "reference": "Daniel 8:1-2",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN08.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel describes the citadel of Susa in Elam and the river Ulai.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "Where was Daniel in the vision of the ram and goat?",
+      "options": [
+        "At Jerusalem by the Jordan",
+        "At Babylon by the Chebar",
+        "At Nineveh by the Tigris",
+        "At the citadel of Susa by the Ulai"
+      ],
+      "correctIndex": 3
+    },
+    "review": {
+      "id": "quiz-daniel-022-e5b3ea65c68134d2",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already locates Daniel’s ram vision at the Ulai in Susa.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-e52d54740b3c"
+      ]
+    },
+    "reason": "The existing pair already locates Daniel’s ram vision at the Ulai in Susa."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-47cb444fc9dfdc83",
+      "factId": "daniel-022-47cb444fc9dfdc83",
+      "reference": "Daniel 9:3",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN09.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel set his face toward God in prayer and petitions with fasting, sackcloth and ashes.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What accompanied Daniel's prayer when he sought the Lord?",
+      "options": [
+        "A royal procession",
+        "Fasting, sackcloth and ashes",
+        "Music, wine and oil",
+        "A public feast and gifts"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-daniel-022-47cb444fc9dfdc83",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already links Daniel’s response to the seventy years with prayer, fasting, sackcloth and ashes. This asks for the same accompanying practices.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-coordinator-dan-7b30b6467e5e"
+      ]
+    },
+    "reason": "The existing pair already links Daniel’s response to the seventy years with prayer, fasting, sackcloth and ashes. This asks for the same accompanying practices."
+  },
+  {
+    "item": {
+      "id": "quiz-daniel-022-1cf6a69575758af4",
+      "factId": "daniel-022-1cf6a69575758af4",
+      "reference": "Daniel 10:4-6",
+      "sourceUrl": "https://www.ebible.org/engwebp/DAN10.htm",
+      "book": "Daniel",
+      "testament": "old",
+      "category": "Daniel and exile",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Daniel saw a man clothed in linen with a waist adorned in gold of Uphaz.",
+      "kind": "quiz",
+      "type": "multiple_choice",
+      "question": "What garment did the figure beside the river wear?",
+      "options": [
+        "Linen",
+        "Purple wool",
+        "A priest's ephod",
+        "A camel-hair mantle"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-daniel-022-1cf6a69575758af4",
+      "reviewer": "independent-daniel-022-review",
+      "status": "rejected",
+      "reason": "The existing pair already identifies the figure beside the Hiddekel as clothed in linen with a gold belt.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "pair-places-dc942fb1cb29"
+      ]
+    },
+    "reason": "The existing pair already identifies the figure beside the Hiddekel as clothed in linen with a gold belt."
+  }
+]

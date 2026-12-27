@@ -5,6 +5,35 @@ import type { LucideProps } from 'lucide-react';
 const ink = '#24304a', gold = '#e8b43c', light = '#ffe5a0', cream = '#fff3ce', bronze = '#aa7026';
 const stroke = { stroke: ink, strokeWidth: 2.5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
 
+function Home() {
+  return <g {...stroke}>
+    <path d="M11 29 32 12 53 29v25H11Z" fill={bronze}/>
+    <path d="M14 28 32 15 50 28v22H14Z" fill={cream}/>
+    <path d="M5 29 32 7 59 29l-5 5-22-18-22 18Z" fill={gold}/>
+    <path d="M26 50V36a6 6 0 0 1 12 0v14Z" fill={bronze}/>
+    <path d="M17 34h5v7h-5Zm25 0h5v7h-5Z" fill={light} strokeWidth="1.8"/>
+    <path d="M9 52h46" stroke={ink} strokeWidth="3"/>
+  </g>;
+}
+function Journal() {
+  return <g {...stroke}>
+    <path d="M16 9h34v43H16q-7 0-7-7V17q0-8 7-8Z" fill={bronze}/>
+    <path d="M17 8h33v39H17q-7 0-7 5V16q0-8 7-8Z" fill={gold}/>
+    <path d="M18 47h33v7H17q-5 0-5-4 0-3 6-3Z" fill={cream}/>
+    <path d="M19 15v26m5-21h16m-16 7h14m-14 7h10" stroke={bronze} strokeWidth="2"/>
+    <path d="M40 8h7v21l-3.5-4-3.5 4Z" fill={light} strokeWidth="1.7"/>
+  </g>;
+}
+function Profile() {
+  return <g {...stroke}>
+    <path d="M32 5 54 13v18q-2 16-22 28Q12 47 10 31V13Z" fill={bronze}/>
+    <path d="M32 5 54 13v15q-2 16-22 27Q12 44 10 28V13Z" fill={gold}/>
+    <path d="M32 11 47 17v13q-2 10-15 19-13-9-15-19V17Z" fill={cream}/>
+    <circle cx="32" cy="25" r="6" fill={gold}/>
+    <path d="M21 38q2-8 11-8t11 8l-11 7Z" fill={gold}/>
+  </g>;
+}
+
 function Book() {
   return <g {...stroke}>
     <path d="M5 18 29 22 32 24 35 22 59 18 60 48 36 53 32 56 28 53 4 48Z" fill="#405575"/>
@@ -116,6 +145,7 @@ function Manuscripts() {
 }
 
 const art = {
+  'home': Home, 'history': Journal, 'profile': Profile,
   'bible-trivia': Book, 'match-pairs': Tiles, 'daily-challenge': Calendar,
   'practice-mistakes': Scroll, 'level': Shield,
   'level-completed': () => <Shield state="completed" />, 'level-locked': () => <Shield state="locked" />,
@@ -145,6 +175,9 @@ function icon(name: GameIconName) {
 }
 
 export const BibleEmblem = icon('bible-trivia');
+export const HomeGameIcon = icon('home');
+export const HistoryGameIcon = icon('history');
+export const ProfileGameIcon = icon('profile');
 export const MatchingEmblem = icon('match-pairs');
 export const DailyEmblem = icon('daily-challenge');
 export const ReviewEmblem = icon('practice-mistakes');

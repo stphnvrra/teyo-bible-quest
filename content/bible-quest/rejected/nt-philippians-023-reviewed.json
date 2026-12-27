@@ -1,0 +1,175 @@
+[
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-phil-023-7d2b04cd014fed61",
+      "factId": "phil-023-7d2b04cd014fed61",
+      "reference": "Philippians 2:30",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP02.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "Philippians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "Paul says Epaphroditus risked his life for Christ's work.",
+      "type": "fill_blank",
+      "question": "Paul says Epaphroditus supplied what was lacking in the Philippians' ____ toward him.",
+      "options": [
+        "discipline",
+        "service",
+        "knowledge",
+        "worship"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-phil-023-7d2b04cd014fed61",
+      "reviewer": "coordinator-philippians-023-review",
+      "status": "rejected",
+      "reason": "The missing word is too generic to make a useful standalone question.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-php-caace12f32cc",
+        "pair-nt-philippians-2-25-30-f44c3fd20c",
+        "pair-letters-96bcfeabafbccb"
+      ]
+    },
+    "reason": "The missing word is too generic to make a useful standalone question."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-phil-023-07c17fdcd79f6d4e",
+      "factId": "phil-023-07c17fdcd79f6d4e",
+      "reference": "Philippians 3:12",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP03.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "Philippians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He says he has not already attained perfection and continues to press on because Christ took hold of him.",
+      "type": "true_false",
+      "question": "Paul says he is already perfect and has no need to press on.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-phil-023-07c17fdcd79f6d4e",
+      "reviewer": "coordinator-philippians-023-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about whether Paul has already attained his goal.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-php-4aa78920ba5d",
+        "pair-letters-d76fa657cd0528"
+      ]
+    },
+    "reason": "Repeats the existing question about whether Paul has already attained his goal."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-phil-023-939ae62a2cd12ab2",
+      "factId": "phil-023-939ae62a2cd12ab2",
+      "reference": "Philippians 3:13",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP03.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "Philippians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "He says he forgets what lies behind and stretches forward to what is ahead.",
+      "type": "true_false",
+      "question": "Paul describes himself as dwelling on what lies behind rather than stretching forward.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1
+    },
+    "review": {
+      "id": "quiz-phil-023-939ae62a2cd12ab2",
+      "reviewer": "coordinator-philippians-023-review",
+      "status": "rejected",
+      "reason": "Repeats the existing question about Paul pressing forward rather than having attained perfection.",
+      "duplicateCheck": "duplicate",
+      "checkedAgainst": [
+        "quiz-nt-letters-php-4aa78920ba5d",
+        "pair-letters-d76fa657cd0528"
+      ]
+    },
+    "reason": "Repeats the existing question about Paul pressing forward rather than having attained perfection."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-phil-023-7387189310ebe7de",
+      "factId": "phil-023-7387189310ebe7de",
+      "reference": "Philippians 4:5",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP04.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "Philippians",
+      "difficulty": "easy",
+      "reviewStatus": "pending",
+      "explanation": "The next instruction concerns anxiety and prayer.",
+      "type": "true_false",
+      "question": "The statement that the Lord is at hand follows Paul's appeal for gentleness to be known to all.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0
+    },
+    "review": {
+      "id": "quiz-phil-023-7387189310ebe7de",
+      "reviewer": "coordinator-philippians-023-review",
+      "status": "rejected",
+      "reason": "Tests the sequence of adjacent statements with little independent learning value.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-005-ab376b4992ff98"
+      ]
+    },
+    "reason": "Tests the sequence of adjacent statements with little independent learning value."
+  },
+  {
+    "item": {
+      "kind": "quiz",
+      "id": "quiz-phil-023-7a5253b95d316b1f",
+      "factId": "phil-023-7a5253b95d316b1f",
+      "reference": "Philippians 2:1",
+      "sourceUrl": "https://www.ebible.org/engwebp/PHP02.htm",
+      "book": "Philippians",
+      "testament": "new",
+      "category": "Philippians",
+      "difficulty": "medium",
+      "reviewStatus": "pending",
+      "explanation": "These appeals introduce his request that they be of one mind and love.",
+      "type": "fill_blank",
+      "question": "Paul mentions fellowship of the ____ alongside consolation of love and tender mercies.",
+      "options": [
+        "assembly",
+        "temple",
+        "Spirit",
+        "law"
+      ],
+      "correctIndex": 2
+    },
+    "review": {
+      "id": "quiz-phil-023-7a5253b95d316b1f",
+      "reviewer": "coordinator-philippians-023-review",
+      "status": "rejected",
+      "reason": "The missing word in the list of appeals is too generic for a useful standalone question.",
+      "duplicateCheck": "distinct",
+      "checkedAgainst": [
+        "quiz-nt-letters-php-255a76541cc4"
+      ]
+    },
+    "reason": "The missing word in the list of appeals is too generic for a useful standalone question."
+  }
+]

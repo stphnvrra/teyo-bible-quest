@@ -1,7 +1,6 @@
 'use client';
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
-import { Music2, VolumeX } from 'lucide-react';
 
 const ENABLED_KEY = 'bible-quest-ambient-music-enabled';
 const VOLUME_KEY = 'bible-quest-ambient-music-volume';
@@ -105,17 +104,6 @@ export function AmbientMusicProvider({ children }: { children: ReactNode }) {
         onPause={() => setPlaying(false)}
       />
       {children}
-      <footer className="flex justify-center px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] max-md:pb-[calc(5rem+env(safe-area-inset-bottom))]">
-        <button
-          type="button"
-          onClick={toggle}
-          aria-label={playing ? 'Pause background music' : 'Play background music'}
-          className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-[#d3b86e] bg-[#fff4ce] px-4 text-sm font-bold text-[#17264a] hover:bg-[#ffe79a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17264a]"
-        >
-          {playing ? <Music2 size={18} aria-hidden="true" /> : <VolumeX size={18} aria-hidden="true" />}
-          Music {playing ? 'on' : 'off'}
-        </button>
-      </footer>
     </AmbientMusicContext.Provider>
   );
 }

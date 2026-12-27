@@ -1,0 +1,150 @@
+[
+  {
+    "id": "pair-corinthians-034-6c3041d4e67e7c11",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Paul wrote to learn whether the readers were obedient in all things, 2:9.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-corinthians-034-94c89326083c4b87",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "The image here distinguishes death and life for different hearers, 2:15–16. The prior quiz asks what knowledge spreads as, a different detail.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-003-b35e5615b0a8"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-c0cd432ef96323d9",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Paul says the veil is removed when someone turns to the Lord, 3:16. The earlier veil item asks what Moses put on his face.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-003-b592f3fcb423"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-cee4b947838ef322",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Paul calls himself and his coworkers the Corinthians’ servants for Jesus’ sake, 4:5. The prior quiz asks whom he preaches as Lord.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-003-adcf9382e4d5"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-a9ef7eb40b83c21e",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Paul pairs being pressed on every side with not being crushed, 4:8. The prior image concerns treasure in clay vessels.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-2co-01cdb8c0c89b"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-09ebcb217adeba15",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Titus reported their longing, mourning and zeal for Paul, 7:7. The existing quiz asks who arrived to comfort Paul.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-2co-b3585fb12a6e"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-b4915fcd33af7055",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "The Macedonians first gave themselves to the Lord, 8:5. The prior quiz asks which churches were generous.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-2-corinthians-8-1-5-5b4ca42751"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-4459e505abf3f17d",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "The assemblies appointed the unnamed brother to travel with the gift, 8:18–19.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-corinthians-034-94f7eac1f9cfcae2",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Paul calls Titus his partner and fellow worker for the Corinthians, 8:23.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-corinthians-034-e24740ac44d71daa",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "The provision image specifically names seed for the sower and bread for food, 9:10. The prior pair asks about sowing and reaping in 9:6–8.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-2-corinthians-9-6-8-084533dd19"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-d9a78b8fb0a752a5",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "The recipients pray for and yearn for the givers, 9:14. The earlier quiz asks what generosity produces in 9:11–13.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-003-1b84220a6339"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-f6dc6fd6be71a05e",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Paul continues his practice to deny the rivals an opportunity to boast on the same terms, 11:12. The prior quiz asks about Satan’s disguise, 11:13–15.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-003-cbcadd68a8b0"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-103d1bf08e575838",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "The vision was fourteen years earlier, 12:2. The prior quiz asks where the man was caught up.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-2-corinthians-12-2-4-233f4bd0c3"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-63687ad9daf4fc48",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "The words heard in Paradise were not lawful for a person to utter, 12:4. The earlier question asks the destination, not the words.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-2-corinthians-12-2-4-233f4bd0c3"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-471acc25b8823101",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Paul prays that the Corinthians do no evil even if he appears to have failed the test, 13:7. The prior quiz concerns examining their own faith, 13:5.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "quiz-nt-letters-2co-cabd12355631"
+    ]
+  },
+  {
+    "id": "pair-corinthians-034-da1e359c36728a66",
+    "reviewer": "independent-corinthians-034-review",
+    "status": "approved",
+    "reason": "Paul says the Lord gave authority for building up rather than tearing down, 13:10.",
+    "duplicateCheck": "distinct"
+  }
+]

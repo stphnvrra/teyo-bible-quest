@@ -1,0 +1,245 @@
+[
+  {
+    "id": "pair-zechariah-023-04e2d5363fa6929a",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 1:1-3: The LORD promises to return to them if they return to him.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-9c4a14ab9f0b631d",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 1:10: The man explains their mission to Zechariah.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-454f0e653bcaf790",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 1:14-15: The oracle distinguishes the LORD's displeasure from the nations' added harm.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-12365a36c2b84670",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 1:16-17: The promise also speaks of renewed prosperity for the cities.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-9817b3f2ab6eb37c",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 1:21: The craftsmen answer the powers that scattered Judah.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-04ccc388d1397e"
+    ]
+  },
+  {
+    "id": "pair-zechariah-023-05a20799d63f1db6",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 2:1-2: The man explains his destination when Zechariah asks.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-2cadbe756a213ffd",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 2:5: The promise joins protection around the city with glory within it.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-prophets-beaaec24a8489f"
+    ]
+  },
+  {
+    "id": "pair-zechariah-023-2a485447d81c3f7f",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 2:6-7: The oracle calls those dwelling with Babylon to flee.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-76ce11a2c9db8f0c",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 2:10-11: The promise describes the LORD dwelling among them.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-7b82486a575d0328",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 2:13: The reason given is that the LORD has roused himself from his holy habitation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-5a2bcf76eaf88a11",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 3:1-2: The scene places Joshua before the angel and Satan at his right hand.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-097ea305f50efe28",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 3:2: The image appears in the rebuke addressed to Satan.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-51c1f9c3bfed3076",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 3:6-7: The angel connects obedience with judging the house and keeping the courts.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-298b2897b9c6c9e5",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 3:10: The closing promise pictures neighbors sharing this invitation.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-f3a1de4227b5b06f",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 4:1: The angel returns and asks Zechariah what he sees.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-9db8d773dc0b6bc2",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 4:11-14: The angel identifies the two as anointed ones when asked.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-b82a23afd47b757b",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 4:10: The vision associates them with seeing the plumb line in Zerubbabel's hand.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-infra-zechariah-d56b121c5387"
+    ]
+  },
+  {
+    "id": "pair-zechariah-023-ddc2e3120cc2217d",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 5:3-4: The scroll's curse also addresses stealing.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-2f0c25e799122785",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 5:6-8: The vision shows a woman in the basket who is called Wickedness.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-25204fbc53c8017b",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 5:9: The women lift the basket between earth and sky.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-72122a0eab44ee5b",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 6:2-3: The vision lists red, black, white and dappled horses in the four chariots.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-72c7bbb17fb8a920",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 6:6: The angel sends the black horses north and the dappled horses south.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-9932ffa04015bce2",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 6:9-11: The LORD directs Zechariah to take silver and gold from the returned exiles.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-42dbeb1444d8b3a0",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 6:14: The oracle names Helem, Tobijah, Jedaiah and Hen in connection with the memorial.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-93c65ff7caa635c9",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 6:15: The closing words connect the promise with diligent obedience to the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-89d4422089106af0",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 7:1-3: Sharezer and Regem Melech are named among those sent.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-9539854f65af8421",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 7:6: The question contrasts self-directed eating and drinking with fasting for the LORD.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-344ce175cfa88a94",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 7:13-14: The passage describes the land becoming desolate after their scattering.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-925982ce46c72c67",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 8:3: The mountain of the LORD is also called the Holy Mountain.",
+    "duplicateCheck": "distinct",
+    "checkedAgainst": [
+      "pair-zechariah-023-12365a36c2b84670"
+    ]
+  },
+  {
+    "id": "pair-zechariah-023-8108c91663d2323f",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 8:7-8: The LORD promises to bring them to dwell within Jerusalem.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-4a886534e3a9dba9",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 8:9-10: The exhortation to strong hands contrasts earlier hardship with the promised blessing.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-5f4dc9762ec55fdb",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 8:12: The promise describes the remnant inheriting these blessings.",
+    "duplicateCheck": "distinct"
+  },
+  {
+    "id": "pair-zechariah-023-a851732bf9b09d2a",
+    "reviewer": "independent-zechariah-023-review",
+    "status": "approved",
+    "reason": "WEBP Zechariah 8:23: The image depicts people from the nations asking to go with him.",
+    "duplicateCheck": "distinct"
+  }
+]
