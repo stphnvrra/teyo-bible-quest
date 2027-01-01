@@ -46,9 +46,9 @@ test('daily rewards claim once and fit common screen sizes', async ({ context, p
   }
   await page.getByRole('button', { name: 'Claim Day 1 · +10 XP' }).click();
   await expect(page.getByRole('status')).toContainText('Collected +10 XP');
-  await expect(page.getByRole('button', { name: 'Collected today' })).toBeDisabled();
+  await expect(page.getByRole('button', { name: 'Collected' })).toBeDisabled();
   expect(posts).toBe(1);
   await page.reload();
-  await expect(page.getByRole('button', { name: 'Collected today' })).toBeDisabled();
+  await expect(page.getByRole('button', { name: 'Collected' })).toBeDisabled();
   expect(posts).toBe(1);
 });

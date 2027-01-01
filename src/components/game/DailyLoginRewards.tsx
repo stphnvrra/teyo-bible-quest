@@ -9,33 +9,43 @@ import { notifyPlayerTabs } from '@/lib/cache/tab-events';
 import styles from './daily-login-rewards.module.css';
 
 type Reward = { day: number; xp: number; badge: { id: string; name: string; owned: boolean } | null };
-type Status = { today: string; claimedToday: boolean; lastDay: number | null; nextDay: number; nextReset: string; rewards: Reward[] };
-type Claim = { claimed: boolean; awardedXp: number; awardedBadge: string | null; status: Status };
+export type DailyLoginStatus = { today: string; claimedToday: boolean; lastDay: number | null; nextDay: number; nextReset: string; rewards: Reward[] };
+type Claim = { claimed: boolean; awardedXp: number; awardedBadge: string | null; status: DailyLoginStatus };
 
 async function request<T>(method: 'GET' | 'POST'): Promise<T> {
   const response = await fetch('/api/daily-login', { method, cache: 'no-store' });
   const json = await response.json();
   if (!response.ok || !json.success) throw new Error(json.error || 'Unable to load login rewards.');
+  const status = method === 'GET' ? json.data : json.data?.status;
+  if (!status || !Array.isArray(status.rewards) || typeof status.today !== 'string' ||
+      typeof status.claimedToday !== 'boolean' || typeof status.nextDay !== 'number') {
+    throw new Error('Invalid reward status.');
+  }
   return json.data as T;
 }
 
-export function DailyLoginRewards() {
+export function useDailyLoginStatus(refreshOnMount = true) {
   const { user } = useAuth();
-  const client = useQueryClient();
-  const key = ['daily-login', user?.id] as const;
-  const [message, setMessage] = useState('');
   const status = useQuery({
-    queryKey: key, queryFn: () => request<Status>('GET'), enabled: !!user,
-    refetchOnWindowFocus: true,
+    queryKey: ['daily-login', user?.id], queryFn: () => request<DailyLoginStatus>('GET'), enabled: !!user,
+    refetchOnWindowFocus: true, refetchOnMount: refreshOnMount ? 'always' : false,
   });
   const reset = status.data?.nextReset;
   const refetch = status.refetch;
   useEffect(() => {
-    if (!reset) return;
+    if (!refreshOnMount || !reset) return;
     const timer = window.setTimeout(() => { void refetch(); }, Math.max(1000, Math.min(2147483647, Date.parse(reset) - Date.now() + 1000)));
     return () => window.clearTimeout(timer);
-  }, [reset, refetch]);
+  }, [reset, refetch, refreshOnMount]);
+  return status;
+}
 
+export function DailyLoginRewards({ compact = false }: { compact?: boolean }) {
+  const { user } = useAuth();
+  const client = useQueryClient();
+  const key = ['daily-login', user?.id] as const;
+  const [message, setMessage] = useState('');
+  const status = useDailyLoginStatus(!compact);
   const claim = useMutation({
     mutationFn: () => request<Claim>('POST'),
     onMutate: () => setMessage(''),
@@ -56,8 +66,21 @@ export function DailyLoginRewards() {
   const data = status.data;
   const completed = data ? (data.claimedToday ? (data.lastDay ?? 0) : data.lastDay === 7 ? 0 : (data.lastDay ?? 0)) : 0;
 
+  const actions = data && <>
+    <div className={styles.actions}>
+      <p className={styles.reset}><Clock3 size={16} aria-hidden="true" /> New reward at midnight UTC</p>
+      <button className={styles.claim} disabled={data.claimedToday || claim.isPending}
+        onClick={() => claim.mutate()}>
+        {claim.isPending ? 'Collecting…' : data.claimedToday ? 'Collected' : `Claim Day ${data.nextDay} · +${data.rewards.find(r => r.day === data.nextDay)?.xp ?? 0} XP`}
+      </button>
+    </div>
+    {message && <p className={styles.notice} role="status">{message}</p>}
+    {claim.isError && <p className={styles.error} role="alert">Could not confirm the claim. Your reward status is being refreshed.</p>}
+    {status.isError && <p className={styles.error} role="alert">Could not refresh rewards. <button onClick={() => void status.refetch()}>Try again</button></p>}
+  </>;
+
   return (
-    <section className={styles.rewards} aria-labelledby="daily-login-title">
+    <section className={`${styles.rewards} ${compact ? styles.compact : ''}`} aria-labelledby="daily-login-title">
       <div className={styles.heading}>
         <span className={styles.headingIcon}><Gift size={25} aria-hidden="true" /></span>
         <div><p className={styles.eyebrow}>Seven-day reward cycle</p>
@@ -71,6 +94,7 @@ export function DailyLoginRewards() {
         </div> : data && <>
           <div className={styles.progress}><span>Cycle progress</span><strong>{completed} / 7 collected</strong></div>
           <progress className={styles.bar} value={completed} max={7} aria-label="Daily reward cycle progress" />
+          {compact && actions}
           <ol className={styles.days} aria-label="Daily rewards">
             {data.rewards.map(reward => {
               const collected = reward.day <= completed;
@@ -86,16 +110,7 @@ export function DailyLoginRewards() {
               </li>;
             })}
           </ol>
-          <div className={styles.actions}>
-            <p className={styles.reset}><Clock3 size={16} aria-hidden="true" /> New reward at midnight UTC</p>
-            <button className={styles.claim} disabled={data.claimedToday || claim.isPending}
-              onClick={() => claim.mutate()}>
-              {claim.isPending ? 'Collecting…' : data.claimedToday ? 'Collected today' : `Claim Day ${data.nextDay} · +${data.rewards.find(r => r.day === data.nextDay)?.xp ?? 0} XP`}
-            </button>
-          </div>
-          {message && <p className={styles.notice} role="status">{message}</p>}
-          {claim.isError && <p className={styles.error} role="alert">Could not confirm the claim. Your reward status is being refreshed.</p>}
-          {status.isError && <p className={styles.error} role="alert">Could not refresh rewards. <button onClick={() => void status.refetch()}>Try again</button></p>}
+          {!compact && actions}
         </>}
     </section>
   );

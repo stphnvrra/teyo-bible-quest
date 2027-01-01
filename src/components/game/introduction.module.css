@@ -354,3 +354,8 @@
     gap: 14px;
   }
 }
+
+.card, .welcome {
+  border-color: #fff;
+  box-shadow: 0 5px 0 #fff, 0 20px 45px #101e3240;
+}

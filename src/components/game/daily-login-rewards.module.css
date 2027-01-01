@@ -57,3 +57,5 @@
   .day:last-child .dayTop { width: auto; gap: .35rem; }
   .day:last-child .rewardIcon { margin: 0; }
 }
+.compact .actions { margin: .85rem 0 1rem; }
+.compact .days { margin-top: 1rem; }

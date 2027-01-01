@@ -12,6 +12,7 @@ import styles from '../entry.module.css';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { AppShell } from '@/components/layout/app-shell';
 import { RouteSkeleton } from '@/components/ui/RouteSkeleton';
+import { DailyRewardModal } from '@/components/game/DailyRewardModal';
 import { GameHeader } from '@/components/game/game-header';
 import { Progress } from '@/components/ui/Progress';
 import { Badge } from '@/components/ui/Badge';
@@ -84,6 +85,10 @@ interface UserData {
 }
 
 export default function DashboardPage() {
+  return <><DailyRewardModal /><DashboardContent /></>;
+}
+
+function DashboardContent() {
   const { user, loading: authLoading } = useAuth();
   const router = useRouter();
   const quests = useQuestOverview();

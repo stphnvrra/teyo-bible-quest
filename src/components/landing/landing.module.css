@@ -581,3 +581,43 @@ a:hover .arrow { transform: translateX(3px); }
 .page .modeCopy { padding: clamp(1rem, 2vw, 1.4rem); gap: .5rem; }
 .page .modeCopy .featureLink { margin-top: auto; }
 .page .modeFeature:focus-within { outline: 3px solid #1259a2; outline-offset: 3px; }
+
+/* Keep the community action centered with its heading on narrow screens. */
+@media (max-width: 700px) {
+  .community .featureLink {
+    display: flex;
+    width: fit-content;
+    margin-inline: auto;
+  }
+}
+
+/* Use the illustrated scene as the hero at every viewport size. */
+.page .hero { background: #fff0c5; }
+.page .hero::after { display: none; }
+.page .hero .heroImage {
+  display: block;
+  left: auto !important;
+  right: 0 !important;
+  width: min(100%, 1050px) !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: right 43%;
+}
+.page .hero .heroShade {
+  display: block;
+  background: linear-gradient(90deg, #fff3d1 0%, #fff0c5f2 24%, #fff0c59c 42%, transparent 65%);
+}
+@media (max-width: 700px) {
+  .page .hero .heroImage { width: 100% !important; height: clamp(240px, 70vw, 380px) !important; object-position: right 40%; }
+  .page .hero .heroShade {
+    bottom: auto;
+    height: clamp(240px, 70vw, 380px);
+    background: linear-gradient(0deg, #fff0c5 0%, #fff0c500 24%);
+  }
+}
+@media (min-width: 701px) {
+  .page .hero .heroImage { width: min(100%, max(720px, 58.5vw)) !important; }
+  .page .hero .heroShade {
+    background: linear-gradient(90deg, #fff0c5 0%, #fff0c5 42%, #fff0c5a6 51%, transparent 68%);
+  }
+}

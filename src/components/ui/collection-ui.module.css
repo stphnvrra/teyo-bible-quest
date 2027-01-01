@@ -320,3 +320,21 @@
   .historyRecord { gap: .6rem; }
   .historyRecord .tile { width: 38px; height: 38px; border-radius: 11px; }
 }
+
+/* The trophy artwork has a transparent background. */
+.heroArt {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+.heroArt img { object-fit: contain; }
+.rankingXp {
+  flex: none;
+  color: #fff;
+  background: #654408;
+  border-radius: 999px;
+  padding: .35rem .7rem;
+  font-weight: 800;
+  white-space: nowrap;
+}

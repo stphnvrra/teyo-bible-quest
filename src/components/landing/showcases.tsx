@@ -70,7 +70,7 @@ export function GameplayPreview() {
           {correct && <GoldCoin className={styles.demoCoin} />}
           <div><strong>{correct ? 'Correct!' : 'The answer is Cana.'}</strong>
             <p>John describes Jesus turning water into wine at a wedding in Cana.</p>
-            <span>John 2:1–11 · Demo only, no account XP awarded</span></div>
+            <span>John 2:1–11</span></div>
         </div>}
       </div>
       {answer !== null && <div className={styles.demoActions}>

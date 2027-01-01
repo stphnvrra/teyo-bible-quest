@@ -59,7 +59,7 @@ function LeaderboardRow({ entry }: { entry: LeaderboardEntry }) {
         <h3>{entry.displayName} {entry.isCurrentUser && <span className={styles.chip}>You</span>}</h3>
         <p>Level {entry.level}</p>
       </div>
-      <span className="font-display font-bold text-text-primary">{formatNumber(entry.totalXp)} XP</span>
+      <span className={styles.rankingXp}>{formatNumber(entry.totalXp)} XP</span>
     </li>
   );
 }
@@ -98,7 +98,7 @@ export default function LeaderboardPage() {
   return (
     <AppShell>
       <main className="page-container space-y-5" data-card-theme="leaderboard">
-        <CollectionHero eyebrow="Global rankings" title="Leaderboard" description="Celebrate the players leading the Bible Quest community." icon={Trophy} image="/images/leaderboard-trophy.jpg" />
+        <CollectionHero eyebrow="Global rankings" title="Leaderboard" description="Celebrate the players leading the Bible Quest community." icon={Trophy} image="/assets/landing/leaderboard-trophy.webp" />
         {meta?.myEntry && <section className={styles.record} aria-label="Your ranking">
           <div className={styles.tile + ' ' + styles.gold}><Trophy size={22} /></div>
           <div className={styles.recordBody}><h2 className="font-display font-bold">Your rank #{meta.myEntry.rank}</h2>

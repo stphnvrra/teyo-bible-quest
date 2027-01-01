@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { DailyRewardModal } from '@/components/game/DailyRewardModal';
 import { Sparkles, UserRound, Compass } from 'lucide-react';
 import { TrophyEmblem as Trophy } from '@/components/icons/game-icons';
 import { StepIllustration } from '@/components/landing/artwork';
@@ -21,6 +22,7 @@ const steps = [
 
 export default function LandingPage() {
   return <LandingPlayerProvider>
+    <DailyRewardModal />
     <div className={styles.page} data-quest-landing>
       {/* Without hydration the streamed landing page stays behind the route skeleton. */}
       <noscript><style>{`
@@ -31,7 +33,7 @@ export default function LandingPage() {
       <LandingNavigation />
       <main id="main-content">
         <section className={styles.hero}>
-          <Image src="/assets/illustrations/golden-scripture.webp" alt="" fill sizes="(min-width: 1920px) 1920px, 100vw" preload className={styles.heroImage} />
+          <Image src="/assets/landing/bible-quest-hero.webp" alt="" fill sizes="(min-width: 1920px) 1920px, 100vw" preload className={styles.heroImage} />
           <div className={styles.heroShade} />
           <div className={styles.heroInner}>
             <p className={styles.heroEyebrow}><Compass size={22} aria-hidden="true" /> TEYO Bible Quest</p>

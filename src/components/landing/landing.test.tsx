@@ -69,7 +69,7 @@ describe('landing experience', () => {
     await screen.findByRole('link', { name: 'Start Playing' });
     fireEvent.click(screen.getByRole('button', { name: /Cana/ }));
     expect(screen.getByText('Correct!')).toBeInTheDocument();
-    expect(screen.getByText(/Demo only, no account XP awarded/)).toBeInTheDocument();
+    expect(screen.getByText('John 2:1–11')).toBeInTheDocument();
     expect(screen.getByText('10 demo XP')).toBeInTheDocument();
     expect(fetchMock).toHaveBeenCalledTimes(1);
     fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
