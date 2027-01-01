@@ -28,4 +28,5 @@ for migration in supabase/migrations/*.sql; do
   sql -f "$migration" >/dev/null
 done
 sql -f supabase/tests/fixed_quest_levels.sql
+sql -f supabase/tests/daily_login_rewards.sql
 echo 'Fixed-level PostgreSQL integration passed.'

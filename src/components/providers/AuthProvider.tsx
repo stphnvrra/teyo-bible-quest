@@ -26,7 +26,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const router = useRouter();
   const previousUserId = useRef<string | undefined>(undefined);
   const clearPrivateData = useCallback(async (id: string) => {
-    for (const key of ['user', 'history', 'attempts', 'quest-progress']) {
+    for (const key of ['user', 'history', 'attempts', 'quest-progress', 'daily-login']) {
       await queryClient.cancelQueries({ queryKey: [key, id] });
       queryClient.removeQueries({ queryKey: [key, id] });
     }
@@ -92,7 +92,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       return;
     }
     void clearPlayerSnapshot(id);
-    for (const key of ['user', 'history', 'attempts', 'quest-progress']) {
+    for (const key of ['user', 'history', 'attempts', 'quest-progress', 'daily-login']) {
       void queryClient.invalidateQueries({ queryKey: [key, id] });
     }
     void queryClient.invalidateQueries({ queryKey: ['leaderboard'] });

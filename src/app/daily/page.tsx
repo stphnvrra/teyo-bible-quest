@@ -11,6 +11,7 @@ import { useQuestOverview } from '@/hooks/use-quest-overview';
 import { attemptHref } from '@/lib/game/quest-overview';
 import { usePlayerData } from '@/hooks/use-player-data';
 import styles from '../entry.module.css';
+import { DailyLoginRewards } from '@/components/game/DailyLoginRewards';
 
 type DailyHistory = { date: string; score: number; xpEarned: number };
 
@@ -53,6 +54,7 @@ export default function DailyChallengePage() {
           </div>
           <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />
         </section>
+        <DailyLoginRewards />
         <section className={styles.panel}>
           <h2 className={styles.cardTitle}>Challenge details</h2>
           <div className={`${styles.modeGrid} mt-4`}>

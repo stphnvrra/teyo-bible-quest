@@ -124,13 +124,19 @@ export default function HistoryPage() {
             <Link className={styles.link} href={activeTab === 'quizzes' ? '/quiz' : '/matching'}>
               {activeTab === 'quizzes' ? <BookOpen size={18} /> : <Target size={18} />} Start playing
             </Link>
-          </section> : <section className="grid gap-3 xl:grid-cols-2" aria-label="Game sessions">
+          </section> : <section className="grid gap-3" aria-label="Game sessions">
             {sessions.map(session => (
-              <article key={session.id} className={styles.record + ' ui-enter'}>
+              <article key={session.id} className={styles.historyRecord + ' ui-enter'}>
                 <div className={styles.tile}>{activeTab === 'quizzes' ? <BookOpen size={22} /> : <Target size={22} />}</div>
-                <div className={styles.recordBody}>
-                  <h3>{'mode' in session ? (session.mode === 'quiz' ? 'Bible Trivia' : session.mode.replaceAll('_', ' ')) : 'Match pairs'}</h3>
-                  <p>{'correctAnswers' in session ? `${session.correctAnswers}/${session.totalQuestions} correct` : `${session.pairsMatched}/${session.totalPairs} pairs`} · {session.score}%</p>
+                <div className={styles.historyBody}>
+                  <div className={styles.historyHeading}>
+                    <div><h3>{'mode' in session ? (session.mode === 'quiz' ? 'Bible Trivia' : session.mode.replaceAll('_', ' ')) : 'Match pairs'}</h3>
+                    <p>{'correctAnswers' in session ? `${session.correctAnswers}/${session.totalQuestions} correct` : `${session.pairsMatched}/${session.totalPairs} pairs`} · {session.score}%</p></div>
+                    <span className={styles.historyStatus} data-complete={!!session.completedAt}>
+                      {session.completedAt ? <CheckCircle2 size={16} aria-hidden="true" /> : <CircleDashed size={16} aria-hidden="true" />}
+                      {session.completedAt ? 'Complete' : 'In progress'}
+                    </span>
+                  </div>
                   <div className={styles.recordMeta + ' mt-2'}>
                     <span className={styles.chip}><XpCoin size={13} /> +{session.xpEarned} XP</span>
                     <span className="text-xs text-text-secondary flex items-center gap-1"><Clock3 size={13} /> {formatRelativeTime(session.completedAt || session.startedAt)}</span>
@@ -142,10 +148,6 @@ export default function HistoryPage() {
                     <p>{session.completedAt ? 'Completed' : 'In progress'}</p>
                   </details>
                 </div>
-                <span className="text-xs text-text-secondary flex items-center gap-1">
-                  {session.completedAt ? <CheckCircle2 size={16} /> : <CircleDashed size={16} />}
-                  {session.completedAt ? 'Complete' : 'In progress'}
-                </span>
               </article>
             ))}
           </section>}

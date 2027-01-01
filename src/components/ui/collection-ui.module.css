@@ -293,3 +293,30 @@
 @media (forced-colors: active) {
   .panel, .record, .empty, .playerSummary { background-image: none; }
 }
+
+.historyRecord {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: .9rem;
+  padding: clamp(.9rem, 2vw, 1.35rem);
+  border: var(--game-stroke);
+  border-radius: 15px;
+  background: linear-gradient(110deg, #fffdf5 55%, #f9edca);
+  color: var(--game-ink);
+  box-shadow: 0 4px var(--game-ink);
+}
+.historyBody { min-width: 0; }
+.historyHeading { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .5rem 1rem; }
+.historyHeading h3 { font-size: 1.15rem; font-weight: 850; text-transform: capitalize; overflow-wrap: anywhere; }
+.historyHeading p, .historyBody details p { color: #445570; font-size: .9rem; }
+.historyStatus { display: inline-flex; align-items: center; gap: .35rem; border-radius: 999px; padding: .3rem .65rem; background: #f3e5bd; color: #654600; font-size: .75rem; font-weight: 750; }
+.historyStatus[data-complete="true"] { background: #e5efd7; color: #315622; }
+.historyBody summary { min-height: 44px; display: flex; align-items: center; gap: .4rem; cursor: pointer; font-weight: 800; }
+.historyBody summary::before { content: '▸'; }
+.historyBody details[open] summary::before { content: '▾'; }
+.historyBody summary:focus-visible { outline: 3px solid #2868af; outline-offset: 2px; border-radius: 4px; }
+@media (max-width: 480px) {
+  .historyRecord { gap: .6rem; }
+  .historyRecord .tile { width: 38px; height: 38px; border-radius: 11px; }
+}
