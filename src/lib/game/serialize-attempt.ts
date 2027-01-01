@@ -36,7 +36,17 @@ export function serializeAttempt(raw: unknown) {
     const feedback = r.progress[q.id];
     const selected = r.selections[q.id];
     if (feedback && typeof feedback === 'object' && selected !== undefined) {
-      savedAnswers[q.id] = { selected, feedback: { ...feedback, xpEarned: 0, totalXp: r.totalXp } };
+      // Explicitly select the player-facing fields even if the stored record
+      // gains additional server-only metadata in a future migration.
+      savedAnswers[q.id] = { selected, feedback: {
+        isCorrect: feedback.isCorrect,
+        correctAnswerId: feedback.correctAnswerId,
+        explanation: feedback.explanation,
+        scriptureReference: feedback.scriptureReference,
+        ...(feedback.translation ? { translation: feedback.translation } : {}),
+        xpEarned: 0,
+        totalXp: r.totalXp,
+      } };
     }
   }
   return { ...base, questions, totalQuestions: questions.length, savedAnswers };

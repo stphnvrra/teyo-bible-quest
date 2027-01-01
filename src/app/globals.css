@@ -866,6 +866,22 @@ body :is(button,a,input,select,summary):focus-visible {outline:3px solid #1259a2
 .ui-shell .page-container {max-width:1160px;margin-inline:auto;}
 .ui-shell :is(input:not([type=checkbox],[type=radio],[type=range]),select) {font-size:1rem;border:var(--game-stroke);background:#fffdf7;color:var(--game-ink);border-radius:10px;}
 .ui-shell :is(button,a):active:not(:disabled) {translate:0 2px;}
+
+/* Sharp, scalable artwork shared by the game and account screens. */
+body {
+  background: #101e32 url('/assets/backgrounds/quest-night.svg') center top / 1200px 800px repeat;
+  background-attachment: fixed;
+}
+.ui-shell .page-container {
+  width: calc(100% - 1.5rem);
+  margin: .75rem auto;
+  background: #fff9e9;
+  border-radius: 16px;
+}
+.quest-atmosphere span { color: #e8b850; text-shadow: none; }
+@media (max-width: 700px) {
+  .ui-shell .page-container { width: calc(100% - 1rem); margin: .5rem auto; }
+}
 @media(prefers-reduced-motion:no-preference){
  .ui-shell main {animation:questEnter .22s ease-out}
  @keyframes questEnter {from{opacity:.6;transform:translateY(6px)}}

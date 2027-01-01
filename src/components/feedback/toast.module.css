@@ -1,0 +1,52 @@
+.viewport {
+  position: fixed;
+  z-index: 80;
+  top: max(16px, env(safe-area-inset-top));
+  right: max(16px, env(safe-area-inset-right));
+  width: min(360px, calc(100vw - 32px));
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  pointer-events: none;
+}
+.item {
+  --accent: #a87508;
+  --tint: #ffebae;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 32px;
+  align-items: start;
+  gap: 10px;
+  padding: 12px;
+  border: 2px solid #17264a;
+  border-left: 5px solid var(--accent);
+  border-radius: 14px;
+  background: #fff9e9;
+  color: #17264a;
+  box-shadow: 0 4px 0 #17264a, 0 8px 20px #17264a26;
+  pointer-events: auto;
+}
+.item[data-kind=success] { --accent: #23865b; --tint: #dff2e5; }
+.item[data-kind=info] { --accent: #325e9b; --tint: #e0ebfb; }
+.item[data-kind=warning] { --accent: #a75d0c; --tint: #fce5bb; }
+.item[data-kind=error] { --accent: #b94b48; --tint: #f9deda; }
+.icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: var(--accent); background: var(--tint); }
+.title, .message { margin: 0; line-height: 1.35; overflow-wrap: anywhere; }
+.title { font-weight: 800; }
+.message { margin-top: 3px; color: #43536a; font-size: .875rem; }
+.close, .action { color: #17264a; border-radius: 8px; }
+.close { display: grid; place-items: center; width: 32px; height: 32px; }
+.action { margin-top: 8px; border: 1px solid #a99875; padding: 5px 10px; font-size: .875rem; font-weight: 800; }
+.close:focus-visible, .action:focus-visible { outline: 3px solid #a87508; outline-offset: 2px; }
+@media (hover: hover) {
+  .close:hover, .action:hover { background: #f6e5ab; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .item { animation: enter 200ms ease-out both; }
+  @keyframes enter { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+}
+@media (max-width: 767px) {
+  .viewport { top: max(8px, env(safe-area-inset-top)); right: 8px; left: 8px; width: auto; max-width: 360px; margin-left: auto; }
+  .item { padding: 9px; gap: 8px; }
+}

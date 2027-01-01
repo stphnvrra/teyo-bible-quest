@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, type ReactNode } from 'react';
+import Link from 'next/link';
 import { Check } from 'lucide-react';
 import { LevelEmblem, XpCoin } from '@/components/icons/game-icons';
 import { PASS_SCORE } from '@/lib/game/levels';
@@ -34,12 +35,12 @@ export function CompactResults({ title, correct, total, accuracy, xp, level, pas
       </div>
       <p>{level < 5 && !daily ? PASS_SCORE + '% required to unlock Level ' + (level + 1) : PASS_SCORE + '% required to pass'}</p>
     </section>}
-    {passed && next && <p className={styles.unlockStatus}><LevelEmblem size={24} /> Level {next} Unlocked</p>}
+    {passed && next && !daily && <p className={styles.unlockStatus}><LevelEmblem size={24} /> Level {next} available</p>}
     {passed && next && daily && <p className={styles.dailyNote}>Return after the next UTC day begins to play the next daily challenge.</p>}
     <div className={styles.actions}>
       {primary}
       {onReview && <button className={styles.secondary} aria-expanded={!!reviewOpen} aria-controls="answer-review" onClick={onReview}>Review Answers</button>}
-      {!homePrimary && <a className={styles.secondary} href="/dashboard">Home</a>}
+      {!homePrimary && <Link className={styles.secondary} href="/dashboard">Home</Link>}
     </div>
     {children}
   </div>;

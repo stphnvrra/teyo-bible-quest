@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useStoredPreference } from '@/hooks/use-stored-preference';
 import { useQuery } from '@tanstack/react-query';
 import { useAuth } from '@/components/providers/AuthProvider';
 import Link from 'next/link';
@@ -35,11 +35,15 @@ interface MatchingSession {
   completedAt: string | null;
 }
 
+const HISTORY_TABS = ['quizzes', 'matching'] as const;
+const HISTORY_MODES = ['all', 'quiz', 'daily_challenge', 'practice_mistakes'] as const;
+const HISTORY_DIFFICULTIES = ['all', 'easy', 'medium', 'hard'] as const;
+
 export default function HistoryPage() {
   const { user } = useAuth();
-  const [activeTab, setActiveTab] = useState<'quizzes' | 'matching'>('quizzes');
-  const [filterMode, setFilterMode] = useState<string>('all');
-  const [filterDifficulty, setFilterDifficulty] = useState<string>('all');
+  const [activeTab, setActiveTab] = useStoredPreference('teyo-history-tab', 'quizzes', HISTORY_TABS);
+  const [filterMode, setFilterMode] = useStoredPreference<string>('teyo-history-mode', 'all', HISTORY_MODES);
+  const [filterDifficulty, setFilterDifficulty] = useStoredPreference<string>('teyo-history-difficulty', 'all', HISTORY_DIFFICULTIES);
   const history = useQuery({
     queryKey: ['history', user?.id],
     enabled: !!user,

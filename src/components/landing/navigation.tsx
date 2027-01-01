@@ -78,7 +78,7 @@ export function LandingActions({ variant = 'hero' }: { variant?: 'hero' | 'closi
   const { status, player, retry } = useLandingPlayer();
   if (status === 'loading') return <>
     <div className={styles.actionPlaceholder} role="status" aria-label="Checking account" />
-    <a className={styles.staticAction} href="/dashboard">Open Bible Quest</a>
+    <Link className={styles.staticAction} href="/dashboard">Open Bible Quest</Link>
   </>;
   if (status === 'error') return <div className={styles.actionRow}><button className={styles.secondary} onClick={retry}>Retry account check</button>
     <a className={styles.secondary} href="#modes">Explore Game Modes</a></div>;

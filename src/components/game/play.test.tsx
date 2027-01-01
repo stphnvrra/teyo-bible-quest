@@ -1,9 +1,14 @@
 import React from 'react';
 import '@testing-library/jest-dom/vitest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { cleanup, fireEvent, render as renderWithTestingLibrary, screen, waitFor } from '@testing-library/react';
+import { ToastProvider } from '@/components/feedback/ToastProvider';
 import QuizPage from '@/app/quiz/page';
 import MatchingPage from '@/app/matching/page';
+
+function render(ui: React.ReactElement) {
+  return renderWithTestingLibrary(ui, { wrapper: ToastProvider });
+}
 
 const mocks = vi.hoisted(() => ({
   invalidate: vi.fn(),
@@ -14,6 +19,7 @@ const mocks = vi.hoisted(() => ({
 }));
 
 vi.mock('@/components/providers/MotionProvider', () => ({ useMotion: () => ({ disabled: true }) }));
+vi.mock('@/components/providers/AuthProvider', () => ({ useAuth: () => ({ user: null }) }));
 vi.mock('@tanstack/react-query', () => ({
   useQueryClient: () => ({ invalidateQueries: mocks.invalidate }),
 }));
@@ -65,7 +71,7 @@ describe('quiz player', () => {
     expect(fetchMock).toHaveBeenCalledTimes(4);
   }, 12000);
 
-  it('opens the first unanswered question without replaying saved XP', async () => {
+  it('restores saved feedback before the next question without replaying XP', async () => {
     const fetchMock = vi.fn(() => response({
       kind: 'quiz', sessionId: 'saved', level: 2, totalXp: 120, totalQuestions: 2,
       questions: [
@@ -76,11 +82,16 @@ describe('quiz player', () => {
     }));
     vi.stubGlobal('fetch', fetchMock);
     render(<QuizPage />);
-    expect(await screen.findByRole('heading', { name: 'Second?' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'First?' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Correct!' })).toBeInTheDocument();
     expect(screen.getByLabelText('120 XP')).toBeInTheDocument();
     expect(mocks.audio.playXP).not.toHaveBeenCalled();
     expect(fetchMock).toHaveBeenCalledTimes(1);
-  });
+    const next = screen.getByTestId('quiz-next');
+    await waitFor(() => expect(next).toBeEnabled(), { timeout: 4000 });
+    fireEvent.click(next);
+    expect(screen.getByRole('heading', { name: 'Second?' })).toBeInTheDocument();
+  }, 8000);
 
   it('asks before leaving an active round and lets the player keep playing', async () => {
     const show = Object.getOwnPropertyDescriptor(HTMLDialogElement.prototype, 'showModal');

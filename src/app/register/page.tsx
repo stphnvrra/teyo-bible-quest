@@ -3,7 +3,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { authHref, safeReturnPath } from '@/lib/auth/return-path';
 import Link from 'next/link';
-import Image from 'next/image';
 import styles from '../entry.module.css';
 import {
   User,
@@ -21,9 +20,9 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
-import { cn, isValidUsername, validatePassword } from '@/lib/utils';
+import { isValidUsername, validatePassword } from '@/lib/utils';
 import { prepareProfilePicture } from '@/lib/prepare-profile-picture';
-import { BibleIntroduction, JourneyWelcome, BIBLE_TOPICS } from '@/components/game/BibleIntroduction';
+import { BibleIntroduction, JourneyWelcome } from '@/components/game/BibleIntroduction';
 
 export default function RegisterPage() {
   const [destination, setDestination] = useState<string | null>(null);
@@ -35,8 +34,6 @@ export default function RegisterPage() {
 
   const [intro, setIntro] = useState(true);
   const [welcome, setWelcome] = useState(false);
-  const [difficulty, setDifficulty] = useState<'easy' | 'medium' | 'hard'>('easy');
-  const [favoriteTopic, setFavoriteTopic] = useState('');
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [fullName, setFullName] = useState('');
   const [username, setUsername] = useState('');
@@ -51,12 +48,14 @@ export default function RegisterPage() {
 
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+  const [checkingUsername, setCheckingUsername] = useState(false);
 
   const usernameValid = isValidUsername(username);
   const passwordCheck = validatePassword(password);
   const passwordsMatch = password.length > 0 && password === confirmPassword;
 
-  const handleNextStep1 = () => {
+  const handleNextStep1 = async () => {
+    if (checkingUsername) return;
     setError(null);
     if (!fullName.trim()) {
       setError('Please enter your full name.');
@@ -66,7 +65,28 @@ export default function RegisterPage() {
       setError('Username must be 3–20 characters (letters, numbers, and underscores only).');
       return;
     }
-    setStep(2);
+    setCheckingUsername(true);
+    try {
+      const response = await fetch('/api/auth/username', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username }),
+      });
+      const result = await response.json();
+      if (!response.ok) {
+        setError(result.error || 'Unable to check username. Please try again.');
+        return;
+      }
+      if (!result.available) {
+        setError('This username is already taken. Please choose another.');
+        return;
+      }
+      setStep(2);
+    } catch {
+      setError('Unable to check username. Please try again.');
+    } finally {
+      setCheckingUsername(false);
+    }
   };
 
   const handleNextStep2 = () => {
@@ -114,12 +134,13 @@ export default function RegisterPage() {
           password,
           confirmPassword,
           avatarUrl,
-          preferredDifficulty: difficulty,
-          favoriteTopic: favoriteTopic || null,
+          preferredDifficulty: 'easy',
+          favoriteTopic: null,
         }),
       });
       const json = await res.json();
       if (!res.ok || !json.success) {
+        if (json.error?.code === 'USERNAME_TAKEN') setStep(1);
         throw new Error(json.error?.message || 'Unable to create account.');
       }
       setPassword('');
@@ -136,57 +157,32 @@ export default function RegisterPage() {
   if (intro) return <BibleIntroduction onStart={() => setIntro(false)} loginHref={destination ? authHref('/login', destination) : '/login'} />;
 
   return (
-    <main className={styles.auth}>
+    <main className={`${styles.auth} ${styles.signup}`}>
       <div className={styles.authGrid}>
         <aside className={styles.authArt} aria-label="Bible adventure">
-          <p className={styles.kicker}>TEYO Bible Quest</p>
-          <h2 className="font-display text-2xl sm:text-3xl font-extrabold">Begin your Bible adventure</h2>
+          <div className={styles.authArtCopy}>
+            <p className={styles.authArtKicker}>Bible Quest</p>
+            <h2>Begin your quest</h2>
+            <p>Set up your player to explore Scripture.</p>
+          </div>
 
         </aside>
       <div className={styles.authForm}>
-        {/* Brand Header */}
-        <div className="text-center mb-6">
-          <Link href="/" className="inline-flex items-center gap-2.5 mb-3">
-            <Image
-              src="/teyo-logo.png"
-              alt="TEYO Bible Quest"
-              width={44}
-              height={44}
-              className="w-11 h-11 rounded-xl object-contain"
-            />
-            <span className="font-display font-bold text-2xl text-[#17264A]">
-              TEYO BIBLE QUEST
-            </span>
-          </Link>
-          <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#17264A]">
-            Create Your Player
-          </h1>
-          <p className="text-sm font-semibold text-[#43516B] mt-1">
-            Step {step} of 3 — {step === 1 ? 'Pick your username' : step === 2 ? 'Secure your account' : 'Add your profile photo'}
-          </p>
-        </div>
-
-        {/* Wizard Progress Bar */}
-        <div className="flex items-center justify-center gap-2 mb-5" role="progressbar" aria-label="Registration progress" aria-valuemin={1} aria-valuemax={3} aria-valuenow={step}>
-          {[1, 2, 3].map((s) => (
-            <div
-              key={s}
-              className={cn(
-                'h-2.5 rounded-full transition-all duration-300 border border-[#17264A]',
-                s === step
-                  ? 'w-12 bg-[#2879D8]'
-                  : s < step
-                    ? 'w-8 bg-[#8AD927]'
-                    : 'w-8 bg-white'
-              )}
-            />
-          ))}
-        </div>
+        <header className={styles.signupHeader}>
+          <div className={styles.signupStep} aria-label={`Registration step ${step} of 3`}>
+            <span><span className={styles.signupStepIcon}>{step === 1 ? <User size={19} /> : step === 2 ? <Lock size={19} /> : <Camera size={19} />}</span> Step {step} of 3</span>
+            <div className={styles.signupProgress} role="progressbar" aria-label="Registration progress" aria-valuemin={1} aria-valuemax={3} aria-valuenow={step}>
+              {[1, 2, 3].map(n => <span key={n} data-active={n <= step} />)}
+            </div>
+          </div>
+          <h1>{step === 1 ? 'Create your player' : step === 2 ? 'Secure your account' : 'Add a profile photo'}</h1>
+          <p>{step === 1 ? 'Enter your name and choose a username.' : step === 2 ? 'Choose a password and confirm it below.' : 'Personalize your player. You can skip the photo.'}</p>
+        </header>
 
         {/* Wizard Card */}
         <form
           onSubmit={handleSubmit}
-          className="rounded-3xl bg-white border-4 border-[#17264A] p-6 sm:p-7 shadow-[0_8px_0_#17264A] space-y-5"
+          className={styles.signupForm}
         >
           {error && (
             <div
@@ -201,25 +197,12 @@ export default function RegisterPage() {
           {/* STEP 1: USERNAME */}
           {step === 1 && (
             <div className="space-y-4">
-              <div className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-2xl bg-[#2879D8]/10 text-[#2879D8] flex items-center justify-center shrink-0">
-                  <User className="w-6 h-6" aria-hidden="true" />
-                </div>
-                <div>
-                  <h2 className="font-display text-lg font-bold text-[#17264A]">
-                    Choose a Unique Username
-                  </h2>
-                  <p className="text-xs text-[#43516B]">
-                    3–20 characters: letters, numbers, and underscores only.
-                  </p>
-                </div>
-              </div>
-
               <Input
                 label="Full Name"
                 type="text"
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
+                disabled={checkingUsername}
                 placeholder="e.g. David Cruz"
                 autoComplete="name"
                 required
@@ -230,30 +213,22 @@ export default function RegisterPage() {
                 type="text"
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
+                disabled={checkingUsername}
                 placeholder="e.g. david_quest"
+                helperText="Choose a unique name. 3–20 letters, numbers, or underscores."
                 autoComplete="username"
                 required
               />
 
-              <label className="block text-sm font-semibold">Preferred learning difficulty
-                <select className="block w-full rounded-xl border p-3 mt-1" value={difficulty} onChange={e => setDifficulty(e.target.value as typeof difficulty)}>
-                  <option value="easy">Foundational</option><option value="medium">Intermediate</option><option value="hard">Challenging</option>
-                </select>
-              </label>
-              <label className="block text-sm font-semibold">Favorite Bible topic (optional)
-                <select className="block w-full rounded-xl border p-3 mt-1" value={favoriteTopic} onChange={e => setFavoriteTopic(e.target.value)}>
-                  <option value="">No preference</option>{BIBLE_TOPICS.map(t => <option key={t}>{t}</option>)}
-                </select>
-              </label>
-              <Button type="button" variant="outline" onClick={() => setIntro(true)}>Back to introduction</Button>
               <Button
                 type="button"
                 onClick={handleNextStep1}
+                loading={checkingUsername}
                 fullWidth
                 size="lg"
                 className={styles.authSubmit}
               >
-                Continue
+                {checkingUsername ? 'Checking username' : 'Continue'}
                 <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
               </Button>
             </div>
@@ -262,20 +237,6 @@ export default function RegisterPage() {
           {/* STEP 2: PASSWORD */}
           {step === 2 && (
             <div className="space-y-4">
-              <div className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-2xl bg-[#FF922E]/15 text-[#FF922E] flex items-center justify-center shrink-0">
-                  <Lock className="w-6 h-6" aria-hidden="true" />
-                </div>
-                <div>
-                  <h2 className="font-display text-lg font-bold text-[#17264A]">
-                    Create Your Password
-                  </h2>
-                  <p className="text-xs text-[#43516B]">
-                    At least 8 characters.
-                  </p>
-                </div>
-              </div>
-
               <div className="relative">
                 <Input
                   label="Password"
@@ -284,6 +245,7 @@ export default function RegisterPage() {
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Enter password"
                   autoComplete="new-password"
+                  helperText="At least 8 characters."
                   required
                 />
                 <button
@@ -346,20 +308,6 @@ export default function RegisterPage() {
           {/* STEP 3: PROFILE PHOTO & FINISH */}
           {step === 3 && (
             <div className="space-y-5">
-              <div className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-2xl bg-[#8AD927]/20 text-[#17264A] flex items-center justify-center shrink-0">
-                  <Camera className="w-6 h-6" aria-hidden="true" />
-                </div>
-                <div>
-                  <h2 className="font-display text-lg font-bold text-[#17264A]">
-                    Upload Profile Photo
-                  </h2>
-                  <p className="text-xs text-[#43516B]">
-                    Optional — automatically compressed under 1 MB while staying clear.
-                  </p>
-                </div>
-              </div>
-
               <div className="flex flex-col items-center gap-3">
                 <div className="relative w-28 h-28 rounded-full border-4 border-[#17264A] bg-[#FFF9E8] flex items-center justify-center overflow-hidden shadow-sm">
                   {avatarUrl ? (
@@ -445,13 +393,12 @@ export default function RegisterPage() {
             </div>
           )}
 
-          {/* Footer Link */}
-          <div className="pt-3 border-t border-[#F0E4B8] text-center text-sm text-[#43516B]">
+          {step === 1 && <div className={styles.signupFooter}>
             Already have an account?{' '}
             <Link href={destination ? authHref('/login', destination) : '/login'} className="font-bold text-[#2879D8] hover:underline">
               Log In
             </Link>
-          </div>
+          </div>}
         </form>
       </div>
       </div>

@@ -31,7 +31,7 @@ describe('reading time', () => {
 });
 
 describe('introduction and rewards', () => {
-  it('supports scene navigation, back and skipping', () => {
+  it('supports scene navigation, back and starting a profile', () => {
     const start = vi.fn();
     render(<BibleIntroduction onStart={start} />);
     fireEvent.click(screen.getByRole('button', { name: 'Start Journey' }));
@@ -41,7 +41,10 @@ describe('introduction and rewards', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Next scene' }));
     expect(screen.getByText(/John 2:1–11/)).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Back' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Skip introduction' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Back' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Start Journey' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Create Profile' }));
     expect(start).toHaveBeenCalledOnce();
   });
   it('shows confirmed totals without motion', () => {

@@ -6,5 +6,7 @@ import { QuestAtmosphere } from '@/components/ui/QuestAtmosphere';
 
 export function SiteDecor() {
   const pathname = usePathname();
-  return pathname === '/' ? null : <><QuestAtmosphere /><JesusGuide /></>;
+  if (pathname === '/') return null;
+  const isAuthPage = pathname === '/login' || pathname === '/register';
+  return <><QuestAtmosphere />{!isAuthPage && <JesusGuide />}</>;
 }

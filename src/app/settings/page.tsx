@@ -1,6 +1,9 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+import { notifyPlayerTabs } from '@/lib/cache/tab-events';
+import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
 import { usePlayerData } from '@/hooks/use-player-data';
 import { CollectionHero } from '@/components/ui/CollectionHero';
 import styles from '@/components/ui/collection-ui.module.css';
@@ -31,8 +34,9 @@ interface UserData {
 }
 
 export default function SettingsPage() {
+  const router = useRouter();
   const motion = useMotion();
-  const { refreshUser, signOut } = useAuth();
+  const { user, refreshUser, signOut, clearLocalSession } = useAuth();
   const { data: userData, isPending: loading, error: loadError, refetch: fetchUserData } = usePlayerData<UserData>();
   const [activeTab, setActiveTab] = useState<'profile' | 'sound' | 'security' | 'account'>('profile');
   const [error, setError] = useState('');
@@ -80,6 +84,8 @@ export default function SettingsPage() {
       }
 
       setSuccess('Profile updated successfully');
+      if (user) void clearPlayerSnapshot(user.id);
+      notifyPlayerTabs('changed');
       await refreshUser();
       fetchUserData();
     } catch {
@@ -142,8 +148,8 @@ export default function SettingsPage() {
         setError(result.error?.message || 'Failed to delete account');
         return;
       }
-      await signOut().catch(() => {});
-      window.location.assign('/');
+      await clearLocalSession();
+      router.replace('/');
     } catch {
       setError('Could not delete your account. Please try again.');
     } finally { setSaving(false); }
@@ -291,7 +297,7 @@ export default function SettingsPage() {
                       onClick={async () => {
                         try {
                           await signOut();
-                          window.location.assign('/login');
+                          router.replace('/login');
                         } catch {
                           setError('Could not log out. Please try again.');
                         }
@@ -392,9 +398,6 @@ export default function SettingsPage() {
                       <p className="text-sm font-medium text-slate-300">Password requirements:</p>
                       <ul className="space-y-1 text-xs">
                         <li className="flex items-center gap-2"><span className="w-4 h-4 text-green-500">✓</span> At least 8 characters</li>
-                        <li className="flex items-center gap-2"><span className="w-4 h-4 text-green-500">✓</span> One uppercase letter</li>
-                        <li className="flex items-center gap-2"><span className="w-4 h-4 text-green-500">✓</span> One lowercase letter</li>
-                        <li className="flex items-center gap-2"><span className="w-4 h-4 text-green-500">✓</span> One number</li>
                       </ul>
                     </div>
 

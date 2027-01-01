@@ -12,6 +12,12 @@ import { useReadingTimer } from '@/components/game/AnswerReadingTimer';
 import { modeName, type QuestMode } from '@/lib/game/levels';
 import { QuizResults, displayQuestion } from '@/components/game/QuizResults';
 import { useGameAudio } from '@/hooks/use-game-audio';
+import { notifyPlayerTabs } from '@/lib/cache/tab-events';
+import { resumeQuizIndex } from '@/lib/game/resume-position';
+import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
+import { useAuth } from '@/components/providers/AuthProvider';
+import { useToast } from '@/components/feedback/ToastProvider';
+import { notifyQuestRewards, type ConfirmedQuestRewards } from '@/components/feedback/quest-rewards';
 
 type Question = {
   id: string;
@@ -31,7 +37,7 @@ type Feedback = {
   totalXp: number;
 };
 type Session = { kind?: string; mode?: QuestMode; savedAnswers?: Record<string, { selected: string; feedback: Feedback }>; sessionId: string; questions: Question[]; totalQuestions: number; difficulty?: string; level: number; totalXp: number };
-type Result = { correctAnswers: number; totalQuestions: number; xpEarned: number; passed?: boolean; nextLevel?: number; totalXp?: number; completionBonus?: number; achievementXp?: number };
+type Result = ConfirmedQuestRewards & { correctAnswers: number; totalQuestions: number; xpEarned: number; passed?: boolean; nextLevel?: number; totalXp?: number; achievementXp?: number };
 
 function elapsedQuestionTime(start: number) {
   return Math.min(3600000, Math.max(0, Date.now() - start));
@@ -59,7 +65,9 @@ function Quiz() {
   const rawCount = Number(params.get('count') || 10);
   const questionCount = Number.isInteger(rawCount) && rawCount >= 1 && rawCount <= 50 ? rawCount : 10;
   const queryClient = useQueryClient();
+  const { user } = useAuth();
   const audio = useGameAudio();
+  const { notify } = useToast();
   const [session, setSession] = useState<Session | null>(null);
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, { selected: string; feedback: Feedback }>>({});
@@ -104,8 +112,7 @@ function Quiz() {
       setSession(data);
       const saved = data.savedAnswers ?? {};
       setAnswers(saved);
-      const nextIndex = data.questions.findIndex(q => !saved[q.id]);
-      setIndex(nextIndex < 0 ? data.questions.length - 1 : nextIndex);
+      setIndex(resumeQuizIndex(data.questions, saved));
       setXp(data.totalXp ?? null);
       setReward(null);
       questionStart.current = Date.now();
@@ -145,8 +152,10 @@ function Quiz() {
       if (typeof feedback.totalXp === 'number') setXp(feedback.totalXp);
       setReward(feedback.isCorrect && feedback.xpEarned > 0 ? { id: question.id, amount: feedback.xpEarned } : null);
       if (feedback.isCorrect) { audio.playCorrect(); audio.playXP(); } else audio.playIncorrect();
+      if (user) void clearPlayerSnapshot(user.id);
       queryClient.invalidateQueries({ queryKey: ['attempts'] });
       queryClient.invalidateQueries({ queryKey: ['user'] });
+      notifyPlayerTabs('changed');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not save this answer.');
     } finally { busyRef.current = false; setBusy(false); }
@@ -166,17 +175,42 @@ function Quiz() {
     setError('');
     try {
       const completed: Result = await request('/api/quiz', 'PATCH', { sessionId: session.sessionId, complete: true });
+      notifyQuestRewards(notify, session.sessionId, completed);
       setResult(completed);
       if (typeof completed.totalXp === 'number') setXp(completed.totalXp);
       const bonus = (completed.completionBonus || 0) + (completed.achievementXp || 0);
       setReward(bonus ? { id: 'completion', amount: bonus } : null);
       audio.playCompletion();
+      if (user) void clearPlayerSnapshot(user.id);
       queryClient.invalidateQueries({ queryKey: ['attempts'] });
       queryClient.invalidateQueries({ queryKey: ['user'] });
       queryClient.invalidateQueries({ queryKey: ['history'] });
+      queryClient.invalidateQueries({ queryKey: ['quest-progress'] });
       queryClient.invalidateQueries({ queryKey: ['leaderboard'] });
+      notifyPlayerTabs('changed');
     } catch (err) { setError(err instanceof Error ? err.message : 'Could not finish the quiz.'); }
     finally { busyRef.current = false; setBusy(false); }
+  }
+
+  async function reloadProgress() {
+    if (!session || busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setError('');
+    try {
+      const saved: Session = await request('/api/attempts', 'POST', { sessionId: session.sessionId });
+      if (saved.kind !== 'quiz' || !saved.questions?.length) throw new Error('Could not restore this quiz.');
+      const savedAnswers = saved.savedAnswers ?? {};
+      setSession(saved);
+      setAnswers(savedAnswers);
+      setIndex(resumeQuizIndex(saved.questions, savedAnswers));
+      setXp(saved.totalXp ?? null);
+      setPendingChoice(null);
+      setReward(null);
+      questionStart.current = Date.now();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not reload saved progress.');
+    } finally { busyRef.current = false; setBusy(false); }
   }
 
   if (loading) return <PlayLoading kind="quiz" />;
@@ -234,7 +268,7 @@ function Quiz() {
         {busy && !answer && <p className="mt-3 text-sm" role="status">Checking your answer…</p>}
         {error && <div className={styles.error} role="alert">
           <p>{error}</p>
-          {pendingChoice !== null && <button className={styles.secondary} onClick={() => window.location.reload()}>Reload saved progress</button>}
+          {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={reloadProgress}>Reload saved progress</button>}
           {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={() => submit(pendingChoice)}>Retry saving answer</button>}
         </div>}
         {answer && <div className={styles.feedback + " " + (answer.feedback.isCorrect ? styles.feedbackCorrect : styles.feedbackWrong)} data-xp-source role="status" aria-live="polite">

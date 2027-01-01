@@ -5,8 +5,10 @@ import { useQueryClient } from '@tanstack/react-query';
 import { ImagePlus, Trash2 } from 'lucide-react';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
+import { notifyPlayerTabs } from '@/lib/cache/tab-events';
 import { prepareProfilePicture } from '@/lib/prepare-profile-picture';
 import { getInitials } from '@/lib/utils';
+import { useToast } from '@/components/feedback/ToastProvider';
 
 interface PictureProps {
   name: string;
@@ -16,6 +18,7 @@ interface PictureProps {
 export function ProfilePicture({ name, avatarUrl }: PictureProps) {
   const { user } = useAuth();
   const queryClient = useQueryClient();
+  const { notify } = useToast();
   const input = useRef<HTMLInputElement>(null);
   const changeButton = useRef<HTMLButtonElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -75,11 +78,12 @@ export function ProfilePicture({ name, avatarUrl }: PictureProps) {
       const result = await response.json();
       if (!response.ok || !result.success) throw new Error(result.error?.message || 'Could not update your picture. Please try again.');
       queryClient.setQueryData<{ profile: { avatarUrl: string | null } }>(['user', user.id], old =>
-        old ? { ...old, profile: { ...old.profile, avatarUrl: value } } : old);
+        old ? { ...old, profile: { ...old.profile, avatarUrl: result.avatarUrl } } : old);
       await clearPlayerSnapshot(user.id);
       void queryClient.invalidateQueries({ queryKey: ['user', user.id] });
       void queryClient.invalidateQueries({ queryKey: ['leaderboard'] });
-      setStatus(value ? 'Profile picture updated.' : 'Profile picture removed.');
+      notifyPlayerTabs('changed');
+      notify({ kind: 'success', title: value ? 'Profile picture updated' : 'Profile picture removed', message: 'Your profile changes are saved.' });
       setModal(null);
       setPreview(null);
       requestAnimationFrame(() => changeButton.current?.focus());

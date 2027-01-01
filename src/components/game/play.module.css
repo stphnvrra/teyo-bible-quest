@@ -238,10 +238,17 @@
 }
 
 .frame {
-  background-color: #fff3c9;
-  background-image: linear-gradient(180deg, rgb(255 243 199 / .48), #fff5d6 24rem),
-    url('/assets/illustrations/golden-trail.webp');
+  background: #101e32 url('/assets/backgrounds/quest-night.svg') center top / 1200px 800px repeat;
 }
+.frame .body {
+  color: #17264a;
+  background: #fff9e9;
+  border-radius: 16px;
+  margin: 1rem auto 0;
+  width: min(calc(100% - 1.5rem), 52rem);
+}
+.frame[data-results-frame] { background: #101e32 url('/assets/backgrounds/quest-night.svg') center top / 1200px 800px repeat; }
+.frame[data-results-frame] .body { width: min(calc(100% - 1.5rem), 74rem); }
 .header { background: rgb(255 249 227 / .97); border-color: #e5cc82; }
 .panel { border-color: #e6cf8c; }
 .track { background: #eedaa1; }

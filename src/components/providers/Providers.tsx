@@ -7,6 +7,7 @@ import { AudioProvider } from './AudioProvider';
 import { AmbientMusicProvider } from './AmbientMusicProvider';
 import { MotionProvider } from './MotionProvider';
 import { SiteDecor } from './SiteDecor';
+import { ToastProvider } from '@/components/feedback/ToastProvider';
 
 export function Providers({ children }: { children: ReactNode }) {
   return (
@@ -15,8 +16,10 @@ export function Providers({ children }: { children: ReactNode }) {
         <AudioProvider>
           <AmbientMusicProvider>
             <MotionProvider>
-              {children}
-              <SiteDecor />
+              <ToastProvider>
+                {children}
+                <SiteDecor />
+              </ToastProvider>
             </MotionProvider>
           </AmbientMusicProvider>
         </AudioProvider>

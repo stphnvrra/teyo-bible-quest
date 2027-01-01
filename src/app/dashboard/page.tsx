@@ -11,6 +11,7 @@ import Image from 'next/image';
 import styles from '../entry.module.css';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { AppShell } from '@/components/layout/app-shell';
+import { RouteSkeleton } from '@/components/ui/RouteSkeleton';
 import { GameHeader } from '@/components/game/game-header';
 import { Progress } from '@/components/ui/Progress';
 import { Badge } from '@/components/ui/Badge';
@@ -93,9 +94,7 @@ export default function DashboardPage() {
   }, [authLoading, user, router]);
 
   if (authLoading || loading) {
-    return <AppShell><main className="page-container" aria-label="Loading dashboard" aria-busy="true">
-      <div className="ui-skeleton h-56 rounded-3xl" />
-    </main></AppShell>;
+    return <RouteSkeleton shape="dashboard" message="Preparing your quest…" devotional="learning" shell />;
   }
 
   if (!userData) {

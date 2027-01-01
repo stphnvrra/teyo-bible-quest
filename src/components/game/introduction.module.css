@@ -18,7 +18,77 @@
 .actions { flex-wrap: wrap; }
 .actions a, .actions button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
 .content a, .skip { text-decoration: underline; width: fit-content; }
-.welcome { max-width: 560px; display: grid; gap: 18px; padding: 36px; border: 2px solid #17264a; border-radius: 24px; background: #fffdf7; }
+.welcome {
+  width: min(800px, 100%);
+  overflow: hidden;
+  border: 2px solid #98661b;
+  border-radius: 22px;
+  background: #fffaf0;
+  box-shadow: 0 6px 0 #98661b, 0 20px 45px #101e3240;
+}
+.welcomeArt {
+  display: grid;
+  place-items: center;
+  min-height: 150px;
+  overflow: hidden;
+  background: #f6c84b url('/assets/backgrounds/quest-gold.svg') center / 900px 600px;
+}
+.welcomeMedallion {
+  display: grid;
+  place-items: center;
+  width: 112px;
+  aspect-ratio: 1;
+  border: 2px solid #a87508;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3bb, #e6ad38);
+  box-shadow: 0 0 0 6px #ffe395a6;
+}
+.welcomeBook { width: 72%; height: auto; }
+.welcomeBody { display: grid; justify-items: start; gap: 12px; padding: clamp(22px, 4vw, 40px); }
+.welcomeBody .welcomeBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: #e2f1e6;
+  color: #246343;
+  font-size: .8rem;
+  font-weight: 800;
+}
+.welcomeBody h1 { font-family: var(--font-display, inherit); color: #17264a; }
+.welcomeMessage { color: #43536a; max-width: 42ch; }
+.welcomeActions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; width: 100%; }
+.welcomeActions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 16px;
+  border: 2px solid #17264a;
+  border-radius: 12px;
+  color: #17264a;
+  font-weight: 800;
+  text-decoration: none;
+}
+.welcomePrimary { background: #ffd447; box-shadow: 0 3px 0 #17264a; }
+.welcomeHome { background: #fff9e9; }
+.welcomeActions a:focus-visible { outline: 3px solid #a87508; outline-offset: 3px; }
+@media (hover: hover) {
+  .welcomePrimary:hover { background: #ffdf68; }
+  .welcomeHome:hover { background: #f6e5ab; }
+}
+@media (min-width: 761px) {
+  .welcome { display: grid; grid-template-columns: .72fr 1fr; }
+  .welcomeArt { min-height: 290px; }
+  .welcomeMedallion { width: min(68%, 180px); }
+  .welcomeBody { align-content: center; }
+}
+@media (max-width: 480px) {
+  .welcomeActions { flex-direction: column; }
+  .welcomeActions a { width: 100%; }
+}
 @media (max-width: 760px) { .card { grid-template-columns: 1fr; } .art { min-height: 190px; } }
 
 .actions .primary, .topics button[aria-pressed=true] {
@@ -30,4 +100,257 @@
 .actions .primary:active, .topics button:active {
   transform: translateY(3px);
   box-shadow: 0 1px var(--game-ink);
+}
+
+.intro {
+  background: #fbebc6 url('/assets/backgrounds/quest-parchment.svg') center top / 1200px 800px repeat;
+}
+.card {
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+  border-radius: 20px;
+  border-color: #98661b;
+  box-shadow: 0 6px 0 #98661b, 0 20px 45px #63420e30;
+}
+.art {
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: 510px;
+  padding: clamp(20px, 3vw, 36px);
+  background: #f6c84b url('/assets/backgrounds/quest-gold.svg') center / 900px 600px;
+}
+.halo {
+  position: absolute;
+  width: min(72%, 310px);
+  aspect-ratio: 1;
+  top: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 3px solid #bc831f;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff5bc, #e6a82f 70%);
+  box-shadow: 0 0 0 8px #ffe18b80;
+  z-index: -1;
+}
+.guideImage {
+  position: absolute;
+  top: 3%;
+  bottom: 31%;
+  width: 66%;
+  left: 17%;
+}
+.image { object-fit: contain; }
+.guideMessage {
+  position: relative;
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid #b77d1d;
+  border-radius: 14px;
+  background: #fff8e5;
+  box-shadow: 0 3px 0 #b77d1d;
+}
+.guideMessage span { display: flex; align-items: center; gap: 6px; color: #79500b; font-size: .8rem; font-weight: 800; }
+.guideMessage p { margin-top: 5px; font-weight: 650; line-height: 1.45; }
+.content { gap: 16px; padding: clamp(24px, 4vw, 48px); }
+.kicker { color: #805507; }
+.progress { gap: 6px; }
+.progress span {
+  width: auto;
+  height: auto;
+  flex: 1;
+  border-radius: 6px;
+  padding: 7px 4px;
+  text-align: center;
+  font-size: .75rem;
+  font-weight: 750;
+  color: #625b4d;
+  background: #eee5d2;
+}
+.progress .active { background: #ffe19a; color: #67420b; }
+.progress [aria-current=step] { background: #ffd447; box-shadow: inset 0 -2px #a87508; }
+.content h1 { font-family: var(--font-display, inherit); }
+.content h1:focus { outline: none; }
+.content a, .skip { color: #805507; }
+.topics { margin-top: 12px; }
+.topics button { background: #fff8e5; color: #17264a; }
+.topics button[aria-pressed=true] { background: #ffd447; }
+.sceneNav { margin-top: 10px; }
+.sceneNav button:disabled { opacity: .45; }
+@media (max-width: 760px) {
+  .intro { padding: 16px 12px max(5rem, env(safe-area-inset-bottom)); place-items: start center; }
+  .card { grid-template-columns: 1fr; }
+  .art { min-height: 190px; padding: 12px; align-items: center; }
+  .halo { width: 125px; left: auto; right: 12px; top: 20px; transform: none; }
+  .guideImage { width: 34%; left: auto; right: 2%; top: 4%; bottom: 4%; }
+  .guideMessage { width: 63%; padding: 10px 12px; }
+  .guideMessage p { font-size: .875rem; }
+  .content { padding: 20px 18px; gap: 12px; }
+  .content h1 { font-size: clamp(1.8rem, 7vw, 2.4rem); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .guideMessage, .content h1 { animation: guideReveal .3s ease-out both; }
+  @keyframes guideReveal { from { opacity: .5; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+  .actions button { transition: transform .15s ease, box-shadow .15s ease; }
+}
+[data-motion="off"] .guideMessage, [data-motion="off"] .content h1 { animation: none; }
+
+
+.intro {
+  background: #101e32 url('/assets/backgrounds/quest-night.svg') center top / 1200px 800px repeat;
+  padding: max(24px, env(safe-area-inset-top)) 16px max(5rem, env(safe-area-inset-bottom));
+  place-items: center;
+}
+.loginOption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #dfd2b4;
+  color: #526071;
+  font-size: .95rem;
+}
+.loginOption a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid #a99875;
+  border-radius: 10px;
+  background: #fff9e9;
+  color: #17264a;
+  font-weight: 800;
+  text-decoration: none;
+}
+.loginOption a:hover { background: #ffe9a9; }
+.loginOption a:focus-visible { outline: 3px solid #a87508; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .intro { padding-inline: 12px; }
+  .card { max-width: 470px; }
+  .content .primary { width: 100%; }
+  .loginOption a { text-decoration: none; }
+}
+@media (max-width: 360px) {
+  .loginOption a { width: 100%; }
+}
+
+.content { gap: 12px; }
+.stepHeader { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 14px; }
+.stepHeader .kicker { white-space: nowrap; }
+.stepHeader .progress { flex: 1; min-width: 150px; }
+.stepHeader .progress span { padding: 4px 5px; font-size: .7rem; }
+.content h1 { font-size: clamp(1.75rem, 3.5vw, 2.65rem); line-height: 1.13; }
+.content > p, .content > div > p { line-height: 1.45; }
+.topics { margin-top: 8px; gap: 6px; }
+.topics button { min-height: 40px; padding: 6px 10px; font-size: .875rem; border-radius: 9px; }
+.topics button[aria-pressed=true] { box-shadow: none; }
+.detail { margin-top: 8px; padding: 12px; border-radius: 10px; }
+.sceneNav { margin-top: 6px; }
+.sceneNav button { min-height: 40px; padding: 6px 10px; }
+.actions { gap: 8px; flex-wrap: nowrap; }
+.actions button { min-height: 44px; }
+.actions .primary { flex: 1; width: auto; }
+.content .skip {
+  min-height: 36px;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: .875rem;
+}
+.loginOption { padding-top: 8px; }
+.loginOption a { min-height: 40px; padding: 6px 12px; }
+@media (max-width: 760px) {
+  .content { padding: 16px 18px; gap: 10px; }
+  .content h1 { font-size: clamp(1.65rem, 5.5vw, 2.1rem); }
+  .art { min-height: 150px; }
+  .guideImage { top: 3%; bottom: 3%; }
+  .halo { top: 12px; width: 100px; }
+  .guideMessage { padding: 8px 10px; }
+  .guideMessage p { font-size: .825rem; line-height: 1.35; }
+}
+
+@media (min-width: 761px) {
+  .card {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+  }
+
+  .content {
+    justify-content: flex-start;
+    align-items: stretch;
+    padding: clamp(28px, 3.5vw, 48px);
+    gap: 18px;
+    text-align: left;
+    min-width: 0;
+  }
+
+  .stepHeader {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: start;
+    gap: 10px;
+  }
+
+  .stepHeader .progress {
+    width: min(100%, 360px);
+    min-width: 0;
+  }
+
+  .stepHeader .progress span {
+    padding: 6px 8px;
+    font-size: .8rem;
+  }
+
+  .content h1 {
+    font-size: clamp(2rem, 3.3vw, 2.65rem);
+    max-width: 18ch;
+  }
+
+  .content > p {
+    max-width: 42ch;
+  }
+
+  .content .actions .primary {
+    flex: 0 1 auto;
+    width: auto;
+    padding-inline: 22px;
+  }
+
+  .loginOption {
+    margin-top: auto;
+    justify-content: flex-start;
+    gap: 12px;
+    padding-top: 16px;
+  }
+
+  .content .skip {
+    margin-top: auto;
+    align-self: flex-start;
+  }
+}
+
+@media (min-width: 761px) and (pointer: coarse) {
+  .topics button, .sceneNav button, .loginOption a {
+    min-height: 44px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1024px) {
+  .card {
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
+  }
+
+  .art {
+    min-height: 460px;
+    padding: 18px;
+  }
+
+  .content {
+    padding: clamp(22px, 3vw, 32px);
+    gap: 14px;
+  }
 }

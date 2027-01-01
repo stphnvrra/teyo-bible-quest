@@ -11,11 +11,16 @@ import { MatchingEmblem } from '@/components/icons/game-icons';
 import { CompactResults } from '@/components/game/CompactResults';
 import resultStyles from '@/components/game/quiz-results.module.css';
 import { useGameAudio } from '@/hooks/use-game-audio';
+import { notifyPlayerTabs } from '@/lib/cache/tab-events';
+import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
+import { useAuth } from '@/components/providers/AuthProvider';
+import { useToast } from '@/components/feedback/ToastProvider';
+import { notifyQuestRewards, type ConfirmedQuestRewards } from '@/components/feedback/quest-rewards';
 
 type Item = { id: string; text: string };
 type Session = { kind?: string; matches?: Record<string, string>; level: number; totalXp: number; sessionId: string; session: { totalPairs: number }; leftItems: Item[]; rightItems: Item[] };
 type Match = { matched: boolean; xpEarned?: number; totalXp?: number; explanation?: string; reference?: string };
-type Result = { nextLevel?: number; passed?: boolean; totalXp?: number; score: number; pairsMatched: number; totalPairs: number; xpEarned: number; completionBonus?: number; achievementXp?: number };
+type Result = ConfirmedQuestRewards & { nextLevel?: number; passed?: boolean; totalXp?: number; score: number; pairsMatched: number; totalPairs: number; xpEarned: number; achievementXp?: number };
 
 async function request(url: string, method: string, body: unknown) {
   const response = await fetch(url, { method, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
@@ -33,7 +38,9 @@ function Matching() {
   const topic = params.get('topic') || '';
   const level = Math.max(1, Math.min(5, Number(params.get('level')) || 1));
   const audio = useGameAudio();
+  const { notify } = useToast();
   const queryClient = useQueryClient();
+  const { user } = useAuth();
   const [session, setSession] = useState<Session | null>(null);
   const [left, setLeft] = useState<string | null>(null);
   const [right, setRight] = useState<string | null>(null);
@@ -87,8 +94,10 @@ function Matching() {
         setMatches(prev => ({ ...prev, [leftId]: rightId }));
         setStatus(data.xpEarned ? `Matched! +${data.xpEarned} XP` : 'Matched!');
         audio.playMatch(); if (data.xpEarned) audio.playXP();
+        if (user) void clearPlayerSnapshot(user.id);
         queryClient.invalidateQueries({ queryKey: ['attempts'] });
         queryClient.invalidateQueries({ queryKey: ['user'] });
+        notifyPlayerTabs('changed');
       } else { setMiss([leftId,rightId]); setStatus('Not quite. Try another pair.'); audio.playMismatch(); }
       setLeft(null); setRight(null);
     } catch (err) { setError(err instanceof Error ? err.message : 'Could not check this pair.'); setStatus(''); }
@@ -112,16 +121,37 @@ function Matching() {
     lock.current = true; setBusy(true); setError('');
     try {
       const data: Result = await request('/api/matching', 'PATCH', { sessionId: session.sessionId, complete: true });
+      notifyQuestRewards(notify, session.sessionId, data);
       setResult(data);
       const bonus = (data.completionBonus || 0) + (data.achievementXp || 0);
       if (typeof data.totalXp === 'number') setXp(data.totalXp);
       setReward(bonus ? { id: 'completion', amount: bonus } : null); audio.playCompletion();
+      if (user) void clearPlayerSnapshot(user.id);
       queryClient.invalidateQueries({ queryKey: ['attempts'] });
       queryClient.invalidateQueries({ queryKey: ['user'] });
       queryClient.invalidateQueries({ queryKey: ['history'] });
+      queryClient.invalidateQueries({ queryKey: ['quest-progress'] });
       queryClient.invalidateQueries({ queryKey: ['leaderboard'] });
+      notifyPlayerTabs('changed');
     } catch (err) { setError(err instanceof Error ? err.message : 'Could not finish this game.'); }
     finally { lock.current = false; setBusy(false); }
+  }
+  async function reloadProgress() {
+    if (!session || lock.current) return;
+    lock.current = true;
+    setBusy(true);
+    setError('');
+    try {
+      const saved: Session = await request('/api/attempts', 'POST', { sessionId: session.sessionId });
+      if (saved.kind !== 'matching') throw new Error('Could not restore this matching game.');
+      setSession(saved);
+      setMatches(saved.matches ?? {});
+      setXp(saved.totalXp ?? null);
+      setLeft(null); setRight(null); setMiss([]); setFeedback(null); setReward(null);
+      setStatus('Saved progress restored.');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not reload saved progress.');
+    } finally { lock.current = false; setBusy(false); }
   }
   if (loading) return <PlayLoading kind="matching" />;
   if (!session) return (
@@ -179,7 +209,7 @@ function Matching() {
           )}
         </div>
         {error && <div role="alert" className={styles.error}>{error}
-          <button className={styles.secondary} onClick={() => window.location.reload()}>Reload saved progress</button>
+          <button className={styles.secondary} disabled={busy} onClick={reloadProgress}>Reload saved progress</button>
           {left && right && <div><button className={styles.secondary} onClick={() => attempt(left, right)}>Retry pair</button></div>}
         </div>}
         {count === session.session.totalPairs && <button className={`${styles.action} mt-4`} disabled={busy} onClick={finish}>{busy ? 'Saving…' : 'Finish game'}</button>}
