@@ -12,6 +12,7 @@ import styles from '../entry.module.css';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { AppShell } from '@/components/layout/app-shell';
 import { RouteSkeleton } from '@/components/ui/RouteSkeleton';
+import { LoadingMessage } from '@/components/ui/CenteredLoading';
 import { DailyRewardModal } from '@/components/game/DailyRewardModal';
 import { GameHeader } from '@/components/game/game-header';
 import { Progress } from '@/components/ui/Progress';
@@ -160,7 +161,7 @@ function DashboardContent() {
           xp={stats?.totalXp ?? 0}
         />
 
-        <section className={`${styles.hero} ${styles.dashboardHero}`}>
+        <section className={`${styles.hero} ${styles.dashboardHero}`} data-dashboard-hero>
           <div className={styles.heroContent}>
 
             <h1 className={styles.heroTitle}>Welcome back, {profile.displayName || profile.username}!</h1>
@@ -172,10 +173,10 @@ function DashboardContent() {
             {heroAction && <div className={styles.heroAttempt}>
               <p>{heroAction.detail}</p>
             </div>}
-            {quests.isPending && <p role="status">Loading saved games…</p>}
+            {quests.isPending && <LoadingMessage message="Loading saved games…" />}
             {quests.isError && <p role="alert">Could not load saved games. <button className="underline" onClick={() => void quests.refetch()}>Try again</button></p>}
           </div>
-          <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />
+          <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} sizes="(max-width: 767px) 30vw, 260px" loading="eager" />
         </section>
 
         <div className={styles.dashGrid}>

@@ -1,8 +1,8 @@
 'use client';
 
-import { Sparkles } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { GameSpinner } from './GameSpinner';
+import { CenteredLoading, LoadingMessage } from './CenteredLoading';
 
 interface FaithLoaderProps {
   message?: string;
@@ -20,17 +20,8 @@ export function FaithLoader({
   className,
 }: FaithLoaderProps) {
   return (
-    <div role="status" aria-live="polite" aria-label="Loading"
-      className={cn('ui-loader', fullScreen && 'ui-loader-page', size === 'sm' && 'ui-loader-small', className)}>
-      <div className="ui-loader-card">
-        <span className="ui-icon-tile quest-loading-star" aria-hidden="true"><Sparkles size={22} /></span>
-        <p className="font-display font-bold text-text-primary">{message}</p>
-        <div className="ui-loader-lines" aria-hidden="true">
-          <span className="ui-skeleton" />
-          <span className="ui-skeleton" />
-          <span className="ui-skeleton" />
-        </div>
-      </div>
+    <div className={cn('ui-loader', fullScreen && 'ui-loader-page', size === 'sm' && 'ui-loader-small', className)}>
+      {fullScreen ? <CenteredLoading message={message} /> : <LoadingMessage message={message} />}
     </div>
   );
 }

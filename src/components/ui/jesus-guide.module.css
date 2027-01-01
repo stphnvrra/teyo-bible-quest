@@ -59,7 +59,7 @@
 :global(body:has(dialog[open])) .guide { visibility: hidden; }
 @media (max-width: 767px) {
   :global(body:has(.ui-bottom-nav)) .guide {
-    bottom: calc(max(var(--edge), env(safe-area-inset-bottom, 0px)) + var(--guide-nav-height, 64px));
+    bottom: calc(var(--guide-nav-height, calc(64px + env(safe-area-inset-bottom, 0px))) + 20px);
   }
 }
 @media (max-width: 359px) {

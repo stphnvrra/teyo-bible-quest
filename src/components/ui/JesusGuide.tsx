@@ -38,17 +38,31 @@ export function JesusGuide() {
   useEffect(() => {
     const guide = guideRef.current;
     if (!guide) return;
-    const nav = document.querySelector<HTMLElement>('.ui-bottom-nav');
+    let nav: HTMLElement | null = null;
     const update = () => {
       const height = nav?.getBoundingClientRect().height ?? 0;
-      guide.style.setProperty('--guide-nav-height', `${height}px`);
+      if (height > 0) guide.style.setProperty('--guide-nav-height', `${height}px`);
+      else guide.style.removeProperty('--guide-nav-height');
     };
     const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(update);
-    if (nav) observer?.observe(nav);
+    // The app shell can hydrate after the guide. Observe the navbar once it mounts.
+    const findNav = () => {
+      const next = document.querySelector<HTMLElement>('.ui-bottom-nav');
+      if (!next || next === nav) return;
+      if (nav) observer?.unobserve(nav);
+      nav = next;
+      observer?.observe(nav);
+      update();
+      mutations?.disconnect();
+    };
+    const mutations = typeof MutationObserver === 'undefined' ? null : new MutationObserver(findNav);
+    findNav();
+    if (!nav && document.body) mutations?.observe(document.body, { childList: true, subtree: true });
     window.addEventListener('resize', update);
     update();
     return () => {
       observer?.disconnect();
+      mutations?.disconnect();
       window.removeEventListener('resize', update);
     };
   }, [pathname, mounted]);

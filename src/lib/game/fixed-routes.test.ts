@@ -27,6 +27,18 @@ beforeEach(() => {
 });
 
 describe('fixed level routes', () => {
+  it.each([
+    ['quiz', quiz, { mode: 'quiz' }, 10],
+    ['matching', matching, {}, 6],
+  ] as const)('opens the unlocked %s level when navigation has no level', async (mode, route, body, count) => {
+    mocks.rpc.mockImplementation((name: string) => Promise.resolve(name === 'quest_overview'
+      ? { modes: [{ mode, level: 3 }] } : rows(count)));
+    const res = await route(request(body));
+    expect(res.status).toBe(200);
+    expect(mocks.find).toHaveBeenCalledWith('player', mode, 3);
+    expect(mocks.rpc).toHaveBeenCalledWith('select_fixed_quest_items', { p_mode: mode, p_level: 3 });
+    expect(mocks.start).toHaveBeenCalledWith('player', expect.objectContaining({ mode, level: 3 }));
+  });
   it('starts a published quiz beyond level five with server-selected content', async () => {
     mocks.rpc.mockResolvedValue(rows(10));
     const res = await quiz(request({ mode: 'quiz', level: 42, questionCount: 1 }));

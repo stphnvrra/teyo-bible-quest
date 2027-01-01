@@ -11,7 +11,7 @@
 .headingIcon { width: 46px; height: 46px; border-radius: 14px; }
 .eyebrow { color: #77500b; font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
 .heading h2 { font-family: var(--font-fredoka), sans-serif; font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 650; line-height: 1.2; }
-.description, .reset { color: #445570; font-size: .95rem; line-height: 1.5; }
+.description { color: #445570; font-size: .95rem; line-height: 1.5; }
 .description { margin-top: .3rem; }
 .progress { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1.4rem; font-size: .85rem; font-weight: 700; }
 .bar { display: block; width: 100%; height: .55rem; margin: .45rem 0 1rem; border: 0; border-radius: 999px; overflow: hidden; background: #e5d9bc; accent-color: #a97000; }
@@ -27,8 +27,7 @@
 .rewardIcon { width: 38px; height: 38px; border-radius: 12px; margin: .25rem 0; }
 .xp { font-size: .95rem; }
 .badge { font-size: .7rem; line-height: 1.3; color: #654400; overflow-wrap: anywhere; }
-.actions { display: flex; align-items: center; justify-content: space-between; gap: .8rem; flex-wrap: wrap; margin-top: 1.2rem; }
-.reset { display: flex; align-items: center; gap: .4rem; }
+.actions { display: flex; align-items: center; justify-content: flex-end; gap: .8rem; flex-wrap: wrap; margin-top: 1.2rem; }
 .claim, .secondary { min-height: 46px; border: 2px solid #20324c; border-radius: 11px; padding: .6rem 1rem; font-weight: 800; color: #192c49; }
 .claim { background: #ffd43b; box-shadow: 0 3px #20324c; }
 .claim:disabled { background: #e5dcc7; box-shadow: none; cursor: default; }

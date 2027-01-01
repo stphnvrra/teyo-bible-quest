@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Check, Clock3, Gift, LockKeyhole, Star, Trophy } from 'lucide-react';
+import { BookOpen, Check, Gift, LockKeyhole, Star, Trophy } from 'lucide-react';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
 import { notifyPlayerTabs } from '@/lib/cache/tab-events';
@@ -68,7 +68,6 @@ export function DailyLoginRewards({ compact = false }: { compact?: boolean }) {
 
   const actions = data && <>
     <div className={styles.actions}>
-      <p className={styles.reset}><Clock3 size={16} aria-hidden="true" /> New reward at midnight UTC</p>
       <button className={styles.claim} disabled={data.claimedToday || claim.isPending}
         onClick={() => claim.mutate()}>
         {claim.isPending ? 'Collecting…' : data.claimedToday ? 'Collected' : `Claim Day ${data.nextDay} · +${data.rewards.find(r => r.day === data.nextDay)?.xp ?? 0} XP`}

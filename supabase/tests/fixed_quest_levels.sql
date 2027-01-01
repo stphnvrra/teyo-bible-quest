@@ -23,7 +23,7 @@ BEGIN
       CASE WHEN n%2=0 THEN 'Genesis' ELSE 'Matthew' END,'fixture',
       CASE WHEN n%3=0 THEN 'medium' ELSE 'easy' END,'Fixed question ' || n,
       '[{"id":"a","text":"A"},{"id":"b","text":"B"}]'::jsonb,'a','Explanation ' || n,'Genesis 1','approved'
-    FROM generate_series(1,27) AS g(n);
+    FROM generate_series(1,47) AS g(n);
   -- One duplicate and one invalid question must not be assigned.
   INSERT INTO public.questions(type,testament,book,topic,difficulty,question_text,options,correct_option_id,explanation,scripture_reference,review_status)
     VALUES ('multiple_choice','old','Genesis','fixture','easy','Fixed question 1','[{"id":"a","text":"A"},{"id":"b","text":"B"}]','a','Duplicate','Genesis 1','approved'),
@@ -32,17 +32,17 @@ BEGIN
     SELECT 'match_pairs','old','Genesis','fixture','easy','Board ' || g.n,
       (SELECT jsonb_agg(jsonb_build_object('left','Person ' || t.n,'right','Event ' || t.n) ORDER BY t.n)
        FROM generate_series((g.n-1)*3+1,g.n*3) AS t(n)),'Explanation','Genesis 1','approved'
-    FROM generate_series(1,5) AS g(n);
+    FROM generate_series(1,9) AS g(n);
   report := public.audit_fixed_quest_levels();
-  IF (report->'quiz'->>'eligible')::integer <> 27 OR (report->'quiz'->>'proposedLevels')::integer <> 2
-    OR (report->'quiz'->>'reserve')::integer <> 7 OR (report->'matching'->>'eligible')::integer <> 15
-    OR (report->'matching'->>'proposedLevels')::integer <> 2 OR (report->'matching'->>'reserve')::integer <> 3 THEN
+  IF (report->'quiz'->>'eligible')::integer <> 47 OR (report->'quiz'->>'proposedLevels')::integer <> 4
+    OR (report->'quiz'->>'reserve')::integer <> 7 OR (report->'matching'->>'eligible')::integer <> 27
+    OR (report->'matching'->>'proposedLevels')::integer <> 4 OR (report->'matching'->>'reserve')::integer <> 3 THEN
     RAISE EXCEPTION 'Unexpected dry-run report: %', report;
   END IF;
   IF EXISTS (SELECT 1 FROM public.fixed_quest_levels) THEN RAISE EXCEPTION 'Audit wrote levels'; END IF;
   report := public.assign_fixed_quest_levels();
-  IF NOT (report->>'valid')::boolean OR (report->'quiz'->>'publishedLevels')::integer <> 2
-    OR (report->'matching'->>'publishedLevels')::integer <> 2 THEN RAISE EXCEPTION 'Assignment invalid: %',report; END IF;
+  IF NOT (report->>'valid')::boolean OR (report->'quiz'->>'publishedLevels')::integer <> 4
+    OR (report->'matching'->>'publishedLevels')::integer <> 4 THEN RAISE EXCEPTION 'Assignment invalid: %',report; END IF;
   IF EXISTS (
     SELECT 1 FROM public.fixed_quest_levels l LEFT JOIN public.fixed_quest_items i USING(mode,level)
     GROUP BY l.mode,l.level HAVING count(i.position) <> CASE l.mode WHEN 'quiz' THEN 10 ELSE 6 END
@@ -109,9 +109,41 @@ BEGIN
     PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'questionId',q->>'id','selectedOptionId','a'));
   END LOOP;
   feedback := public.quest_action(u,'complete',jsonb_build_object('sessionId',sid));
-  IF NOT (feedback->>'passed')::boolean OR feedback->>'nextLevel' IS NOT NULL THEN
-    RAISE EXCEPTION 'Final level exposed a nonexistent successor: %',feedback;
+  IF NOT (feedback->>'passed')::boolean OR (feedback->>'nextLevel')::integer <> 3 THEN
+    RAISE EXCEPTION 'Level 3 not unlocked: %',feedback;
   END IF;
+  result := public.quest_start(u,'{"kind":"quiz","mode":"quiz","level":3}'::jsonb);
+  sid := (result->>'sessionId')::uuid;
+  SELECT jsonb_agg(v->>'id' ORDER BY n) INTO first_ids FROM jsonb_array_elements(result->'payload') WITH ORDINALITY t(v,n);
+  FOR i IN 0..9 LOOP
+    q := result->'payload'->i;
+    PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'questionId',q->>'id','selectedOptionId',CASE WHEN i<7 THEN 'a' ELSE 'b' END));
+  END LOOP;
+  feedback := public.quest_action(u,'complete',jsonb_build_object('sessionId',sid));
+  IF (feedback->>'passed')::boolean THEN RAISE EXCEPTION '7/10 passed'; END IF;
+  result := public.quest_start(u,'{"kind":"quiz","mode":"quiz","level":3}'::jsonb);
+  sid := (result->>'sessionId')::uuid;
+  SELECT jsonb_agg(v->>'id' ORDER BY n) INTO second_ids FROM jsonb_array_elements(result->'payload') WITH ORDINALITY t(v,n);
+  IF first_ids IS DISTINCT FROM second_ids OR (result->>'level')::integer <> 3 THEN RAISE EXCEPTION 'Level 3 retry changed'; END IF;
+  FOR i IN 0..9 LOOP
+    q := result->'payload'->i;
+    PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'questionId',q->>'id','selectedOptionId',CASE WHEN i<8 THEN 'a' ELSE 'b' END));
+    IF i=2 THEN
+      feedback := public.quest_resume(u,sid);
+      IF (feedback->>'level')::integer <> 3 OR (SELECT count(*) FROM jsonb_object_keys(feedback->'progress')) <> 3 THEN
+        RAISE EXCEPTION 'Level 3 resume lost progress';
+      END IF;
+      feedback := public.quest_overview(u);
+      IF NOT EXISTS (SELECT 1 FROM jsonb_array_elements(feedback->'modes') m WHERE m->>'mode'='quiz' AND (m->>'level')::integer=3)
+        OR NOT EXISTS (SELECT 1 FROM jsonb_array_elements(feedback->'attempts') a WHERE a->>'sessionId'=sid::text AND (a->>'level')::integer=3) THEN
+        RAISE EXCEPTION 'Home and active level disagree';
+      END IF;
+    END IF;
+  END LOOP;
+  feedback := public.quest_action(u,'complete',jsonb_build_object('sessionId',sid));
+  IF NOT (feedback->>'passed')::boolean OR (feedback->>'nextLevel')::integer <> 4 THEN RAISE EXCEPTION '8/10 did not unlock level 4'; END IF;
+  result := public.quest_start(u,'{"kind":"quiz","mode":"quiz","level":4}'::jsonb);
+  IF (result->>'level')::integer <> 4 THEN RAISE EXCEPTION 'Level 4 start failed'; END IF;
 
   result := public.quest_start(u,'{"kind":"matching","level":1}'::jsonb);
   sid := (result->>'sessionId')::uuid;
@@ -120,7 +152,7 @@ BEGIN
     FROM jsonb_array_elements(result->'payload') WITH ORDINALITY t(v,n);
   IF jsonb_array_length(result->'payload') <> 6 THEN RAISE EXCEPTION 'Invalid board size'; END IF;
   q := result->'payload'->0;
-  PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'leftId',q->>'leftId','rightId',q->>'rightId'));
+  PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'leftId',q->>'leftId','rightId',q->>'rightId','submissionId',gen_random_uuid(),'kind','matching'));
   result := public.quest_resume(u,sid);
   IF result->'boardOrder' IS DISTINCT FROM board OR NOT (result->'progress' ? (q->>'leftId')) THEN
     RAISE EXCEPTION 'Board resume changed';
@@ -131,7 +163,7 @@ BEGIN
   EXCEPTION WHEN OTHERS THEN IF SQLERRM <> 'ROUND_NOT_FOUND' THEN RAISE; END IF; END;
   FOR i IN 1..5 LOOP
     q := result->'payload'->i;
-    PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'leftId',q->>'leftId','rightId',q->>'rightId'));
+    PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'leftId',q->>'leftId','rightId',q->>'rightId','submissionId',gen_random_uuid(),'kind','matching'));
   END LOOP;
   result := public.quest_action(u,'complete',jsonb_build_object('sessionId',sid));
   IF NOT (result->>'passed')::boolean OR (result->>'nextLevel')::integer <> 2 THEN RAISE EXCEPTION 'Match pass failed: %',result; END IF;
@@ -146,8 +178,34 @@ BEGIN
   IF first_ids IS DISTINCT FROM second_ids THEN RAISE EXCEPTION 'Matching replay changed relationships'; END IF;
   FOR i IN 0..5 LOOP
     q := result->'payload'->i;
-    feedback := public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'leftId',q->>'leftId','rightId',q->>'rightId'));
+    feedback := public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'leftId',q->>'leftId','rightId',q->>'rightId','submissionId',gen_random_uuid(),'kind','matching'));
     IF (feedback->>'xpEarned')::integer <> 0 THEN RAISE EXCEPTION 'Matching replay duplicated XP'; END IF;
+  END LOOP;
+  -- An older replay must not replace the unlocked mode's Home action.
+  FOR i IN 2..3 LOOP
+    result := public.quest_start(u,jsonb_build_object('kind','matching','level',i));
+    sid := (result->>'sessionId')::uuid;
+    q := result->'payload'->0;
+    PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'leftId',q->>'leftId','rightId',q->>'rightId','submissionId',gen_random_uuid(),'kind','matching'));
+    feedback := public.quest_resume(u,sid);
+    IF (feedback->>'level')::integer <> i OR NOT (feedback->'progress' ? (q->>'leftId')) THEN
+      RAISE EXCEPTION 'Matching resume lost level or pair';
+    END IF;
+    IF i=3 THEN
+      feedback := public.quest_overview(u);
+      IF NOT EXISTS (SELECT 1 FROM jsonb_array_elements(feedback->'modes') m WHERE m->>'mode'='matching' AND (m->>'level')::integer=3)
+        OR NOT EXISTS (SELECT 1 FROM jsonb_array_elements(feedback->'modes') m WHERE m->>'mode'='quiz' AND (m->>'level')::integer=4)
+        OR EXISTS (SELECT 1 FROM jsonb_array_elements(feedback->'attempts') a WHERE a->>'mode'='matching' AND (a->>'level')::integer<>3) THEN
+        RAISE EXCEPTION 'Independent Home levels or stale matching attempts incorrect';
+      END IF;
+    END IF;
+    FOR q IN SELECT value FROM jsonb_array_elements(result->'payload') LOOP
+      PERFORM public.quest_action(u,'answer',jsonb_build_object('sessionId',sid,'leftId',q->>'leftId','rightId',q->>'rightId','submissionId',gen_random_uuid(),'kind','matching'));
+    END LOOP;
+    feedback := public.quest_action(u,'complete',jsonb_build_object('sessionId',sid));
+    IF NOT (feedback->>'passed')::boolean OR (feedback->>'nextLevel')::integer <> i+1 THEN
+      RAISE EXCEPTION 'Matching unlock failed';
+    END IF;
   END LOOP;
 END $test$;
 ROLLBACK;

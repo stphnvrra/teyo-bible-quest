@@ -13,3 +13,9 @@ export function CenteredLoading({ message = 'Preparing your quest…', devotiona
     {devotional && <small aria-hidden="true">{devotionalMessages[devotional]}</small>}
   </div>;
 }
+
+export function LoadingMessage({ message }: { message: string }) {
+  return <span className={styles.inlineLoading} role="status">
+    <GameSpinner /> {message}
+  </span>;
+}

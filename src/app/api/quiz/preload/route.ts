@@ -3,13 +3,14 @@ import { z } from 'zod';
 import { createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { findAttempt, resumeAttempt, startAttempt, gameError, gameRpc } from '@/lib/game/server';
 import { orderedFixedContent } from '@/lib/game/fixed-content';
+import { resolveQuestLevel } from '@/lib/game/current-level';
 
 const schema = z.object({
   mode: z.enum(['quiz', 'daily_challenge', 'practice_mistakes']).default('quiz'),
   topic: z.string().max(100).optional(),
   difficulty: z.enum(['easy', 'medium', 'hard']).optional(),
   questionCount: z.number().int().min(1).max(50).default(10),
-  level: z.number().int().min(1).max(2147483647).default(1),
+  level: z.number().int().min(1).max(2147483647).optional(),
 });
 
 export async function POST(request: NextRequest) {
@@ -22,7 +23,8 @@ export async function POST(request: NextRequest) {
     });
     const parsed = schema.safeParse(raw);
     if (!parsed.success) return NextResponse.json({ success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid quiz configuration' } }, { status: 400 });
-    const { mode, level } = parsed.data;
+    const { mode } = parsed.data;
+    const level = await resolveQuestLevel(user.id, mode, parsed.data.level);
     if (mode !== 'quiz' && level > 5) return gameError(new Error('INVALID_LEVEL'));
     const existing = await findAttempt(user.id, mode, level);
     if (existing) return NextResponse.json({ success: true, data: await resumeAttempt(user.id, existing) });

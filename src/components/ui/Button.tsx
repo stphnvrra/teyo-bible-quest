@@ -57,6 +57,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
           className
         )}
         disabled={disabled || loading}
+        data-loading={loading || undefined}
         {...props}
       >
         {loading && <GameSpinner />}

@@ -384,6 +384,7 @@ export default function RegisterPage() {
                   fullWidth
                   size="lg"
                   disabled={loading || compressing}
+                  loading={loading}
                   className={styles.authSubmit}
                 >
                   <Sparkles className="w-4 h-4 mr-1.5" aria-hidden="true" />

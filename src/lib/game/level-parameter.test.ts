@@ -7,6 +7,6 @@ describe('level URL parameter', () => {
     expect(parseQuestLevel('6')).toBe(6);
   });
   it('rejects invalid, fractional and out-of-range values', () => {
-    for (const value of [null, '', '-1', '1.5', 'NaN', '2147483648']) expect(parseQuestLevel(value)).toBe(1);
+    for (const value of [null, '', '-1', '1.5', 'NaN', '2147483648']) expect(parseQuestLevel(value)).toBeUndefined();
   });
 });

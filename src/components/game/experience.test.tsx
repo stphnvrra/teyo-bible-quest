@@ -50,7 +50,9 @@ describe('introduction and rewards', () => {
   it('shows confirmed totals without motion', () => {
     const { rerender } = render(<XpIndicator total={100} />);
     rerender(<XpIndicator total={110} reward={{ id: 'answer', amount: 10 }} />);
-    expect(screen.getByLabelText('110 XP')).toBeInTheDocument();
+    const badge = screen.getByLabelText('110 XP');
+    expect(badge).toBeInTheDocument();
+    expect(badge.querySelectorAll('svg')).toHaveLength(1);
     expect(document.querySelectorAll('[aria-hidden="true"].flyingCoin')).toHaveLength(0);
   });
 });

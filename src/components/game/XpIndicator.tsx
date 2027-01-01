@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Sparkles } from 'lucide-react';
 import { XpCoin as Coins } from '@/components/icons/game-icons';
 import { useMotion } from '@/components/providers/MotionProvider';
 import styles from './play.module.css';
@@ -47,9 +46,10 @@ export function XpIndicator({ total, reward = null }: { total: number | null; re
       document.body.appendChild(coin);
       const dx = target.left + target.width / 2 - x, dy = target.top + target.height / 2 - y;
       const animation = coin.animate([
-        { transform: 'translate(0,0) scale(.7)', opacity: 0 },
-        { transform: `translate(${dx * .45}px,${dy * .45 - 45}px) rotate(${90 + i * 30}deg)`, opacity: 1, offset: .5 },
-        { transform: `translate(${dx}px,${dy}px) scale(.4) rotate(180deg)`, opacity: 0 },
+        { transform: 'translate(-50%,-50%) scale(.55)', opacity: 0 },
+        { transform: 'translate(-50%,-50%) scale(1)', opacity: 1, offset: .18 },
+        { transform: `translate(calc(-50% + ${dx * .45}px),calc(-50% + ${dy * .45 - 45 - i * 12}px)) rotate(${60 + i * 30}deg)`, opacity: 1, offset: .5 },
+        { transform: `translate(calc(-50% + ${dx}px),calc(-50% + ${dy}px)) scale(.45) rotate(180deg)`, opacity: 0 },
       ], { duration: 750, delay: i * 90, easing: 'ease-in-out', fill: 'both' });
       animation.onfinish = () => coin.remove();
       return coin;
@@ -58,6 +58,5 @@ export function XpIndicator({ total, reward = null }: { total: number | null; re
   }, [reward, disabled]);
   return <span ref={badge} className={styles.xpBadge} aria-label={total === null ? 'XP loading' : `${total} XP`}>
     <Coins size={17} aria-hidden="true" /> <span aria-hidden="true">{display ?? '—'} XP</span>
-    {reward && reward.amount > 0 && <Sparkles size={13} aria-hidden="true" />}
   </span>;
 }

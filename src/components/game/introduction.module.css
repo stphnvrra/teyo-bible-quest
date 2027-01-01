@@ -355,6 +355,28 @@
   }
 }
 
+.intro {
+  position: relative;
+  isolation: isolate;
+  background: #b99a68;
+}
+.intro::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--signup-scene);
+}
+.art {
+  background: linear-gradient(rgb(65 44 14 / 12%), rgb(65 44 14 / 18%)),
+    url('/assets/backgrounds/signup-judea.webp') 58% center / cover no-repeat;
+}
+@media (forced-colors: active) {
+  .intro::before { display: none; }
+  .art { background-image: none; }
+}
+
 .card, .welcome {
   border-color: #fff;
   box-shadow: 0 5px 0 #fff, 0 20px 45px #101e3240;

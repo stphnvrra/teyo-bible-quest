@@ -1,7 +1,7 @@
 import '@testing-library/jest-dom/vitest';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { PlayFrame } from './play-frame';
+import { PlayFrame, PlayLoading } from './play-frame';
 
 vi.mock('./XpIndicator', () => ({ XpIndicator: ({ total }: { total: number }) => <span aria-label={`${total} XP`} /> }));
 const push = vi.fn();
@@ -9,6 +9,11 @@ vi.mock('next/navigation', () => ({ useRouter: () => ({ push }) }));
 afterEach(cleanup);
 
 describe('gameplay header', () => {
+  it.each(['quiz', 'matching'] as const)('does not show a default level while %s loads', kind => {
+    render(<PlayLoading kind={kind} />);
+    expect(screen.getByLabelText('Loading game level')).toBeInTheDocument();
+    expect(screen.queryByText('Level 1')).not.toBeInTheDocument();
+  });
   it('exposes an arrow-only dashboard link and preserves exit confirmation', () => {
     render(<PlayFrame kind="quiz" level={2} current={3} total={10} xp={691} confirmExit><p>Question</p></PlayFrame>);
     const back = screen.getByRole('link', { name: 'Back to dashboard' });
