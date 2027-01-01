@@ -47,7 +47,7 @@ describe('quiz player', () => {
     }) })));
     render(<QuizPage />);
     expect(await screen.findByRole('heading', { name: 'Round ended' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Start a new round' })).toHaveAttribute('href', '/quiz?mode=quiz&level=1');
+    expect(screen.getByRole('link', { name: 'Start a new round' })).toHaveAttribute('href', '/quiz?mode=quiz');
     expect(screen.getByRole('link', { name: 'Home' })).toHaveAttribute('href', '/dashboard');
     expect(screen.queryByRole('link', { name: 'Back to dashboard' })).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: 'Try again' })).not.toBeInTheDocument();

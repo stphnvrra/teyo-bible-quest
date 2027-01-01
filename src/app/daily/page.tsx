@@ -11,6 +11,8 @@ import { useQuestOverview } from '@/hooks/use-quest-overview';
 import { attemptHref } from '@/lib/game/quest-overview';
 import { usePlayerData } from '@/hooks/use-player-data';
 import styles from '../entry.module.css';
+import { DailyLoginRewards } from '@/components/game/DailyLoginRewards';
+import { LoadingMessage } from '@/components/ui/CenteredLoading';
 
 type DailyHistory = { date: string; score: number; xpEarned: number };
 
@@ -47,12 +49,13 @@ export default function DailyChallengePage() {
               <Link href={attemptHref('daily_challenge', dailyAttempt.level, dailyAttempt)} prefetch={false} className={styles.primary}>Resume Challenge · {dailyAttempt.answered}/{dailyAttempt.total}</Link>
             ) : progress.isError || quests.isError ? (
               <button className={styles.primary} onClick={() => { void progress.refetch(); void quests.refetch(); }}>Retry loading progress</button>
-            ) : !progress.data || !quests.data ? <p role="status">Loading daily progress…</p> : (
+            ) : !progress.data || !quests.data ? <LoadingMessage message="Loading daily progress…" /> : (
               <Link href={`/quiz?mode=daily_challenge&level=${nextLevel}`} prefetch={false} className={styles.primary}>Start Challenge · Level {nextLevel}</Link>
             )}
           </div>
           <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />
         </section>
+        <DailyLoginRewards />
         <section className={styles.panel}>
           <h2 className={styles.cardTitle}>Challenge details</h2>
           <div className={`${styles.modeGrid} mt-4`}>

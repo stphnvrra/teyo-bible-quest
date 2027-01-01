@@ -8,15 +8,15 @@ import Link from 'next/link';
 import { AppShell } from '@/components/layout/app-shell';
 import { CollectionHero } from '@/components/ui/CollectionHero';
 import styles from '@/components/ui/collection-ui.module.css';
-import { Clock3, History as HistoryIcon, CheckCircle2, CircleDashed } from 'lucide-react';
+import { Clock3, History as HistoryIcon, CheckCircle2, CircleDashed, ChevronDown, SlidersHorizontal } from 'lucide-react';
 import { BibleEmblem as BookOpen, MatchingEmblem as Target, XpCoin } from '@/components/icons/game-icons';
 import { formatRelativeTime } from '@/lib/utils';
+import historyStyles from './history.module.css';
 
 interface QuizSession {
   id: string;
   mode: string;
   topic?: string;
-  difficulty?: string;
   score: number;
   totalQuestions: number;
   correctAnswers: number;
@@ -38,13 +38,14 @@ interface MatchingSession {
 
 const HISTORY_TABS = ['quizzes', 'matching'] as const;
 const HISTORY_MODES = ['all', 'quiz', 'daily_challenge', 'practice_mistakes'] as const;
-const HISTORY_DIFFICULTIES = ['all', 'easy', 'medium', 'hard'] as const;
+const MODE_LABELS: Record<string, string> = {
+  quiz: 'Bible Trivia', daily_challenge: 'Daily Challenge', practice_mistakes: 'Practice Mistakes',
+};
 
 export default function HistoryPage() {
   const { user } = useAuth();
   const [activeTab, setActiveTab] = useStoredPreference('teyo-history-tab', 'quizzes', HISTORY_TABS);
   const [filterMode, setFilterMode] = useStoredPreference<string>('teyo-history-mode', 'all', HISTORY_MODES);
-  const [filterDifficulty, setFilterDifficulty] = useStoredPreference<string>('teyo-history-difficulty', 'all', HISTORY_DIFFICULTIES);
   const history = useQuery({
     queryKey: ['history', user?.id],
     enabled: !!user,
@@ -57,7 +58,7 @@ export default function HistoryPage() {
       const matchingData = await matchingRes.json();
       if (!quizzesRes.ok || !matchingRes.ok || !quizzesData.success || !matchingData.success) throw new Error('History could not be loaded. Check your connection and try again.');
       const quizSessions: QuizSession[] = quizzesData.data.map((q: Record<string, unknown>) => ({
-        id: q.id, mode: q.mode, topic: q.topic, difficulty: q.difficulty,
+        id: q.id, mode: q.mode, topic: q.topic,
         score: q.score ?? 0, totalQuestions: q.total_questions ?? q.totalQuestions ?? 0,
         correctAnswers: q.correct_answers ?? q.correctAnswers ?? 0, xpEarned: q.xp_earned ?? q.xpEarned ?? 0,
         startedAt: q.started_at ?? q.startedAt, completedAt: q.completed_at ?? q.completedAt ?? null,
@@ -77,8 +78,7 @@ export default function HistoryPage() {
   const loadError = history.error?.message || '';
 
   const filteredQuizzes = quizSessions.filter(q =>
-    (filterMode === 'all' || q.mode === filterMode) &&
-    (filterDifficulty === 'all' || q.difficulty === filterDifficulty)
+    filterMode === 'all' || q.mode === filterMode
   );
   const filteredMatching = matchingSessions;
   const sessions = activeTab === 'quizzes' ? filteredQuizzes : filteredMatching;
@@ -86,7 +86,7 @@ export default function HistoryPage() {
     <AppShell>
       <main className="page-container space-y-5" data-card-theme="history">
         <CollectionHero eyebrow="Player journal" title="History" description="Review your previous quests and see how your skills are growing." icon={HistoryIcon} />
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+        <div className={historyStyles.controls}>
           <div className={styles.tabs} aria-label="Session types">
             {([
               { id: 'quizzes', label: 'Quizzes', icon: BookOpen },
@@ -99,18 +99,16 @@ export default function HistoryPage() {
               </button>
             ))}
           </div>
-          {activeTab === 'quizzes' && <div className="flex flex-wrap gap-3">
-            <label className="text-sm font-semibold text-text-secondary">Mode
-              <select value={filterMode} onChange={e => setFilterMode(e.target.value)} className="block mt-1 rounded-xl border border-border bg-surface px-3 py-2 min-h-11">
+          {activeTab === 'quizzes' && <div className={historyStyles.filter}>
+            <SlidersHorizontal size={18} aria-hidden="true" />
+            <label className={historyStyles.filterLabel}>Game mode
+              <span className={historyStyles.selectWrap}>
+              <select value={filterMode} onChange={e => setFilterMode(e.target.value)}>
                 <option value="all">All modes</option><option value="quiz">Quiz</option>
                 <option value="daily_challenge">Daily challenge</option><option value="practice_mistakes">Practice mistakes</option>
               </select>
-            </label>
-            <label className="text-sm font-semibold text-text-secondary">Difficulty
-              <select value={filterDifficulty} onChange={e => setFilterDifficulty(e.target.value)} className="block mt-1 rounded-xl border border-border bg-surface px-3 py-2 min-h-11">
-                <option value="all">All levels</option><option value="easy">Easy</option>
-                <option value="medium">Medium</option><option value="hard">Hard</option>
-              </select>
+              <ChevronDown size={17} aria-hidden="true" />
+              </span>
             </label>
           </div>}
         </div>
@@ -124,30 +122,43 @@ export default function HistoryPage() {
             <Link className={styles.link} href={activeTab === 'quizzes' ? '/quiz' : '/matching'}>
               {activeTab === 'quizzes' ? <BookOpen size={18} /> : <Target size={18} />} Start playing
             </Link>
-          </section> : <section className="grid gap-3 xl:grid-cols-2" aria-label="Game sessions">
-            {sessions.map(session => (
-              <article key={session.id} className={styles.record + ' ui-enter'}>
+          </section> : <section className="grid gap-3" aria-label="Game sessions">
+            {sessions.map(session => {
+              const answered = 'correctAnswers' in session ? session.correctAnswers : session.pairsMatched;
+              const total = 'correctAnswers' in session ? session.totalQuestions : session.totalPairs;
+              const progress = total > 0 ? Math.min(100, Math.max(0, answered / total * 100)) : 0;
+              return (
+              <article key={session.id} className={historyStyles.record + ' ui-enter'}>
                 <div className={styles.tile}>{activeTab === 'quizzes' ? <BookOpen size={22} /> : <Target size={22} />}</div>
-                <div className={styles.recordBody}>
-                  <h3>{'mode' in session ? (session.mode === 'quiz' ? 'Bible Trivia' : session.mode.replaceAll('_', ' ')) : 'Match pairs'}</h3>
-                  <p>{'correctAnswers' in session ? `${session.correctAnswers}/${session.totalQuestions} correct` : `${session.pairsMatched}/${session.totalPairs} pairs`} · {session.score}%</p>
+                <div className={styles.historyBody}>
+                  <div className={historyStyles.heading}>
+                    <div><h3>{'mode' in session ? (MODE_LABELS[session.mode] ?? session.mode.replaceAll('_', ' ')) : 'Match Pairs'}</h3>
+                    <p>{'correctAnswers' in session ? `${session.correctAnswers} of ${session.totalQuestions} correct` : `${session.pairsMatched} of ${session.totalPairs} pairs matched`}</p></div>
+                    <span className={styles.historyStatus} data-complete={!!session.completedAt}>
+                      {session.completedAt ? <CheckCircle2 size={16} aria-hidden="true" /> : <CircleDashed size={16} aria-hidden="true" />}
+                      {session.completedAt ? 'Complete' : 'In progress'}
+                    </span>
+                  </div>
+                  <div className={historyStyles.progressTrack} aria-hidden="true">
+                    <span style={{ width: `${progress}%` }} />
+                  </div>
                   <div className={styles.recordMeta + ' mt-2'}>
                     <span className={styles.chip}><XpCoin size={13} /> +{session.xpEarned} XP</span>
+                    {session.completedAt && <span className={historyStyles.score}>{session.score}% score</span>}
                     <span className="text-xs text-text-secondary flex items-center gap-1"><Clock3 size={13} /> {formatRelativeTime(session.completedAt || session.startedAt)}</span>
                   </div>
-                  <details className="mt-2">
-                    <summary className="cursor-pointer font-bold py-2">Review round</summary>
-                    <p>{new Date(session.startedAt).toLocaleString()}</p>
-                    {'correctAnswers' in session ? <p>{session.difficulty} · {session.topic || 'Bible questions'}</p> : <p>{session.timeSeconds}s played</p>}
-                    <p>{session.completedAt ? 'Completed' : 'In progress'}</p>
+                  <details className={historyStyles.review}>
+                    <summary>Review round <ChevronDown size={17} aria-hidden="true" /></summary>
+                    <dl className={historyStyles.details}>
+                      <div><dt>Started</dt><dd>{new Date(session.startedAt).toLocaleString()}</dd></div>
+                      <div><dt>{'correctAnswers' in session ? 'Topic' : 'Time played'}</dt><dd>{'correctAnswers' in session ? session.topic || 'Bible questions' : `${session.timeSeconds}s`}</dd></div>
+                      <div><dt>Status</dt><dd>{session.completedAt ? 'Completed' : 'In progress'}</dd></div>
+                    </dl>
                   </details>
                 </div>
-                <span className="text-xs text-text-secondary flex items-center gap-1">
-                  {session.completedAt ? <CheckCircle2 size={16} /> : <CircleDashed size={16} />}
-                  {session.completedAt ? 'Complete' : 'In progress'}
-                </span>
               </article>
-            ))}
+              );
+            })}
           </section>}
       </main>
     </AppShell>

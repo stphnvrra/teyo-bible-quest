@@ -10,6 +10,7 @@ import { authHref, safeReturnPath } from '@/lib/auth/return-path';
 import { Eye, EyeOff, Play, AlertCircle } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
+import { RouteSkeleton } from '@/components/ui/RouteSkeleton';
 
 function LoginForm() {
   const router = useRouter();
@@ -53,7 +54,7 @@ function LoginForm() {
   };
 
   return (
-    <main className={styles.auth}>
+    <main className={`${styles.auth} ${styles.login}`}>
       <div className={styles.authGrid}>
         <aside className={styles.authArt} aria-label="Bible adventure">
           <div className={styles.authArtCopy}>
@@ -139,15 +140,16 @@ function LoginForm() {
             fullWidth
             size="lg"
             disabled={!ready || loading}
+            loading={loading}
             className={styles.authSubmit}
           >
-            <Play className="w-4 h-4 mr-2 fill-current" aria-hidden="true" />
+            {!loading && <Play className="w-4 h-4 mr-2 fill-current" aria-hidden="true" />}
             {loading ? 'Logging in...' : 'Log In'}
           </Button>
 
-          <div className="pt-3 border-t border-[#F0E4B8] text-center text-sm text-[#43516B]">
+          <div className={styles.signupFooter}>
             Don&apos;t have an account?{' '}
-            <Link href={authHref('/register', redirectTo)} className="font-bold text-[#2879D8] hover:underline">
+            <Link href={authHref('/register', redirectTo)}>
               Create an account
             </Link>
           </div>
@@ -160,7 +162,7 @@ function LoginForm() {
 
 export default function LoginPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-[#FFD43B]" />}>
+    <Suspense fallback={<RouteSkeleton shape="public" scene="login" message="Signing you in…" />}>
       <LoginForm />
     </Suspense>
   );

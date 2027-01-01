@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { LevelEmblem } from '@/components/icons/game-icons';
 import { XpIndicator } from './XpIndicator';
+import { CenteredLoading } from '@/components/ui/CenteredLoading';
 import styles from './play.module.css';
 
 export function PlayFrame({
@@ -16,7 +17,7 @@ export function PlayFrame({
   saving = false,
   results = false,
   hideBack = false,
-  level = 1, xp = null, reward = null, title: customTitle,
+  level, xp = null, reward = null, title: customTitle,
   children,
 }: {
   kind: 'quiz' | 'matching';
@@ -55,7 +56,7 @@ export function PlayFrame({
             <ArrowLeft size={19} aria-hidden="true" />
           </Link>
           <div className={styles.levelHeader}>
-            <span className={styles.levelBadge} aria-label={`${title}, Level ${level}`}><LevelEmblem size={16} aria-hidden="true" /> Level {level}</span>
+            <span className={styles.levelBadge} aria-label={level === undefined ? 'Loading game level' : `${title}, Level ${level}`}><LevelEmblem size={16} aria-hidden="true" /> {level === undefined ? 'Loading level…' : `Level ${level}`}</span>
           </div>
           <div className={styles.headerStats}><XpIndicator total={xp} reward={reward} /><span className={styles.counter} aria-label={total ? `${current} of ${total}` : 'Preparing game'}>
             {total ? `${current} / ${total}` : '—'}
@@ -90,13 +91,7 @@ export function PlayFrame({
 export function PlayLoading({ kind }: { kind: 'quiz' | 'matching' }) {
   return (
     <PlayFrame kind={kind}>
-      <section className={styles.panel} role="status" aria-live="polite" aria-busy="true">
-        <p className={styles.eyebrow}>Preparing your {kind === 'quiz' ? 'quiz' : 'pairs'}…</p>
-        <div className={styles.skeletonTitle} aria-hidden="true" />
-        <div className={styles.choices} aria-hidden="true">
-          {[0, 1, 2, 3].map(n => <div key={n} className={styles.skeletonChoice} />)}
-        </div>
-      </section>
+      <CenteredLoading message={kind === 'quiz' ? 'Preparing your questions…' : 'Arranging your pairs…'} />
     </PlayFrame>
   );
 }

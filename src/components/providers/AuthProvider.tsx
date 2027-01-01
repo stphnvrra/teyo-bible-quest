@@ -2,6 +2,7 @@
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
+import { clearDailyRewardPrompt } from '@/lib/cache/daily-reward-prompt';
 import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
 import { notifyPlayerTabs, subscribePlayerTabs } from '@/lib/cache/tab-events';
 import { useRouter } from 'next/navigation';
@@ -26,7 +27,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const router = useRouter();
   const previousUserId = useRef<string | undefined>(undefined);
   const clearPrivateData = useCallback(async (id: string) => {
-    for (const key of ['user', 'history', 'attempts', 'quest-progress']) {
+    clearDailyRewardPrompt(id);
+    for (const key of ['user', 'history', 'attempts', 'quest-progress', 'daily-login']) {
       await queryClient.cancelQueries({ queryKey: [key, id] });
       queryClient.removeQueries({ queryKey: [key, id] });
     }
@@ -92,7 +94,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       return;
     }
     void clearPlayerSnapshot(id);
-    for (const key of ['user', 'history', 'attempts', 'quest-progress']) {
+    for (const key of ['user', 'history', 'attempts', 'quest-progress', 'daily-login']) {
       void queryClient.invalidateQueries({ queryKey: [key, id] });
     }
     void queryClient.invalidateQueries({ queryKey: ['leaderboard'] });

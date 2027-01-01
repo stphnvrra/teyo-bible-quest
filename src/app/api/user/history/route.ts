@@ -25,7 +25,6 @@ export async function GET(request: NextRequest) {
           id,
           mode,
           topic,
-          difficulty,
           score,
           total_questions,
           correct_answers,

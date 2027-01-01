@@ -162,7 +162,38 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 }
 
 .guideHero { position: absolute; right: 7%; bottom: 0; height: 94%; width: auto; max-width: 30%; object-fit: contain; filter: drop-shadow(0 8px 14px rgb(12 22 40 / 25%)); }
-@media (max-width: 767px) { .guideHero { display: none; } }
+@media (max-width: 767px) {
+  .dashboardHero[data-dashboard-hero] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(76px, 29%);
+    gap: .75rem .5rem;
+    min-height: 0;
+    padding: 1rem;
+    background-position: 62% center;
+  }
+  .dashboardHero[data-dashboard-hero] .heroContent { display: contents; }
+  .dashboardHero[data-dashboard-hero] .heroTitle {
+    grid-column: 1; grid-row: 1; align-self: center;
+    margin: 0; font-size: clamp(1.4rem, 5vw, 2rem); overflow-wrap: anywhere;
+  }
+  .dashboardHero[data-dashboard-hero] .guideHero {
+    position: static; grid-column: 2; grid-row: 1; align-self: end;
+    display: block; width: 100%; height: clamp(100px, 25vw, 160px);
+    max-width: none; object-fit: contain; object-position: center bottom;
+  }
+  .dashboardHero[data-dashboard-hero] .actions {
+    grid-column: 1 / -1; display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem;
+  }
+  .dashboardHero[data-dashboard-hero] .actions > * { min-width: 0; padding-inline: .45rem; font-size: .875rem; }
+  .dashboardHero[data-dashboard-hero] .heroAttempt,
+  .dashboardHero[data-dashboard-hero] .heroContent > p,
+  .dashboardHero[data-dashboard-hero] .heroContent > [role] { grid-column: 1 / -1; margin: 0; }
+  .dashboardHero[data-dashboard-hero] .heroAttempt { font-size: .875rem; }
+}
+@media (max-width: 360px) {
+  .dashboardHero[data-dashboard-hero] .actions { grid-template-columns: 1fr; }
+}
 
 /* Illustrated gold landscapes */
 .page, .auth { background-color: #fff3c9; }
@@ -453,4 +484,47 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 }
 @media (forced-colors: active) {
   .dashboardLayout :is(.card, .panel) { background-image: none; }
+}
+
+/* Each authentication route has its own illustrated landscape. */
+.auth.login {
+  --auth-scene: url('/assets/backgrounds/login-galilee.webp');
+  --auth-page-scene: var(--login-scene);
+  --auth-scene-position: 62% center;
+}
+.auth.signup {
+  --auth-scene: url('/assets/backgrounds/signup-judea.webp');
+  --auth-page-scene: var(--signup-scene);
+  --auth-scene-position: 58% center;
+}
+.auth:is(.login, .signup) {
+  position: relative;
+  isolation: isolate;
+  background-color: #b99a68;
+  background-image: none;
+}
+.auth:is(.login, .signup)::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--auth-page-scene);
+}
+.auth:is(.login, .signup) .authArt:has(.authArtCopy) {
+  background: linear-gradient(90deg, rgb(35 32 25 / 78%), rgb(43 38 27 / 30%)), var(--auth-scene) var(--auth-scene-position) / cover;
+}
+.auth:is(.login, .signup) .authArtCopy h2 { color: #fff9eb; }
+.auth:is(.login, .signup) .authArtCopy .authArtKicker { color: #ffe4a0; }
+.auth:is(.login, .signup) .authArtCopy p:last-child { color: #fff3d8; }
+@media (max-width: 700px) {
+  .auth:is(.login, .signup) .authArt:has(.authArtCopy) {
+    background: linear-gradient(90deg, rgb(35 32 25 / 80%), rgb(43 38 27 / 24%)), var(--auth-scene) var(--auth-scene-position) / cover;
+  }
+}
+@media (forced-colors: active) {
+  .auth:is(.login, .signup)::before { display: none; }
+  .auth:is(.login, .signup) .authArt:has(.authArtCopy) {
+    background-image: none;
+  }
 }

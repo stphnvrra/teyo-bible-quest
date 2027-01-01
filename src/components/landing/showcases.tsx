@@ -47,7 +47,6 @@ export function GameplayPreview() {
       <p className={styles.eyebrow}>Interactive Demo</p>
       <h2>Try a Bible Challenge</h2>
 
-      <span className={styles.previewNote}><BookOpen size={19} aria-hidden="true" /> Bible Trivia · No account needed</span>
     </div>
     <div className={styles.demo}>
       <div className={styles.demoHeader}><span><BookOpen size={18} aria-hidden="true" /> Level 1 · Question 1/1</span>
@@ -70,7 +69,7 @@ export function GameplayPreview() {
           {correct && <GoldCoin className={styles.demoCoin} />}
           <div><strong>{correct ? 'Correct!' : 'The answer is Cana.'}</strong>
             <p>John describes Jesus turning water into wine at a wedding in Cana.</p>
-            <span>John 2:1–11 · Demo only, no account XP awarded</span></div>
+            <span>John 2:1–11</span></div>
         </div>}
       </div>
       {answer !== null && <div className={styles.demoActions}>

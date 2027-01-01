@@ -64,7 +64,7 @@ export default function AchievementsPage() {
                     </div>
                     <h3 className="font-display text-lg font-bold text-text-primary">{a.name}</h3>
                     <p className="text-sm text-text-secondary mt-1">{a.description}</p>
-                    <p className="text-xs text-text-secondary mt-4">Earned {formatRelativeTime(a.earnedAt)} · +{a.xpReward} XP</p>
+                    <p className="text-xs text-text-secondary mt-4">Earned {formatRelativeTime(a.earnedAt)}{a.xpReward > 0 ? ` · +${a.xpReward} XP` : ''}</p>
                   </article>
                 );
               })}

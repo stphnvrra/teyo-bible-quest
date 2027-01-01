@@ -239,14 +239,19 @@ test('settings and centered loading work across screen sizes', async ({ browser,
     const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
     await authenticate(context);
     const page = await context.newPage();
-    await fixtureApi(page, 1500);
+    await fixtureApi(page);
+    let release!: () => void;
+    const gate = new Promise<void>(resolve => { release = resolve; });
+    await page.route('**/api/user', async route => { await gate; await route.fallback(); });
     await page.goto('/settings');
     const loader = page.locator('[data-centered-loading]').first();
-    await expect(loader).toBeVisible();
-    const box = await loader.boundingBox();
-    expect(box).not.toBeNull();
-    expect(Math.abs(box!.x + box!.width / 2 - width / 2)).toBeLessThan(3);
-    expect(Math.abs(box!.y + box!.height / 2 - 450)).toBeLessThan(3);
+    try {
+      await expect(loader).toBeVisible();
+      const box = await loader.boundingBox();
+      expect(box).not.toBeNull();
+      expect(Math.abs(box!.x + box!.width / 2 - width / 2)).toBeLessThan(3);
+      expect(Math.abs(box!.y + box!.height / 2 - 450)).toBeLessThan(3);
+    } finally { release(); }
     await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible();
     await expect(page.getByRole('region', { name: 'Player summary' })).toBeVisible();
     if (process.env.TEYO_CAPTURE_SETTINGS === '1') await page.screenshot({ path: `/private/tmp/teyo-settings-${width}.png` });
@@ -305,7 +310,7 @@ test('authenticated page backdrops are translucent and controls remain solid', a
   const page = await browser.newPage();
   await page.goto('/login');
   await expect(page.getByRole('heading', { name: /log in/i }).first()).toBeVisible();
-  const authBackground = await page.locator('main').evaluate(el => getComputedStyle(el).backgroundImage);
-  expect(authBackground).toContain('quest-night');
+  await expect.poll(() => page.locator('main').evaluate(el => getComputedStyle(el, '::before').backgroundImage))
+    .toContain('login-galilee.webp');
   await page.close();
 });

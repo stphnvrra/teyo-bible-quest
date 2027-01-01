@@ -4,7 +4,7 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from '
 import { useAuth } from '@/components/providers/AuthProvider';
 import type { QuestOverview } from '@/lib/game/quest-overview';
 
-type Player = { dailyCompleted: boolean | null; name: string; overview: QuestOverview | null };
+type Player = { dailyCompleted: boolean | null; name: string; avatarUrl?: string | null; overview: QuestOverview | null };
 type State = { key: string; status: 'ready' | 'error'; player: Player | null };
 type Context = { status: 'loading' | 'ready' | 'error'; player: Player | null; retry: () => void };
 const PlayerContext = createContext<Context | null>(null);

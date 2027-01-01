@@ -9,19 +9,22 @@ type Feedback = {
   scriptureReference: string; translation?: string;
 };
 type Round = {
-  sessionId: string; mode: string; level: number; kind: 'quiz' | 'matching'; totalXp: number;
+  sessionId: string; mode: string; level: number; kind: 'quiz' | 'matching'; totalXp: number; heartsRemaining?: number;
   payload: (PrivateQuestion | Pair)[]; progress: Record<string, Feedback | string>;
   selections: Record<string, string>; boardOrder: string[] | null;
 };
 
 export function serializeAttempt(raw: unknown) {
   const r = raw as Round;
+  if (!r || !Number.isSafeInteger(r.level) || r.level < 1 || r.level > 2147483647) {
+    throw new Error('INVALID_LEVEL');
+  }
   const base = { kind: r.kind, sessionId: r.sessionId, mode: r.mode, level: r.level, totalXp: r.totalXp };
   if (r.kind === 'matching') {
     const pairs = r.payload as Pair[];
     const right = new Map(pairs.map(p => [p.rightId, p.right]));
     const order = r.boardOrder ?? pairs.map(p => p.rightId).sort();
-    return { ...base, session: { totalPairs: pairs.length },
+    return { ...base, heartsRemaining: r.heartsRemaining ?? 5, session: { totalPairs: pairs.length },
       leftItems: pairs.map(p => ({ id: p.leftId, text: p.left })),
       rightItems: order.map(id => ({ id, text: right.get(id) ?? '' })),
       matches: r.progress as Record<string, string> };

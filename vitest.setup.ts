@@ -11,7 +11,7 @@ vi.mock('next/navigation', () => ({
     back: vi.fn(),
   }),
   useSearchParams: () => ({
-    get: vi.fn(),
+    get: vi.fn(() => null),
     getAll: vi.fn(),
     has: vi.fn(),
     entries: vi.fn(),

@@ -8,11 +8,11 @@ import { PASS_SCORE } from '@/lib/game/levels';
 import { ResultsArtwork } from './ResultsArtwork';
 import styles from './quiz-results.module.css';
 
-export function CompactResults({ title, gameName, correct, total, accuracy, xp, level, passed, next, primary, onReview, reviewOpen, onReplay, children, daily = false, pair = false, homePrimary = false }: {
+export function CompactResults({ title, gameName, correct, total, accuracy, xp, level, passed, next, primary, onReview, reviewOpen, onReplay, children, daily = false, pair = false, homePrimary = false, failureDescription }: {
   title: string; correct: number; total: number; accuracy: number; xp: number; level: number;
   gameName: string;
   passed?: boolean; next?: number | null; primary: ReactNode; onReview?: () => void;
-  reviewOpen?: boolean; onReplay?: () => void; children?: ReactNode; daily?: boolean; pair?: boolean; homePrimary?: boolean;
+  reviewOpen?: boolean; onReplay?: () => void; children?: ReactNode; daily?: boolean; pair?: boolean; homePrimary?: boolean; failureDescription?: string;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
   const requiredScore = pair ? 100 : PASS_SCORE;
@@ -24,9 +24,9 @@ export function CompactResults({ title, gameName, correct, total, accuracy, xp, 
     <section className={styles.hero} aria-label="Round results">
       <div className={styles.heroCopy}>
         <p className={styles.resultEyebrow}>{gameName} <span aria-hidden="true">·</span> Level {level}</p>
-        <h1 ref={heading} className={styles.resultTitle} tabIndex={-1}>{title}</h1>
+        <h1 ref={heading} className={styles.resultTitle} tabIndex={-1}>{passed === false ? 'Try again' : title}</h1>
         <p className={styles.heroDescription}>{passed === false
-          ? (daily ? 'Your daily results are ready to review.' : 'Review your answers and try again when you’re ready.')
+          ? (failureDescription ?? (daily ? 'Your daily results are ready to review.' : 'Review your answers and try again when you’re ready.'))
           : passed ? (daily ? 'Today’s challenge is complete.' : 'Your progress has been saved.')
           : 'Your round summary is ready.'}</p>
       </div>

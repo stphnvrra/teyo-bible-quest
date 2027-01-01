@@ -3,10 +3,11 @@
   flex: none;
   width: 20px;
   height: 20px;
-  border: 3px solid #f0d987;
-  border-top-color: #a87508;
-  border-right-color: #d9a514;
+  border: 3px solid rgb(255 255 255 / .38);
+  border-top-color: #fff;
+  border-right-color: #fff;
   border-radius: 50%;
+  filter: drop-shadow(0 1px 2px rgb(15 27 45 / .85));
 }
 .spinner[data-size=md] { width: 24px; height: 24px; }
 .spinner[data-size=lg] { width: 40px; height: 40px; border-width: 4px; }
@@ -15,45 +16,43 @@
   @keyframes turn { to { transform: rotate(360deg); } }
 }
 :global([data-motion=off]) .spinner { animation: none; }
-.loadingRegion { display: grid; gap: 18px; }
-.loadingLabel {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #77510c;
-  font-weight: 800;
+.loadingRegion { min-height: 100dvh; position: relative; isolation: isolate; background: #fbebc6; }
+.loadingRegion::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--app-scene);
 }
-.placeholders { display: grid; gap: 14px; }
-.devotional { margin: -10px 0 0 30px; color: #586477; font-size: .875rem; }
-.skeletonRow {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px;
-  border: 1px solid #e8d69d;
-  border-radius: 14px;
-  background: #fff9e9;
-}
-.skeletonLines { display: grid; gap: 8px; width: 100%; }
-.dashboardHero { min-height: clamp(180px, 22vw, 250px); border-radius: 16px; }
-.skeletonCard {
-  display: grid;
-  gap: 10px;
-  padding: 14px;
-  border: 1px solid #e8d69d;
-  border-radius: 16px;
-  background: #fffcf4;
-}
+.loadingRegion[data-loading-scene=login]::before { background: var(--login-scene); }
+.loadingRegion[data-loading-scene=signup]::before { background: var(--signup-scene); }
+.loadingRegion[data-loading-scene=game]::before { background: var(--game-scene); }
 
-/* Route status remains centered in the viewport while the destination loads. */
-.loadingRegion { position: static; min-height: 100dvh; align-content: start; }
+/* Keep the status visible without a solid card or decorative placeholders. */
 .loadingLabel {
   position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
-  z-index: 40; flex-direction: column; justify-content: center; text-align: center;
-  width: max-content; max-width: calc(100vw - 2rem); padding: 1rem 1.4rem;
-  background: #fff9e9; border: 1px solid #d6b65e; border-radius: 16px;
-  box-shadow: 0 4px 12px #72500b24; pointer-events: none;
+  z-index: 40; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: .65rem; text-align: center;
+  width: max-content; max-width: calc(100vw - 2rem); color: #fff;
+  font-weight: 800; pointer-events: none;
+  text-shadow: 0 1px 3px rgb(0 0 0 / .9), 0 0 12px rgb(0 0 0 / .55);
+}
+.loadingLabel small { font-size: .875rem; font-weight: 600; }
+.inlineLoading {
+  display: inline-flex; align-items: center; gap: .55rem;
+  color: #fff; font-weight: 700;
+  text-shadow: 0 1px 3px rgb(0 0 0 / .9), 0 0 8px rgb(0 0 0 / .55);
+}
+:global(button[data-loading=true]) {
+  background: #25364b !important;
+  color: #fff !important;
 }
 .spinner { box-sizing: border-box; min-width: 20px; min-height: 20px; aspect-ratio: 1; align-self: center; }
 .spinner[data-size=md] { min-width: 24px; min-height: 24px; }
 .spinner[data-size=lg] { min-width: 40px; min-height: 40px; }
+@media (forced-colors: active) {
+  .loadingRegion::before { display: none; }
+  .loadingLabel { color: CanvasText; background: Canvas; }
+  .spinner { border-color: GrayText; border-top-color: CanvasText; }
+}

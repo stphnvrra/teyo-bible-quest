@@ -37,65 +37,35 @@ export function JesusGuide() {
 
   useEffect(() => {
     const guide = guideRef.current;
-    const toggle = toggleRef.current;
-    if (!guide || !toggle) return;
-    let frame = 0;
-    const position = () => {
-      // Tablet and desktop keep the guide anchored to the viewport corner.
-      // The mobile layout also accounts for the fixed bottom navigation.
-      if (window.matchMedia('(min-width: 768px)').matches) {
-        guide.removeAttribute('data-obstructed');
-        guide.style.setProperty('--guide-nav-height', '0px');
-        guide.style.setProperty('--guide-lift', '0px');
-        guide.style.setProperty('--panel-space', 'calc(100dvh - 120px)');
-        return;
-      }
-      const nav = document.querySelector<HTMLElement>('.ui-bottom-nav');
-      const navRect = nav?.getBoundingClientRect();
-      const navHeight = navRect && navRect.height > 0 ? navRect.height : 0;
-      guide.style.setProperty('--guide-nav-height', `${navHeight}px`);
-      guide.style.setProperty('--guide-lift', '0px');
-      const rect = toggle.getBoundingClientRect();
-      if (!rect.width) return;
-      let top = rect.top;
-      const controls = Array.from(document.querySelectorAll<HTMLElement>('a[href], button, input, select, textarea, [role="button"]'))
-        .filter(el => !guide.contains(el) && getComputedStyle(el).visibility !== 'hidden')
-        .map(el => el.getBoundingClientRect())
-        .filter(box => box.width > 0 && box.height > 0 && box.bottom > 0 && box.top < window.innerHeight &&
-          box.right > rect.left - 8 && box.left < rect.right + 8);
-      for (let i = 0; i <= controls.length; i++) {
-        const overlap = controls.filter(box => box.bottom > top - 8 && box.top < top + rect.height + 8);
-        if (!overlap.length) break;
-        top = Math.min(...overlap.map(box => box.top)) - rect.height - 8;
-      }
-      if (top < 8) guide.setAttribute('data-obstructed', '');
-      else guide.removeAttribute('data-obstructed');
-      const lift = Math.max(0, rect.top - Math.max(8, top));
-      guide.style.setProperty('--guide-lift', `${lift}px`);
-      guide.style.setProperty('--panel-space', `${Math.max(60, top - 24)}px`);
+    if (!guide) return;
+    let nav: HTMLElement | null = null;
+    const update = () => {
+      const height = nav?.getBoundingClientRect().height ?? 0;
+      if (height > 0) guide.style.setProperty('--guide-nav-height', `${height}px`);
+      else guide.style.removeProperty('--guide-nav-height');
     };
-    const schedule = () => {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(position);
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(update);
+    // The app shell can hydrate after the guide. Observe the navbar once it mounts.
+    const findNav = () => {
+      const next = document.querySelector<HTMLElement>('.ui-bottom-nav');
+      if (!next || next === nav) return;
+      if (nav) observer?.unobserve(nav);
+      nav = next;
+      observer?.observe(nav);
+      update();
+      mutations?.disconnect();
     };
-    const observer = new ResizeObserver(schedule);
-    if (document.querySelector('.ui-bottom-nav')) observer.observe(document.querySelector('.ui-bottom-nav')!);
-    observer.observe(document.body);
-    const contentObserver = new MutationObserver(records => {
-      if (records.some(record => !guide.contains(record.target))) schedule();
-    });
-    contentObserver.observe(document.body, { childList: true, characterData: true, subtree: true });
-    window.addEventListener('resize', schedule);
-    window.addEventListener('scroll', schedule, true);
-    schedule();
+    const mutations = typeof MutationObserver === 'undefined' ? null : new MutationObserver(findNav);
+    findNav();
+    if (!nav && document.body) mutations?.observe(document.body, { childList: true, subtree: true });
+    window.addEventListener('resize', update);
+    update();
     return () => {
-      cancelAnimationFrame(frame);
-      observer.disconnect();
-      contentObserver.disconnect();
-      window.removeEventListener('resize', schedule);
-      window.removeEventListener('scroll', schedule, true);
+      observer?.disconnect();
+      mutations?.disconnect();
+      window.removeEventListener('resize', update);
     };
-  }, [pathname, open, mounted]);
+  }, [pathname, mounted]);
 
   useEffect(() => {
     if (open) closeRef.current?.focus();

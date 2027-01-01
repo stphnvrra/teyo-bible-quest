@@ -470,6 +470,8 @@ export type Database = {
       [_ in never]: never;
     };
     Functions: {
+      daily_login_reward_status: { Args: { p_user_id: string }; Returns: Json };
+      claim_daily_login_reward: { Args: { p_user_id: string }; Returns: Json };
       select_quest_questions: {
         Args: { p_user_id: string; p_mode: string; p_topic: string; p_difficulty: string; p_count: number; p_day: string };
         Returns: Database['public']['Tables']['questions']['Row'][];

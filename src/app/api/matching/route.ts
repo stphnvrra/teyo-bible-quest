@@ -1,10 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { randomUUID } from 'node:crypto';
 import { z } from 'zod';
 import { requireAuth } from '@/lib/supabase/server';
 import { gameAction, gameError, gameRpc } from '@/lib/game/server';
 export { POST } from './preload/route';
 
-const answer = z.object({ sessionId: z.string().uuid(), leftId: z.string().uuid(), rightId: z.string().uuid(), timeSpentMs: z.number().int().min(0).max(3600000).optional() });
+const answer = z.object({ sessionId: z.string().uuid(), leftId: z.string().uuid(), rightId: z.string().uuid(), submissionId: z.string().uuid().optional(), timeSpentMs: z.number().int().min(0).max(3600000).optional() });
 const complete = z.object({ sessionId: z.string().uuid(), complete: z.literal(true) });
 
 export async function PATCH(request: NextRequest) {
@@ -13,7 +14,9 @@ export async function PATCH(request: NextRequest) {
     const body = await request.json().catch(() => null);
     const parsed = body?.complete ? complete.safeParse(body) : answer.safeParse(body);
     if (!parsed.success) return NextResponse.json({ success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid match submission' } }, { status: 400 });
-    const data = await gameAction(user.id, body.complete ? 'complete' : 'answer', { ...parsed.data, kind: 'matching' }) as Record<string, unknown>;
+    const data = await gameAction(user.id, body.complete ? 'complete' : 'answer', {
+      ...parsed.data, ...(!body.complete && { submissionId: ('submissionId' in parsed.data ? parsed.data.submissionId : undefined) ?? randomUUID() }), kind: 'matching',
+    }) as Record<string, unknown>;
     // Reveal only the explanation for a confirmed match in this player's round.
     if (!body.complete && data.matched === true) {
       try {

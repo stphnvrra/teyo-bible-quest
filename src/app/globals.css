@@ -869,7 +869,7 @@ body :is(button,a,input,select,summary):focus-visible {outline:3px solid #1259a2
 
 /* Warm parchment for the application. Account entry screens set their own background. */
 body {
-  background: #fbebc6 url('/assets/backgrounds/quest-parchment.svg') center top / 1200px 800px repeat;
+  background: var(--app-scene);
   background-attachment: fixed;
 }
 .ui-shell .page-container {
@@ -908,6 +908,25 @@ svg[data-game-icon][data-compact="true"] [data-detail] { display: none; }
 /* Keep viewport loaders independent of the page entrance transform. */
 .ui-shell main:has([data-centered-loading]) { animation: none; }
 
+/* Shared scenery keeps route transitions aligned with their destination. */
+:root {
+  --app-scene: #fbebc6 url('/assets/backgrounds/quest-parchment.svg') center top / 1200px 800px repeat;
+  --login-scene: linear-gradient(rgb(32 39 45 / 22%), rgb(32 39 45 / 30%)),
+    url('/assets/backgrounds/login-galilee.webp') 62% center / cover no-repeat;
+  --signup-scene: linear-gradient(rgb(32 39 45 / 22%), rgb(32 39 45 / 30%)),
+    url('/assets/backgrounds/signup-judea.webp') 58% center / cover no-repeat;
+  --game-scene-image: url('/assets/backgrounds/jerusalem-desktop.webp');
+  --game-scene: linear-gradient(rgb(255 246 220 / .12), rgb(255 246 220 / .12)),
+    var(--game-scene-image) center / cover no-repeat;
+}
+.ui-loader-page { background: var(--app-scene); }
+@media (max-width: 1199px) {
+  :root { --game-scene-image: url('/assets/backgrounds/jerusalem-tablet.webp'); }
+}
+@media (max-width: 767px) {
+  :root { --game-scene-image: url('/assets/backgrounds/jerusalem-mobile.webp'); }
+}
+
 /* Only the page backdrop is translucent. Navigation and cards stay solid. */
 .ui-shell, [data-play-frame] {
   --quest-glass-page: rgb(255 249 233 / .12);
@@ -919,6 +938,15 @@ svg[data-game-icon][data-compact="true"] [data-detail] { display: none; }
   border: 1px solid #d5bd7a;
   box-shadow: 0 3px 0 #c4a258, 0 8px 18px rgb(75 48 10 / .08);
 }
+.ui-player-summary-logo { display: none; border-radius: 50%; }
+@media (max-width: 767px) {
+  .ui-player-summary-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 38px minmax(0, 1fr);
+  }
+  .ui-player-summary-logo { display: block; }
+  .ui-player-summary-header > :last-child { justify-self: end; }
+}
 .ui-panel {
   background: #fffcf4;
   border: 1px solid #d5bd7a;
@@ -927,6 +955,31 @@ svg[data-game-icon][data-compact="true"] [data-detail] { display: none; }
 .ui-more-dialog {
   background: #fffcf4;
   color: var(--game-ink);
+  overscroll-behavior: contain;
+}
+.ui-more-heading .ui-icon-button {
+  border: 1px solid #d5bd7a;
+  background: #fff0bd;
+  color: var(--game-ink);
+  border-radius: 10px;
+  box-shadow: 0 2px 0 #c4a258;
+}
+.ui-more-nav .ui-nav-link, .ui-more-inner > .ui-logout {
+  border: 1px solid #d5bd7a;
+  background: #fff9e9;
+  border-radius: 10px;
+  min-height: 46px;
+}
+.ui-more-nav .ui-nav-link[aria-current="page"] { background: #ffe598; }
+.ui-more-inner > .ui-logout {
+  margin-top: .5rem;
+  color: #942337;
+  border-color: #d8a3a7;
+  background: #fff1f1;
+}
+.ui-more-inner :is(button, a):focus-visible {
+  outline: 3px solid #805507;
+  outline-offset: 2px;
 }
 .ui-more-nav .ui-nav-link, .ui-sidebar .ui-nav-link {
   border-radius: 10px;

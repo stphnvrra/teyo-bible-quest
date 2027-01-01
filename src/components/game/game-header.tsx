@@ -2,6 +2,7 @@
 
 import { cn, getInitials } from '@/lib/utils';
 import { XpCoin } from '@/components/icons/game-icons';
+import Image from 'next/image';
 
 export interface GameHeaderProps {
   displayName: string;
@@ -27,6 +28,8 @@ export function GameHeader({ displayName, avatarUrl, level, xp, className }: Gam
         </div>
         <p className="truncate font-display text-sm font-bold text-[#17264A] sm:text-base">{displayName || 'Player'}</p>
       </div>
+      <Image src="/teyo-logo.png" alt="TEYO Bible Quest" width={38} height={38}
+        className="ui-player-summary-logo" />
       <div className="inline-flex shrink-0 items-center gap-1 rounded-xl border-2 border-[#b88920] bg-[#fff1bd] px-2 py-1.5 font-display text-sm font-bold text-[#17264A] sm:gap-2 sm:px-3">
         <XpCoin size={22} aria-hidden="true" />
         <span>{xp.toLocaleString()} XP</span>

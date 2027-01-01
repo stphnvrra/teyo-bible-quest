@@ -8,6 +8,7 @@ import { GameFeedback } from '@/components/game/GameFeedback';
 import { GameUnavailable } from '@/components/game/GameUnavailable';
 import { GameRequestError } from '@/lib/game/request-error';
 import { PlayFrame, PlayLoading } from '@/components/game/play-frame';
+import { LoadingMessage } from '@/components/ui/CenteredLoading';
 import { parseQuestLevel } from '@/lib/game/level-parameter';
 import styles from '@/components/game/play.module.css';
 import { useReadingTimer } from '@/components/game/AnswerReadingTimer';
@@ -63,7 +64,9 @@ function Quiz() {
   const mode = params.get('mode') || 'quiz';
   const topic = params.get('topic') || '';
   const difficulty = params.get('difficulty') || '';
-  const level = parseQuestLevel(params.get('level'));
+  const levelParam = params.get('level');
+  const level = levelParam === null ? undefined : parseQuestLevel(levelParam);
+  const invalidLevel = levelParam !== null && level === undefined;
   const rawCount = Number(params.get('count') || 10);
   const questionCount = Number.isInteger(rawCount) && rawCount >= 1 && rawCount <= 50 ? rawCount : 10;
   const queryClient = useQueryClient();
@@ -85,9 +88,12 @@ function Quiz() {
   const busyRef = useRef(false);
   const questionStart = useRef(0);
   const startRequest = useRef<{ key: string; promise: Promise<Session> } | null>(null);
+  const [settledKey, setSettledKey] = useState<string | null>(null);
+  const requestKey = JSON.stringify([mode, topic, difficulty, questionCount, level, attemptId, retry]);
   const questionHeading = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
+    if (invalidLevel) return;
     let active = true;
     queueMicrotask(() => {
       if (!active) return;
@@ -101,7 +107,7 @@ function Quiz() {
       setPendingChoice(null);
     });
     // Reuse the in-flight start during React's effect replay. Starting a round writes server state.
-    const key = JSON.stringify([mode, topic, difficulty, questionCount, level, attemptId, retry]);
+    const key = requestKey;
     if (startRequest.current?.key !== key) {
       startRequest.current = { key, promise: attemptId ? request('/api/attempts', 'POST', { sessionId: attemptId }) : request('/api/quiz/preload', 'POST', {
         mode, ...(topic && { topic }), ...(difficulty && { difficulty }), questionCount, level,
@@ -123,9 +129,9 @@ function Quiz() {
         setError(err.message || 'Unable to start the quiz.');
         setLoadErrorCode(err instanceof GameRequestError ? err.code : undefined);
       }
-    }).finally(() => { if (active) setLoading(false); });
+    }).finally(() => { if (active) { setSettledKey(key); setLoading(false); } });
     return () => { active = false; };
-  }, [mode, topic, difficulty, questionCount, level, attemptId, retry]);
+  }, [mode, topic, difficulty, questionCount, level, attemptId, retry, invalidLevel, requestKey]);
 
   useEffect(() => {
     if (!result && index > 0) questionHeading.current?.focus();
@@ -220,17 +226,19 @@ function Quiz() {
     } finally { busyRef.current = false; setBusy(false); }
   }
 
-  if (loading) return <PlayLoading kind="quiz" />;
+  if (invalidLevel) return <PlayFrame kind="quiz" hideBack><GameUnavailable kind="quiz" finished={false}
+    message="This level is invalid." restartHref="/quiz" onRetry={() => router.replace(`/quiz?mode=${encodeURIComponent(mode)}`)} /></PlayFrame>;
+  if (loading || settledKey !== requestKey) return <PlayLoading kind="quiz" />;
   if (!session || !question) return (
     <PlayFrame kind="quiz" hideBack>
       <GameUnavailable kind="quiz" finished={loadErrorCode === 'ROUND_FINISHED'} message={error || 'No questions are available yet.'}
-        restartHref={mode === 'daily_challenge' ? '/daily' : `/quiz?mode=${encodeURIComponent(mode)}&level=${level}`} onRetry={() => setRetry(n => n + 1)} />
+        restartHref={mode === 'daily_challenge' ? '/daily' : `/quiz?mode=${encodeURIComponent(mode)}${level === undefined ? '' : `&level=${level}`}`} onRetry={() => setRetry(n => n + 1)} />
     </PlayFrame>
   );
 
   if (result) return (
-    <PlayFrame results kind="quiz" title={modeName[gameMode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} current={session.questions.length} total={session.questions.length}>
-      <QuizResults result={result} level={session.level ?? level} mode={gameMode} title={modeName[gameMode as QuestMode] || 'Bible Trivia'}
+    <PlayFrame results kind="quiz" title={modeName[gameMode as QuestMode] || 'Bible Trivia'} level={session.level} xp={xp} current={session.questions.length} total={session.questions.length}>
+      <QuizResults result={result} level={session.level} mode={gameMode} title={modeName[gameMode as QuestMode] || 'Bible Trivia'}
         questions={session.questions.map(q => {
           const answer = answers[q.id];
           const choices = q.type === 'fill_blank' ? q.fillBlankOptions?.map((text, i) => ({ id: String(i), text })) : q.options;
@@ -240,14 +248,14 @@ function Quiz() {
             explanation: answer?.feedback.explanation, reference: answer?.feedback.scriptureReference,
             translation: answer?.feedback.translation };
         })} onReplay={() => {
-          if (attemptId) router.replace(`/quiz?mode=${encodeURIComponent(gameMode)}&level=${session.level}`);
+          if (attemptId || level === undefined) router.replace(`/quiz?mode=${encodeURIComponent(gameMode)}&level=${session.level}`);
           else setRetry(n => n + 1);
         }} />
     </PlayFrame>
   );
 
   return (
-    <PlayFrame kind="quiz" title={modeName[gameMode as QuestMode] || 'Bible Trivia'} level={session.level ?? level} xp={xp} reward={reward} current={index + 1} total={session.questions.length} confirmExit saving={busy || pendingChoice !== null}>
+    <PlayFrame kind="quiz" title={modeName[gameMode as QuestMode] || 'Bible Trivia'} level={session.level} xp={xp} reward={reward} current={index + 1} total={session.questions.length} confirmExit saving={busy || pendingChoice !== null}>
       <section className={styles.panel}>
 
         <h1 ref={questionHeading} tabIndex={-1} className={styles.question}>{displayQuestion(question.question)}</h1>
@@ -267,7 +275,7 @@ function Quiz() {
             );
           })}
         </div>
-        {busy && !answer && <p className="mt-3 text-sm" role="status">Checking your answer…</p>}
+        {busy && !answer && <LoadingMessage message="Checking your answer…" />}
         {error && <div className={styles.error} role="alert">
           <p>{error}</p>
           {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={reloadProgress}>Reload saved progress</button>}

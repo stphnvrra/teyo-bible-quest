@@ -36,7 +36,7 @@ export function QuizResults({ result, level, mode, title: gameName, questions, o
   const passed = result.passed === true;
   const next = result.nextLevel;
   const daily = mode === 'daily_challenge';
-  const title = daily ? 'Challenge Complete' : passed ? (!next ? 'All Levels Complete' : `Level ${level} Complete`) : result.passed === false ? 'Practice Complete' : 'Quiz complete!';
+  const title = daily ? 'Challenge Complete' : passed ? (!next ? 'All Levels Complete' : `Level ${level} Complete`) : result.passed === false ? 'Try again' : 'Quiz complete!';
   const primary = daily ? <Link className={styles.primary} href="/daily">View daily challenge <ArrowRight size={18} /></Link>
     : next ? <Link className={styles.primary} href={`/quiz?mode=${encodeURIComponent(mode)}&level=${next}`} prefetch={false}>Continue to Level {next} <ArrowRight size={18} /></Link>
     : passed ? <Link className={styles.primary} href="/dashboard">Home</Link>

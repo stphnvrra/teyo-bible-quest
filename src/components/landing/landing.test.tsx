@@ -46,6 +46,18 @@ describe('landing experience', () => {
     expect(screen.queryByText('Join Quest')).not.toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Play Match Pairs' })).toHaveAttribute('href', '/matching?level=1');
   });
+  it('keeps the signed-in profile picture available in the mobile menu', async () => {
+    auth.user = { id: 'player' };
+    const avatarUrl = 'data:image/png;base64,iVBORw0KGgo=';
+    vi.stubGlobal('fetch', vi.fn(() => reply({ name: 'Stephen', avatarUrl, overview: null })));
+    renderLanding();
+    await screen.findAllByRole('link', { name: 'Player profile, Stephen' });
+    expect(screen.getAllByRole('link', { name: 'Player profile, Stephen' })).toHaveLength(1);
+    fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));
+    const menu = screen.getByRole('navigation', { name: 'Mobile landing navigation' });
+    expect(menu).toContainElement(screen.getByText('Player profile'));
+    expect(menu.querySelector('img')).toHaveAttribute('src', avatarUrl);
+  });
   it('uses the verified daily status and links to the existing daily page', async () => {
     auth.user = { id: 'player' };
     vi.stubGlobal('fetch', vi.fn(() => reply({ name: 'Player', dailyCompleted: true, overview: null })));
@@ -69,7 +81,7 @@ describe('landing experience', () => {
     await screen.findByRole('link', { name: 'Start Playing' });
     fireEvent.click(screen.getByRole('button', { name: /Cana/ }));
     expect(screen.getByText('Correct!')).toBeInTheDocument();
-    expect(screen.getByText(/Demo only, no account XP awarded/)).toBeInTheDocument();
+    expect(screen.getByText('John 2:1–11')).toBeInTheDocument();
     expect(screen.getByText('10 demo XP')).toBeInTheDocument();
     expect(fetchMock).toHaveBeenCalledTimes(1);
     fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
