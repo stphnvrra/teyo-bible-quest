@@ -62,12 +62,27 @@ export function AmbientMusicProvider({ children }: { children: ReactNode }) {
     updateVolume(initialVolume);
     play();
 
+    const syncPreference = (event: StorageEvent) => {
+      if (event.key === ENABLED_KEY || event.key === null) {
+        enabledRef.current = event.newValue !== 'false';
+        if (enabledRef.current) play();
+        else audio.pause();
+      }
+      if (event.key === VOLUME_KEY || event.key === null) {
+        const parsed = event.newValue === null ? DEFAULT_VOLUME : Number(event.newValue);
+        const next = Number.isFinite(parsed) && parsed >= 0 && parsed <= 1 ? parsed : DEFAULT_VOLUME;
+        audio.volume = next;
+        updateVolume(next);
+      }
+    };
+    window.addEventListener('storage', syncPreference);
     // Retry after interaction if autoplay was blocked. An explicit pause disables retries.
     document.addEventListener('click', play);
     document.addEventListener('keydown', play);
     return () => {
       document.removeEventListener('click', play);
       document.removeEventListener('keydown', play);
+      window.removeEventListener('storage', syncPreference);
       audio.pause();
     };
   }, [play]);
@@ -87,6 +102,7 @@ export function AmbientMusicProvider({ children }: { children: ReactNode }) {
   }, [play]);
 
   const setVolume = useCallback((value: number) => {
+    if (!Number.isFinite(value)) return;
     const next = Math.max(0, Math.min(1, value));
     if (audioRef.current) audioRef.current.volume = next;
     updateVolume(next);

@@ -2,7 +2,7 @@
 
 import { useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import {
   LogOut,
   Ellipsis, X, type LucideIcon,
@@ -43,6 +43,7 @@ function NavigationIcon({ item, avatarUrl, size }: { item: NavItem; avatarUrl?: 
 }
 
 export function AppShell({ children }: { children: ReactNode }) {
+  const router = useRouter();
   const pathname = usePathname();
   const { signOut } = useAuth();
   const { data: player } = usePlayerData<{ profile: { avatarUrl: string | null } }>();
@@ -53,7 +54,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   async function logout() {
     try {
       await signOut();
-      window.location.assign('/login');
+      router.replace('/login');
     } catch {
       setLogoutError('Could not log out. Please try again.');
     }

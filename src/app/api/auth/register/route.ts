@@ -2,8 +2,8 @@ import { allowAuthAttempt } from '@/lib/supabase/auth-limit';
 import { NextRequest, NextResponse } from 'next/server';
 import { createServerSupabaseClient, createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
-import { validatePassword, isValidUsername, isValidEmail } from '@/lib/utils';
-import { isValidProfileImageDataUrl } from '@/lib/profile-avatar';
+import { validatePassword, isValidUsername } from '@/lib/utils';
+import { MAX_PROFILE_UPLOAD_DATA_URL, prepareStoredProfilePicture } from '@/lib/prepare-stored-profile-picture';
 
 // Registration schema (username + password + optional compressed avatar)
 const registerSchema = z.object({
@@ -14,8 +14,7 @@ const registerSchema = z.object({
   password: z.string().min(8),
   confirmPassword: z.string(),
   avatarUrl: z
-    .string()
-    .refine(isValidProfileImageDataUrl, 'Profile photo must be a JPEG, PNG or WebP under 1 MB')
+    .string().min(1).max(MAX_PROFILE_UPLOAD_DATA_URL)
     .optional()
     .nullable(),
 }).refine((data) => data.password === data.confirmPassword, {
@@ -76,27 +75,37 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    let storedAvatar: string | null = null;
+    if (avatarUrl) {
+      try {
+        storedAvatar = await prepareStoredProfilePicture(avatarUrl);
+      } catch {
+        return NextResponse.json({ success: false, error: { code: 'INVALID_AVATAR', message: 'Unable to process this profile picture. Choose a JPEG, PNG or WebP.' } }, { status: 400 });
+      }
+    }
+
     const supabase = await createServerSupabaseClient();
     const adminSupabase = createAdminSupabaseClient();
 
-    // Check if username already exists (without revealing existence)
-    const { data: existingProfile } = await adminSupabase
+    // The database constraint remains authoritative if two requests race.
+    const { data: existingProfile, error: lookupError } = await adminSupabase
       .from('profiles')
       .select('id')
       .eq('username', username.toLowerCase())
-      .single();
+      .maybeSingle();
+
+    if (lookupError) throw lookupError;
 
     if (existingProfile) {
-      // Generic error to prevent username enumeration
       return NextResponse.json(
         {
           success: false,
           error: {
-            code: 'REGISTRATION_FAILED',
-            message: 'Unable to create account. Please try a different username.',
+            code: 'USERNAME_TAKEN',
+            message: 'This username is already taken. Please choose another.',
           },
         },
-        { status: 400 }
+        { status: 409 }
       );
     }
 
@@ -114,6 +123,12 @@ export async function POST(request: NextRequest) {
 
     if (authError) {
       console.error('Auth creation error:', authError);
+      if (authError.code === 'email_exists' || authError.code === 'user_already_exists') {
+        return NextResponse.json({
+          success: false,
+          error: { code: 'USERNAME_TAKEN', message: 'This username is already taken. Please choose another.' },
+        }, { status: 409 });
+      }
       return NextResponse.json(
         {
           success: false,
@@ -147,7 +162,7 @@ export async function POST(request: NextRequest) {
         username: username.toLowerCase(),
         display_name: fullName.trim(),
         email: null,
-        avatar_url: avatarUrl || null,
+        avatar_url: storedAvatar,
         is_admin: false,
         preferred_difficulty: validation.data.preferredDifficulty,
         favorite_topic: validation.data.favoriteTopic ?? null,
@@ -158,6 +173,12 @@ export async function POST(request: NextRequest) {
       console.error('Profile creation error:', profileError);
       // Try to clean up auth user
       await adminSupabase.auth.admin.deleteUser(authData.user.id);
+      if (profileError.code === '23505') {
+        return NextResponse.json({
+          success: false,
+          error: { code: 'USERNAME_TAKEN', message: 'This username is already taken. Please choose another.' },
+        }, { status: 409 });
+      }
       return NextResponse.json(
         {
           success: false,
@@ -187,7 +208,7 @@ export async function POST(request: NextRequest) {
           id: authData.user.id,
           username: username.toLowerCase(),
           displayName: username,
-          avatarUrl: avatarUrl || null,
+          avatarUrl: storedAvatar,
         },
       },
     });

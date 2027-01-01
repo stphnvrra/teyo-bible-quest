@@ -11,6 +11,22 @@
   overflow: clip;
   font-family: var(--font-nunito-sans), system-ui, sans-serif;
 }
+
+.hero {
+  background: #101e32 url('/assets/backgrounds/quest-night.svg') center / 1200px 800px;
+}
+.heroImage, .heroShade { display: none; }
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 3% 5% 0 auto;
+  width: 34%;
+  background: url('/assets/illustrations/jesus-guide.webp') center bottom / contain no-repeat;
+  pointer-events: none;
+}
+@media (max-width: 700px) {
+  .hero::after { width: 32%; opacity: .9; }
+}
 .page :is(a, button):focus-visible {
   outline: 3px solid #a87508;
   outline-offset: 4px;
@@ -55,6 +71,8 @@
 .arrow { transition: transform .18s ease; }
 a:hover .arrow { transform: translateX(3px); }
 .menuToggle, .mobileNav { display: none; }
+.mobileMenu { display: none; }
+@media (max-width: 1000px) { .mobileMenu { display: block; } }
 .placeholder, .actionPlaceholder { display: block; background: #d8c6a530; border-radius: 9px; min-height: 42px; width: 135px; }
 .actionPlaceholder { width: min(250px, 100%); background: #f4e2b12b; }
 .navRetry, .textButton { border: 0; background: none; color: var(--deep-gold); font-weight: 800; }
@@ -553,3 +571,13 @@ a:hover .arrow { transform: translateX(3px); }
 .page .modeCopy .featureLink{margin-bottom:.45rem;}
 @media(max-width:1000px){.page .modeFeatures{grid-template-columns:1fr 1fr;grid-template-rows:auto}.page .modeFeature:first-child{grid-column:1/-1;grid-row:auto;display:grid;grid-template-columns:1fr 1fr}.page .modeFeature:not(:first-child){display:flex;padding:0}.page .modeFeature:not(:first-child) .modeImage{height:auto;aspect-ratio:2}.page .modeCopy{padding:1rem}}
 @media(max-width:600px){.page .modeFeatures,.page .modeFeature:first-child{display:flex;flex-direction:column}.page .demoChoices button{padding:.6rem .4rem}.page .hero h1{font-size:clamp(1.95rem,9vw,2.75rem)}}
+
+/* Match the solid card surfaces used inside the quest. */
+.page .modeFeature {
+  background: #fffcf4;
+  border: 1px solid #d5bd7a;
+  box-shadow: 0 3px 0 #c4a258, 0 9px 20px rgb(75 48 10 / .09);
+}
+.page .modeCopy { padding: clamp(1rem, 2vw, 1.4rem); gap: .5rem; }
+.page .modeCopy .featureLink { margin-top: auto; }
+.page .modeFeature:focus-within { outline: 3px solid #1259a2; outline-offset: 3px; }

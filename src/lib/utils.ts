@@ -204,16 +204,10 @@ export function isValidUsername(username: string): boolean {
 }
 
 /**
- * Validate password strength (min 8 chars, 1 upper, 1 lower, 1 number)
+ * Validate the minimum password length.
  */
 export function validatePassword(password: string): { valid: boolean; errors: string[] } {
-  const errors: string[] = [];
-  
-  if (password.length < 8) errors.push('Password must be at least 8 characters');
-  if (!/[A-Z]/.test(password)) errors.push('Password must contain at least one uppercase letter');
-  if (!/[a-z]/.test(password)) errors.push('Password must contain at least one lowercase letter');
-  if (!/[0-9]/.test(password)) errors.push('Password must contain at least one number');
-  
+  const errors = password.length < 8 ? ['Password must be at least 8 characters'] : [];
   return { valid: errors.length === 0, errors };
 }
 

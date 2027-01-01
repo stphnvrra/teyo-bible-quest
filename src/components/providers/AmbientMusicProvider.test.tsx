@@ -65,4 +65,16 @@ describe('ambient music', () => {
     fireEvent.click(screen.getByText('Game'));
     expect(paused).toBe(false);
   });
+
+  it('applies playback and volume changes from another tab', () => {
+    const { container } = render(<AmbientMusicProvider><VolumeControl /></AmbientMusicProvider>);
+    fireEvent(window, new StorageEvent('storage', { key: 'bible-quest-ambient-music-enabled', newValue: 'false' }));
+    expect(paused).toBe(true);
+    fireEvent(window, new StorageEvent('storage', { key: 'bible-quest-ambient-music-volume', newValue: '0.3' }));
+    expect(container.querySelector('audio')?.volume).toBe(0.3);
+    fireEvent(window, new StorageEvent('storage', { key: 'bible-quest-ambient-music-enabled', newValue: 'true' }));
+    expect(paused).toBe(false);
+    fireEvent(window, new StorageEvent('storage', { key: 'bible-quest-ambient-music-volume', newValue: 'NaN' }));
+    expect(container.querySelector('audio')?.volume).toBe(0.4);
+  });
 });

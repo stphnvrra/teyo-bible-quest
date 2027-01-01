@@ -96,9 +96,8 @@ function loadAudioSettings(): void {
     const savedMuted = localStorage.getItem('bible-quest-audio-muted');
     const savedVolume = localStorage.getItem('bible-quest-volume');
 
-    if (savedMuted !== null) {
-      isMuted = savedMuted === 'true';
-    }
+    isMuted = savedMuted === 'true';
+    currentVolume = DEFAULT_VOLUME;
 
     if (savedVolume !== null) {
       const parsed = parseFloat(savedVolume);
@@ -109,6 +108,12 @@ function loadAudioSettings(): void {
   } catch (error) {
     console.warn('Failed to load audio settings:', error);
   }
+}
+
+// Storage events fire in other tabs, so reload the engine before reading its state.
+export function syncAudioPreferences(): void {
+  loadAudioSettings();
+  applyVolume();
 }
 
 /**

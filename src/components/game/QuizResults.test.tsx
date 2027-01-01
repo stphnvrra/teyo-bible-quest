@@ -19,7 +19,7 @@ describe('quiz results', () => {
     render(<QuizResults result={{ correctAnswers: 1, totalQuestions: 2, xpEarned: 10, passed: false }} level={1} mode="quiz" title="Bible Trivia" questions={questions} onReplay={replay} />);
     expect(screen.getByRole('heading', { name: 'Practice Complete' })).toBeInTheDocument();
     expect(screen.getByText('50%')).toBeInTheDocument();
-    expect(screen.getByText('80% required to unlock Level 2')).toBeInTheDocument();
+    expect(screen.getByText('80% required to pass Level 1')).toBeInTheDocument();
     expect(screen.queryByRole('heading', { name: 'Answer Review' })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Review Answers' }));
     fireEvent.click(screen.getByRole('button', { name: 'Incorrect (1)' }));

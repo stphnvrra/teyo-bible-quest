@@ -10,6 +10,7 @@ import { homeAction, modeAction } from '@/lib/game/quest-overview';
 import type { QuestMode } from '@/lib/game/levels';
 import { useLandingPlayer } from './player-context';
 import styles from './landing.module.css';
+import { MotionDisclosure } from '@/components/ui/MotionDisclosure';
 
 const anchors = [
   { href: '#modes', label: 'Game Modes' },
@@ -68,9 +69,10 @@ export function LandingNavigation() {
         {open ? <X size={23} /> : <Menu size={23} />}
       </button>
     </div>
-    <nav id="landing-menu" className={styles.mobileNav} aria-label="Mobile landing navigation" hidden={!open}>
+    <div className={styles.mobileMenu}><MotionDisclosure open={open} id="landing-menu">
+    <nav className={styles.mobileNav} aria-label="Mobile landing navigation">
       {links}<div className={styles.mobileActions}>{actions}</div>
-    </nav>
+    </nav></MotionDisclosure></div>
   </header>;
 }
 
@@ -78,7 +80,7 @@ export function LandingActions({ variant = 'hero' }: { variant?: 'hero' | 'closi
   const { status, player, retry } = useLandingPlayer();
   if (status === 'loading') return <>
     <div className={styles.actionPlaceholder} role="status" aria-label="Checking account" />
-    <a className={styles.staticAction} href="/dashboard">Open Bible Quest</a>
+    <Link className={styles.staticAction} href="/dashboard">Open Bible Quest</Link>
   </>;
   if (status === 'error') return <div className={styles.actionRow}><button className={styles.secondary} onClick={retry}>Retry account check</button>
     <a className={styles.secondary} href="#modes">Explore Game Modes</a></div>;
@@ -94,7 +96,7 @@ export function LandingActions({ variant = 'hero' }: { variant?: 'hero' | 'closi
       (item.mode === 'quiz' || item.mode === 'matching'));
     if (currentMode?.allCompleted && next) {
       const nextAction = modeAction(next, player.overview.attempts);
-      action = { label: nextAction.label, href: nextAction.href, detail: `${next.mode === 'matching' ? 'Match Pairs' : 'Bible Trivia'} · Level ${next.level}`, attempt: nextAction.attempt };
+      if (nextAction.href) action = { label: nextAction.label, href: nextAction.href, detail: `${next.mode === 'matching' ? 'Match Pairs' : 'Bible Trivia'} · Level ${next.level}`, attempt: nextAction.attempt };
     }
   }
   const href = player ? allComplete ? '/dashboard' : action?.href ?? '/dashboard' : authHref('/register', '/quiz');
@@ -131,15 +133,15 @@ export function ModeLink({ mode }: { mode: 'quiz' | 'matching' | 'daily_challeng
   const label = mode === 'daily_challenge' ? 'Open Daily Challenge' :
     (continuing ? 'Resume ' : 'Play ') + (mode === 'quiz' ? 'Trivia' : 'Match Pairs');
   const detail = mode !== 'daily_challenge' ? quest ? (quest.allCompleted ? 'All levels completed' : 'Level ' + quest.level) :
-    (!player && mode === 'quiz' ? '5 levels' : null) :
+    null :
     !player ? 'New each day' : player.dailyCompleted ? 'Completed today' :
     overview?.attempts.some(a => a.mode === mode) ? 'In progress' : player.dailyCompleted === false ? 'Available today' : null;
   return status === 'loading' ? <span className={styles.placeholder} aria-label="Checking account" /> :
     status === 'error' ? <button className={styles.featureLink} onClick={retry}>Retry account check</button> :
     <>{detail && <span className={styles.modeStatus}>{detail}</span>}
-    <Link className={styles.featureLink} href={href} prefetch={false}>
+    {href ? <Link className={styles.featureLink} href={href} prefetch={false}>
       {label}<ArrowRight size={18} className={styles.arrow} aria-hidden="true" />
-    </Link></>;
+    </Link> : <span className={styles.modeStatus}>No levels available</span>}</>;
 }
 
 export function LandingFooter() {

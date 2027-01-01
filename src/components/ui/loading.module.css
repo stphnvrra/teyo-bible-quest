@@ -1,0 +1,59 @@
+.spinner {
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #f0d987;
+  border-top-color: #a87508;
+  border-right-color: #d9a514;
+  border-radius: 50%;
+}
+.spinner[data-size=md] { width: 24px; height: 24px; }
+.spinner[data-size=lg] { width: 40px; height: 40px; border-width: 4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .spinner { animation: turn .85s linear infinite; }
+  @keyframes turn { to { transform: rotate(360deg); } }
+}
+:global([data-motion=off]) .spinner { animation: none; }
+.loadingRegion { display: grid; gap: 18px; }
+.loadingLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #77510c;
+  font-weight: 800;
+}
+.placeholders { display: grid; gap: 14px; }
+.devotional { margin: -10px 0 0 30px; color: #586477; font-size: .875rem; }
+.skeletonRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #e8d69d;
+  border-radius: 14px;
+  background: #fff9e9;
+}
+.skeletonLines { display: grid; gap: 8px; width: 100%; }
+.dashboardHero { min-height: clamp(180px, 22vw, 250px); border-radius: 16px; }
+.skeletonCard {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #e8d69d;
+  border-radius: 16px;
+  background: #fffcf4;
+}
+
+/* Route status remains centered in the viewport while the destination loads. */
+.loadingRegion { position: static; min-height: 100dvh; align-content: start; }
+.loadingLabel {
+  position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  z-index: 40; flex-direction: column; justify-content: center; text-align: center;
+  width: max-content; max-width: calc(100vw - 2rem); padding: 1rem 1.4rem;
+  background: #fff9e9; border: 1px solid #d6b65e; border-radius: 16px;
+  box-shadow: 0 4px 12px #72500b24; pointer-events: none;
+}
+.spinner { box-sizing: border-box; min-width: 20px; min-height: 20px; aspect-ratio: 1; align-self: center; }
+.spinner[data-size=md] { min-width: 24px; min-height: 24px; }
+.spinner[data-size=lg] { min-width: 40px; min-height: 40px; }

@@ -1,5 +1,6 @@
 'use client';
 
+import { CenteredLoading } from '@/components/ui/CenteredLoading';
 import { GoldMedal, SilverMedal, BronzeMedal } from '@/components/icons/game-icons';
 
 import { useState } from 'react';
@@ -13,6 +14,7 @@ import { TrophyEmblem as Trophy } from '@/components/icons/game-icons';
 import { AppShell } from '@/components/layout/app-shell';
 import { Button } from '@/components/ui/Button';
 import { formatNumber, getInitials } from '@/lib/utils';
+import { useStoredPreference } from '@/hooks/use-stored-preference';
 
 interface LeaderboardEntry {
   rank: number;
@@ -32,6 +34,7 @@ interface LeaderboardMeta {
 }
 
 const PAGE_SIZE = 20;
+const PERIODS = ['all_time', 'weekly', 'monthly'] as const;
 
 function PlayerAvatar({ entry }: { entry: LeaderboardEntry }) {
   const [failed, setFailed] = useState(false);
@@ -63,7 +66,7 @@ function LeaderboardRow({ entry }: { entry: LeaderboardEntry }) {
 
 export default function LeaderboardPage() {
   const { user } = useAuth();
-  const [period, setPeriod] = useState<'all_time' | 'weekly' | 'monthly'>('all_time');
+  const [period, setPeriod] = useStoredPreference('teyo-leaderboard-period', 'all_time', PERIODS);
   const [offset, setOffset] = useState(0);
   const [actionError, setError] = useState<string | null>(null);
   const leaderboard = useQuery<{ entries: LeaderboardEntry[]; meta: LeaderboardMeta | null }>({
@@ -94,7 +97,7 @@ export default function LeaderboardPage() {
 
   return (
     <AppShell>
-      <main className="page-container space-y-5">
+      <main className="page-container space-y-5" data-card-theme="leaderboard">
         <CollectionHero eyebrow="Global rankings" title="Leaderboard" description="Celebrate the players leading the Bible Quest community." icon={Trophy} image="/images/leaderboard-trophy.jpg" />
         {meta?.myEntry && <section className={styles.record} aria-label="Your ranking">
           <div className={styles.tile + ' ' + styles.gold}><Trophy size={22} /></div>
@@ -108,7 +111,7 @@ export default function LeaderboardPage() {
             </button>
           ))}
         </div>
-        {loading ? <div className="ui-skeleton h-40" role="status" aria-label="Loading rankings" /> :
+        {loading ? <CenteredLoading message="Loading rankings…" /> :
           error ? <section className={styles.empty} role="alert">
             <AlertCircle className="mx-auto mb-2 text-danger" size={28} />
             <h2 className="font-display text-xl font-bold">Rankings unavailable</h2>

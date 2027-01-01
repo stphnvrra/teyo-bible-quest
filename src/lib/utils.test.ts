@@ -264,34 +264,17 @@ describe('Utility Functions', () => {
   });
 
   describe('validatePassword', () => {
-    it('validates strong passwords', () => {
-      const result = validatePassword('Password123');
-      expect(result.valid).toBe(true);
-      expect(result.errors).toHaveLength(0);
+    it('accepts eight or more characters without character-class requirements', () => {
+      for (const password of ['password', 'PASSWORD', '12345678', '!!!!!!!!', 'Password123']) {
+        expect(validatePassword(password)).toEqual({ valid: true, errors: [] });
+      }
     });
 
-    it('rejects short passwords', () => {
-      const result = validatePassword('Pass1');
+    it('rejects passwords shorter than eight characters', () => {
+      const result = validatePassword('Pass123');
       expect(result.valid).toBe(false);
       expect(result.errors).toContain('Password must be at least 8 characters');
-    });
-
-    it('rejects passwords without uppercase', () => {
-      const result = validatePassword('password123');
-      expect(result.valid).toBe(false);
-      expect(result.errors).toContain('Password must contain at least one uppercase letter');
-    });
-
-    it('rejects passwords without lowercase', () => {
-      const result = validatePassword('PASSWORD123');
-      expect(result.valid).toBe(false);
-      expect(result.errors).toContain('Password must contain at least one lowercase letter');
-    });
-
-    it('rejects passwords without numbers', () => {
-      const result = validatePassword('Password');
-      expect(result.valid).toBe(false);
-      expect(result.errors).toContain('Password must contain at least one number');
+      expect(validatePassword('').valid).toBe(false);
     });
   });
 

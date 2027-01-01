@@ -8,13 +8,25 @@ describe('private attempt serialization', () => {
       payload: [{ id: 'q1', type: 'multiple_choice', question_text: 'Question',
         options: [{ id: 'a', text: 'A', correct: true }], correct_option_id: 'a', explanation: 'Private' },
       { id: 'q2', type: 'true_false', question_text: 'Next', correct_option_id: 'b', options: [] }],
-      progress: { q1: { isCorrect: true, correctAnswerId: 'a', explanation: 'Recorded', xpEarned: 10 } },
+      progress: { q1: { isCorrect: true, correctAnswerId: 'a', explanation: 'Recorded', xpEarned: 10,
+        scriptureReference: 'Genesis 1', internalAnswerKey: 'secret' } },
       selections: { q1: 'a' }, boardOrder: null,
     });
     expect(result).toMatchObject({ totalXp: 120, savedAnswers: { q1: { selected: 'a', feedback: { xpEarned: 0, totalXp: 120 } } } });
     expect(JSON.stringify(result)).not.toContain('correct_option_id');
     expect(JSON.stringify(result)).not.toContain('Private');
     expect(JSON.stringify(result)).not.toContain('"correct":true');
+    expect(JSON.stringify(result)).not.toContain('secret');
+    expect(JSON.stringify(result)).not.toContain('internalAnswerKey');
+  });
+  it('does not manufacture an answer when the selection was not recorded', () => {
+    const result = serializeAttempt({
+      kind: 'quiz', sessionId: 's', mode: 'quiz', level: 1, totalXp: 20,
+      payload: [{ id: 'q1', type: 'true_false', question_text: 'Question' }],
+      progress: { q1: { isCorrect: true, correctAnswerId: 'a' } },
+      selections: {}, boardOrder: null,
+    });
+    expect(result).toMatchObject({ savedAnswers: {} });
   });
   it('keeps the saved matching order and only reveals confirmed matches', () => {
     const result = serializeAttempt({ kind: 'matching', sessionId: 's', mode: 'matching', level: 1, totalXp: 10,

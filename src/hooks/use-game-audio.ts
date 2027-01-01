@@ -9,10 +9,9 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import {
   initializeAudio as initAudioEngine,
   getAudioState,
+  syncAudioPreferences,
   toggleAudio as toggleAudioEngine,
   setVolume as setVolumeEngine,
-  getVolume,
-  isAudioMuted,
   playCorrectSound,
   playIncorrectSound,
   playClickSound,
@@ -56,39 +55,39 @@ interface UseGameAudioReturn {
  * Provides a clean interface for playing sound effects throughout the app
  */
 export function useGameAudio(): UseGameAudioReturn {
-  const [state, setState] = useState(() => {
-    if (typeof window === 'undefined') {
-      return {
-        enabled: true,
-        volume: 0.65,
-        muted: false,
-        supported: false,
-        initialized: false,
-      };
-    }
-    return getAudioState();
+  const [state, setState] = useState({
+    enabled: true,
+    volume: 0.65,
+    muted: false,
+    supported: false,
+    initialized: false,
   });
-
-  const initializedRef = useRef(false);
   const mountedRef = useRef(false);
 
   // Initialize audio on mount
   useEffect(() => {
     mountedRef.current = true;
+    syncAudioPreferences();
+    queueMicrotask(() => {
+      if (mountedRef.current) setState(getAudioState());
+    });
     
     const initAudio = async () => {
-      const initialized = await initAudioEngine();
+      await initAudioEngine();
       if (mountedRef.current) {
         setState(getAudioState());
       }
     };
     
-    initAudio();
+    void initAudio();
+    return () => { mountedRef.current = false; };
   }, []);
 
   // Sync state with audio engine (for external changes like localStorage sync)
   useEffect(() => {
-    const handleStorageChange = () => {
+    const handleStorageChange = (event: StorageEvent) => {
+      if (event.key !== null && event.key !== 'bible-quest-audio-muted' && event.key !== 'bible-quest-volume') return;
+      syncAudioPreferences();
       setState(getAudioState());
     };
     

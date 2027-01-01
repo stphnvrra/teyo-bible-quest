@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { X } from 'lucide-react';
 import styles from './jesus-guide.module.css';
+import { MotionDisclosure } from './MotionDisclosure';
 
 const subscribeToMount = () => () => {};
 const getClientSnapshot = () => true;
@@ -58,7 +59,7 @@ export function JesusGuide() {
       if (!rect.width) return;
       let top = rect.top;
       const controls = Array.from(document.querySelectorAll<HTMLElement>('a[href], button, input, select, textarea, [role="button"]'))
-        .filter(el => !guide.contains(el))
+        .filter(el => !guide.contains(el) && getComputedStyle(el).visibility !== 'hidden')
         .map(el => el.getBoundingClientRect())
         .filter(box => box.width > 0 && box.height > 0 && box.bottom > 0 && box.top < window.innerHeight &&
           box.right > rect.left - 8 && box.left < rect.right + 8);
@@ -112,15 +113,15 @@ export function JesusGuide() {
   return createPortal(
     <aside ref={guideRef} className={styles.guide} aria-label="Jesus guide"
       onKeyDown={event => { if (event.key === 'Escape' && open) closeGuide(); }}>
-      {open && (
-        <div className={styles.message} id="jesus-guide-message">
+      <MotionDisclosure open={open} id="jesus-guide-message" className={styles.disclosure}>
+        <div className={styles.message}>
           <button ref={closeRef} className={styles.close} onClick={closeGuide} aria-label="Close guide"><X size={17} /></button>
           <Image src="/assets/illustrations/jesus-guide.webp" width={480} height={720} alt="" className={styles.figure} />
           <div><strong>Jesus guide</strong><p>{message}</p></div>
         </div>
-      )}
+      </MotionDisclosure>
       <button ref={toggleRef} className={styles.toggle} title="Jesus guide" aria-label={open ? 'Hide Jesus guide' : 'Open Jesus guide'}
-        aria-expanded={open} aria-controls={open ? 'jesus-guide-message' : undefined} onClick={() => open ? closeGuide() : setOpen(true)}>
+        aria-expanded={open} aria-controls="jesus-guide-message" onClick={() => open ? closeGuide() : setOpen(true)}>
         <Image src="/assets/illustrations/jesus-portrait.webp" width={160} height={160} alt="" className={styles.portrait} />
       </button>
     </aside>,

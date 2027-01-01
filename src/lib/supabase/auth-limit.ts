@@ -1,7 +1,7 @@
 import { createHmac } from 'node:crypto';
 import { createAdminSupabaseClient } from './server';
 
-export async function allowAuthAttempt(request: Request, action: 'login' | 'register') {
+export async function allowAuthAttempt(request: Request, action: 'login' | 'register' | 'username') {
   const secret = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!secret) throw new Error('Missing server configuration');
   const address = request.headers.get('x-real-ip') || request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';

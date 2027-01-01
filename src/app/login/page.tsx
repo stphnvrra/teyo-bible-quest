@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useState, Suspense } from 'react';
-import { useSearchParams } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
+import { useAuth } from '@/components/providers/AuthProvider';
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from '../entry.module.css';
@@ -11,6 +12,8 @@ import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 
 function LoginForm() {
+  const router = useRouter();
+  const { refreshUser } = useAuth();
   const searchParams = useSearchParams();
   const requestedRedirect = searchParams.get('redirect') || '';
   const redirectTo = safeReturnPath(requestedRedirect);
@@ -40,7 +43,9 @@ function LoginForm() {
         throw new Error(json.error?.message || 'Invalid username or password.');
       }
 
-      window.location.assign(redirectTo);
+      if (!await refreshUser()) throw new Error('Your session could not be restored. Please try logging in again.');
+      router.replace(redirectTo);
+      router.refresh();
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to log in.');
       setLoading(false);
@@ -51,9 +56,11 @@ function LoginForm() {
     <main className={styles.auth}>
       <div className={styles.authGrid}>
         <aside className={styles.authArt} aria-label="Bible adventure">
-          <p className={styles.kicker}>TEYO Bible Quest</p>
-          <h2 className="font-display text-2xl sm:text-3xl font-extrabold">Welcome Back</h2>
-
+          <div className={styles.authArtCopy}>
+            <p className={styles.authArtKicker}>Bible Quest</p>
+            <h2>Welcome back</h2>
+            <p>Continue your journey through Scripture.</p>
+          </div>
         </aside>
       <div className={styles.authForm}>
         {/* Brand Header */}

@@ -2,6 +2,7 @@
 
 import { Sparkles } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { GameSpinner } from './GameSpinner';
 
 interface FaithLoaderProps {
   message?: string;
@@ -35,6 +36,5 @@ export function FaithLoader({
 }
 
 export function InlineLoader({ size = 'md', className }: { size?: 'sm' | 'md' | 'lg'; className?: string }) {
-  const sizes = { sm: 'h-4 w-4', md: 'h-6 w-6', lg: 'h-8 w-8' };
-  return <div aria-hidden="true" className={cn('animate-spin rounded-full border-2 border-border border-t-primary motion-reduce:animate-none', sizes[size], className)} />;
+  return <span aria-hidden="true" className={className}><GameSpinner size={size} /></span>;
 }

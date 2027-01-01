@@ -94,6 +94,16 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
   .grid, .steps { grid-template-columns: 1fr; }
   .hero::before { background: linear-gradient(90deg, rgb(13 27 53 / 94%), rgb(20 35 65 / 62%)); }
 }
+.signup {
+  background: #f8dfa1 url('/assets/backgrounds/quest-gold.svg') center top / 1200px 800px repeat;
+}
+.signup .authArt {
+  background: #f6c84b url('/assets/backgrounds/quest-gold.svg') center / 900px 600px;
+}
+.signup .authArt::after { display: none; }
+.signup .authArtCopy h2 { color: #17264a; }
+.signup .authArtCopy .authArtKicker { color: #654008; }
+.signup .authArtCopy p:last-child { color: #49340d; }
 @media (max-width: 440px) {
   .wrap { width: min(100% - 1.25rem, 1180px); }
   .landingHero { min-height: 380px; }
@@ -189,6 +199,8 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 .levelTag { font-size: .8rem; font-weight: 800; color: #805507; background: #fff0b9; padding: .2rem .6rem; border-radius: 1rem; }
 .modeMeta { color: #52627a; font-size: .85rem; text-transform: capitalize; }
 .cardAttempt { width: 100%; font-size: .86rem; font-weight: 700; color: #52627a; }
+.modeProgress { height: .5rem; overflow: hidden; border-radius: 999px; background: #e7dec6; margin-top: .4rem; }
+.modeProgress > span { display: block; height: 100%; border-radius: inherit; background: #d9a514; }
 .auth .authGrid,.page .panel,.panel,.hero,.card,.stat {border:var(--game-stroke);border-radius:16px;box-shadow:var(--game-panel);}
 .auth .authForm,.panel,.card {background:#fffcf4;}
 .auth .authForm input:not([type=file]) {border:var(--game-stroke);border-radius:10px;background:white;font-size:1rem;color:var(--game-ink);}
@@ -201,3 +213,244 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 .modeCard .cardLink {background:var(--game-sun);border:var(--game-stroke);box-shadow:0 3px var(--game-ink);color:var(--game-ink);padding:.45rem .7rem;border-radius:9px;min-height:44px;}
 .modeCard:hover {background:#fff4cb;}
 @media(max-width:640px){.auth .authArt{min-height:84px;padding:.75rem}.auth .authArt h2{font-size:1.2rem}.hero .actions{display:grid;grid-template-columns:1fr;gap:.8rem}.auth .authForm{padding:1rem}}
+
+.auth {
+  background: #101e32 url('/assets/backgrounds/quest-night.svg') center top / 1200px 800px repeat;
+}
+.authArt {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 40%, #d49a32 0%, #9b641c 26%, #efbd55 26.5%, transparent 27%),
+    #101e32 url('/assets/backgrounds/quest-night.svg') center / 900px 600px;
+}
+.authArt::before {
+  content: '';
+  position: absolute;
+  inset: 3% 7% 23%;
+  z-index: -1;
+  background: url('/assets/illustrations/jesus-guide.webp') center bottom / contain no-repeat;
+}
+.authArt::after {
+  content: '';
+  position: absolute;
+  inset: 55% 0 0;
+  z-index: -1;
+  background: linear-gradient(transparent, #101e32);
+}
+.dashboardHero {
+  background: #dca52b url('/assets/illustrations/golden-trail.webp') center / cover;
+}
+.dashboardHero::before {
+  background: linear-gradient(90deg, rgb(65 39 5 / .88), rgb(89 51 4 / .68) 48%, rgb(96 57 5 / .12));
+}
+@media (max-width: 640px) {
+  .authArt::before { display: none; }
+  .authArt { background: #101e32 url('/assets/backgrounds/quest-night.svg') center / 900px 600px; }
+}
+
+.authArtCopy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: .45rem;
+  max-width: 23rem;
+}
+.authArtCopy .authArtKicker {
+  color: #ffd447;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.authArtCopy h2 {
+  font: 700 clamp(2rem, 4vw, 3rem)/1.08 var(--font-display, sans-serif);
+  color: #fff9e9;
+}
+.authArtCopy p:last-child {
+  color: #f2e3c2;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+@media (max-width: 700px) {
+  .auth .authArt:has(.authArtCopy) {
+    min-height: 175px;
+    justify-content: center;
+    padding: 1.25rem;
+    background: radial-gradient(circle at 83% 50%, #c18a30 0 55px, #efbd55 56px 58px, transparent 59px),
+      #101e32 url('/assets/backgrounds/quest-night.svg') center / 900px 600px;
+  }
+  .authArt:has(.authArtCopy)::before {
+    display: block;
+    inset: 6% 3% 4% auto;
+    width: 35%;
+    background-position: center bottom;
+  }
+  .authArt:has(.authArtCopy)::after { display: none; }
+  .authArtCopy { max-width: 62%; gap: .35rem; }
+  .auth .authArtCopy h2 { font-size: clamp(1.55rem, 5vw, 2rem); }
+  .auth .authArtCopy p { display: block; }
+  .authArtCopy p:last-child { font-size: .875rem; line-height: 1.35; }
+}
+
+.auth .authArt:has(.authArtCopy) {
+  background: radial-gradient(circle at 50% 34%, #fff0a9 0%, #e4a52b 26%, #b87913 26.5%, transparent 27%),
+    #f6c84b url('/assets/backgrounds/quest-gold.svg') center / 900px 600px;
+}
+.authArt:has(.authArtCopy)::after { display: none; }
+.authArtCopy h2 { color: #17264a; }
+.authArtCopy .authArtKicker { color: #654008; }
+.authArtCopy p:last-child { color: #49340d; }
+.auth.signup {
+  background: #fbebc6 url('/assets/backgrounds/quest-parchment.svg') center top / 1200px 800px repeat;
+}
+
+.auth.signup { display: grid; padding: 24px 16px max(5rem, env(safe-area-inset-bottom)); }
+.signup .authGrid {
+  display: block;
+  width: min(100%, 540px);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.signup .authArt {
+  min-height: 155px;
+  justify-content: center;
+  padding: 20px;
+  background: radial-gradient(circle at 83% 50%, #fff0a9 0 55px, #b87913 56px 58px, transparent 59px),
+    #f6c84b url('/assets/backgrounds/quest-gold.svg') center / 900px 600px;
+}
+.signup .authArt::before {
+  display: block;
+  inset: 4% 3% 4% auto;
+  width: 32%;
+}
+.signup .authArtCopy { max-width: 63%; }
+.signup .authArtCopy h2 { font-size: clamp(1.5rem, 4vw, 2rem); }
+.signup .authArtCopy p:last-child { font-size: .875rem; line-height: 1.4; }
+.signup .authForm { padding: clamp(18px, 4vw, 30px); }
+.signupHeader { margin-bottom: 18px; }
+.signupStep { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.signupStep > span { display: flex; align-items: center; gap: 8px; font-size: .85rem; font-weight: 800; color: #805507; }
+.signupStepIcon { display: grid; place-items: center; width: 34px; height: 34px; background: #ffebae; border-radius: 10px; color: #654008; }
+.signupProgress { display: flex; gap: 5px; }
+.signupProgress span { width: 25px; height: 6px; border-radius: 6px; background: #e6dcc4; }
+.signupProgress span[data-active=true] { background: #c58b12; }
+.signupHeader h1 { font: 700 clamp(1.65rem, 4vw, 2.15rem)/1.15 var(--font-display, sans-serif); color: #17264a; }
+.signupHeader > p { margin-top: 5px; color: #526071; font-size: .95rem; line-height: 1.45; }
+.signupForm { display: grid; gap: 14px; }
+.signupFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-top: 10px;
+  border-top: 1px solid #e4d7b8;
+  font-size: .875rem;
+  color: #526071;
+}
+.signupFooter a { color: #805507; font-weight: 800; padding: 6px 8px; }
+.signup .authForm .authSubmit { min-height: 46px; }
+@media (max-width: 400px) {
+  .signup .authArt { padding: 12px; }
+  .signup .authForm { padding: 16px; }
+}
+@media (max-width: 700px) {
+  .auth .authArt:has(.authArtCopy) {
+    background: radial-gradient(circle at 83% 50%, #fff0a9 0 55px, #b87913 56px 58px, transparent 59px),
+      #f6c84b url('/assets/backgrounds/quest-gold.svg') center / 900px 600px;
+  }
+}
+
+/* Dashboard cards adapt to the space left by the navigation and sidebar. */
+.dashboardLayout { container: dashboard / inline-size; }
+.dashboardLayout .dashGrid { grid-template-columns: minmax(0, 1fr) minmax(15rem, .34fr); gap: 1.25rem; }
+.dashboardLayout .modeGrid { gap: 1rem; }
+.dashboardLayout :is(.card, .panel, .stat) {
+  background: #fffcf4;
+  border-color: #d5bd7a;
+  box-shadow: 0 3px 0 #c4a258, 0 9px 20px rgb(75 48 10 / .09);
+}
+.dashboardLayout .modeCard {
+  --mode-accent: #92600b;
+  --mode-tint: #ffedb1;
+  display: flex;
+  align-items: stretch;
+  gap: .65rem;
+  padding: clamp(1rem, 2vw, 1.4rem);
+  border: 1px solid #d5bd7a;
+  border-top: 4px solid var(--mode-accent);
+  border-radius: 16px;
+  min-width: 0;
+}
+.dashboardLayout .modeCard[data-mode="quiz"] { --mode-accent: #8b5b08; --mode-tint: #ffedb1; }
+.dashboardLayout .modeCard[data-mode="matching"] { --mode-accent: #6551a0; --mode-tint: #eee6ff; }
+.dashboardLayout .modeCard[data-mode="daily"] { --mode-accent: #a45418; --mode-tint: #ffe7ce; }
+.dashboardLayout .modeCard[data-mode="practice"] { --mode-accent: #26705c; --mode-tint: #dcefe4; }
+.modeHeader { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.dashboardLayout .modeCard .icon {
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 1px solid color-mix(in srgb, var(--mode-accent) 32%, transparent);
+  background: var(--mode-tint);
+  color: var(--mode-accent);
+  border-radius: 13px;
+}
+.dashboardLayout .levelTag {
+  border: 1px solid #ddc47e;
+  background: #fff1c5;
+  padding: .25rem .65rem;
+  white-space: nowrap;
+}
+.dashboardLayout .modeCard .cardTitle { font-size: clamp(1.15rem, 2vw, 1.4rem); }
+.dashboardLayout .modeCard .muted { line-height: 1.45; }
+.dashboardLayout .cardAttempt { margin-top: auto; padding-top: .35rem; }
+.modeAction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  min-height: 44px;
+  margin-top: auto;
+  padding: .55rem .8rem;
+  border: 1px solid #c7a347;
+  border-radius: 10px;
+  background: #ffe28a;
+  color: #30250d;
+  font-size: .9rem;
+  font-weight: 800;
+}
+.dashboardLayout .modeCard:hover .modeAction { background: #ffd447; }
+.dashboardLayout .modeCard:focus-visible { outline: 3px solid #1259a2; outline-offset: 4px; }
+.dashboardLayout .panel { padding: clamp(1rem, 2vw, 1.4rem); }
+.dashboardLayout .stat { background: #fff4d3; border-color: #e0c98c; box-shadow: none; }
+.dashboardLayout .stat strong { font-variant-numeric: tabular-nums; }
+.dashboardLayout .kicker { color: #76520d; }
+.dashboardLayout .activity { border-color: #e6d8b5; }
+@container dashboard (max-width: 58rem) {
+  .dashboardLayout .dashGrid { grid-template-columns: minmax(0, 1fr); }
+  .dashboardAside { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .dashboardAside > :first-child { grid-column: 1 / -1; }
+}
+@container dashboard (max-width: 32rem) {
+  .dashboardLayout .modeGrid { grid-template-columns: minmax(0, 1fr); }
+}
+@container dashboard (max-width: 42rem) {
+  .dashboardAside { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dashboardLayout a.card { transition: none; }
+}
+
+.dashboardLayout :is(.card, .panel) {
+  background: var(--card-background);
+}
+.dashboardLayout .modeCard:hover { background-color: #fffcf4; }
+.dashboardLayout .panel .cardLink {
+  background: #fffcf4;
+  border-radius: 6px;
+  padding: .2rem .35rem;
+}
+@media (forced-colors: active) {
+  .dashboardLayout :is(.card, .panel) { background-image: none; }
+}
