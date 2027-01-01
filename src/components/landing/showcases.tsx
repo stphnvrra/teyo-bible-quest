@@ -47,7 +47,6 @@ export function GameplayPreview() {
       <p className={styles.eyebrow}>Interactive Demo</p>
       <h2>Try a Bible Challenge</h2>
 
-      <span className={styles.previewNote}><BookOpen size={19} aria-hidden="true" /> Bible Trivia · No account needed</span>
     </div>
     <div className={styles.demo}>
       <div className={styles.demoHeader}><span><BookOpen size={18} aria-hidden="true" /> Level 1 · Question 1/1</span>
