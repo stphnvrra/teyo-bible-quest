@@ -74,7 +74,7 @@ export function GameplayPreview() {
         </div>}
       </div>
       {answer !== null && <div className={styles.demoActions}>
-        {status === 'ready' && <Link className={styles.primary} href={playHref} prefetch={false}>Start Full Game <ArrowRight size={17} /></Link>}
+        {status === 'ready' && (playHref ? <Link className={styles.primary} href={playHref} prefetch={false}>Start Full Game <ArrowRight size={17} /></Link> : <span>Levels are not available yet.</span>)}
         <button className={styles.textButton} onClick={() => setAnswer(null)}><RotateCcw size={16} /> Try again</button>
       </div>}
       {status === 'error' && <p>Account status is unavailable. You can still try the demo.</p>}

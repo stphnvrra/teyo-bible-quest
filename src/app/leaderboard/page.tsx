@@ -1,5 +1,6 @@
 'use client';
 
+import { CenteredLoading } from '@/components/ui/CenteredLoading';
 import { GoldMedal, SilverMedal, BronzeMedal } from '@/components/icons/game-icons';
 
 import { useState } from 'react';
@@ -96,7 +97,7 @@ export default function LeaderboardPage() {
 
   return (
     <AppShell>
-      <main className="page-container space-y-5">
+      <main className="page-container space-y-5" data-card-theme="leaderboard">
         <CollectionHero eyebrow="Global rankings" title="Leaderboard" description="Celebrate the players leading the Bible Quest community." icon={Trophy} image="/images/leaderboard-trophy.jpg" />
         {meta?.myEntry && <section className={styles.record} aria-label="Your ranking">
           <div className={styles.tile + ' ' + styles.gold}><Trophy size={22} /></div>
@@ -110,7 +111,7 @@ export default function LeaderboardPage() {
             </button>
           ))}
         </div>
-        {loading ? <div className="ui-skeleton h-40" role="status" aria-label="Loading rankings" /> :
+        {loading ? <CenteredLoading message="Loading rankings…" /> :
           error ? <section className={styles.empty} role="alert">
             <AlertCircle className="mx-auto mb-2 text-danger" size={28} />
             <h2 className="font-display text-xl font-bold">Rankings unavailable</h2>

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, ChevronDown, RotateCcw } from 'lucide-react';
 import { CompactResults } from './CompactResults';
+import { MotionDisclosure } from '@/components/ui/MotionDisclosure';
 import styles from './quiz-results.module.css';
 
 type Result = { correctAnswers: number; totalQuestions: number; xpEarned: number; passed?: boolean; nextLevel?: number | null; achievementXp?: number };
@@ -19,14 +20,14 @@ export function displayQuestion(question: string) {
   }).replace(/\s+([:,.?!])/g, '$1').replace(/ {2,}/g, ' ').trim();
 }
 
-export function QuizResults({ result, level, mode, questions, onReplay }: {
+export function QuizResults({ result, level, mode, title: gameName, questions, onReplay }: {
   result: Result; level: number; mode: string; title: string; questions: ReviewQuestion[]; onReplay: () => void;
 }) {
   const [filter, setFilter] = useState<Filter>('all');
   const [reviewOpen, setReviewOpen] = useState(false);
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
   const reviewTitle = useRef<HTMLHeadingElement>(null);
-  useEffect(() => { if (reviewOpen) reviewTitle.current?.focus(); }, [reviewOpen]);
+  useEffect(() => { if (reviewOpen) reviewTitle.current?.focus({ preventScroll: true }); }, [reviewOpen]);
   const total = result.totalQuestions;
   const accuracy = total ? Math.round(100 * result.correctAnswers / total) : 0;
   const correctCount = questions.filter(q => q.correct === true).length;
@@ -35,7 +36,7 @@ export function QuizResults({ result, level, mode, questions, onReplay }: {
   const passed = result.passed === true;
   const next = result.nextLevel;
   const daily = mode === 'daily_challenge';
-  const title = passed ? (level >= 5 && !next ? 'Final Level Complete' : `Level ${level} Complete`) : result.passed === false ? 'Practice Complete' : 'Quiz complete!';
+  const title = daily ? 'Challenge Complete' : passed ? (!next ? 'All Levels Complete' : `Level ${level} Complete`) : result.passed === false ? 'Practice Complete' : 'Quiz complete!';
   const primary = daily ? <Link className={styles.primary} href="/daily">View daily challenge <ArrowRight size={18} /></Link>
     : next ? <Link className={styles.primary} href={`/quiz?mode=${encodeURIComponent(mode)}&level=${next}`} prefetch={false}>Continue to Level {next} <ArrowRight size={18} /></Link>
     : passed ? <Link className={styles.primary} href="/dashboard">Home</Link>
@@ -43,10 +44,10 @@ export function QuizResults({ result, level, mode, questions, onReplay }: {
   function toggle(id: string) {
     setExpanded(prev => { const copy = new Set(prev); if (copy.has(id)) copy.delete(id); else copy.add(id); return copy; });
   }
-  return <CompactResults title={title} correct={result.correctAnswers} total={total} accuracy={accuracy}
+  return <CompactResults title={title} gameName={gameName} correct={result.correctAnswers} total={total} accuracy={accuracy}
     xp={result.xpEarned + (result.achievementXp || 0)} level={level} passed={result.passed} next={next}
-    daily={daily} homePrimary={passed && !next && !daily} primary={primary} onReview={() => setReviewOpen(v => !v)} reviewOpen={reviewOpen}>
-    {reviewOpen && <section id="answer-review" className={styles.review} aria-labelledby="review-title">
+    daily={daily} homePrimary={passed && !next && !daily} primary={primary} onReplay={onReplay} onReview={() => setReviewOpen(v => !v)} reviewOpen={reviewOpen}>
+    <MotionDisclosure open={reviewOpen} id="answer-review"><section className={styles.review} aria-labelledby="review-title">
       <h2 id="review-title" ref={reviewTitle} tabIndex={-1}>Answer Review</h2>
       <div className={styles.filters} aria-label="Filter answers">
         {([['all', 'All', questions.length], ['incorrect', 'Incorrect', incorrectCount], ['correct', 'Correct', correctCount]] as const).map(([id, label, count]) =>
@@ -75,6 +76,6 @@ export function QuizResults({ result, level, mode, questions, onReplay }: {
         })}
         {!visible.length && <p>No answers match this filter.</p>}
       </div>
-    </section>}
+    </section></MotionDisclosure>
   </CompactResults>;
 }

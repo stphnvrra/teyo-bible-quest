@@ -2,8 +2,8 @@
 
 import { useEffect } from 'react';
 import { useQuestOverview } from '@/hooks/use-quest-overview';
-import { homeAction, modeAction, attemptLabel } from '@/lib/game/quest-overview';
-import { levelDifficulty, matchingDifficulty, type QuestMode } from '@/lib/game/levels';
+import { homeAction, modeAction, attemptLabel, levelItemCount } from '@/lib/game/quest-overview';
+import { type QuestMode } from '@/lib/game/levels';
 import { usePlayerData } from '@/hooks/use-player-data';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
@@ -94,7 +94,7 @@ export default function DashboardPage() {
   }, [authLoading, user, router]);
 
   if (authLoading || loading) {
-    return <RouteSkeleton shape="dashboard" message="Preparing your quest…" devotional="learning" shell />;
+    return <AppShell><RouteSkeleton shape="dashboard" message="Preparing your quest…" devotional="learning" /></AppShell>;
   }
 
   if (!userData) {
@@ -110,7 +110,7 @@ export default function DashboardPage() {
 
   const quickStats: { label: string; value: string; icon: LucideIcon; accent: string }[] = [
 
-    { label: 'Streak', value: `${stats?.currentStreak || 0} days`, icon: StreakEmblem, accent: 'text-accent bg-accent/15 border-accent/40' },
+    { label: 'Streak', value: `${stats?.currentStreak || 0} ${stats?.currentStreak === 1 ? 'day' : 'days'}`, icon: StreakEmblem, accent: 'text-accent bg-accent/15 border-accent/40' },
     { label: 'Accuracy', value: `${stats?.accuracy || 0}%`, icon: AccuracyEmblem, accent: 'text-success bg-success/15 border-success/40' },
   ];
 
@@ -147,7 +147,7 @@ export default function DashboardPage() {
 
   return (
     <AppShell>
-      <main className="page-container space-y-6" data-dashboard>
+      <main className={`page-container space-y-6 ${styles.dashboardLayout}`} data-dashboard>
         <GameHeader
           displayName={profile.displayName || profile.username}
           avatarUrl={profile.avatarUrl}
@@ -184,23 +184,31 @@ export default function DashboardPage() {
                   const attempt = quests.data?.attempts.find(a => a.mode === mode.mode && a.level === status?.level);
                   const action = status ? modeAction(status, quests.data?.attempts ?? []) : null;
                   const href = mode.href ?? action?.href;
+                  const hasLevelProgress = !!status && status.maxLevel !== 0 && (mode.id === 'quiz' || mode.id === 'matching');
+                  const total = attempt?.total || (status ? levelItemCount(status) : 0);
+                  const answered = Math.min(attempt?.answered ?? 0, total);
                   const content = <>
-                    <span className={styles.icon}><mode.icon size={36} aria-hidden="true" /></span>
+                    <div className={styles.modeHeader}>
+                      <span className={styles.icon}><mode.icon size={36} aria-hidden="true" /></span>
+                      {status && status.maxLevel !== 0 && mode.id !== 'daily' && <span className={styles.levelTag}>Level {status.level}</span>}
+                    </div>
                     <h3 className={styles.cardTitle}>{mode.label}</h3>
-                    {status && mode.id !== 'daily' && <span className={styles.levelTag}>Level {status.level}</span>}
                     <p className={styles.muted}>{mode.description}</p>
-                    {status && (mode.id === 'quiz' || mode.id === 'matching') && <p className={styles.modeMeta}>Difficulty · {mode.id === 'matching' ? matchingDifficulty(status.level) : levelDifficulty(status.level)}</p>}
-                    {attempt && <div className={styles.cardAttempt}>
-                      <p>{attemptLabel(attempt)}</p>
+                    {hasLevelProgress && <div className={styles.cardAttempt}>
+                      <p>{attempt ? attemptLabel(attempt) : mode.id === 'matching' ? `${total} pairs` : `${total} questions`}</p>
+                      {attempt && total > 0 && <div className={styles.modeProgress} role="progressbar"
+                        aria-label={`${mode.label} progress`} aria-valuemin={0} aria-valuemax={total} aria-valuenow={answered}>
+                        <span style={{ width: `${100 * answered / total}%` }} />
+                      </div>}
                     </div>}
-                    <span className={styles.cardLink}>{mode.id === 'daily' ? (attempt ? 'Resume daily challenge' : 'View challenge') : action?.label ?? 'Loading…'} <ArrowRight size={16} aria-hidden="true" /></span>
+                    <span className={styles.modeAction}>{mode.id === 'daily' ? (attempt ? 'Resume daily challenge' : 'View challenge') : action?.label ?? 'Loading…'} <ArrowRight size={18} aria-hidden="true" /></span>
                   </>;
-                  return href ? <Link key={mode.id} href={href} prefetch={false} className={`${styles.card} ${styles.modeCard}`} data-mode={mode.id}>{content}</Link>
-                    : <div key={mode.id} className={`${styles.card} ${styles.modeCard}`}>{content}</div>;
+                  return href ? <Link key={mode.id} href={href} prefetch={false} className={`${styles.card} ${styles.modeCard}`} data-mode={mode.id} data-card-theme={mode.id}>{content}</Link>
+                    : <div key={mode.id} className={`${styles.card} ${styles.modeCard}`} data-mode={mode.id} data-card-theme={mode.id}>{content}</div>;
                 })}
               </div>
             </section>
-            <section className={styles.panel}>
+            <section className={styles.panel} data-card-theme="history">
               <div className="flex items-center justify-between gap-3">
                 <h2 className={styles.cardTitle}>Recent activity</h2>
                 <Link href="/history" className={styles.cardLink}>View all <ArrowRight size={16} aria-hidden="true" /></Link>
@@ -218,7 +226,7 @@ export default function DashboardPage() {
               </div>) : <p className={`${styles.muted} mt-3`}>Your completed games will appear here.</p>}
             </section>
           </div>
-          <aside className={styles.stack}>
+          <aside className={`${styles.stack} ${styles.dashboardAside}`}>
             <section className={styles.panel}>
               <p className={styles.kicker}><LevelEmblem size={16} aria-hidden="true" /> Player progress</p>
               <p className={`${styles.muted} mb-3`}>{xpProgress.current.toLocaleString()} / {xpProgress.next.toLocaleString()} XP to next level</p>
@@ -230,13 +238,13 @@ export default function DashboardPage() {
                 </div>)}
               </div>
             </section>
-            <Link href="/leaderboard" className={styles.card}>
+            <Link href="/leaderboard" className={styles.card} data-card-theme="leaderboard">
               <span className={styles.icon}><TrophyEmblem size={36} aria-hidden="true" /></span>
               <h2 className={styles.cardTitle}>Leaderboard</h2>
               <p className={styles.muted}>See the rankings and manage your visibility.</p>
               <span className={styles.cardLink}>View rankings <ArrowRight size={16} aria-hidden="true" /></span>
             </Link>
-            <section className={styles.panel}>
+            <section className={styles.panel} data-card-theme="achievements">
               <div className="flex items-center justify-between gap-2">
                 <h2 className={styles.cardTitle}>Achievements</h2>
                 <Link href="/achievements" className={styles.cardLink}>View all <ArrowRight size={16} aria-hidden="true" /></Link>

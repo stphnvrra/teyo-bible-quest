@@ -1,5 +1,6 @@
 'use client';
 
+import { CenteredLoading } from '@/components/ui/CenteredLoading';
 import { useStoredPreference } from '@/hooks/use-stored-preference';
 import { useQuery } from '@tanstack/react-query';
 import { useAuth } from '@/components/providers/AuthProvider';
@@ -83,7 +84,7 @@ export default function HistoryPage() {
   const sessions = activeTab === 'quizzes' ? filteredQuizzes : filteredMatching;
   return (
     <AppShell>
-      <main className="page-container space-y-5">
+      <main className="page-container space-y-5" data-card-theme="history">
         <CollectionHero eyebrow="Player journal" title="History" description="Review your previous quests and see how your skills are growing." icon={HistoryIcon} />
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
           <div className={styles.tabs} aria-label="Session types">
@@ -113,7 +114,7 @@ export default function HistoryPage() {
             </label>
           </div>}
         </div>
-        {loading ? <div className="ui-skeleton h-24" role="status" aria-label="Loading history" /> :
+        {loading ? <CenteredLoading message="Loading history…" /> :
           loadError && !history.data ? <section className={styles.empty} role="alert">
             <p>{loadError}</p><button className={styles.link} onClick={() => void history.refetch()}>Try again</button>
           </section> : sessions.length === 0 ? <section className={styles.empty}>

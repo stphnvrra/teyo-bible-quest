@@ -40,6 +40,8 @@
 .message strong { font-weight: 800; }
 .message p { font-size: .875rem; line-height: 1.45; margin-top: .25rem; }
 .figure { width: 55px; height: 82px; object-fit: contain; flex-shrink: 0; }
+.guide { gap: 0; }
+.disclosure .message { margin: 3px 3px 12px; }
 .close {
   position: absolute;
   top: .15rem;

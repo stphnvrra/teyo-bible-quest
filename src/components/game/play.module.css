@@ -238,7 +238,7 @@
 }
 
 .frame {
-  background: #101e32 url('/assets/backgrounds/quest-night.svg') center top / 1200px 800px repeat;
+  background: #fbebc6 url('/assets/backgrounds/quest-parchment.svg') center top / 1200px 800px repeat;
 }
 .frame .body {
   color: #17264a;
@@ -247,7 +247,7 @@
   margin: 1rem auto 0;
   width: min(calc(100% - 1.5rem), 52rem);
 }
-.frame[data-results-frame] { background: #101e32 url('/assets/backgrounds/quest-night.svg') center top / 1200px 800px repeat; }
+.frame[data-results-frame] { background: #fbebc6 url('/assets/backgrounds/quest-parchment.svg') center top / 1200px 800px repeat; }
 .frame[data-results-frame] .body { width: min(calc(100% - 1.5rem), 74rem); }
 .header { background: rgb(255 249 227 / .97); border-color: #e5cc82; }
 .panel { border-color: #e6cf8c; }
@@ -386,3 +386,186 @@
   line-height: 1.5;
 }
 .matchFeedback p + p { margin-top: 0.25rem; }
+
+.frame, .frame[data-results-frame] { background: transparent; }
+.frame .body { background: var(--quest-glass-page); }
+
+/* Keep the level centered in the viewport as the side controls change size. */
+.frame .nav, .frame[data-results-frame] .nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+}
+.frame .back { justify-self: start; }
+.frame .levelHeader { justify-self: center; }
+.frame .headerStats { justify-self: end; }
+
+.frame .feedback {
+  display: grid;
+  gap: .65rem;
+  padding: clamp(.85rem, 2.5vw, 1.25rem);
+  box-shadow: none;
+}
+.feedbackHeader, .feedbackHeader h2, .feedbackReference {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.feedbackHeader { justify-content: space-between; flex-wrap: wrap; }
+.feedbackHeader h2 { margin: 0; line-height: 1.25; }
+.feedbackHeader h2 svg, .feedbackReference svg { flex: none; }
+.feedbackHeader .reward { padding: .25rem .6rem; font-size: .85rem; }
+.feedbackDetail, .feedbackAnswer { overflow-wrap: anywhere; margin: 0; }
+.feedbackAnswer { display: grid; gap: .15rem; }
+.feedbackAnswer strong { font-size: .8rem; }
+.feedbackReference {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: .3rem .6rem;
+  border: 1px solid currentColor;
+  border-radius: 7px;
+  font-size: .8rem;
+  font-weight: 750;
+  line-height: 1.4;
+}
+.frame .feedback + div .action { width: 100%; }
+@media (max-width: 440px) {
+  .frame .nav, .frame[data-results-frame] .nav { gap: .2rem; }
+  .frame .headerStats { flex-direction: column; }
+}
+
+.frame[data-results-frame] .body, .frame[data-unavailable-frame] .body {
+  width: min(100%, 58rem);
+  margin: 0 auto;
+  padding: clamp(.75rem, 3vw, 2rem);
+  background: transparent;
+}
+.frame[data-unavailable-frame] .body {
+  display: grid;
+  align-content: center;
+  min-height: 100dvh;
+}
+
+/* The question surface and answer controls retain clear separation at every width. */
+.frame .panel {
+  border-color: #d5bd7a;
+  box-shadow: 0 3px 0 #c4a258, 0 9px 20px rgb(75 48 10 / .09);
+}
+.frame .choice:not(.correct, .wrong, .selected) {
+  background: #fff8e5;
+  border-color: #bfa86b;
+  box-shadow: 0 2px 0 #d1bb80;
+}
+.frame .choice:not(:disabled):hover {
+  border-color: #92600b;
+}
+.frame .letter { background: #f6e5b2; color: #513a0c; }
+
+.frame .panel {
+  background: var(--card-background);
+}
+@media (forced-colors: active) {
+  .frame .panel { background-image: none; }
+}
+
+/* Center short result cards in the available viewport; long reviews scroll normally. */
+.frame[data-results-frame] .body {
+  width: 100%;
+  max-width: none;
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: max(1rem, env(safe-area-inset-top)) max(.75rem, env(safe-area-inset-right)) max(1.5rem, env(safe-area-inset-bottom)) max(.75rem, env(safe-area-inset-left));
+}
+
+/* Center active rounds between the header and viewport edge. */
+.frame:not([data-results-frame]):not([data-unavailable-frame]) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+.frame:not([data-results-frame]):not([data-unavailable-frame]) .body {
+  flex: 1;
+  display: grid;
+  align-content: center;
+  width: min(calc(100% - 1.5rem), 48rem);
+  margin: 0 auto;
+  padding: clamp(.75rem, 2.5vw, 1.75rem) 0 max(1.5rem, env(safe-area-inset-bottom));
+  background: transparent;
+}
+.frame .panel { min-width: 0; }
+.gameFooter { display: flex; justify-content: flex-end; margin-top: 1rem; }
+.frame .gameFooter .action { width: auto; min-height: 50px; }
+.matchSwitch { display: none; }
+@media (max-width: 640px) {
+  .frame .quizChoices { grid-template-columns: minmax(0, 1fr); }
+  .frame .choice { min-height: 54px; }
+  .frame .matchSwitch {
+    position: sticky;
+    top: 7rem;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .4rem;
+    margin-top: 1rem;
+    padding: .35rem;
+    background: #f6e7b9;
+    border: 1px solid #d6bd77;
+    border-radius: 12px;
+  }
+  .matchSwitch button {
+    min-height: 46px;
+    border: 1px solid #c5a65b;
+    border-radius: 8px;
+    background: #fffcf4;
+    font-weight: 800;
+  }
+  .matchSwitch button[aria-pressed="true"] { background: #ffd447; border-color: #8a620e; }
+  .frame .matchColumn[data-mobile-active="false"] { display: none; }
+  .frame .matchGrid { grid-template-columns: minmax(0, 1fr); margin-top: .65rem; }
+  .frame .columnLabel { display: none; }
+  .frame .matchChoice { min-height: 52px; padding: .65rem .85rem; flex-wrap: nowrap; }
+  .frame .matchChoice .choiceText { flex-basis: auto; }
+  .frame .matchStatus { position: static; }
+  .gameFooter {
+    position: sticky;
+    bottom: max(.5rem, env(safe-area-inset-bottom));
+    z-index: 4;
+    padding: .35rem;
+    background: #fffcf4;
+    border-radius: 12px;
+  }
+  .frame .gameFooter .action { width: 100%; min-height: 54px; }
+}
+
+/* Responsive Jerusalem scenery for both quiz and matching rounds. */
+.frame[data-play-frame] {
+  isolation: isolate;
+  background: #f6e5bf;
+}
+.frame[data-play-frame]::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(rgb(255 246 220 / .12), rgb(255 246 220 / .12)),
+    url('/assets/backgrounds/jerusalem-desktop.webp') center / cover no-repeat;
+}
+@media (max-width: 1199px) {
+  .frame[data-play-frame]::before {
+    background-image: linear-gradient(rgb(255 246 220 / .12), rgb(255 246 220 / .12)),
+      url('/assets/backgrounds/jerusalem-tablet.webp');
+  }
+}
+@media (max-width: 767px) {
+  .frame[data-play-frame]::before {
+    background-image: linear-gradient(rgb(255 246 220 / .12), rgb(255 246 220 / .12)),
+      url('/assets/backgrounds/jerusalem-mobile.webp');
+  }
+}
+@media (forced-colors: active) {
+  .frame[data-play-frame]::before { display: none; }
+}

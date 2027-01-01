@@ -13,7 +13,7 @@ export interface GameHeaderProps {
 
 export function GameHeader({ displayName, avatarUrl, level, xp, className }: GameHeaderProps) {
   return (
-    <header className={cn('flex w-full items-center justify-between gap-2 rounded-2xl border border-border-light bg-white px-3 py-2.5 shadow-sm sm:px-4 sm:py-3', className)}>
+    <header className={cn('ui-player-summary-header flex w-full items-center justify-between gap-2 rounded-2xl border border-border-light bg-white px-3 py-2.5 shadow-sm sm:px-4 sm:py-3', className)}>
       <div className="flex min-w-0 items-center gap-2.5">
         <div className="relative shrink-0">
           {avatarUrl ? (

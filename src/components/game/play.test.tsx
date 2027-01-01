@@ -41,6 +41,24 @@ afterEach(() => {
 });
 
 describe('quiz player', () => {
+  it('offers a new round and home for a finished saved attempt', async () => {
+    vi.stubGlobal('fetch', vi.fn(() => Promise.resolve({ ok: false, json: async () => ({
+      success: false, error: { code: 'ROUND_FINISHED', message: 'This game has already finished.' },
+    }) })));
+    render(<QuizPage />);
+    expect(await screen.findByRole('heading', { name: 'Round ended' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Start a new round' })).toHaveAttribute('href', '/quiz?mode=quiz&level=1');
+    expect(screen.getByRole('link', { name: 'Home' })).toHaveAttribute('href', '/dashboard');
+    expect(screen.queryByRole('link', { name: 'Back to dashboard' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Try again' })).not.toBeInTheDocument();
+  });
+
+  it('keeps retry available for a temporary loading failure', async () => {
+    vi.stubGlobal('fetch', vi.fn(() => response(null, false)));
+    render(<QuizPage />);
+    expect(await screen.findByRole('heading', { name: 'Quiz unavailable' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Try again' })).toBeInTheDocument();
+  });
   it('keeps an answer retryable after a network error and completes with server feedback', async () => {
     const fetchMock = vi.fn()
       .mockImplementationOnce(() => response({
@@ -60,7 +78,7 @@ describe('quiz player', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Retry saving answer' }));
     expect(await screen.findByRole('heading', { name: 'Correct!' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Moses/ })).toBeDisabled();
-    const finish = screen.getByRole('button', { name: 'Finish quiz' });
+    const finish = screen.getByRole('button', { name: 'Finish Quiz' });
     expect(finish).toBeDisabled();
     expect(finish.parentElement?.children).toHaveLength(1);
     await waitFor(() => expect(finish).toBeEnabled(), { timeout: 4000 });
@@ -72,6 +90,7 @@ describe('quiz player', () => {
   }, 12000);
 
   it('restores saved feedback before the next question without replaying XP', async () => {
+    vi.mocked(window.sessionStorage.getItem).mockReturnValueOnce('q1');
     const fetchMock = vi.fn(() => response({
       kind: 'quiz', sessionId: 'saved', level: 2, totalXp: 120, totalQuestions: 2,
       questions: [
@@ -91,6 +110,7 @@ describe('quiz player', () => {
     await waitFor(() => expect(next).toBeEnabled(), { timeout: 4000 });
     fireEvent.click(next);
     expect(screen.getByRole('heading', { name: 'Second?' })).toBeInTheDocument();
+    expect(window.sessionStorage.removeItem).toHaveBeenCalledWith('quest:pending-feedback:saved');
   }, 8000);
 
   it('asks before leaving an active round and lets the player keep playing', async () => {

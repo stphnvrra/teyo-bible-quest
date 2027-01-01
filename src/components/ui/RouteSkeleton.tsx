@@ -1,6 +1,6 @@
 import { AppShell } from '@/components/layout/app-shell';
-import { GameSpinner } from './GameSpinner';
-import { devotionalMessages, type DevotionalMessage } from '@/lib/devotional-messages';
+import { CenteredLoading } from './CenteredLoading';
+import type { DevotionalMessage } from '@/lib/devotional-messages';
 import styles from './loading.module.css';
 import dashboardStyles from '@/app/entry.module.css';
 
@@ -11,8 +11,8 @@ export function RouteSkeleton({ shape = 'collection', shell = false, message = '
   shape?: Shape; shell?: boolean; message?: string; devotional?: DevotionalMessage;
 }) {
   const content = <main className={`page-container ${styles.loadingRegion}`}>
-    <div className={styles.loadingLabel} role="status"><GameSpinner /> <span>{message}</span></div>
-    {devotional && <p className={styles.devotional} aria-hidden="true">{devotionalMessages[devotional]}</p>}
+    <CenteredLoading message={message} devotional={devotional} />
+
     <div role="region" aria-label="Loading content" aria-busy="true">
     <div aria-hidden="true" className={styles.placeholders}>
       {shape === 'dashboard' ? <>

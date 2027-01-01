@@ -15,7 +15,8 @@ export function PlayFrame({
   confirmExit = false,
   saving = false,
   results = false,
-  level = 1, xp = null, reward = null, earned = 0, title: customTitle,
+  hideBack = false,
+  level = 1, xp = null, reward = null, title: customTitle,
   children,
 }: {
   kind: 'quiz' | 'matching';
@@ -24,10 +25,10 @@ export function PlayFrame({
   confirmExit?: boolean;
   saving?: boolean;
   results?: boolean;
+  hideBack?: boolean;
   level?: number;
   xp?: number | null;
   reward?: { id: string; amount: number } | null;
-  earned?: number;
   title?: string;
   children: React.ReactNode;
 }) {
@@ -41,8 +42,8 @@ export function PlayFrame({
   const dialogDescription = useId();
 
   return (
-    <main className={styles.frame} data-play-frame data-results-frame={results || undefined}>
-      <header className={styles.header}>
+    <main className={styles.frame} data-play-frame data-card-theme={kind === 'matching' ? 'matching' : customTitle === 'Daily Challenge' ? 'daily' : customTitle === 'Practice Mistakes' ? 'practice' : 'quiz'} data-results-frame={results || undefined} data-unavailable-frame={hideBack || undefined}>
+      {!results && !hideBack && <header className={styles.header}>
         <div className={styles.nav}>
           <Link href="/dashboard" className={styles.back} title="Back to dashboard" aria-label="Back to dashboard" aria-disabled={confirmExit && saving || undefined} onClick={event => {
             if (!confirmExit || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -52,10 +53,9 @@ export function PlayFrame({
             cancel.current?.focus();
           }}>
             <ArrowLeft size={19} aria-hidden="true" />
-            {results && <span className={styles.dashboardLabel}>Dashboard</span>}
           </Link>
           <div className={styles.levelHeader}>
-            <strong>{title}</strong><span className={styles.levelBadge}><LevelEmblem size={16} /> Level {level}</span>
+            <span className={styles.levelBadge} aria-label={`${title}, Level ${level}`}><LevelEmblem size={16} aria-hidden="true" /> Level {level}</span>
           </div>
           <div className={styles.headerStats}><XpIndicator total={xp} reward={reward} /><span className={styles.counter} aria-label={total ? `${current} of ${total}` : 'Preparing game'}>
             {total ? `${current} / ${total}` : '—'}
@@ -65,7 +65,7 @@ export function PlayFrame({
           aria-valuemin={0} aria-valuemax={total || 1} aria-valuenow={current}>
           <span style={{ width: `${percentage}%` }} />
         </div>
-      </header>
+      </header>}
       <div className={styles.body}>
         {children}
       </div>

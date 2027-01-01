@@ -21,7 +21,12 @@
     "content:report": "node --import tsx scripts/content/cli.ts",
     "content:deduplicate": "node --import tsx scripts/content/semantic-candidates.ts",
     "content:import": "node --import tsx scripts/content/cli.ts",
-    "content:test-import": "node --import tsx scripts/content/test-import-postgres.ts"
+    "content:test-import": "node --import tsx scripts/content/test-import-postgres.ts",
+    "levels:audit": "tsx scripts/levels.ts audit",
+    "levels:assign": "tsx scripts/levels.ts assign",
+    "levels:validate": "tsx scripts/levels.ts validate",
+    "levels:report": "tsx scripts/levels.ts report",
+    "test:fixed-level-db": "bash scripts/test-fixed-quest-levels.sh"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

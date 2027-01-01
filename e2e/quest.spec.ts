@@ -119,7 +119,7 @@ test('quiz and matching save, resume and finish without awarding twice', async (
   await page.getByRole('button', { name: /Moses/ }).click();
   await page.getByTestId('quiz-next').click();
   await expect(page.getByText('Level 1 Complete')).toBeVisible();
-  await expect(page.getByRole('status').filter({ hasText: 'Level 2 unlocked' })).toBeVisible();
+  await expect(page.getByText('Level 2 available')).toBeVisible();
   await page.goto('/matching?level=1');
   await page.getByTestId('match-left').first().click();
   await page.getByTestId('match-right').first().click();
@@ -231,4 +231,81 @@ test('responsive layouts and loading feedback remain accessible', async ({ conte
     await page.setViewportSize({ width, height: 900 });
     await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }
+});
+
+test('settings and centered loading work across screen sizes', async ({ browser, request }) => {
+  test.setTimeout(120000);
+  for (const width of [390, 768, 1440]) {
+    const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
+    await authenticate(context);
+    const page = await context.newPage();
+    await fixtureApi(page, 1500);
+    await page.goto('/settings');
+    const loader = page.locator('[data-centered-loading]').first();
+    await expect(loader).toBeVisible();
+    const box = await loader.boundingBox();
+    expect(box).not.toBeNull();
+    expect(Math.abs(box!.x + box!.width / 2 - width / 2)).toBeLessThan(3);
+    expect(Math.abs(box!.y + box!.height / 2 - 450)).toBeLessThan(3);
+    await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Player summary' })).toBeVisible();
+    if (process.env.TEYO_CAPTURE_SETTINGS === '1') await page.screenshot({ path: `/private/tmp/teyo-settings-${width}.png` });
+    await expect(page.getByRole('button', { name: 'Account', exact: true })).toHaveCount(0);
+    await page.getByRole('button', { name: 'Security', exact: true }).click();
+    await expect(page.getByRole('heading', { name: 'Change Password' })).toBeVisible();
+    await expect(page.getByText('Two-Factor Authentication')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Sound', exact: true }).click();
+    await expect(page.getByRole('switch', { name: 'Sound effects' })).toBeVisible();
+    if (process.env.TEYO_CAPTURE_SETTINGS === '1') await page.screenshot({ path: `/private/tmp/teyo-sound-${width}.png` });
+    await expect(page.getByRole('slider', { name: 'Music volume' })).toBeVisible();
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    const background = await page.evaluate(() => getComputedStyle(document.body).backgroundImage);
+    expect(background).toContain('quest-parchment');
+    await context.close();
+  }
+  const response = await request.delete('/api/user/profile');
+  expect(response.status()).toBe(405);
+});
+
+test('authenticated page backdrops are translucent and controls remain solid', async ({ browser }) => {
+  test.setTimeout(180000);
+  for (const width of [390, 1024]) {
+    const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
+    await authenticate(context);
+    const page = await context.newPage();
+    await fixtureApi(page);
+    for (const [path, heading] of [
+      ['/dashboard', 'Welcome back, Test Player'], ['/daily', 'Daily Challenge'],
+      ['/achievements', 'Achievements'], ['/leaderboard', 'Leaderboard'],
+      ['/history', 'History'], ['/settings', 'Settings'],
+    ]) {
+      await page.goto(path);
+      await expect(page.getByRole('heading', { name: heading, exact: false }).first()).toBeVisible();
+      const container = page.locator('main.page-container').last();
+      await expect(container).toHaveCSS('background-color', 'rgba(255, 249, 233, 0.12)');
+      if (path === '/dashboard') {
+        await expect(page.locator('[data-dashboard] > header')).toHaveCSS('background-color', 'rgb(255, 252, 244)');
+        await expect(page.locator('[data-mode="quiz"]').first()).toHaveCSS('background-color', 'rgb(255, 252, 244)');
+        const navigation = page.locator(width < 768 ? '.ui-bottom-nav' : '.ui-sidebar').last();
+        await expect(navigation).toHaveCSS('background-color', 'rgb(255, 249, 233)');
+      }
+      if (path === '/dashboard' && process.env.TEYO_CAPTURE_SETTINGS === '1') {
+        await page.screenshot({ path: `/private/tmp/teyo-glass-dashboard-${width}.png` });
+      }
+      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    }
+    for (const path of ['/quiz?level=1', '/matching?level=1']) {
+      await page.goto(path);
+      await expect(page.locator('[data-play-frame]')).toBeVisible();
+      await expect.poll(() => page.locator('[data-play-frame]').evaluate(el => getComputedStyle(el, '::before').backgroundImage))
+        .toContain('jerusalem-');
+    }
+    await context.close();
+  }
+  const page = await browser.newPage();
+  await page.goto('/login');
+  await expect(page.getByRole('heading', { name: /log in/i }).first()).toBeVisible();
+  const authBackground = await page.locator('main').evaluate(el => getComputedStyle(el).backgroundImage);
+  expect(authBackground).toContain('quest-night');
+  await page.close();
 });

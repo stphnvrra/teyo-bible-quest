@@ -34,7 +34,7 @@ export default function DailyChallengePage() {
   const completion = data?.dailyChallengeHistory?.find(item => item.date === today);
   return (
     <AppShell>
-      <main className="page-container space-y-5">
+      <main className="page-container space-y-5" data-card-theme="daily">
         <Link href="/dashboard" className={styles.cardLink}><ArrowLeft size={17} aria-hidden="true" /> Dashboard</Link>
         <section className={`${styles.hero} ${styles.dashboardHero}`}>
           <div className={styles.heroContent}>

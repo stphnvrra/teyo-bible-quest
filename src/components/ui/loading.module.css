@@ -44,3 +44,16 @@
   border-radius: 16px;
   background: #fffcf4;
 }
+
+/* Route status remains centered in the viewport while the destination loads. */
+.loadingRegion { position: static; min-height: 100dvh; align-content: start; }
+.loadingLabel {
+  position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  z-index: 40; flex-direction: column; justify-content: center; text-align: center;
+  width: max-content; max-width: calc(100vw - 2rem); padding: 1rem 1.4rem;
+  background: #fff9e9; border: 1px solid #d6b65e; border-radius: 16px;
+  box-shadow: 0 4px 12px #72500b24; pointer-events: none;
+}
+.spinner { box-sizing: border-box; min-width: 20px; min-height: 20px; aspect-ratio: 1; align-self: center; }
+.spinner[data-size=md] { min-width: 24px; min-height: 24px; }
+.spinner[data-size=lg] { min-width: 40px; min-height: 40px; }

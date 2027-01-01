@@ -1,5 +1,6 @@
 'use client';
 
+import { CenteredLoading } from '@/components/ui/CenteredLoading';
 import Link from 'next/link';
 import { CheckCircle2 } from 'lucide-react';
 import { BibleEmblem, LevelEmblem, TrophyEmblem } from '@/components/icons/game-icons';
@@ -27,10 +28,10 @@ export default function AchievementsPage() {
 
   return (
     <AppShell>
-      <main className="page-container space-y-5">
+      <main className="page-container space-y-5" data-card-theme="achievements">
         <CollectionHero eyebrow="Player collection" title="Achievements" description="Your earned badges and milestones, collected in one place." icon={LevelEmblem} image="/assets/illustrations/scripture-reward.webp" />
         {isPending ? (
-          <div className="ui-skeleton h-28" role="status" aria-label="Loading achievements" />
+          <CenteredLoading message="Loading achievements…" />
         ) : error && !data ? (
           <div className={styles.empty} role="alert">
             <p>Achievements could not be loaded.</p>

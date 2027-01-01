@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import { createServerSupabaseClient, createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
+import { createServerSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { validatePassword } from '@/lib/utils';
 import { gameError } from '@/lib/game/server';
 import { MAX_PROFILE_UPLOAD_DATA_URL, prepareStoredProfilePicture } from '@/lib/prepare-stored-profile-picture';
@@ -11,7 +11,6 @@ const updateSchema = z.object({
   currentPassword: z.string().min(1).optional(),
   newPassword: z.string().min(8).max(128).optional(),
 }).strict().refine(d => !d.newPassword || !!d.currentPassword, 'Current password required');
-const deletionSchema = z.object({ currentPassword: z.string().min(1) });
 
 function invalid(message: string, status = 400) {
   return NextResponse.json({ success: false, error: { code: 'VALIDATION_ERROR', message } }, { status });
@@ -54,20 +53,5 @@ export async function PATCH(request: NextRequest) {
       if (error) throw new Error(error.message);
     }
     return NextResponse.json({ success: true, message: 'Profile updated successfully', ...(storedAvatar !== undefined ? { avatarUrl: storedAvatar } : {}) });
-  } catch (error) { return gameError(error); }
-}
-
-export async function DELETE(request: NextRequest) {
-  try {
-    const user = await requireAuth();
-    const parsed = deletionSchema.safeParse(await request.json().catch(() => null));
-    if (!parsed.success) return invalid('Current password required.');
-    if (!await verifyPassword(user.email, parsed.data.currentPassword)) return invalid('Current password is incorrect.', 401);
-    const admin = createAdminSupabaseClient();
-    const { error } = await admin.auth.admin.deleteUser(user.id);
-    if (error) throw new Error(error.message);
-    const supabase = await createServerSupabaseClient();
-    await supabase.auth.signOut();
-    return NextResponse.json({ success: true, message: 'Account deleted successfully' });
   } catch (error) { return gameError(error); }
 }

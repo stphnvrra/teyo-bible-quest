@@ -1,7 +1,9 @@
 'use client';
 
+import { CenteredLoading } from '@/components/ui/CenteredLoading';
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
+import Image from 'next/image';
 import { notifyPlayerTabs } from '@/lib/cache/tab-events';
 import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
 import { usePlayerData } from '@/hooks/use-player-data';
@@ -16,7 +18,8 @@ import { Input } from '@/components/ui/Input';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/Card';
 import { Alert } from '@/components/ui/Alert';
 import { ProfilePicture } from '@/components/profile/ProfilePicture';
-import { User, Lock, Shield, Trash2, Eye, EyeOff, Loader2, Volume2, LogOut, Download } from 'lucide-react';
+import { User, Lock, Shield, Eye, EyeOff, Loader2, Volume2, LogOut } from 'lucide-react';
+import { getInitials } from '@/lib/utils';
 
 interface ProfileData {
   username: string;
@@ -36,14 +39,12 @@ interface UserData {
 export default function SettingsPage() {
   const router = useRouter();
   const motion = useMotion();
-  const { user, refreshUser, signOut, clearLocalSession } = useAuth();
+  const { user, refreshUser, signOut } = useAuth();
   const { data: userData, isPending: loading, error: loadError, refetch: fetchUserData } = usePlayerData<UserData>();
-  const [activeTab, setActiveTab] = useState<'profile' | 'sound' | 'security' | 'account'>('profile');
+  const [activeTab, setActiveTab] = useState<'profile' | 'sound' | 'security'>('profile');
   const [error, setError] = useState('');
   const [success, setSuccess] = useState('');
   const [saving, setSaving] = useState(false);
-  const [deleteOpen, setDeleteOpen] = useState(false);
-  const [deletePassword, setDeletePassword] = useState('');
 
   // Profile form
   const [displayName, setDisplayName] = useState('');
@@ -132,67 +133,10 @@ export default function SettingsPage() {
     }
   };
 
-  const handleDeleteAccount = async (event: React.FormEvent) => {
-    event.preventDefault();
-    if (!deletePassword || saving) return;
-    setError('');
-    setSaving(true);
-    try {
-      const response = await fetch('/api/user/profile', {
-        method: 'DELETE',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ currentPassword: deletePassword }),
-      });
-      const result = await response.json();
-      if (!response.ok || !result.success) {
-        setError(result.error?.message || 'Failed to delete account');
-        return;
-      }
-      await clearLocalSession();
-      router.replace('/');
-    } catch {
-      setError('Could not delete your account. Please try again.');
-    } finally { setSaving(false); }
-  };
-
-  const handleExport = async () => {
-    if (saving) return;
-    setSaving(true); setError(''); setSuccess('');
-    try {
-      const playerResponse = await fetch('/api/user');
-      const player = await playerResponse.json();
-      if (!playerResponse.ok || !player.success) throw new Error('Could not load player data.');
-      const history: Record<string, unknown[]> = { quiz: [], matching: [] };
-      for (const type of ['quiz', 'matching']) {
-        let offset = 0;
-        while (true) {
-          const response = await fetch(`/api/user/history?type=${type}&limit=100&offset=${offset}`);
-          const result = await response.json();
-          if (!response.ok || !result.success) throw new Error('Could not load game history.');
-          history[type].push(...result.data);
-          if (!result.meta?.hasMore || !result.data.length) break;
-          offset += result.data.length;
-        }
-      }
-      const { username, displayName, avatarUrl, createdAt } = player.data.profile;
-      const blob = new Blob([JSON.stringify({
-        profile: { username, displayName, avatarUrl, createdAt },
-        stats: player.data.stats, achievements: player.data.achievements,
-        dailyChallengeHistory: player.data.dailyChallengeHistory, history,
-      }, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement('a');
-      link.href = url; link.download = 'teyo-bible-quest-data.json'; link.click();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
-      setSuccess('Your data export is ready.');
-    } catch (err) { setError(err instanceof Error ? err.message : 'Export failed. Please try again.'); }
-    finally { setSaving(false); }
-  };
-
   if (loading || (loadError && !userData)) {
-    return <AppShell><main className="page-container space-y-5">
-      <CollectionHero eyebrow="Player preferences" title="Settings" description="Manage your profile, sound and account." icon={Shield} />
-      {loading ? <div className="ui-skeleton h-40" role="status" aria-label="Loading settings" /> :
+    return <AppShell><main className="page-container space-y-5" data-card-theme="settings">
+      <CollectionHero eyebrow="Player preferences" title="Settings" description="Manage your profile, sound and security." icon={Shield} />
+      {loading ? <CenteredLoading message="Loading settings…" /> :
         <section className={styles.empty} role="alert"><p>Settings could not be loaded.</p>
           <button className={styles.link} onClick={() => void fetchUserData()}>Try again</button>
         </section>}
@@ -201,21 +145,28 @@ export default function SettingsPage() {
 
   return (
     <AppShell>
-      <main className="page-container space-y-5">
-        <CollectionHero eyebrow="Player preferences" title="Settings" description="Manage your profile, sound and account." icon={Shield} />
+      <main className="page-container space-y-5" data-card-theme="settings">
+        <CollectionHero eyebrow="Player preferences" title="Settings" description="Manage your profile, sound and security." icon={Shield} />
         <div className="space-y-5">
-          {activeTab === 'profile' && userData?.stats && <section className={styles.record}>
-            <span className={styles.tile}><User aria-hidden="true" /></span>
-            <div className={styles.recordBody}>
-              <h2 className="font-display font-bold text-xl">{userData.profile.displayName || userData.profile.username}</h2>
-              <div className={styles.profileStats}>
-                <span>Level {userData.stats.level} · {userData.stats.totalXp} XP</span>
-                {userData.levelProgress && <progress aria-label="Level progress" max={100} value={userData.levelProgress.progressPercent} />}
-                <span>{userData.stats.currentStreak} day streak</span><span>{userData.stats.accuracy}% accuracy</span>
-                <span>{userData.achievements?.length ?? 0} badges</span>
+          {activeTab === 'profile' && userData?.stats && <section className={styles.playerSummary} aria-label="Player summary">
+            <div className={styles.summaryIdentity}>
+              <span className={styles.summaryAvatar}>
+                {userData.profile.avatarUrl
+                  ? <Image src={userData.profile.avatarUrl} alt="" width={60} height={60} unoptimized />
+                  : <span aria-hidden="true">{getInitials(userData.profile.displayName || userData.profile.username)}</span>}
+              </span>
+              <div className={styles.summaryName}>
+                <h2>{userData.profile.displayName || userData.profile.username}</h2>
+                <p>Level {userData.stats.level} · {userData.stats.totalXp} XP</p>
               </div>
-              <button className={styles.link} onClick={() => document.getElementById('edit-player-name')?.focus()}>Edit Profile</button>
+              <button type="button" className={styles.link} onClick={() => document.getElementById('edit-player-name')?.focus()}>Edit Profile</button>
             </div>
+            {userData.levelProgress && <progress className={styles.summaryProgress} aria-label="Level progress" max={100} value={userData.levelProgress.progressPercent} />}
+            <dl className={styles.summaryMetrics}>
+              <div><dt>Streak</dt><dd>{userData.stats.currentStreak} days</dd></div>
+              <div><dt>Accuracy</dt><dd>{userData.stats.accuracy}%</dd></div>
+              <div><dt>Badges</dt><dd>{userData.achievements?.length ?? 0}</dd></div>
+            </dl>
           </section>}
           {/* Tabs */}
           <div className={styles.tabs + ' ' + styles.settingsTabs} aria-label="Settings sections">
@@ -223,13 +174,12 @@ export default function SettingsPage() {
               { id: 'profile', label: 'Profile', icon: User },
               { id: 'sound', label: 'Sound', icon: Volume2 },
               { id: 'security', label: 'Security', icon: Lock },
-              { id: 'account', label: 'Account', icon: Shield },
             ].map((tab) => (
               <button
                 key={tab.id}
                 type="button"
                 aria-pressed={activeTab === tab.id}
-                onClick={() => { setActiveTab(tab.id as 'profile' | 'sound' | 'security' | 'account'); setError(''); setSuccess(''); }}
+                onClick={() => { setActiveTab(tab.id as 'profile' | 'sound' | 'security'); setError(''); setSuccess(''); }}
                 className={styles.tab}
               >
                 <tab.icon className="w-4 h-4" aria-hidden="true" />
@@ -408,83 +358,9 @@ export default function SettingsPage() {
                 </CardContent>
               </Card>
 
-              <Card padding="none" className={styles.panel + " p-5 sm:p-6 max-w-3xl mt-5"}>
-                <CardHeader>
-                  <CardTitle>Two-Factor Authentication</CardTitle>
-                  <CardDescription>Add an extra layer of security to your account</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <p className="font-medium">Authenticator App</p>
-                      <p className="text-slate-400 text-sm">Not enabled</p>
-                    </div>
-                    <span className="text-sm text-text-muted">Coming soon</span>
-                  </div>
-                </CardContent>
-              </Card>
             </div>
           )}
 
-          {/* Account Tab */}
-          {activeTab === 'account' && (
-            <div className="animate-slide-up">
-              {error && <Alert variant="danger" className="mb-4">{error}</Alert>}
-              {success && <Alert variant="success" className="mb-4">{success}</Alert>}
-              <Card padding="none" className={styles.panel + " p-5 sm:p-6 max-w-3xl"}>
-                <CardHeader>
-                  <CardTitle className="text-red-400">Danger Zone</CardTitle>
-                  <CardDescription>Irreversible actions that cannot be undone</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div className="space-y-6">
-                    <div className="p-4 bg-red-500/10 border border-red-500/30 rounded-xl">
-                      <div className="flex items-start gap-4">
-                        <div className="w-10 h-10 rounded-xl bg-red-500/20 flex items-center justify-center flex-shrink-0">
-                          <Trash2 className="w-5 h-5 text-red-400" />
-                        </div>
-                        <div className="flex-1">
-                          <h4 className="font-medium text-red-400">Delete Account</h4>
-                          <p className="text-slate-400 text-sm mt-1">
-                            Permanently delete your account and all associated data. 
-                            This includes your quiz history, achievements, progress, and profile information.
-                            This action cannot be undone.
-                          </p>
-                        </div>
-                      </div>
-                      {deleteOpen && <form onSubmit={handleDeleteAccount} className="mt-4 space-y-3">
-                        <Input label="Confirm your password" type="password" autoComplete="current-password" required autoFocus value={deletePassword} onChange={e => setDeletePassword(e.target.value)} />
-                        <div className="flex gap-3">
-                          <Button type="submit" variant="danger" loading={saving}>Confirm deletion</Button>
-                          <Button type="button" variant="outline" onClick={() => { setDeleteOpen(false); setDeletePassword(''); }}>Cancel</Button>
-                        </div>
-                      </form>}
-                      <div className="flex items-center gap-4 pt-4 border-t border-red-500/30">
-                        <Button 
-                          variant="danger" 
-                          onClick={() => { setDeleteOpen(true); setError(''); }}
-                          loading={saving}
-                          className="flex-1"
-                        >
-                          {saving ? 'Deleting...' : 'Delete My Account'}
-                        </Button>
-                      </div>
-                    </div>
-
-                    <div className="p-4 bg-background rounded-xl">
-                      <h4 className="font-medium mb-2">Data Export</h4>
-                      <p className="text-slate-400 text-sm mb-4">
-                        Download a copy of your data including quiz history, achievements, and progress.
-                      </p>
-                      <Button variant="outline" className="w-full" onClick={handleExport} loading={saving}>
-                        <Download size={18} /> Export My Data
-                      </Button>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
-          )}
         </div>
       </main>
     </AppShell>
