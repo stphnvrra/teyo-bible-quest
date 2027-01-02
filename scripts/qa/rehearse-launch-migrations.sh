@@ -31,7 +31,7 @@ GRANT USAGE ON SCHEMA auth TO authenticated,anon,service_role;
 SQL
 for migration in supabase/migrations/*.sql; do
   case "$migration" in
-    *20270102043245_*|*20270102043316_*|*20270102043322_*|*20270102043327_*|*20270102043332_*) continue ;;
+    *20270102043245_*|*20270102043316_*|*20270102043322_*|*20270102043327_*|*20270102043332_*|*20270102054608_*) continue ;;
   esac
   sql -f "$migration" >/dev/null
 done
@@ -46,7 +46,7 @@ DO $$ BEGIN
 END $$;
 CREATE TABLE public.rehearsal_rounds AS SELECT session_id,payload FROM public.game_rounds;
 SQL
-for migration in supabase/migrations/20270102043245_*.sql supabase/migrations/202701020433{16,22,27,32}_*.sql; do
+for migration in supabase/migrations/20270102043245_*.sql supabase/migrations/202701020433{16,22,27,32}_*.sql supabase/migrations/20270102054608_*.sql; do
   sql -f "$migration" >/dev/null
 done
 sql <<'SQL'
@@ -66,6 +66,13 @@ BEGIN
     )) THEN RAISE EXCEPTION 'Source feedback differs from snapshot'; END IF;
   IF EXISTS (SELECT 1 FROM public.rehearsal_rounds old JOIN public.game_rounds r USING(session_id)
     WHERE old.payload IS DISTINCT FROM r.payload) THEN RAISE EXCEPTION 'Existing round changed'; END IF;
+  IF (SELECT count(*) FROM public.fixed_quest_items i JOIN (VALUES
+      (10,6,'1 Chronicles 23:24-30'),
+      (12,4,'Genesis 1:1; Genesis 17:1-8'),
+      (16,1,'Esther 8:3-8; Esther 9:20-22')
+    ) AS f(level,position,reference) ON i.level=f.level AND i.position=f.position
+    WHERE i.mode='matching' AND i.content->>'reference'=f.reference) <> 3
+    THEN RAISE EXCEPTION 'Refined references missing'; END IF;
   IF (SELECT count(*) FROM public.fixed_quest_items WHERE mode='quiz' AND level=2
     AND source_question_id IN ('0d0974ee-4b1a-483c-963f-c4e85b52ee54','1f9c484d-872c-4222-8319-e4f0d062ca64','07666bcb-1e8d-4124-a585-c0e7a5a3911e')
     AND content->>'correct_option_id'='a') <> 3 THEN RAISE EXCEPTION 'Quiz correction missing'; END IF;

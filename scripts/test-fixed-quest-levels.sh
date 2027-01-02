@@ -39,6 +39,7 @@ sql -f supabase/tests/security_roles.sql
 sql -f supabase/tests/leaderboard_participation.sql
 sql -f supabase/tests/launch_quiz_corrections.sql
 sql -v review="$(cat content/bible-quest/launch-matching-review.json)" -f supabase/tests/launch_matching_review.sql
+sql -f supabase/tests/launch_matching_references.sql
 # Use installed pgTAP or a generated pgTAP SQL file without modifying the host installation.
 if [ -n "${PGTAP_SQL:-}" ] || [ "$(sql -At -c "SELECT count(*) FROM pg_available_extensions WHERE name='pgtap'")" = 1 ]; then
   sql -c 'CREATE SCHEMA tap' >/dev/null

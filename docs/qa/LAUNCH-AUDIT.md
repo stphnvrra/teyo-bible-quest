@@ -23,6 +23,8 @@
 
 ## Verification
 
+- A follow-up cross-translation review checked the 114 matching references and identified three that needed clearer support. A local forward migration refines them and preserves existing rounds. The isolated PostgreSQL suite and a scoped snapshot rehearsal passed. This follow-up migration has not been applied to production. See the [question cross-check](./QUESTION-CROSSCHECK.md).
+
 - The current local follow-up passed TypeScript, ESLint, all 264 unit tests, the production build, compiled CSS checks and 117 browser tests.
 - Public and player screens were scanned for bundled image URLs, including CSS backgrounds. Their image responses were verified offline in the service-worker cache. CI now builds and runs this opt-in cache test separately. Account images and remote URLs remain excluded from the shared cache.
 - Quiz and matching feedback now update an existing polite status region. A keyboard regression verifies the region remains connected across feedback updates. This does not establish how every screen reader announces it.
@@ -43,7 +45,7 @@
 1. Complete human screen-reader and real-device checks, including game play and navigation. Public-route zoom and automated accessibility checks are recorded above.
 2. Obtain independent editorial sign-off for any question batches requiring it. The source validation and sample checks do not establish accuracy for every question.
 3. Confirm who receives uptime alerts and that their notification settings are enabled. The scheduled workflow checks the health endpoint every 15 minutes, and a hosted run passed.
-4. Review the local expected-401 logging fix after its separately approved release.
+4. Release the follow-up accessibility and artwork checks through the approved Git workflow, and obtain separate approval for the reference migration before applying it to production.
 
 The three corrected Level 2 prompts use the bundled WEB text. All 114 matching pairs have pair-specific references and explanations. The source and published snapshots agree. Thematic associations still involve editorial judgment.
 
