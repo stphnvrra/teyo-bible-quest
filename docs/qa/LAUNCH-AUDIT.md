@@ -4,6 +4,16 @@
 
 **Locally validated. Hosted launch approval remains open.** The production deployment and database have not been changed. Supabase declined the requested staging-branch creation, and no existing staging branch was available. Hosted sign-in with a test player and staging role isolation remain unverified.
 
+## January 2 verification
+
+- The production alias still resolves to READY commit `809816e`. Hosted migration history ends at `20270101133622`. The five pending migrations have not been applied.
+- Live landing, login and registration returned 200 and the dashboard redirected to login. The new health endpoint and image worker returned 404. HSTS, nosniff and frame denial were present. The new CSP remains undeployed.
+- Read-only hosted fingerprints matched a restored local snapshot of 47 source questions, 20 level records and 117 published items. The snapshot is scoped to affected content and is not a full database backup.
+- A fresh snapshot covering the complete affected quiz level and all matching levels contained 54 questions and 124 published items. All five migrations passed the disposable PostgreSQL rehearsal, including existing-round preservation and new matching feedback. The full local role, leaderboard and scoring suite and 18 pgTAP assertions passed.
+- The pending security migration now also pins the shared timestamp trigger search path. The hosted advisor reported six mutable search paths and executable security-definer warnings. The migration restricts legacy functions and preserves the intentionally authenticated ranking and administrator APIs.
+- Supabase reports leaked-password protection disabled. Its hosted feature requires Pro or above. No plan or billing changes were made. [Supabase password security](https://supabase.com/docs/guides/auth/password-security)
+- The latest navigation changes passed seven responsive browser checks, 262 unit tests, lint, type checking, the production build and the compiled CSS check. Manual screen-reader and physical-device checks remain open.
+
 ## Product decisions
 
 - Registration uses a username and password. The app does not request an email address or offer email recovery. A forgotten password cannot be recovered through email. Players can change a password while signed in with their current password.

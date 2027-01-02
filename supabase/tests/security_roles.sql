@@ -170,6 +170,11 @@ ROLLBACK;
 DO $$
 DECLARE f record;
 BEGIN
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_proc
+    WHERE oid='public.update_updated_at_column()'::regprocedure
+      AND coalesce(proconfig @> ARRAY['search_path=""'], false)
+  ) THEN RAISE EXCEPTION 'Timestamp trigger search path is not pinned'; END IF;
   FOR f IN SELECT p.oid, p.proname, p.proconfig
     FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace
     WHERE n.nspname = 'public' AND p.prosecdef

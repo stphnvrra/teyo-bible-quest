@@ -1,5 +1,8 @@
 -- Security-definer functions must not resolve relations from a caller's
 -- temporary schema. Keep the existing trigger behavior and qualify all tables.
+-- This shared timestamp trigger only uses NEW and the built-in now().
+ALTER FUNCTION public.update_updated_at_column() SET search_path = '';
+
 CREATE OR REPLACE FUNCTION public.is_admin() RETURNS boolean
 LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
   SELECT EXISTS (
