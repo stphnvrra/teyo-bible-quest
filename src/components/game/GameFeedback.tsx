@@ -10,7 +10,7 @@ export function GameFeedback({ correct, matched = false, xp = 0, answer, explana
   const prefix = reference ? `${reference}:` : '';
   const detail = prefix && explanation.startsWith(prefix) ? explanation.slice(prefix.length).trimStart() : explanation;
   const StatusIcon = correct ? CheckCircle2 : XCircle;
-  return <div className={`${styles.feedback} ${correct ? styles.feedbackCorrect : styles.feedbackWrong}`} role="status" aria-live="polite">
+  return <div className={`${styles.feedback} ${correct ? styles.feedbackCorrect : styles.feedbackWrong}`}>
     <div className={styles.feedbackHeader}>
       <h2><StatusIcon size={21} aria-hidden="true" />{correct ? (matched ? 'Matched!' : 'Correct!') : 'Keep Learning'}</h2>
       {xp > 0 && <span className={styles.reward} data-xp-source><XpCoin size={16} aria-hidden="true" /> +{xp} XP</span>}

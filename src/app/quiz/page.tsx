@@ -283,9 +283,11 @@ function Quiz() {
           {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={reloadProgress}>Reload saved progress</button>}
           {pendingChoice !== null && <button className={styles.secondary} disabled={busy} onClick={() => submit(pendingChoice)}>Retry saving answer</button>}
         </div>}
+        <div role="status" aria-live="polite" aria-atomic="true" data-game-announcement>
         {answer && <GameFeedback correct={answer.feedback.isCorrect} xp={answer.feedback.isCorrect ? answer.feedback.xpEarned : 0}
           answer={!answer.feedback.isCorrect ? String(options.find(o => o.id === String(answer.feedback.correctAnswerId))?.text || answer.feedback.correctAnswerId) : undefined}
           explanation={answer.feedback.explanation} reference={answer.feedback.scriptureReference} translation={answer.feedback.translation} />}
+        </div>
         {answer && <div className={styles.gameFooter}><button data-testid="quiz-next" className={styles.action} onClick={next} disabled={busy || !reading.ready}>
           {busy ? 'Saving…' : index === session.questions.length - 1 ? 'Finish Quiz' : 'Next Question'}
           {!reading.ready ? <span aria-hidden="true"> · {reading.seconds}s</span> : <ArrowRight size={18} aria-hidden="true" />}

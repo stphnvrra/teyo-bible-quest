@@ -1,7 +1,8 @@
 name: Production uptime
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    # Stagger checks away from common quarter-hour scheduling boundaries.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 permissions:
   contents: read

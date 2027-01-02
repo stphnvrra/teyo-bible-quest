@@ -238,11 +238,14 @@ function Matching() {
           <span className={styles.heartIcons} aria-hidden="true">{Array.from({ length: 5 }, (_, index) =>
             <Heart key={index} size={22} className={index < hearts ? styles.heartFull : styles.heartEmpty} />)}</span>
         </div>
-        {!feedback && <div role="status" aria-live="polite" className={styles.matchStatus} data-missed={miss.length > 0 || undefined}>
-          {miss.length > 0 && <XCircle size={19} aria-hidden="true" />}
-          <span>{status || (left || right ? 'Selected · ' + (session.leftItems.find(item => item.id === left)?.text ?? session.rightItems.find(item => item.id === right)?.text) : 'Select one item from each column.')}</span>
-        </div>}
-        {feedback && <GameFeedback correct matched xp={feedback.xp} explanation={feedback.explanation} reference={feedback.reference} />}
+        <div role="status" aria-live="polite" aria-atomic="true" data-game-announcement>
+          {feedback
+            ? <GameFeedback correct matched xp={feedback.xp} explanation={feedback.explanation} reference={feedback.reference} />
+            : <div className={styles.matchStatus} data-missed={miss.length > 0 || undefined}>
+              {miss.length > 0 && <XCircle size={19} aria-hidden="true" />}
+              <span>{status || (left || right ? 'Selected · ' + (session.leftItems.find(item => item.id === left)?.text ?? session.rightItems.find(item => item.id === right)?.text) : 'Select one item from each column.')}</span>
+            </div>}
+        </div>
         <div className={`${styles.matchGrid} mt-4`}>
           {[{ items: session.leftItems, side: 'left' }, { items: session.rightItems, side: 'right' }].map(({ items, side }) =>
             <div key={side} className={styles.matchColumn} style={{ gridRow: `span ${items.length + 1}` }} role="group" aria-label={side === 'left' ? 'First list' : 'Second list'}>

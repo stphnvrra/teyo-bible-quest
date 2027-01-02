@@ -14,6 +14,10 @@ The preflight found three valid daily claims and matching content identical to t
 - `20270102043327_clarify_launch_quiz_prompts.sql` corrects three Level 2 prompts and their published snapshots.
 - `20270102043332_review_matching_feedback.sql` updates all 114 published pairs with reviewed references and explanations. Existing round payloads are retained.
 
+## Pending follow-up
+
+`20270102054608_refine_launch_matching_references.sql` is a proposed forward migration for three matching references. It has passed a disposable scoped-snapshot rehearsal and has not been applied to production. Obtain explicit production approval and a fresh scoped snapshot before applying it. Verify source and published references afterward and retain existing round payloads.
+
 ## Release verification
 
 1. Verify the PR head and successful CI. Obtain separate approval before merging.
