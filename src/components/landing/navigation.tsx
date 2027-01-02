@@ -1,5 +1,7 @@
 'use client';
 
+import { publicImage } from '@/lib/public-image';
+
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -11,6 +13,7 @@ import type { QuestMode } from '@/lib/game/levels';
 import { useLandingPlayer } from './player-context';
 import styles from './landing.module.css';
 import { MotionDisclosure } from '@/components/ui/MotionDisclosure';
+import { LoadingMessage } from '@/components/ui/CenteredLoading';
 
 const anchors = [
   { href: '#modes', label: 'Game Modes', icon: BookOpen },
@@ -53,7 +56,7 @@ export function LandingNavigation() {
     ? authHref('/login', item.href) : item.href} onClick={close} prefetch={false}>
     <Icon className={styles.navIcon} size={19} aria-hidden="true" />{item.label}
   </Link>);
-  const actions = status === 'loading' ? <span className={styles.placeholder} aria-label="Checking account" />
+  const actions = status === 'loading' ? <span className={styles.placeholder} aria-hidden="true" />
     : status === 'error' ? <button className={styles.navRetry} onClick={retry}>Retry account check</button>
     : player ? <>
       <Link className={styles.navDashboard} href="/dashboard" onClick={close}>Dashboard</Link>
@@ -65,12 +68,13 @@ export function LandingNavigation() {
     </>;
   return <header className={styles.header}>
     <div className={styles.navInner}>
-      <Link href="/" className={styles.brand} aria-label="TEYO Bible Quest home" onClick={close}>
-        <Image src="/teyo-logo.png" alt="" width={42} height={42} />
+      <Link href="/" className={styles.brand} onClick={close}>
+        <Image src={publicImage("/teyo-logo.png")} alt="" width={42} height={42} />
         <span className="teyo-wordmark teyo-wordmark-lockup">
           <span className="teyo-wordmark-title"><span className="teyo-wordmark-teyo">TEYO</span> <strong className="teyo-wordmark-quest">Bible Quest</strong></span>
-          <span className="teyo-wordmark-subtitle">Scripture Adventure</span>
+          {' '}<span className="teyo-wordmark-subtitle">Scripture Adventure</span>
         </span>
+        <span className="sr-only"> home</span>
       </Link>
       <nav className={styles.desktopNav} aria-label="Landing navigation">{links}</nav>
       <div className={styles.desktopActions}>{actions}</div>
@@ -101,7 +105,7 @@ export function LandingNavigation() {
 export function LandingActions({ variant = 'hero' }: { variant?: 'hero' | 'closing' }) {
   const { status, player, retry } = useLandingPlayer();
   if (status === 'loading') return <>
-    <div className={styles.actionPlaceholder} role="status" aria-label="Checking account" />
+    <div className={styles.heroLoading}><LoadingMessage message="Checking your journey…" /></div>
     <Link className={styles.staticAction} href="/dashboard">Open Bible Quest</Link>
   </>;
   if (status === 'error') return <div className={styles.actionRow}><button className={styles.secondary} onClick={retry}>Retry account check</button>
@@ -158,7 +162,7 @@ export function ModeLink({ mode }: { mode: 'quiz' | 'matching' | 'daily_challeng
     null :
     !player ? 'New each day' : player.dailyCompleted ? 'Completed today' :
     overview?.attempts.some(a => a.mode === mode) ? 'In progress' : player.dailyCompleted === false ? 'Available today' : null;
-  return status === 'loading' ? <span className={styles.placeholder} aria-label="Checking account" /> :
+  return status === 'loading' ? <span className={styles.placeholder} aria-hidden="true" /> :
     status === 'error' ? <button className={styles.featureLink} onClick={retry}>Retry account check</button> :
     <>{detail && <span className={styles.modeStatus}>{detail}</span>}
     {href ? <Link className={styles.featureLink} href={href} prefetch={false}>
@@ -170,7 +174,7 @@ export function LandingFooter() {
   const { player, status } = useLandingPlayer();
   return <footer className={styles.footer}>
     <div className={styles.footerInner}>
-      <div><Link href="/" className={styles.brand}><Image src="/teyo-logo.png" alt="" width={38} height={38} /><span>TEYO <strong>Bible Quest</strong></span></Link>
+      <div><Link href="/" className={styles.brand}><Image src={publicImage("/teyo-logo.png")} alt="" width={38} height={38} /><span>TEYO <strong>Bible Quest</strong></span></Link>
         <p>EGF New Life – Tiniwisan</p><p>Explore Scripture through interactive Bible games.</p></div>
       <nav aria-label="Footer navigation">
         <a href="#modes">Game Modes</a><a href="#how-to-play">How to Play</a>
@@ -183,7 +187,7 @@ export function LandingFooter() {
 
 export function LeaderboardLink() {
   const { player, status, retry } = useLandingPlayer();
-  if (status === 'loading') return <span className={styles.placeholder} aria-label="Checking account" />;
+  if (status === 'loading') return <span className={styles.placeholder} aria-hidden="true" />;
   if (status === 'error') return <button className={styles.featureLink} onClick={retry}>Retry account check</button>;
   return <Link className={styles.featureLink} href={player ? '/leaderboard' : authHref('/login', '/leaderboard')}>
     View Leaderboard <ArrowRight size={18} aria-hidden="true" />

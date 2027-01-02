@@ -2,6 +2,7 @@ import { connection, NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
 import { requireAuth } from '@/lib/supabase/server';
 import { gameError, gameRpc, resumeAttempt } from '@/lib/game/server';
+import { rejectInvalidGameMutation } from '@/lib/game/mutation-request';
 
 const headers = { 'Cache-Control': 'private, no-store' };
 
@@ -15,6 +16,8 @@ export async function GET() {
 }
 
 export async function POST(request: NextRequest) {
+  const rejected = rejectInvalidGameMutation(request);
+  if (rejected) return rejected;
   try {
     const user = await requireAuth();
     const parsed = z.object({ sessionId: z.string().uuid() }).safeParse(await request.json().catch(() => null));

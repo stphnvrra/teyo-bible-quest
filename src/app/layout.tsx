@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Nunito_Sans, Fredoka } from 'next/font/google';
 import './globals.css';
 import { Providers } from '@/components/providers/Providers';
+import { ImageCacheRegistration } from '@/components/ui/ImageCacheRegistration';
 
 const nunitoSans = Nunito_Sans({
   subsets: ['latin'],
@@ -58,6 +59,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${nunitoSans.variable} ${fredoka.variable} antialiased`}>
       <body className="bg-background text-text-primary min-h-screen">
+        <ImageCacheRegistration enabled={process.env.NODE_ENV === 'production' && (process.env.TEYO_E2E !== '1' && process.env.TEYO_QA !== '1' || process.env.TEYO_E2E === '1' && process.env.TEYO_E2E_IMAGE_CACHE === '1')} />
         <Providers>{children}</Providers>
       </body>
     </html>

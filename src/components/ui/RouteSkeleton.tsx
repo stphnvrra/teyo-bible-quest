@@ -1,16 +1,20 @@
 import { AppShell } from '@/components/layout/app-shell';
-import { CenteredLoading } from './CenteredLoading';
-import type { DevotionalMessage } from '@/lib/devotional-messages';
+import { FullPageLoading } from './CenteredLoading';
+import { ComponentSkeleton, type SkeletonKind } from './Skeletons';
 import styles from './loading.module.css';
 
-type Shape = 'dashboard' | 'collection' | 'form' | 'game' | 'public' | 'lobby' | 'leaderboard' | 'history';
+type Shape = SkeletonKind | 'game' | 'public';
 
-/** Keep route loading quiet while preserving the application navigation. */
-export function RouteSkeleton({ shape = 'collection', scene, shell = false, message = 'Preparing your quest…', devotional }: {
-  shape?: Shape; scene?: 'login' | 'signup' | 'game' | 'app'; shell?: boolean; message?: string; devotional?: DevotionalMessage;
+export function RouteSkeleton({ shape = 'collection', scene, shell = false, message = 'Loading your quest…' }: {
+  shape?: Shape; scene?: 'login' | 'signup' | 'game' | 'app'; shell?: boolean; message?: string;
 }) {
-  const content = <main className={styles.loadingRegion} data-loading-shape={shape} data-loading-scene={scene ?? (shape === 'game' ? 'game' : 'app')}>
-    <CenteredLoading message={message} devotional={devotional} />
-  </main>;
+  const content = shape === 'public'
+    ? <main className={styles.loadingRegion} data-loading-shape={shape} data-loading-scene={scene ?? 'app'}>
+        <FullPageLoading message={message} />
+      </main>
+    : <main className={shell ? 'page-container' : styles.loadingRegion} data-loading-shape={shape}
+        data-loading-scene={scene ?? (shape === 'game' || shape === 'trivia' || shape === 'matching' ? 'game' : 'app')}>
+        <ComponentSkeleton kind={shape === 'game' ? 'trivia' : shape} message={message} />
+      </main>;
   return shell ? <AppShell>{content}</AppShell> : content;
 }

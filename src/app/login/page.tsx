@@ -1,7 +1,11 @@
 'use client';
 
-import { useEffect, useState, Suspense } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { publicImage } from '@/lib/public-image';
+
+import { fetchWithTimeout } from '@/lib/network-request';
+
+import { useEffect, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { useAuth } from '@/components/providers/AuthProvider';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -10,22 +14,21 @@ import { authHref, safeReturnPath } from '@/lib/auth/return-path';
 import { Eye, EyeOff, Play, AlertCircle } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
-import { RouteSkeleton } from '@/components/ui/RouteSkeleton';
 
 function LoginForm() {
   const router = useRouter();
   const { refreshUser } = useAuth();
-  const searchParams = useSearchParams();
-  const requestedRedirect = searchParams.get('redirect') || '';
-  const redirectTo = safeReturnPath(requestedRedirect);
+  const [redirectTo, setRedirectTo] = useState('/dashboard');
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get('redirect');
+    queueMicrotask(() => setRedirectTo(safeReturnPath(requested)));
+  }, []);
 
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
-  const [ready, setReady] = useState(false);
-  useEffect(() => { queueMicrotask(() => setReady(true)); }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -33,7 +36,7 @@ function LoginForm() {
     setLoading(true);
 
     try {
-      const res = await fetch('/api/auth/login', {
+      const res = await fetchWithTimeout('/api/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ username: username.trim(), password }),
@@ -68,7 +71,7 @@ function LoginForm() {
         <div className="text-center mb-6">
           <Link href="/" className="inline-flex items-center gap-2.5 mb-3">
             <Image
-              src="/teyo-logo.png"
+              src={publicImage("/teyo-logo.png")}
               alt="TEYO Bible Quest"
               width={44}
               height={44}
@@ -102,7 +105,7 @@ function LoginForm() {
           <div className="space-y-4">
             <div className="relative">
               <Input
-                disabled={!ready || loading}
+                disabled={loading}
                 label="Username"
                 type="text"
                 value={username}
@@ -115,7 +118,7 @@ function LoginForm() {
 
             <div className="relative">
               <Input
-                disabled={!ready || loading}
+                disabled={loading}
                 label="Password"
                 type={showPassword ? 'text' : 'password'}
                 value={password}
@@ -139,7 +142,7 @@ function LoginForm() {
             type="submit"
             fullWidth
             size="lg"
-            disabled={!ready || loading}
+            disabled={loading}
             loading={loading}
             className={styles.authSubmit}
           >
@@ -161,9 +164,5 @@ function LoginForm() {
 }
 
 export default function LoginPage() {
-  return (
-    <Suspense fallback={<RouteSkeleton shape="public" scene="login" message="Signing you in…" />}>
-      <LoginForm />
-    </Suspense>
-  );
+  return <LoginForm />;
 }

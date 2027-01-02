@@ -403,7 +403,7 @@ test('game feedback and results fit all screen sizes and modes', async ({ contex
   for (const width of [390, 531, 768, 1280]) {
     await page.setViewportSize({ width, height: 951 });
     await expect.poll(() => page.locator('[data-play-frame]').evaluate(el => getComputedStyle(el, '::before').backgroundImage))
-      .toContain(`jerusalem-${width <= 767 ? 'mobile' : width <= 1199 ? 'tablet' : 'desktop'}.webp`);
+      .toContain(`jerusalem-${width <= 767 ? 'mobile' : width <= 1199 ? 'tablet' : 'desktop'}-`);
     await expect(page.locator('[data-play-frame] section').first()).toHaveCSS('background-color', 'rgba(255, 250, 237, 0.68)');
     const panel = await page.getByRole('group', { name: 'Answer choices' }).locator('..').boundingBox();
     expect(panel).not.toBeNull();
@@ -446,7 +446,7 @@ test('game feedback and results fit all screen sizes and modes', async ({ contex
 
   await page.goto('/matching?level=1');
   await expect(page.getByRole('group', { name: 'Choose a list' })).toHaveCount(0);
-  await expect.poll(() => page.locator('[data-play-frame]').evaluate(el => getComputedStyle(el, '::before').backgroundImage)).toContain('jerusalem-mobile.webp');
+  await expect.poll(() => page.locator('[data-play-frame]').evaluate(el => getComputedStyle(el, '::before').backgroundImage)).toContain('jerusalem-mobile-');
   await expect(page.locator('[data-play-frame] section').first()).toHaveCSS('background-color', 'rgba(255, 250, 237, 0.68)');
   await captureUi('matching-playing-mobile');
   for (const width of [320, 390, 551, 768, 1440]) {

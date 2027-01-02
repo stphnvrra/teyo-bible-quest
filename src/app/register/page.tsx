@@ -1,8 +1,11 @@
 'use client';
 
+import { fetchWithTimeout } from '@/lib/network-request';
+
 import { useState, useRef, useEffect } from 'react';
 import { authHref, safeReturnPath } from '@/lib/auth/return-path';
 import Link from 'next/link';
+import Image from 'next/image';
 import styles from '../entry.module.css';
 import {
   User,
@@ -67,7 +70,7 @@ export default function RegisterPage() {
     }
     setCheckingUsername(true);
     try {
-      const response = await fetch('/api/auth/username', {
+      const response = await fetchWithTimeout('/api/auth/username', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ username }),
@@ -125,7 +128,7 @@ export default function RegisterPage() {
     setError(null);
     setLoading(true);
     try {
-      const res = await fetch('/api/auth/register', {
+      const res = await fetchWithTimeout('/api/auth/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -311,7 +314,7 @@ export default function RegisterPage() {
               <div className="flex flex-col items-center gap-3">
                 <div className="relative w-28 h-28 rounded-full border-4 border-[#17264A] bg-[#FFF9E8] flex items-center justify-center overflow-hidden shadow-sm">
                   {avatarUrl ? (
-                    <img
+                    <Image unoptimized width={112} height={112}
                       src={avatarUrl}
                       alt="Profile preview"
                       className="w-full h-full object-cover"

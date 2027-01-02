@@ -11,7 +11,7 @@ import { POST } from './route';
 
 const sessionId = '00000000-0000-4000-8000-000000000001';
 const request = (body: unknown) => new Request('http://localhost/api/attempts', {
-  method: 'POST', body: JSON.stringify(body),
+  method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
 }) as Parameters<typeof POST>[0];
 
 describe('attempt recovery endpoint', () => {

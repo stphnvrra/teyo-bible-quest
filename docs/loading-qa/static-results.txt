@@ -1,0 +1,71 @@
+
+> bible-quest@0.1.0 typecheck
+> tsc --noEmit
+
+
+> bible-quest@0.1.0 lint
+> eslint .
+
+
+<project>/scripts/qa/gameplay.k6.js
+  42:1  warning  Unexpected default export of anonymous function  import/no-anonymous-default-export
+
+<project>/scripts/validate-questions.ts
+  8:37  warning  'statSync' is defined but never used  @typescript-eslint/no-unused-vars
+
+<project>/src/app/api/user/route.ts
+   3:10  warning  'calculateLevel' is defined but never used       @typescript-eslint/no-unused-vars
+   5:27  warning  'request' is defined but never used              @typescript-eslint/no-unused-vars
+  53:33  warning  'statsError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  93:11  warning  'nextLevel' is assigned a value but never used   @typescript-eslint/no-unused-vars
+
+<project>/src/app/register/page.tsx
+  316:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+<project>/src/components/game/completion-modal.tsx
+  4:46  warning  'RotateCcw' is defined but never used  @typescript-eslint/no-unused-vars
+
+<project>/src/components/game/game-header.tsx
+  21:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+<project>/src/components/layout/app-shell.tsx
+  40:12  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+<project>/src/components/profile/ProfilePicture.tsx
+  103:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  132:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+<project>/src/components/providers/AudioProvider.tsx
+   3:36  warning  'ReactNode' is defined but never used             @typescript-eslint/no-unused-vars
+  16:10  warning  'initialized' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+<project>/src/lib/audio/audio-engine.ts
+    9:7   warning  'AUDIO_ENABLED_KEY' is assigned a value but never used  @typescript-eslint/no-unused-vars
+   10:7   warning  'VOLUME_KEY' is assigned a value but never used         @typescript-eslint/no-unused-vars
+  251:14  warning  'e' is defined but never used                           @typescript-eslint/no-unused-vars
+  291:5   warning  'type' is assigned a value but never used               @typescript-eslint/no-unused-vars
+  293:5   warning  'attackTime' is assigned a value but never used         @typescript-eslint/no-unused-vars
+  294:5   warning  'releaseTime' is assigned a value but never used        @typescript-eslint/no-unused-vars
+  305:9   warning  'now' is assigned a value but never used                @typescript-eslint/no-unused-vars
+  323:14  warning  'e' is defined but never used                           @typescript-eslint/no-unused-vars
+  346:25  warning  'attackTime' is assigned a value but never used         @typescript-eslint/no-unused-vars
+  346:44  warning  'releaseTime' is assigned a value but never used        @typescript-eslint/no-unused-vars
+  372:16  warning  'e' is defined but never used                           @typescript-eslint/no-unused-vars
+
+<project>/src/lib/audio/audio-settings.ts
+  8:7  warning  'AUDIO_ENABLED_KEY' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  9:7  warning  'VOLUME_KEY' is assigned a value but never used         @typescript-eslint/no-unused-vars
+
+<project>/src/lib/audio/sound-effects.ts
+  233:34  warning  'index' is defined but never used  @typescript-eslint/no-unused-vars
+
+<project>/src/lib/supabase/server.ts
+  8:35  warning  'CookieOptions' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 29 problems (0 errors, 29 warnings)
+
+
+> bible-quest@0.1.0 check:css
+> node scripts/check-production-css.mjs
+
+Production CSS utilities and theme tokens verified.

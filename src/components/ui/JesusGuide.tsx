@@ -1,5 +1,7 @@
 'use client';
 
+import { publicImage } from '@/lib/public-image';
+
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 import Image from 'next/image';
@@ -86,13 +88,13 @@ export function JesusGuide() {
       <MotionDisclosure open={open} id="jesus-guide-message" className={styles.disclosure}>
         <div className={styles.message}>
           <button ref={closeRef} className={styles.close} onClick={closeGuide} aria-label="Close guide"><X size={17} /></button>
-          <Image src="/assets/illustrations/jesus-guide.webp" width={480} height={720} alt="" className={styles.figure} />
+          <Image src={publicImage("/assets/illustrations/jesus-guide.webp")} width={480} height={720} alt="" className={styles.figure} />
           <div><strong>Jesus guide</strong><p>{message}</p></div>
         </div>
       </MotionDisclosure>
       <button ref={toggleRef} className={styles.toggle} title="Jesus guide" aria-label={open ? 'Hide Jesus guide' : 'Open Jesus guide'}
         aria-expanded={open} aria-controls="jesus-guide-message" onClick={() => open ? closeGuide() : setOpen(true)}>
-        <Image src="/assets/illustrations/jesus-portrait.webp" width={160} height={160} alt="" className={styles.portrait} />
+        <Image src={publicImage("/assets/illustrations/jesus-portrait.webp")} width={160} height={160} alt="" className={styles.portrait} />
       </button>
     </aside>,
     document.body

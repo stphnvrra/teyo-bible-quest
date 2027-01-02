@@ -1,0 +1,37 @@
+mutate --all
+7 of 7 properties measured in 2 runs. Properties with the same command, the same covered code and the same level are one run.
+
+From the weakest check to the strongest.
+score  killed  survived  planted  properties
+  50%       1         1        2  history-state, history-transition and 4 more
+ 100%       2         0        2  mutation-origin
+
+run 1 of 2. 6 properties: history-state, history-transition, history-precondition, history-postcondition, history-invariant, history-liveness
+$ npx vitest run src/lib/game/history-window.test.ts
+mutate history-state
+files src/lib/game/history-window.ts
+planted 2 of 224 possible edits (sampled, seed 1, at most 2).
+killed    1. The check failed on a planted defect.
+survived  1. The check passed with the defect in place.
+invalid   0. The edit left code that does not parse, so it was not run.
+score     1 of 2 caught of the defects that ran, 50%.
+
+survivors. Each is a defect the check did not notice.
+  src/lib/game/history-window.ts:62  word: 'quiz' becomes 'HISTORY_FETCH_FAILED'
+
+run 2 of 2. 1 property: mutation-origin
+$ npx vitest run src/lib/security/same-origin.test.ts src/lib/game/mutation-request.test.ts
+mutate mutation-origin
+files src/lib/security/same-origin.ts
+planted 2 of 54 possible edits (sampled, seed 1, at most 2).
+killed    2. The check failed on a planted defect.
+survived  0. The check passed with the defect in place.
+invalid   0. The edit left code that does not parse, so it was not run.
+score     2 of 2 caught of the defects that ran, 100%.
+
+next. Read the survivors, the weakest check first. For each one that is a gap in the check, add a case that fails with that defect in, then run this again. --min <percent> makes a score under it exit 1.
+
+What this cannot show. A survivor is a defect the check did not notice, or an edit that changes nothing a person could see (an equivalent defect). Only a reader can tell which.
+A count is about the defects planted and says nothing about the ones that were not.
+Edits are single and come from a fixed list, so a defect that needs two is not measured.
+The automatic edits read JavaScript and TypeScript. --edits takes a list of edits for any other language.

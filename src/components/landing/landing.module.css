@@ -21,7 +21,7 @@
   position: absolute;
   inset: 3% 5% 0 auto;
   width: 34%;
-  background: url('/assets/illustrations/jesus-guide.webp') center bottom / contain no-repeat;
+  background: var(--image-jesus-guide) center bottom / contain no-repeat;
   pointer-events: none;
 }
 @media (max-width: 700px) {
@@ -796,3 +796,5 @@ a:hover .arrow { transform: translateX(3px); }
 @media (min-width: 701px) and (max-width: 1000px) {
   .page .mobileLinks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+.heroLoading { display: flex; align-items: center; min-height: 2.75rem; }

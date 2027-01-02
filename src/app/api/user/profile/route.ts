@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { createServerSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { validatePassword } from '@/lib/utils';
 import { gameError } from '@/lib/game/server';
+import { rejectCrossOriginMutation } from '@/lib/security/same-origin';
 import { MAX_PROFILE_UPLOAD_DATA_URL, prepareStoredProfilePicture } from '@/lib/prepare-stored-profile-picture';
 
 const updateSchema = z.object({
@@ -24,6 +25,8 @@ async function verifyPassword(email: string | undefined, password: string) {
 }
 
 export async function PATCH(request: NextRequest) {
+  const rejected = rejectCrossOriginMutation(request);
+  if (rejected) return rejected;
   try {
     const user = await requireAuth();
     const parsed = updateSchema.safeParse(await request.json().catch(() => null));

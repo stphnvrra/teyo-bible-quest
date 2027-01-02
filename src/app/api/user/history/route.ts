@@ -2,11 +2,12 @@ import { connection, NextRequest, NextResponse } from 'next/server';
 import { createServerSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
 import { requireAuth } from '@/lib/supabase/server';
+import { mergedHistoryWindow } from '@/lib/game/history-window';
 
 const historyQuerySchema = z.object({
   type: z.enum(['quiz', 'matching', 'all']).default('quiz'),
-  limit: z.coerce.number().min(1).max(100).default(50),
-  offset: z.coerce.number().min(0).default(0),
+  limit: z.coerce.number().int().min(1).max(100).default(50),
+  offset: z.coerce.number().int().min(0).max(Number.MAX_SAFE_INTEGER).default(0),
 });
 
 export async function GET(request: NextRequest) {
@@ -18,7 +19,22 @@ export async function GET(request: NextRequest) {
 
     const supabase = await createServerSupabaseClient();
 
-    if (query.type === 'quiz' || query.type === 'all') {
+    if (query.type === 'all') {
+      const window = await mergedHistoryWindow(
+        (from, to, count) => supabase.from('quiz_sessions')
+          .select('id,mode,topic,score,total_questions,correct_answers,xp_earned,started_at,completed_at', count ? { count: 'exact' } : {})
+          .eq('user_id', user.id).order('started_at', { ascending: false, nullsFirst: false }).order('id', { ascending: true }).range(from, to),
+        (from, to, count) => supabase.from('matching_sessions')
+          .select('id,score,pairs_matched,total_pairs,time_seconds,xp_earned,started_at,completed_at', count ? { count: 'exact' } : {})
+          .eq('user_id', user.id).order('started_at', { ascending: false, nullsFirst: false }).order('id', { ascending: true }).range(from, to),
+        query.offset, query.limit,
+      );
+      return NextResponse.json({ success: true, data: window.data, meta: {
+        total: window.total, limit: query.limit, offset: query.offset, hasMore: window.hasMore,
+      } });
+    }
+
+    if (query.type === 'quiz') {
       const { data: quizzes, error: quizzesError, count } = await supabase
         .from('quiz_sessions')
         .select(`
@@ -33,7 +49,8 @@ export async function GET(request: NextRequest) {
           completed_at
         `, { count: 'exact' })
         .eq('user_id', user.id)
-        .order('started_at', { ascending: false })
+        .order('started_at', { ascending: false, nullsFirst: false })
+        .order('id', { ascending: true })
         .range(query.offset, query.offset + query.limit - 1);
 
       if (quizzesError) {
@@ -44,55 +61,14 @@ export async function GET(request: NextRequest) {
         );
       }
 
-      if (query.type === 'quiz') {
-        return NextResponse.json({
-          success: true,
-          data: quizzes || [],
-          meta: {
-            total: count || 0,
-            limit: query.limit,
-            offset: query.offset,
-            hasMore: query.offset + query.limit < (count || 0),
-          },
-        });
-      }
-
-      // For 'all', also fetch matching
-      const { data: matching, error: matchingError } = await supabase
-        .from('matching_sessions')
-        .select(`
-          id,
-          score,
-          pairs_matched,
-          total_pairs,
-          time_seconds,
-          xp_earned,
-          started_at,
-          completed_at
-        `)
-        .eq('user_id', user.id)
-        .order('started_at', { ascending: false })
-        .limit(query.limit);
-
-      if (matchingError) {
-        console.error('Matching history fetch error:', matchingError);
-      }
-
-      // Combine and sort by date
-      const combined = [
-        ...(quizzes || []).map(q => ({ ...q, type: 'quiz' })),
-        ...(matching || []).map(m => ({ ...m, type: 'matching' })),
-      ].sort((a, b) => new Date(b.started_at).getTime() - new Date(a.started_at).getTime())
-        .slice(0, query.limit);
-
       return NextResponse.json({
         success: true,
-        data: combined,
+        data: quizzes || [],
         meta: {
-          total: (count || 0) + (matching?.length || 0),
+          total: count || 0,
           limit: query.limit,
           offset: query.offset,
-          hasMore: combined.length === query.limit,
+          hasMore: query.offset + query.limit < (count || 0),
         },
       });
     }
@@ -111,7 +87,8 @@ export async function GET(request: NextRequest) {
         completed_at
       `, { count: 'exact' })
       .eq('user_id', user.id)
-      .order('started_at', { ascending: false })
+      .order('started_at', { ascending: false, nullsFirst: false })
+      .order('id', { ascending: true })
       .range(query.offset, query.offset + query.limit - 1);
 
     if (matchingError) {

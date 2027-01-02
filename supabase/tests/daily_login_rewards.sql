@@ -65,4 +65,51 @@ BEGIN
     RAISE EXCEPTION 'Rewards leaked between users';
   END IF;
 END $test$;
+
+-- Rolling rankings include each login claim once, while all-time uses the
+-- already-credited balance. Historical claims use their recorded timestamps.
+DO $test$
+DECLARE
+  u uuid := gen_random_uuid();
+  result jsonb;
+  claim jsonb;
+  today date := (now() AT TIME ZONE 'UTC')::date;
+BEGIN
+  INSERT INTO auth.users(id,email) VALUES (u,u::text || '@example.invalid');
+  INSERT INTO public.profiles(id,username) VALUES (u,'rank_' || left(u::text,12));
+  claim := public.claim_daily_login_reward(u);
+  IF (claim->>'awardedXp')::integer IS DISTINCT FROM 10 THEN
+    RAISE EXCEPTION 'Initial login reward missing';
+  END IF;
+  claim := public.claim_daily_login_reward(u);
+  IF (claim->>'awardedXp')::integer IS DISTINCT FROM 0
+    OR (SELECT count(*) FROM public.daily_login_claims WHERE user_id=u) <> 1 THEN
+    RAISE EXCEPTION 'Duplicate login claim was counted';
+  END IF;
+  INSERT INTO public.daily_login_claims(user_id,claim_date,cycle_day,xp,claimed_at) VALUES
+    (u,today-10,2,15,now()-interval '10 days'),
+    (u,today-45,3,20,now()-interval '45 days');
+  INSERT INTO public.quest_rewards(user_id,mode,level,reward_key,amount,created_at) VALUES
+    (u,'quiz',1,'rank-recent',30,now()-interval '2 days'),
+    (u,'quiz',1,'rank-month',40,now()-interval '12 days'),
+    (u,'quiz',1,'rank-old',50,now()-interval '45 days');
+  UPDATE public.user_stats SET total_xp=165,level=public.game_level(165) WHERE user_id=u;
+  PERFORM set_config('request.jwt.claim.sub',u::text,true);
+  result := public.get_quest_leaderboard(100,0,'weekly');
+  IF (result->'myEntry'->>'totalXp')::integer IS DISTINCT FROM 40 THEN
+    RAISE EXCEPTION 'Weekly ranking omitted or duplicated rewards: %',result->'myEntry';
+  END IF;
+  result := public.get_quest_leaderboard(100,0,'monthly');
+  IF (result->'myEntry'->>'totalXp')::integer IS DISTINCT FROM 95 THEN
+    RAISE EXCEPTION 'Monthly ranking omitted or duplicated rewards: %',result->'myEntry';
+  END IF;
+  result := public.get_quest_leaderboard(100,0,'all_time');
+  IF (result->'myEntry'->>'totalXp')::integer IS DISTINCT FROM 165 THEN
+    RAISE EXCEPTION 'All-time ranking double counted rewards: %',result->'myEntry';
+  END IF;
+  PERFORM set_config('request.jwt.claim.sub','',true);
+  IF public.get_quest_leaderboard(100,0,'weekly') IS NOT NULL THEN
+    RAISE EXCEPTION 'Anonymous ranking unexpectedly returned';
+  END IF;
+END $test$;
 ROLLBACK;

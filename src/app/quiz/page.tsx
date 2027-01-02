@@ -1,5 +1,7 @@
 'use client';
 
+import { fetchWithTimeout } from '@/lib/network-request';
+
 import { Suspense, useEffect, useRef, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQueryClient } from '@tanstack/react-query';
@@ -47,7 +49,7 @@ function elapsedQuestionTime(start: number) {
 }
 
 async function request(url: string, method: string, body: unknown) {
-  const response = await fetch(url, {
+  const response = await fetchWithTimeout(url, {
     method,
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body),
@@ -68,7 +70,7 @@ function Quiz() {
   const level = levelParam === null ? undefined : parseQuestLevel(levelParam);
   const invalidLevel = levelParam !== null && level === undefined;
   const rawCount = Number(params.get('count') || 10);
-  const questionCount = Number.isInteger(rawCount) && rawCount >= 1 && rawCount <= 50 ? rawCount : 10;
+  const questionCount = mode === 'practice_mistakes' && Number.isInteger(rawCount) && rawCount >= 1 && rawCount <= 50 ? rawCount : 10;
   const queryClient = useQueryClient();
   const { user } = useAuth();
   const audio = useGameAudio();

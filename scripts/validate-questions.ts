@@ -5,7 +5,7 @@
  * Run with: npx tsx scripts/validate-questions.ts
  */
 
-import { readFileSync, readdirSync, statSync } from 'fs';
+import { readFileSync, readdirSync } from 'fs';
 import { join, extname } from 'path';
 import { z } from 'zod';
 import { fileURLToPath } from 'url';

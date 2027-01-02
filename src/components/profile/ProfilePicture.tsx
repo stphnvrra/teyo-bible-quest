@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { useQueryClient } from '@tanstack/react-query';
 import { ImagePlus, Trash2 } from 'lucide-react';
 import { useAuth } from '@/components/providers/AuthProvider';
@@ -100,7 +101,7 @@ export function ProfilePicture({ name, avatarUrl }: PictureProps) {
       <h2 id="profile-picture-title" className="font-display text-xl font-bold">Profile Picture</h2>
       <div className="flex flex-wrap items-center gap-4">
         {avatarUrl ? (
-          <img src={avatarUrl} alt="Current profile picture" className="h-20 w-20 rounded-full border-2 border-[#17264a] object-cover" />
+          <Image unoptimized width={80} height={80} src={avatarUrl} alt="Current profile picture" className="h-20 w-20 rounded-full border-2 border-[#17264a] object-cover" />
         ) : (
           <span className="grid h-20 w-20 place-items-center rounded-full border-2 border-[#17264a] bg-primary font-display text-xl font-bold text-[#17264a]" aria-label="Default avatar">
             {getInitials(name)}
@@ -129,7 +130,7 @@ export function ProfilePicture({ name, avatarUrl }: PictureProps) {
           <h2 id="picture-dialog-title" className="font-display text-xl font-bold">{dialogView === 'remove' ? 'Remove profile picture?' : 'Preview picture'}</h2>
           {dialogView === 'preview' && preview && (
             <div className="space-y-2">
-              <img src={preview.dataUrl} alt="Profile picture preview" className="mx-auto aspect-square w-36 rounded-full border-2 border-[#17264a] object-cover" />
+              <Image unoptimized width={144} height={144} src={preview.dataUrl} alt="Profile picture preview" className="mx-auto aspect-square w-36 rounded-full border-2 border-[#17264a] object-cover" />
               <p className="text-center text-sm">{Math.ceil(preview.size / 1000)} KB</p>
             </div>
           )}

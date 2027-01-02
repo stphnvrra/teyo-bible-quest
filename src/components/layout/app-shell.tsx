@@ -2,6 +2,7 @@
 
 import { useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   LogOut,
@@ -37,7 +38,7 @@ function active(pathname: string, href: string) {
 function NavigationIcon({ item, avatarUrl, size }: { item: NavItem; avatarUrl?: string | null; size: number }) {
   const Icon = item.icon;
   if (item.href === '/settings' && avatarUrl) {
-    return <img src={avatarUrl} alt="" aria-hidden="true" width={size} height={size} className="ui-nav-avatar" />;
+    return <Image unoptimized src={avatarUrl} alt="" aria-hidden="true" width={size} height={size} className="ui-nav-avatar" />;
   }
   return <Icon size={size} aria-hidden="true" />;
 }

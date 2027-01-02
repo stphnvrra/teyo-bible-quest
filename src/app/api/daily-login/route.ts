@@ -1,5 +1,6 @@
 import { connection, NextRequest, NextResponse } from 'next/server';
 import { createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
+import { rejectCrossOriginMutation } from '@/lib/security/same-origin';
 
 const headers = { 'Cache-Control': 'private, no-store' };
 
@@ -44,13 +45,7 @@ export async function GET() {
 }
 
 export async function POST(request: NextRequest) {
-  const origin = request.headers.get('origin');
-  let sameOrigin = true;
-  try {
-    if (origin) sameOrigin = new URL(origin).host === request.headers.get('host');
-  } catch { sameOrigin = false; }
-  if (!sameOrigin || request.headers.get('sec-fetch-site') === 'cross-site') {
-    return NextResponse.json({ success: false, error: 'Invalid request origin.' }, { status: 403, headers });
-  }
+  const rejected = rejectCrossOriginMutation(request);
+  if (rejected) return rejected;
   return respond(true);
 }

@@ -99,7 +99,8 @@ test('signed-in landing navigation shows the saved profile picture', async ({ co
     await page.goto('/');
     const profile = page.getByRole('link', { name: 'Player profile, Test Player' });
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
-    const brand = (await page.getByRole('link', { name: 'TEYO Bible Quest home' }).boundingBox())!;
+    // The compact header hides the “Bible Quest” wordmark at mobile widths.
+    const brand = (await page.getByRole('link', { name: /^TEYO (?:Bible Quest )?Scripture Adventure home$/ }).boundingBox())!;
     if (width <= 1000) {
       await expect(profile).toHaveCount(0);
       const dashboard = (await page.getByRole('link', { name: 'Dashboard', exact: true }).first().boundingBox())!;

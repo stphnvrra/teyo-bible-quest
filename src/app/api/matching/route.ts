@@ -3,12 +3,15 @@ import { randomUUID } from 'node:crypto';
 import { z } from 'zod';
 import { requireAuth } from '@/lib/supabase/server';
 import { gameAction, gameError, gameRpc } from '@/lib/game/server';
+import { rejectInvalidGameMutation } from '@/lib/game/mutation-request';
 export { POST } from './preload/route';
 
 const answer = z.object({ sessionId: z.string().uuid(), leftId: z.string().uuid(), rightId: z.string().uuid(), submissionId: z.string().uuid().optional(), timeSpentMs: z.number().int().min(0).max(3600000).optional() });
 const complete = z.object({ sessionId: z.string().uuid(), complete: z.literal(true) });
 
 export async function PATCH(request: NextRequest) {
+  const rejected = rejectInvalidGameMutation(request);
+  if (rejected) return rejected;
   try {
     const user = await requireAuth();
     const body = await request.json().catch(() => null);

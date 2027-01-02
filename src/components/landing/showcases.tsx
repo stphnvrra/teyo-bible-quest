@@ -1,5 +1,7 @@
 'use client';
 
+import { publicImage } from '@/lib/public-image';
+
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -107,7 +109,7 @@ export function ScriptureGallery() {
     <div className={styles.storyGallery}>
       <div className={styles.storyImage}>
         {scenes.map((item, i) => (i === displayed || i === index || i === previous) &&
-          <Image key={item.image} src={`/assets/landing/${item.image}.webp`} alt="" fill
+          <Image key={item.image} src={publicImage(`/assets/landing/${item.image}.webp`)} alt="" fill
             sizes="(max-width: 760px) 100vw, (min-width: 1280px) 800px, 65vw"
             className={i === displayed ? styles.currentScene : i === previous ? styles.oldScene : styles.incomingScene}
             onLoad={() => { if (i === index && i !== displayed) { setPrevious(displayed); setDisplayed(i); } }} />)}
@@ -155,7 +157,7 @@ export function ProgressionShowcase() {
     setStep(0); setRun(n => n + 1);
   }
   return <section ref={section} className={styles.progressSection} id="progress" data-reveal>
-    <Image src="/assets/illustrations/golden-trail.webp" alt="" fill sizes="100vw" className={styles.trail} />
+    <Image src={publicImage("/assets/illustrations/golden-trail.webp")} alt="" fill sizes="100vw" className={styles.trail} />
     <div><p className={styles.eyebrow}>Progression demo</p><h2>Earn XP. Unlock Levels.</h2>
       <p>Collect XP with each correct answer. Get 8 of 10 right in Bible Trivia to unlock Level 2.</p>
       <button className={styles.textButton} onClick={replay}><RotateCcw size={17} /> Replay demo</button></div>

@@ -1,0 +1,46 @@
+name: QA regression
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test:unit
+      - name: Install local PostgreSQL and pgTAP
+        run: sudo apt-get update && sudo apt-get install -y postgresql-16 postgresql-16-pgtap
+      - name: Test isolated database
+        run: npm run test:db
+        env:
+          PG_BIN: /usr/lib/postgresql/16/bin
+      - name: Build
+        run: npm run build && npm run check:css
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ci-placeholder
+          SUPABASE_SERVICE_ROLE_KEY: ci-placeholder
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Browser and accessibility regression
+        run: npm run test:e2e -- --reporter=html
+      - name: Upload synthetic browser reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-browser-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+          if-no-files-found: ignore

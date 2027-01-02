@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { existsSync } from 'node:fs';
+import { publicImage } from '../src/lib/public-image';
 const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 test.use({ launchOptions: { args: ['--mute-audio'], ...(existsSync(chrome) ? { executablePath: chrome } : {}) } });
 
@@ -12,7 +13,8 @@ test('landing scene and community action work across screen sizes', async ({ pag
     const art = hero.locator('img');
     await expect(art).toBeVisible();
     await expect.poll(() => art.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
-    await expect(art).toHaveAttribute('src', /bible-quest-hero/);
+    await expect.poll(async () => new URL((await art.getAttribute('src'))!, 'http://localhost').searchParams.get('url'))
+      .toBe(publicImage('/assets/landing/bible-quest-hero.webp'));
     if (width === 390) {
       const link = page.getByRole('link', { name: /View Leaderboard/ });
       await link.scrollIntoViewIfNeeded();
@@ -46,8 +48,9 @@ test('leaderboard uses transparent trophy artwork and white XP labels', async ({
     return route.fulfill({ json: { success: false } });
   });
   await page.goto('/leaderboard');
-  const art = page.locator('header img[alt=""]');
-  await expect(art).toHaveAttribute('src', /leaderboard-trophy/);
+  const art = page.locator('header img[alt=""]:visible');
+  await expect.poll(async () => new URL((await art.getAttribute('src'))!, 'http://localhost').searchParams.get('url'))
+    .toBe(publicImage('/assets/landing/leaderboard-trophy.webp'));
   const xp = page.getByText('40 XP', { exact: true });
   await expect(xp).toHaveCSS('color', 'rgb(255, 255, 255)');
 });

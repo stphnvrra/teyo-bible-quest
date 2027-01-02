@@ -1,0 +1,177 @@
+{
+  "maximumContexts": 10,
+  "results": [
+    {
+      "name": "mixed",
+      "contexts": 10,
+      "durationMs": 62937,
+      "players": [
+        {
+          "player": 1,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 2,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 3,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 4,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 5,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 6,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 7,
+          "kind": "daily_challenge",
+          "actions": 10
+        },
+        {
+          "player": 8,
+          "kind": "daily_challenge",
+          "actions": 10
+        },
+        {
+          "player": 9,
+          "kind": "practice_mistakes",
+          "actions": 1
+        },
+        {
+          "player": 10,
+          "kind": "navigation",
+          "actions": 4
+        }
+      ]
+    },
+    {
+      "name": "trivia",
+      "contexts": 10,
+      "durationMs": 42045,
+      "players": [
+        {
+          "player": 11,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 12,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 13,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 14,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 15,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 16,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 17,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 18,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 19,
+          "kind": "quiz",
+          "actions": 10
+        },
+        {
+          "player": 20,
+          "kind": "quiz",
+          "actions": 10
+        }
+      ]
+    },
+    {
+      "name": "matching",
+      "contexts": 10,
+      "durationMs": 7958,
+      "players": [
+        {
+          "player": 21,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 22,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 23,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 24,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 25,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 26,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 27,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 28,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 29,
+          "kind": "matching",
+          "actions": 6
+        },
+        {
+          "player": 30,
+          "kind": "matching",
+          "actions": 6
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

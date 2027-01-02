@@ -10,11 +10,14 @@ import { User as SupabaseUser, Session } from '@supabase/supabase-js';
 
 type User = SupabaseUser;
 import { createBrowserClient } from '@supabase/ssr';
+import { fetchWithTimeout } from '@/lib/network-request';
 
 interface AuthContextType {
   user: User | null;
   session: Session | null;
   loading: boolean;
+  initializationError: boolean;
+  retryInitialization: () => Promise<void>;
   signOut: () => Promise<void>;
   clearLocalSession: () => Promise<void>;
   refreshUser: () => Promise<boolean>;
@@ -26,6 +29,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const queryClient = useQueryClient();
   const router = useRouter();
   const previousUserId = useRef<string | undefined>(undefined);
+  const initializationDeadline = useRef<number | undefined>(undefined);
   const clearPrivateData = useCallback(async (id: string) => {
     clearDailyRewardPrompt(id);
     for (const key of ['user', 'history', 'attempts', 'quest-progress', 'daily-login']) {
@@ -39,6 +43,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [session, setSession] = useState<Session | null>(null);
   const [loading, setLoading] = useState(true);
+  const [initializationError, setInitializationError] = useState(false);
 
   const [supabase] = useState(() => createBrowserClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -47,18 +52,26 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const fetchUser = useCallback(async () => {
     try {
-      const { data: { session }, error } = await supabase.auth.getSession();
+      let timer: ReturnType<typeof setTimeout> | undefined;
+      const { data: { session }, error } = await Promise.race([
+        supabase.auth.getSession(),
+        new Promise<never>((_, reject) => {
+          timer = setTimeout(() => reject(new Error('Session initialization timed out')), 15000);
+        }),
+      ]).finally(() => { if (timer) clearTimeout(timer); });
       if (error) throw error;
       const oldId = previousUserId.current;
       if (oldId && oldId !== session?.user.id) await clearPrivateData(oldId);
       previousUserId.current = session?.user.id;
       setSession(session);
       setUser(session?.user ?? null);
+      setInitializationError(false);
+      if (initializationDeadline.current) window.clearTimeout(initializationDeadline.current);
       return !!session;
-    } catch (error) {
-      console.error('Error fetching user:', error);
+    } catch {
       setSession(null);
       setUser(null);
+      setInitializationError(true);
       return false;
     } finally {
       setLoading(false);
@@ -67,7 +80,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     // Supabase emits INITIAL_SESSION after registering the subscription.
+    const deadline = window.setTimeout(() => {
+      setInitializationError(true);
+      setLoading(false);
+    }, 15000);
+    initializationDeadline.current = deadline;
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
+      window.clearTimeout(deadline);
       const oldId = previousUserId.current;
       const newId = session?.user.id;
       if (oldId && oldId !== newId) {
@@ -76,10 +95,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       previousUserId.current = newId;
       setSession(session);
       setUser(session?.user ?? null);
+      setInitializationError(false);
       setLoading(false);
     });
 
-    return () => subscription.unsubscribe();
+    return () => { window.clearTimeout(deadline); subscription.unsubscribe(); };
   }, [supabase, clearPrivateData]);
 
   useEffect(() => subscribePlayerTabs(event => {
@@ -110,15 +130,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [clearPrivateData]);
 
   const signOut = async () => {
-    const response = await fetch('/api/auth/logout', { method: 'POST' }).catch(() => null);
+    const response = await fetchWithTimeout('/api/auth/logout', { method: 'POST' }).catch(() => null);
     if (!response?.ok) throw new Error('Could not log out. Please try again.');
     await clearLocalSession();
   };
 
   const refreshUser = () => fetchUser();
+  const retryInitialization = async () => {
+    setLoading(true);
+    await fetchUser();
+  };
 
   return (
-    <AuthContext.Provider value={{ user, session, loading, signOut, clearLocalSession, refreshUser }}>
+    <AuthContext.Provider value={{ user, session, loading, initializationError, retryInitialization, signOut, clearLocalSession, refreshUser }}>
       {children}
     </AuthContext.Provider>
   );

@@ -1,0 +1,56 @@
+# made by 100x verify mutate
+# command: npx vitest run src/lib/network-request.test.ts
+# defect: src/lib/network-request.ts:12 condition: init.signal?.aborted becomes true
+# exit: 1
+# digest: 8ecd23e7f7b1a6d0
+FAIL  loading-request-transition. a planted defect made the check fail at src/lib/network-request.ts:12: condition: init.signal?.aborted becomes true (exit 1)
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.1.2 <project>
+
+ ❯ src/lib/network-request.test.ts (4 tests | 2 failed) 33ms
+   ❯ bounded requests (4)
+     × reports connection failures without leaking technical details 11ms
+     × reports a timeout 13ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/lib/network-request.test.ts > bounded requests > reports connection failures without leaking technical details
+AssertionError: expected [Function] to throw error including 'Could not connect' but got 'internal detail'
+
+Expected: "Could not connect"
+Received: "internal detail"
+
+ ❯ src/lib/network-request.test.ts:16:48
+     14|   it('reports connection failures without leaking technical details', …
+     15|     vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('intern…
+     16|     await expect(fetchWithTimeout('/api/test')).rejects.toThrow('Could…
+       |                                                ^
+     17|   });
+     18|   it('preserves caller cancellation', async () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/lib/network-request.test.ts > bounded requests > reports a timeout
+AssertionError: expected [Function] to throw error including 'timed out' but got 'aborted'
+
+Expected: "timed out"
+Received: "aborted"
+
+ ❯ src/lib/network-request.test.ts:31:62
+     29|     // Keep the event loop alive while the native timeout signal fires.
+     30|     const keepAlive = setTimeout(() => {}, 1000);
+     31|     try { await expect(fetchWithTimeout('/api/test', {}, 10)).rejects.…
+       |                                                              ^
+     32|     finally { clearTimeout(keepAlive); }
+     33|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 2 passed (4)
+   Start at  01:15:06
+   Duration  1.34s (environment 81%, setup 11%, transform 4%, tests 3%, worker 1%)

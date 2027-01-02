@@ -1,3 +1,4 @@
+import { publicImage } from '@/lib/public-image';
 import Image from 'next/image';
 import type { LucideIcon } from 'lucide-react';
 import styles from './collection-ui.module.css';
@@ -18,7 +19,7 @@ export function CollectionHero({ eyebrow, title, description, icon: Icon, image 
       </div>
       {image ? (
         <div className={styles.heroArt} aria-hidden="true">
-          <Image src={image} alt="" fill sizes="(max-width: 480px) 68px, 150px" />
+          <Image src={publicImage(image)} alt="" fill sizes="(max-width: 480px) 68px, 150px" />
         </div>
       ) : (
         <div className={styles.heroIcon} aria-hidden="true"><Icon size={32} /></div>

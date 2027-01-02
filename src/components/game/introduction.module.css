@@ -370,7 +370,7 @@
 }
 .art {
   background: linear-gradient(rgb(65 44 14 / 12%), rgb(65 44 14 / 18%)),
-    url('/assets/backgrounds/signup-judea.webp') 58% center / cover no-repeat;
+    var(--image-signup-judea) 58% center / cover no-repeat;
 }
 @media (forced-colors: active) {
   .intro::before { display: none; }

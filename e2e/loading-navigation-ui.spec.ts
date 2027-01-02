@@ -41,13 +41,13 @@ test('login footer and game loading remain legible', async ({ context, page }) =
   try {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/quiz');
-    const status = page.locator('[data-centered-loading]');
-    await expect(status).toBeVisible();
+    const status = page.getByRole('status').filter({ hasText: 'Preparing your questions…' });
+    await expect(status).toBeAttached();
     await expect(page.getByLabel('Loading game level')).toBeVisible();
     await expect(page.getByLabel('Bible Trivia, Level 1')).toHaveCount(0);
-    await expect(status).toHaveCSS('color', 'rgb(255, 255, 255)');
+    await expect(page.locator('[aria-busy=true]')).toBeVisible();
     await expect.poll(() => page.locator('[data-play-frame]').evaluate(el => getComputedStyle(el, '::before').backgroundImage))
-      .toContain('jerusalem-mobile.webp');
+      .toContain('jerusalem-mobile-');
   } finally {
     release();
   }

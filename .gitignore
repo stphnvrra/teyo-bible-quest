@@ -16,6 +16,8 @@
 # next.js
 /.next/
 /.next-e2e/
+/.next-qa/
+/docs/qa/evidence/local-*.json
 /playwright-report/
 /test-results/
 /out/

@@ -1,3 +1,4 @@
+import { publicImage } from '@/lib/public-image';
 import Image from 'next/image';
 import { DailyRewardModal } from '@/components/game/DailyRewardModal';
 import { Sparkles, UserRound, Compass } from 'lucide-react';
@@ -27,13 +28,13 @@ export default function LandingPage() {
       {/* Without hydration the streamed landing page stays behind the route skeleton. */}
       <noscript><style>{`
         @layer base { div[hidden]:has(> [data-quest-landing]) { display: block !important; } }
-        main[role="status"]:has(~ div[hidden] > [data-quest-landing]) { display: none; }
+        main:has([data-full-page-loading]):has(~ div[hidden] > [data-quest-landing]) { display: none; }
       `}</style></noscript>
       <a href="#main-content" className={styles.skip}>Skip to content</a>
       <LandingNavigation />
       <main id="main-content">
         <section className={styles.hero}>
-          <Image src="/assets/landing/bible-quest-hero.webp" alt="" fill sizes="(min-width: 1920px) 1920px, 100vw" preload className={styles.heroImage} />
+          <Image src={publicImage("/assets/landing/bible-quest-hero.webp")} alt="" fill sizes="(min-width: 1920px) 1920px, 100vw" preload className={styles.heroImage} />
           <div className={styles.heroShade} />
           <div className={styles.heroInner}>
             <p className={styles.heroEyebrow}><Compass size={22} aria-hidden="true" /> TEYO Bible Quest</p>
@@ -50,7 +51,7 @@ export default function LandingPage() {
             <div className={styles.modeFeatures}>
               {modes.map(mode => <article key={mode.mode} className={styles.modeFeature}>
                 <div className={styles.modeImage}>
-                  <Image src={'/assets/landing/' + mode.image + '.webp'} alt="" fill sizes="(max-width: 760px) 100vw, 40vw" />
+                  <Image src={publicImage('/assets/landing/' + mode.image + '.webp')} alt="" fill sizes="(max-width: 760px) 100vw, 40vw" />
                   {mode.mode === 'matching' && <MatchingPreview />}
                 </div>
                 <div className={styles.modeCopy}>
@@ -79,7 +80,7 @@ export default function LandingPage() {
           </section>
         </div>
         <div className={styles.court}>
-          <Image src="/assets/illustrations/quest-world.webp" alt="" fill sizes="100vw" />
+          <Image src={publicImage("/assets/illustrations/quest-world.webp")} alt="" fill sizes="100vw" />
           <section id="community" className={styles.community} data-reveal>
             <div><h2>Community Leaderboard</h2>
               <p>See how players progress through their Bible journeys. Rankings are available to signed-in players.</p>
@@ -102,7 +103,7 @@ export default function LandingPage() {
         </div>
 
         <section className={styles.closing}>
-          <Image src="/assets/landing/closing.webp" alt="" fill sizes="(min-width: 1920px) 1920px, 100vw" className={styles.closingImage} />
+          <Image src={publicImage("/assets/landing/closing.webp")} alt="" fill sizes="(min-width: 1920px) 1920px, 100vw" className={styles.closingImage} />
           <div className={styles.closingShade} />
           <div className={styles.closingInner}><p className={styles.heroEyebrow}><Sparkles size={17} /> YOUR NEXT STEP</p>
             <h2>Ready to Begin Your Bible Quest?</h2>

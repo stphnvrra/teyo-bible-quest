@@ -176,7 +176,7 @@
 
 .hero {
   background: linear-gradient(90deg, rgb(65 39 5 / .91), rgb(98 57 5 / .73) 55%, rgb(98 57 5 / .22)),
-    url('/assets/illustrations/golden-scripture.webp') center / cover;
+    var(--image-golden-scripture) center / cover;
   border-color: #d9a525;
 }
 .hero::before { opacity: .12; }

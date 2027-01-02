@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, type ReactNode } from 'react';
+import { useEffect } from 'react';
 import { initializeAudio } from '@/lib/audio';
 
 interface AudioProviderProps {
@@ -13,13 +13,11 @@ interface AudioProviderProps {
  * Must wrap the application to handle browser autoplay policies.
  */
 export function AudioProvider({ children }: AudioProviderProps) {
-  const [initialized, setInitialized] = useState(false);
 
   useEffect(() => {
     const handleUserInteraction = async () => {
       // Initialize audio on first user interaction
       await initializeAudio();
-      setInitialized(true);
       
       // Remove listeners after first interaction
       document.removeEventListener('click', handleUserInteraction);

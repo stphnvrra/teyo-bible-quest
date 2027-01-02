@@ -1,0 +1,46 @@
+# made by 100x verify mutate
+# command: npx vitest run src/lib/devotional-messages.test.ts
+# defect: src/lib/devotional-messages.ts:24 word: 'Trust' becomes 'Praise'
+# exit: 1
+# digest: 834d52e1d87a4dd5
+FAIL  loading-reflections. a planted defect made the check fail at src/lib/devotional-messages.ts:24: word: 'Trust' becomes 'Praise' (exit 1)
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.1.2 <project>
+
+ ❯ src/lib/devotional-messages.test.ts (2 tests | 1 failed) 26ms
+   ❯ devotional reflections (2)
+     × has unique, concise, safe messages with references 17ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/lib/devotional-messages.test.ts > devotional reflections > has unique, concise, safe messages with references
+AssertionError: expected { id: 'shepherd', …(4) } to match object { reference: 'Psalm 23:1', …(1) }
+(3 matching properties omitted from actual)
+
+- Expected
++ Received
+
+  {
+    "reference": "Psalm 23:1",
+-   "theme": "Trust",
++   "theme": "Praise",
+  }
+
+ ❯ src/lib/devotional-messages.test.ts:16:63
+     14|       expect(item.kind).toBe('reflection');
+     15|     }
+     16|     expect(devotionalMessages.find(m => m.id === 'shepherd')).toMatchO…
+       |                                                               ^
+     17|     for (const message of ['Glory to God!', 'Hallelujah!', 'Jesus is t…
+     18|       expect(devotionalMessages.some(m => m.message === message)).toBe…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed (2)
+   Start at  00:53:42
+   Duration  1.32s (environment 80%, setup 13%, transform 4%, tests 2%, worker 1%)

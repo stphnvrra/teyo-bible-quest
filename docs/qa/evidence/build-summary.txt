@@ -1,0 +1,8 @@
+Production QA build
+Command: QA_PRODUCTION=1 node scripts/qa/local-stack.mjs all
+Result: exit 0
+Next.js 16.5.1 Turbopack compilation, TypeScript, static page generation and production server startup succeeded.
+TEYO_QA=1 npm run check:css
+Result: exit 0, production utility and theme tokens verified.
+The build emitted a Next.js middleware convention deprecation warning.
+No deployment was performed.

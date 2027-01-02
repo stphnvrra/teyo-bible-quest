@@ -2,7 +2,8 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 // Catch builds that ship raw Tailwind directives or omit utility classes.
-const chunks = join(process.cwd(), '.next', 'static', 'chunks');
+const dist = process.env.TEYO_QA === '1' ? '.next-qa' : process.env.TEYO_E2E === '1' ? '.next-e2e' : '.next';
+const chunks = join(process.cwd(), dist, 'static', 'chunks');
 const files = (await readdir(chunks)).filter((file) => file.endsWith('.css'));
 const css = (await Promise.all(files.map((file) => readFile(join(chunks, file), 'utf8')))).join('\n');
 const required = ['.flex{', '.items-center{', '.font-display{', '--color-deep-navy'];

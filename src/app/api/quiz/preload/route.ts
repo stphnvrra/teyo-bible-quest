@@ -4,6 +4,7 @@ import { createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
 import { findAttempt, resumeAttempt, startAttempt, gameError, gameRpc } from '@/lib/game/server';
 import { orderedFixedContent } from '@/lib/game/fixed-content';
 import { resolveQuestLevel } from '@/lib/game/current-level';
+import { rejectInvalidGameMutation } from '@/lib/game/mutation-request';
 
 const schema = z.object({
   mode: z.enum(['quiz', 'daily_challenge', 'practice_mistakes']).default('quiz'),
@@ -11,16 +12,16 @@ const schema = z.object({
   difficulty: z.enum(['easy', 'medium', 'hard']).optional(),
   questionCount: z.number().int().min(1).max(50).default(10),
   level: z.number().int().min(1).max(2147483647).optional(),
+}).refine(data => data.mode === 'practice_mistakes' || data.questionCount === 10, {
+  path: ['questionCount'], message: 'Trivia and daily challenges contain 10 questions.',
 });
 
 export async function POST(request: NextRequest) {
+  const rejected = rejectInvalidGameMutation(request);
+  if (rejected) return rejected;
   try {
     const user = await requireAuth();
-    const raw = await request.json().catch(() => {
-      const params = Object.fromEntries(request.nextUrl.searchParams);
-      return { ...params, ...(params.questionCount ? { questionCount: Number(params.questionCount) } : {}),
-        ...(params.level ? { level: Number(params.level) } : {}) };
-    });
+    const raw = await request.json().catch(() => null);
     const parsed = schema.safeParse(raw);
     if (!parsed.success) return NextResponse.json({ success: false, error: { code: 'VALIDATION_ERROR', message: 'Invalid quiz configuration' } }, { status: 400 });
     const { mode } = parsed.data;

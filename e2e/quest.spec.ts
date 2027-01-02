@@ -233,7 +233,7 @@ test('responsive layouts and loading feedback remain accessible', async ({ conte
   }
 });
 
-test('settings and centered loading work across screen sizes', async ({ browser, request }) => {
+test('settings skeleton and controls work across screen sizes', async ({ browser, request }) => {
   test.setTimeout(120000);
   for (const width of [390, 768, 1440]) {
     const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
@@ -244,13 +244,14 @@ test('settings and centered loading work across screen sizes', async ({ browser,
     const gate = new Promise<void>(resolve => { release = resolve; });
     await page.route('**/api/user', async route => { await gate; await route.fallback(); });
     await page.goto('/settings');
-    const loader = page.locator('[data-centered-loading]').first();
+    const loader = page.locator('[aria-busy=true]').first();
     try {
       await expect(loader).toBeVisible();
+      await expect(page.getByRole('status').filter({ hasText: 'Loading settings…' })).toBeAttached();
       const box = await loader.boundingBox();
       expect(box).not.toBeNull();
-      expect(Math.abs(box!.x + box!.width / 2 - width / 2)).toBeLessThan(3);
-      expect(Math.abs(box!.y + box!.height / 2 - 450)).toBeLessThan(3);
+      expect(box!.x).toBeGreaterThanOrEqual(0);
+      expect(box!.x + box!.width).toBeLessThanOrEqual(width + 1);
     } finally { release(); }
     await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible();
     await expect(page.getByRole('region', { name: 'Player summary' })).toBeVisible();
@@ -311,6 +312,6 @@ test('authenticated page backdrops are translucent and controls remain solid', a
   await page.goto('/login');
   await expect(page.getByRole('heading', { name: /log in/i }).first()).toBeVisible();
   await expect.poll(() => page.locator('main').evaluate(el => getComputedStyle(el, '::before').backgroundImage))
-    .toContain('login-galilee.webp');
+    .toContain('login-galilee-');
   await page.close();
 });

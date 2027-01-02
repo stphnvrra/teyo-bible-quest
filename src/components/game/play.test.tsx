@@ -131,6 +131,8 @@ describe('quiz player', () => {
       await screen.findByRole('heading', { name: 'Is this true?' });
       fireEvent.click(screen.getByRole('link', { name: 'Back to dashboard' }));
       expect(screen.getByRole('dialog', { name: 'Save and exit?' })).toBeInTheDocument();
+      expect(screen.getByRole('dialog')).toHaveAccessibleDescription('Confirmed progress is saved and can be resumed anytime.');
+      expect(screen.queryByText(/Bible Trivia · Level/)).not.toBeInTheDocument();
       expect(screen.getByRole('button', { name: 'Keep playing' })).toHaveFocus();
       fireEvent.click(screen.getByRole('button', { name: 'Keep playing' }));
       expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
@@ -178,7 +180,7 @@ describe('matching player', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'Exodus' }));
     fireEvent.click(screen.getByRole('button', { name: 'Noah' }));
-    expect(await screen.findByRole('status')).toHaveTextContent('Not quite');
+    expect((await screen.findByText(/Not quite. Try another pair/)).closest('[role="status"]')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Ark' }));
     fireEvent.click(screen.getByRole('button', { name: 'Noah' }));
     await waitFor(() => expect(screen.getByRole('button', { name: /Noah/ })).toBeDisabled());

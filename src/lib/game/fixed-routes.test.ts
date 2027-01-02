@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import type { NextRequest } from 'next/server';
+import { NextRequest } from 'next/server';
 
 const mocks = vi.hoisted(() => ({
   auth: vi.fn(), find: vi.fn(), resume: vi.fn(), start: vi.fn(), rpc: vi.fn(), admin: vi.fn(),
@@ -27,6 +27,28 @@ beforeEach(() => {
 });
 
 describe('fixed level routes', () => {
+  it('rejects malformed JSON instead of starting a default quiz', async () => {
+    const malformed = new NextRequest('http://localhost/api/quiz/preload', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{',
+    });
+    mocks.rpc.mockImplementation((name: string) => Promise.resolve(name === 'quest_overview'
+      ? { modes: [{ mode: 'quiz', level: 1 }] } : rows(10)));
+    const res = await quiz(malformed);
+    expect(res.status).toBe(400);
+    expect(mocks.find).not.toHaveBeenCalled();
+    expect(mocks.start).not.toHaveBeenCalled();
+  });
+
+  it('rejects cross-origin game starts before accessing player data', async () => {
+    const crossOrigin = new NextRequest('http://localhost/api/quiz/preload', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://other.example' },
+      body: JSON.stringify({ mode: 'quiz', level: 1 }),
+    });
+    const res = await quiz(crossOrigin);
+    expect(res.status).toBe(403);
+    expect(mocks.auth).not.toHaveBeenCalled();
+    expect(mocks.start).not.toHaveBeenCalled();
+  });
   it.each([
     ['quiz', quiz, { mode: 'quiz' }, 10],
     ['matching', matching, {}, 6],
@@ -41,7 +63,7 @@ describe('fixed level routes', () => {
   });
   it('starts a published quiz beyond level five with server-selected content', async () => {
     mocks.rpc.mockResolvedValue(rows(10));
-    const res = await quiz(request({ mode: 'quiz', level: 42, questionCount: 1 }));
+    const res = await quiz(request({ mode: 'quiz', level: 42, questionCount: 10 }));
     expect(res.status).toBe(200);
     expect(mocks.rpc).toHaveBeenCalledWith('select_fixed_quest_items', { p_mode: 'quiz', p_level: 42 });
     expect(mocks.start).toHaveBeenCalledWith('player', { kind: 'quiz', mode: 'quiz', level: 42, payload: rows(10).map(r => r.content) });
@@ -50,7 +72,7 @@ describe('fixed level routes', () => {
 
   it('starts a published matching board beyond level five', async () => {
     mocks.rpc.mockResolvedValue(rows(6));
-    const res = await matching(request({ level: 100, pairCount: 3 }));
+    const res = await matching(request({ level: 100, pairCount: 6 }));
     expect(res.status).toBe(200);
     expect(mocks.rpc).toHaveBeenCalledWith('select_fixed_quest_items', { p_mode: 'matching', p_level: 100 });
     expect(mocks.start).toHaveBeenCalledWith('player', { kind: 'matching', mode: 'matching', level: 100, payload: rows(6).map(r => r.content) });
@@ -61,6 +83,19 @@ describe('fixed level routes', () => {
     const res = await matching(request({ level: 999 }));
     expect(res.status).toBe(404);
     expect(mocks.start).not.toHaveBeenCalled();
+  });
+
+  it.each([
+    [quiz, { mode: 'quiz', questionCount: 1 }],
+    [quiz, { mode: 'daily_challenge', questionCount: 5 }],
+    [matching, { pairCount: 3 }],
+    [matching, { pairCount: 10 }],
+  ] as const)('rejects unsupported fixed-level counts before starting a game', async (route, body) => {
+    const res = await route(request(body));
+    expect(res.status).toBe(400);
+    expect(mocks.find).not.toHaveBeenCalled();
+    expect(mocks.start).not.toHaveBeenCalled();
+    expect(mocks.rpc).not.toHaveBeenCalled();
   });
 
   it('resumes the saved attempt without reselecting content', async () => {

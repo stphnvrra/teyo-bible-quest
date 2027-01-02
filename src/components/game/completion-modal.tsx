@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Sparkles, CheckCircle2, ArrowRight, RotateCcw, LayoutGrid } from 'lucide-react';
+import { Sparkles, CheckCircle2, ArrowRight, LayoutGrid } from 'lucide-react';
 import { TrophyEmblem as Trophy, XpCoin as Coins } from '@/components/icons/game-icons';
 import { Button } from '@/components/ui/Button';
 import { formatNumber } from '@/lib/utils';
