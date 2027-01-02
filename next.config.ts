@@ -46,6 +46,9 @@ const nextConfig: NextConfig = {
     }, {
       source: '/image-cache-sw.js',
       headers: [{ key: 'Cache-Control', value: 'no-cache' }],
+    }, {
+      source: '/image-variants.css',
+      headers: [{ key: 'Cache-Control', value: 'no-cache' }],
     }];
   },
   images: { minimumCacheTTL: 86400 },
