@@ -58,6 +58,5 @@ export function XpIndicator({ total, reward = null }: { total: number | null; re
   }, [reward, disabled]);
   return <span ref={badge} className={styles.xpBadge} role="status" aria-label={total === null ? 'XP loading' : `${total} XP`}>
     <Coins size={17} aria-hidden="true" /> <span aria-hidden="true">{display ?? '—'} XP</span>
-    <span className="sr-only">{total === null ? 'XP loading' : `${total} XP`}</span>
   </span>;
 }

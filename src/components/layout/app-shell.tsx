@@ -5,12 +5,11 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname, useRouter } from 'next/navigation';
 import {
-  LogOut,
   Ellipsis, X, type LucideIcon,
 } from 'lucide-react';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { usePlayerData } from '@/hooks/use-player-data';
-import { BibleEmblem, MatchingEmblem, DailyEmblem, LevelEmblem, TrophyEmblem, HomeGameIcon, HistoryGameIcon, ProfileGameIcon } from '@/components/icons/game-icons';
+import { BibleEmblem, MatchingEmblem, DailyEmblem, LevelEmblem, TrophyEmblem, HomeGameIcon, HistoryGameIcon, ProfileGameIcon, LogoutEmblem } from '@/components/icons/game-icons';
 import { BrandWordmark } from './brand-wordmark';
 
 interface NavItem { label: string; href: string; icon: LucideIcon }
@@ -79,7 +78,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         </nav>
         <div className="ui-sidebar-footer">
           <button type="button" onClick={() => void logout()} className="ui-nav-link ui-logout" title="Log out">
-            <LogOut size={20} aria-hidden="true" /><span>Log out</span>
+            <LogoutEmblem size={24} aria-hidden="true" /><span>Log out</span>
           </button>
           {logoutError && <p role="alert" className="ui-nav-error">{logoutError}</p>}
         </div>
@@ -118,7 +117,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             ))}
           </nav>
           <button type="button" onClick={() => void logout()} className="ui-nav-link ui-logout">
-            <LogOut size={20} aria-hidden="true" /><span>Log out</span>
+            <LogoutEmblem size={24} aria-hidden="true" /><span>Log out</span>
           </button>
           {logoutError && <p role="alert" className="ui-nav-error">{logoutError}</p>}
         </div>
