@@ -62,3 +62,29 @@ test('login fields and password visibility support keyboard operation', async ({
   await page.getByRole('button', { name: 'Hide password' }).press('Enter');
   await expect(password).toHaveAttribute('type', 'password');
 });
+
+test('game feedback updates existing live regions during keyboard play', async ({ context, page }) => {
+  await launchFixture(context, page);
+  await page.goto('/quiz');
+  const quizStatus = page.locator('[data-game-announcement]');
+  await expect(quizStatus).toHaveAttribute('role', 'status');
+  await expect(quizStatus).toHaveText('');
+  const quizRegion = await quizStatus.elementHandle();
+  await page.getByRole('button', { name: /Correct choice/ }).press('Enter');
+  await expect(quizStatus).toContainText('Correct!');
+  await expect(quizStatus).toContainText('Review the Scripture reference.');
+  expect(await quizRegion?.evaluate(node => node.isConnected)).toBe(true);
+
+  await page.goto('/matching');
+  const matchStatus = page.locator('[data-game-announcement]');
+  await expect(matchStatus).toHaveText('Select one item from each column.');
+  const matchRegion = await matchStatus.elementHandle();
+  await page.getByTestId('match-left').first().press('Enter');
+  await page.getByTestId('match-right').nth(1).press('Enter');
+  await expect(matchStatus).toContainText('Not quite. Try another pair.');
+  await page.getByTestId('match-left').first().press('Enter');
+  await page.getByTestId('match-right').first().press('Enter');
+  await expect(matchStatus).toContainText('Matched!');
+  await expect(matchStatus).toContainText('Related Bible concepts.');
+  expect(await matchRegion?.evaluate(node => node.isConnected)).toBe(true);
+});

@@ -12,7 +12,7 @@
 - The deployed health endpoint and image worker returned 200. Protected routes redirected unauthenticated visitors. CSP, HSTS and other security headers were present. The uptime workflow passed (run 53250550128).
 - Live public landing, login and registration axe checks found no violations at 390, 768 and 1440 pixels. No broken images or horizontal overflow were observed. Chrome zoom checks at 200% and 400% passed on public routes. These checks do not replace human screen-reader or physical-device testing.
 - The security advisor reports intentional executable definers for `is_admin`, guarded `admin_adjust_xp` and ranking RPCs. Eight RLS-enabled tables have no policies and remain server-owned. Leaked-password protection remains disabled; no billing changes were made.
-- Runtime logs showed an expected unauthenticated request logged as an error. The local follow-up changes its logging and adds a regression test. Verify the follow-up deployment separately.
+- PR #21 corrected expected unauthenticated error logging. Main commit `7e99310` passed [CI](https://github.com/stphnvrra/teyo-bible-quest/actions/runs/53253194101) and was deployed to the READY production alias. Health and landing returned 200, unauthenticated user requests returned 401, and the available 30-minute error/fatal log query returned no entries.
 
 ## Product decisions
 
@@ -23,7 +23,9 @@
 
 ## Verification
 
-- The local follow-up passed TypeScript, ESLint, all 264 unit tests, the production build and the compiled CSS check. It changes only expected-401 logging and adds regression coverage.
+- The current local follow-up passed TypeScript, ESLint, all 264 unit tests, the production build, compiled CSS checks and 117 browser tests.
+- Public and player screens were scanned for bundled image URLs, including CSS backgrounds. Their image responses were verified offline in the service-worker cache. CI now builds and runs this opt-in cache test separately. Account images and remote URLs remain excluded from the shared cache.
+- Quiz and matching feedback now update an existing polite status region. A keyboard regression verifies the region remains connected across feedback updates. This does not establish how every screen reader announces it.
 - TypeScript and ESLint passed with zero lint warnings. Next.js uses the current proxy convention.
 - 262 unit tests passed in 50 files on the clean serial rerun. A concurrent run timed out under browser load, so its results were discarded.
 - The production build and compiled CSS check passed.
@@ -52,4 +54,5 @@ The [deployment runbook](./DEPLOYMENT-RUNBOOK.md) records migration order, prefl
 - [Image performance](https://web.dev/learn/images/performance-issues?hl=en)
 - [Fetch priority](https://web.dev/articles/fetch-priority)
 - [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40media/prefers-reduced-motion)
+- [W3C status messages](https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA22)
 - [Database audit](./DATABASE-AUDIT.md)
