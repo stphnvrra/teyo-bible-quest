@@ -11,7 +11,7 @@ import { PATCH } from './route';
 const sessionId = '00000000-0000-4000-8000-000000000001';
 const questionId = '00000000-0000-4000-8000-000000000002';
 const request = (body: unknown) => new Request('http://localhost/api/quiz', {
-  method: 'PATCH', body: JSON.stringify(body),
+  method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
 }) as Parameters<typeof PATCH>[0];
 
 describe('quiz submission recovery', () => {

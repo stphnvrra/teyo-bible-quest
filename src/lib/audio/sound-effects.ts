@@ -230,7 +230,7 @@ export function playAchievementSound(): void {
   // Add a subtle shimmer with a higher harmonic
   setTimeout(() => {
     const harmonicFreqs = [1046.50, 1318.51, 1567.98]; // C6, E6, G6
-    harmonicFreqs.forEach((freq, index) => {
+    harmonicFreqs.forEach((freq) => {
       const oscNode = ctx.createOscillator();
       const gainNode = ctx.createGain();
 

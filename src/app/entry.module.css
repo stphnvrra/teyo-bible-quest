@@ -24,7 +24,7 @@
 .primary:active, .secondary:active { transform: translateY(1px); }
 .hero {
   position: relative; overflow: hidden; border-radius: 27px; color: white;
-  background: #17264a url('/assets/illustrations/quest-world.webp') center / cover;
+  background: #17264a var(--image-quest-world) center / cover;
   box-shadow: 0 16px 36px rgb(23 38 74 / 18%); isolation: isolate;
 }
 .hero::before {
@@ -60,7 +60,7 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 .authArt {
   display: flex; flex-direction: column; justify-content: flex-end; gap: .6rem; min-height: 420px;
   padding: 2rem; color: white;
-  background: linear-gradient(0deg, rgb(17 31 57 / 90%), transparent 75%), url('/assets/illustrations/quest-world.webp') center / cover;
+  background: linear-gradient(0deg, rgb(17 31 57 / 90%), transparent 75%), var(--image-quest-world) center / cover;
 }
 .authForm { padding: clamp(1.25rem, 4vw, 2.5rem); min-width: 0; }
 .authForm form { border: 0 !important; border-radius: 0 !important; padding: 0 !important; box-shadow: none !important; background: transparent !important; }
@@ -199,21 +199,21 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 .page, .auth { background-color: #fff3c9; }
 .nav { background: rgb(255 249 226 / 96%); border-color: #e6cf85; }
 .hero {
-  background: #e7a919 url('/assets/illustrations/golden-trail.webp') center / cover;
+  background: #e7a919 var(--image-golden-trail) center / cover;
   border: 1px solid #d9a525;
 }
 .hero::before {
   background: linear-gradient(90deg, rgb(65 39 5 / .88), rgb(89 51 4 / .68) 48%, rgb(96 57 5 / .12));
 }
 .authArt {
-  background: linear-gradient(0deg, rgb(63 38 5 / .9), transparent 85%), url('/assets/illustrations/golden-scripture.webp') center / cover;
+  background: linear-gradient(0deg, rgb(63 38 5 / .9), transparent 85%), var(--image-golden-scripture) center / cover;
 }
 .card, .panel, .stat, .authGrid { border-color: #e8d49b; }
 .icon { background: #ffe6a0; color: #805507; }
 .cardLink { color: #805507; }
 .page, .auth {
   background-image: linear-gradient(180deg, rgb(255 244 203 / .88), #fff5d6 34rem),
-    url('/assets/illustrations/golden-trail.webp');
+    var(--image-golden-trail);
   background-position: center top; background-size: cover, min(100%, 100rem) auto; background-repeat: no-repeat;
 }
 @media (max-width: 520px) {
@@ -260,7 +260,7 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
   position: absolute;
   inset: 3% 7% 23%;
   z-index: -1;
-  background: url('/assets/illustrations/jesus-guide.webp') center bottom / contain no-repeat;
+  background: var(--image-jesus-guide) center bottom / contain no-repeat;
 }
 .authArt::after {
   content: '';
@@ -270,7 +270,7 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
   background: linear-gradient(transparent, #101e32);
 }
 .dashboardHero {
-  background: #dca52b url('/assets/illustrations/golden-trail.webp') center / cover;
+  background: #dca52b var(--image-golden-trail) center / cover;
 }
 .dashboardHero::before {
   background: linear-gradient(90deg, rgb(65 39 5 / .88), rgb(89 51 4 / .68) 48%, rgb(96 57 5 / .12));
@@ -488,12 +488,12 @@ a.card:hover { transform: translateY(-3px); border-color: #95b6e4; box-shadow: 0
 
 /* Each authentication route has its own illustrated landscape. */
 .auth.login {
-  --auth-scene: url('/assets/backgrounds/login-galilee.webp');
+  --auth-scene: var(--image-login-galilee);
   --auth-page-scene: var(--login-scene);
   --auth-scene-position: 62% center;
 }
 .auth.signup {
-  --auth-scene: url('/assets/backgrounds/signup-judea.webp');
+  --auth-scene: var(--image-signup-judea);
   --auth-page-scene: var(--signup-scene);
   --auth-scene-position: 58% center;
 }

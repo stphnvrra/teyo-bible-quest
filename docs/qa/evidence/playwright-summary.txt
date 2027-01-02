@@ -1,0 +1,9 @@
+Playwright end-to-end regression
+Command: TEYO_E2E_PRODUCTION=1 TEYO_E2E_IMAGE_CACHE=1 npm run test:e2e
+Environment: isolated local production test build and synthetic fixture server.
+Final run: 105 passed, 0 failed, 0 skipped, 0 interrupted. Duration: 5.3 minutes.
+Coverage includes authentication, navigation, game progression, rewards, offline public-image caching, responsive layouts, keyboard interaction and Chromium, Firefox and WebKit smoke tests.
+Automated axe WCAG 2/2.1 A/AA scans cover 11 routes at 390, 768 and 1440 pixels. The responsive matrix also checks 320 through 1920 CSS pixels.
+An expanded scan initially found a desktop sidebar accessible-name mismatch. The wordmark was corrected, the build was rebuilt, and the full suite passed.
+Automated scans do not establish complete WCAG conformance. Manual screen-reader and physical-device checks remain open.
+Raw traces are excluded because they may contain session material.

@@ -1,6 +1,7 @@
 'use client';
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+import { fetchWithTimeout } from '@/lib/network-request';
 import { useAuth } from '@/components/providers/AuthProvider';
 import type { QuestOverview } from '@/lib/game/quest-overview';
 
@@ -10,7 +11,7 @@ type Context = { status: 'loading' | 'ready' | 'error'; player: Player | null; r
 const PlayerContext = createContext<Context | null>(null);
 
 export function LandingPlayerProvider({ children }: { children: ReactNode }) {
-  const { user, loading } = useAuth();
+  const { user, loading, initializationError, retryInitialization } = useAuth();
   const key = user?.id ?? 'guest';
   const [state, setState] = useState<State | null>(null);
   const [revision, setRevision] = useState(0);
@@ -19,7 +20,7 @@ export function LandingPlayerProvider({ children }: { children: ReactNode }) {
     const controller = new AbortController();
     async function check() {
       try {
-        const response = await fetch('/api/landing/player', { cache: 'no-store', signal: controller.signal });
+        const response = await fetchWithTimeout('/api/landing/player', { cache: 'no-store', signal: controller.signal });
         if (!response.ok) throw new Error('Account status unavailable');
         const data = await response.json();
         if (!controller.signal.aborted) setState({ key, status: 'ready', player: data.player });
@@ -40,8 +41,8 @@ export function LandingPlayerProvider({ children }: { children: ReactNode }) {
     };
   }, [key, loading, revision]);
   const current = !loading && state?.key === key ? state : null;
-  return <PlayerContext.Provider value={{ status: current?.status ?? 'loading', player: current?.player ?? null,
-    retry: () => { setState(null); setRevision(n => n + 1); } }}>{children}</PlayerContext.Provider>;
+  return <PlayerContext.Provider value={{ status: initializationError ? 'error' : current?.status ?? 'loading', player: current?.player ?? null,
+    retry: () => { if (initializationError) void retryInitialization(); setState(null); setRevision(n => n + 1); } }}>{children}</PlayerContext.Provider>;
 }
 
 export function useLandingPlayer() {

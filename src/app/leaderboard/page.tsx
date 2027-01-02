@@ -1,6 +1,8 @@
 'use client';
 
-import { CenteredLoading } from '@/components/ui/CenteredLoading';
+import { fetchWithTimeout } from '@/lib/network-request';
+
+import { ComponentSkeleton } from '@/components/ui/Skeletons';
 import { GoldMedal, SilverMedal, BronzeMedal } from '@/components/icons/game-icons';
 
 import { useState } from 'react';
@@ -74,7 +76,7 @@ export default function LeaderboardPage() {
     enabled: !!user,
     staleTime: 30_000,
     queryFn: async ({ signal }) => {
-      const res = await fetch(`/api/leaderboard?limit=${PAGE_SIZE}&offset=${offset}&period=${period}`, { signal });
+      const res = await fetchWithTimeout(`/api/leaderboard?limit=${PAGE_SIZE}&offset=${offset}&period=${period}`, { signal });
       const json = await res.json();
       if (!res.ok || !json.success) throw new Error(json.error?.message || 'Unable to load leaderboard.');
       return { entries: json.data || [], meta: json.meta || null };
@@ -111,8 +113,9 @@ export default function LeaderboardPage() {
             </button>
           ))}
         </div>
-        {loading ? <CenteredLoading message="Loading rankings…" /> :
-          error ? <section className={styles.empty} role="alert">
+        {error && leaderboard.data && <p role="status">Rankings could not be refreshed. <button className={styles.link} onClick={() => void fetchLeaderboard()}>Try again</button></p>}
+        {loading ? <ComponentSkeleton kind="leaderboard" message="Loading rankings…" /> :
+          error && !leaderboard.data ? <section className={styles.empty} role="alert">
             <AlertCircle className="mx-auto mb-2 text-danger" size={28} />
             <h2 className="font-display text-xl font-bold">Rankings unavailable</h2>
             <p className="my-2">{error}</p><button className={styles.link} onClick={() => void fetchLeaderboard()}><RefreshCw size={16} /> Try again</button>

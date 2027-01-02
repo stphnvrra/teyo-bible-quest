@@ -1,3 +1,4 @@
+import { publicImage } from '@/lib/public-image';
 import Image from 'next/image';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
@@ -28,10 +29,11 @@ export function BrandWordmark({
   const { w, h } = sizes[size];
 
   return (
-    <Link href="/" className={cn('inline-flex items-center gap-2.5 min-w-0 max-w-full', className)} aria-label="TEYO Bible Quest home">
+    <Link href="/" className={cn('inline-flex items-center gap-2.5 min-w-0 max-w-full', className)}
+      aria-label={size === 'compact' ? 'TEYO Bible Quest home' : undefined}>
       <Image
-        src="/teyo-logo.png"
-        alt="TEYO Bible Quest logo"
+        src={publicImage("/teyo-logo.png")}
+        alt=""
         width={w}
         height={h}
         className="shrink-0 rounded-xl shadow-sm"

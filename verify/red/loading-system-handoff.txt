@@ -1,0 +1,57 @@
+# made by 100x verify mutate
+# command: npx vitest run src/lib/loading-system.test.ts
+# defect: src/lib/network-request.ts:10 edit: A request must return the real response and propagate failures.
+# exit: 1
+# digest: ba31ac07c184fb66
+FAIL  loading-system-handoff. a planted defect made the check fail at src/lib/network-request.ts:10: edit: A request must return the real response and propagate failures. (exit 1)
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.1.2 <project>
+
+ ❯ src/lib/loading-system.test.ts (2 tests | 2 failed) 14ms
+   ❯ loading system handoff (2)
+     × keeps valid reflections available until the request resolves 8ms
+     × allows a new request after a failure without repeating the reflection 6ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/lib/loading-system.test.ts > loading system handoff > keeps valid reflections available until the request resolves
+AssertionError: expected "vi.fn()" to be called 1 times, but got 0 times
+ ❯ src/lib/loading-system.test.ts:20:19
+     18|     expect(devotionalMessages[next]).toBeDefined();
+     19|     expect(next).not.toBe(first);
+     20|     expect(fetch).toHaveBeenCalledTimes(1);
+       |                   ^
+     21|
+     22|     resolveResponse(response);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/lib/loading-system.test.ts > loading system handoff > allows a new request after a failure without repeating the reflection
+AssertionError: promise resolved "Response { status: 200, statusText: '', headers: Headers { 'content-type': 'text/plain;charset=UTF-8' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' }" instead of rejecting
+
+- Expected
++ Received
+
+- Error {
+-   "message": "rejected promise",
+- }
++ Response {}
+
+ ❯ src/lib/loading-system.test.ts:33:49
+     31|
+     32|     const first = selectDevotionalIndex(null, () => 0.5);
+     33|     await expect(fetchWithTimeout('/api/quest')).rejects.toThrow('Coul…
+       |                                                 ^
+     34|     const next = selectDevotionalIndex(first, () => 0.5);
+     35|     expect(next).not.toBe(first);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed (2)
+   Start at  01:30:13
+   Duration  1.58s (environment 83%, setup 12%, transform 3%, tests 1%, worker 1%)

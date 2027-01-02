@@ -4,14 +4,17 @@ import { requireAuth } from '@/lib/supabase/server';
 import { findAttempt, resumeAttempt, startAttempt, gameError, gameRpc } from '@/lib/game/server';
 import { orderedFixedContent } from '@/lib/game/fixed-content';
 import { resolveQuestLevel } from '@/lib/game/current-level';
+import { rejectInvalidGameMutation } from '@/lib/game/mutation-request';
 
 const schema = z.object({
-  pairCount: z.number().int().min(3).max(10).default(6),
+  pairCount: z.literal(6).default(6),
   topic: z.string().max(100).optional(),
   level: z.number().int().min(1).max(2147483647).optional(),
 });
 
 export async function POST(request: NextRequest) {
+  const rejected = rejectInvalidGameMutation(request);
+  if (rejected) return rejected;
   try {
     const user = await requireAuth();
     const parsed = schema.safeParse(await request.json().catch(() => null));

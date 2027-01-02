@@ -1,5 +1,7 @@
 'use client';
 
+import { fetchWithTimeout } from '@/lib/network-request';
+
 import { useEffect, useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { BookOpen, Check, Gift, LockKeyhole, Star, Trophy } from 'lucide-react';
@@ -7,13 +9,14 @@ import { useAuth } from '@/components/providers/AuthProvider';
 import { clearPlayerSnapshot } from '@/lib/cache/player-snapshot';
 import { notifyPlayerTabs } from '@/lib/cache/tab-events';
 import styles from './daily-login-rewards.module.css';
+import { LoadingMessage } from '@/components/ui/CenteredLoading';
 
 type Reward = { day: number; xp: number; badge: { id: string; name: string; owned: boolean } | null };
 export type DailyLoginStatus = { today: string; claimedToday: boolean; lastDay: number | null; nextDay: number; nextReset: string; rewards: Reward[] };
 type Claim = { claimed: boolean; awardedXp: number; awardedBadge: string | null; status: DailyLoginStatus };
 
 async function request<T>(method: 'GET' | 'POST'): Promise<T> {
-  const response = await fetch('/api/daily-login', { method, cache: 'no-store' });
+  const response = await fetchWithTimeout('/api/daily-login', { method, cache: 'no-store' });
   const json = await response.json();
   if (!response.ok || !json.success) throw new Error(json.error || 'Unable to load login rewards.');
   const status = method === 'GET' ? json.data : json.data?.status;
@@ -87,7 +90,7 @@ export function DailyLoginRewards({ compact = false }: { compact?: boolean }) {
           <p className={styles.description}>Collect XP each day and earn reader badges along the way. Missed days pause your progress.</p>
         </div>
       </div>
-      {!user || status.isPending ? <p className={styles.notice}>Loading rewards…</p> :
+      {!user || status.isPending ? <p className={styles.notice}><LoadingMessage message="Loading rewards…" /></p> :
         status.isError && !data ? <div className={styles.notice} role="alert">
           <p>Rewards could not be loaded.</p><button className={styles.secondary} onClick={() => void status.refetch()}>Try again</button>
         </div> : data && <>

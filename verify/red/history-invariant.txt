@@ -1,0 +1,53 @@
+# made by 100x verify mutate
+# command: npx vitest run src/lib/game/history-window.test.ts
+# defect: src/lib/game/history-window.ts:28 condition: page.error || (count && page.count === null) becomes false
+# exit: 1
+# digest: 662725a66de8fc25
+FAIL  history-invariant. a planted defect made the check fail at src/lib/game/history-window.ts:28: condition: page.error || (count && page.count === null) becomes false (exit 1)
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.1.2 <project>
+
+ ❯ src/lib/game/history-window.test.ts (4 tests | 1 failed) 323ms
+   ❯ mergedHistoryWindow (4)
+     × fails when either source fails, including after the count query 21ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/lib/game/history-window.test.ts > mergedHistoryWindow > fails when either source fails, including after the count query
+AssertionError: promise resolved "{ data: [ { id: 'q000', …(2) } ], …(2) }" instead of rejecting
+
+- Expected
++ Received
+
+- Error {
+-   "message": "rejected promise",
++ {
++   "data": [
++     {
++       "id": "q000",
++       "started_at": "2027-01-01T00:00:30.000001Z",
++       "type": "quiz",
++     },
++   ],
++   "hasMore": true,
++   "total": 2,
+  }
+
+ ❯ src/lib/game/history-window.test.ts:49:55
+     47|     const good = source(rows('q', 2, 0));
+     48|     const bad = vi.fn(async () => ({ data: null, count: null, error: n…
+     49|     await expect(mergedHistoryWindow(good, bad, 0, 1)).rejects.toThrow…
+       |                                                       ^
+     50|     const failsLater = vi.fn(async (_from: number, _to: number, count:…
+     51|       count ? { data: rows('m', 2, 0).slice(0, 1), count: 2, error: nu…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 passed (4)
+   Start at  00:10:59
+   Duration  2.37s (environment 61%, setup 18%, tests 16%, transform 4%, worker 1%)

@@ -1,6 +1,8 @@
 'use client';
 
-import { CenteredLoading } from '@/components/ui/CenteredLoading';
+import { fetchWithTimeout } from '@/lib/network-request';
+
+import { ComponentSkeleton } from '@/components/ui/Skeletons';
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
@@ -71,7 +73,7 @@ export default function SettingsPage() {
     setSaving(true);
 
     try {
-      const response = await fetch('/api/user', {
+      const response = await fetchWithTimeout('/api/user', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ displayName }),
@@ -109,7 +111,7 @@ export default function SettingsPage() {
     }
 
     try {
-      const response = await fetch('/api/user', {
+      const response = await fetchWithTimeout('/api/user', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ currentPassword, newPassword }),
@@ -136,7 +138,7 @@ export default function SettingsPage() {
   if (loading || (loadError && !userData)) {
     return <AppShell><main className="page-container space-y-5" data-card-theme="settings">
       <CollectionHero eyebrow="Player preferences" title="Settings" description="Manage your profile, sound and security." icon={Shield} />
-      {loading ? <CenteredLoading message="Loading settings…" /> :
+      {loading ? <ComponentSkeleton kind={activeTab === 'profile' ? 'profile' : 'form'} message="Loading settings…" /> :
         <section className={styles.empty} role="alert"><p>Settings could not be loaded.</p>
           <button className={styles.link} onClick={() => void fetchUserData()}>Try again</button>
         </section>}

@@ -1,5 +1,9 @@
 'use client';
 
+import { publicImage } from '@/lib/public-image';
+
+import { fetchWithTimeout } from '@/lib/network-request';
+
 import Link from 'next/link';
 import Image from 'next/image';
 import { useQuery } from '@tanstack/react-query';
@@ -23,7 +27,7 @@ export default function DailyChallengePage() {
   const progress = useQuery<{ mode: string; level: number; passed: boolean }[]>({
     queryKey: ['quest-progress', user?.id], enabled: !!user,
     queryFn: async () => {
-      const response = await fetch('/api/quests', { cache: 'no-store' });
+      const response = await fetchWithTimeout('/api/quests', { cache: 'no-store' });
       const json = await response.json();
       if (!response.ok || !json.success) throw new Error('Unable to load daily progress.');
       return json.data;
@@ -31,9 +35,9 @@ export default function DailyChallengePage() {
   });
   const nextLevel = Math.min(5, 1 + Math.max(0, ...(progress.data ?? [])
     .filter(p => p.mode === 'daily_challenge' && p.passed).map(p => p.level)));
-  const { data } = usePlayerData<{ dailyChallengeHistory: DailyHistory[] }>();
+  const player = usePlayerData<{ dailyChallengeHistory: DailyHistory[] }>();
   const today = new Date().toISOString().slice(0, 10);
-  const completion = data?.dailyChallengeHistory?.find(item => item.date === today);
+  const completion = player.data?.dailyChallengeHistory?.find(item => item.date === today);
   return (
     <AppShell>
       <main className="page-container space-y-5" data-card-theme="daily">
@@ -43,7 +47,9 @@ export default function DailyChallengePage() {
             <p className={styles.kicker}><CalendarDays size={16} aria-hidden="true" /> {new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'UTC'})} · UTC</p>
             <h1 className={styles.heroTitle}>{completion ? 'Challenge Complete' : 'Daily Challenge'}</h1>
             <p className={styles.heroText}>{completion ? `${completion.score}% · +${completion.xpEarned} XP` : '10 Bible questions'}</p>
-            {completion ? (
+            {player.isPending ? <LoadingMessage message="Loading challenge status…" /> : player.isError && !player.data ? (
+              <button className={styles.primary} onClick={() => void player.refetch()}>Retry loading status</button>
+            ) : completion ? (
               <Link href="/history" className={styles.primary}><CheckCircle2 size={18} aria-hidden="true" /> View History</Link>
             ) : dailyAttempt ? (
               <Link href={attemptHref('daily_challenge', dailyAttempt.level, dailyAttempt)} prefetch={false} className={styles.primary}>Resume Challenge · {dailyAttempt.answered}/{dailyAttempt.total}</Link>
@@ -53,7 +59,7 @@ export default function DailyChallengePage() {
               <Link href={`/quiz?mode=daily_challenge&level=${nextLevel}`} prefetch={false} className={styles.primary}>Start Challenge · Level {nextLevel}</Link>
             )}
           </div>
-          <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} />
+          <Image className={styles.guideHero} src={publicImage("/assets/illustrations/jesus-guide.webp")} alt="" width={480} height={720} />
         </section>
         <DailyLoginRewards />
         <section className={styles.panel}>

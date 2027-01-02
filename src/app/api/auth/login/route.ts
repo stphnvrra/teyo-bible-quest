@@ -1,4 +1,5 @@
 import { allowAuthAttempt } from '@/lib/supabase/auth-limit';
+import { rejectCrossOriginMutation } from '@/lib/security/same-origin';
 import { NextRequest, NextResponse } from 'next/server';
 import { createServerSupabaseClient, createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
@@ -9,6 +10,8 @@ const loginSchema = z.object({
 });
 
 export async function POST(request: NextRequest) {
+  const rejected = rejectCrossOriginMutation(request);
+  if (rejected) return rejected;
   try {
     if (!await allowAuthAttempt(request, 'login')) {
       return NextResponse.json({ success: false, error: { code: 'RATE_LIMITED', message: 'Too many attempts. Please try again later.' } }, { status: 429 });

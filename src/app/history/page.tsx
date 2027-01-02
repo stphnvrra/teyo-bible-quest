@@ -1,6 +1,8 @@
 'use client';
 
-import { CenteredLoading } from '@/components/ui/CenteredLoading';
+import { fetchWithTimeout } from '@/lib/network-request';
+
+import { ComponentSkeleton } from '@/components/ui/Skeletons';
 import { useStoredPreference } from '@/hooks/use-stored-preference';
 import { useQuery } from '@tanstack/react-query';
 import { useAuth } from '@/components/providers/AuthProvider';
@@ -51,8 +53,8 @@ export default function HistoryPage() {
     enabled: !!user,
     queryFn: async ({ signal }) => {
       const [quizzesRes, matchingRes] = await Promise.all([
-        fetch('/api/user/history?type=quiz&limit=100', { signal }),
-        fetch('/api/user/history?type=matching&limit=100', { signal }),
+        fetchWithTimeout('/api/user/history?type=quiz&limit=100', { signal }),
+        fetchWithTimeout('/api/user/history?type=matching&limit=100', { signal }),
       ]);
       const quizzesData = await quizzesRes.json();
       const matchingData = await matchingRes.json();
@@ -112,7 +114,7 @@ export default function HistoryPage() {
             </label>
           </div>}
         </div>
-        {loading ? <CenteredLoading message="Loading history…" /> :
+        {loading ? <ComponentSkeleton kind="history" message="Loading history…" /> :
           loadError && !history.data ? <section className={styles.empty} role="alert">
             <p>{loadError}</p><button className={styles.link} onClick={() => void history.refetch()}>Try again</button>
           </section> : sessions.length === 0 ? <section className={styles.empty}>

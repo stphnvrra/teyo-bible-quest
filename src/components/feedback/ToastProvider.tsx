@@ -90,9 +90,9 @@ export function ToastProvider({ children }: { children: ReactNode }) {
   }, [notify]);
   return <ToastContext.Provider value={{ notify, dismiss }}>
     {children}
-    <ol className={styles.viewport} aria-label="Notifications">
+    {toasts.length > 0 && <ol className={styles.viewport} aria-label="Notifications">
       {toasts.slice(0, VISIBLE).map(toast => <ToastItem key={toast.id} toast={toast} dismiss={dismiss} />)}
-    </ol>
+    </ol>}
   </ToastContext.Provider>;
 }
 

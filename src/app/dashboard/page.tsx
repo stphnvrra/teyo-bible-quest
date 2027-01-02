@@ -1,5 +1,7 @@
 'use client';
 
+import { publicImage } from '@/lib/public-image';
+
 import { useEffect } from 'react';
 import { useQuestOverview } from '@/hooks/use-quest-overview';
 import { homeAction, modeAction, attemptLabel, levelItemCount } from '@/lib/game/quest-overview';
@@ -11,7 +13,7 @@ import Image from 'next/image';
 import styles from '../entry.module.css';
 import { useAuth } from '@/components/providers/AuthProvider';
 import { AppShell } from '@/components/layout/app-shell';
-import { RouteSkeleton } from '@/components/ui/RouteSkeleton';
+import { ComponentSkeleton } from '@/components/ui/Skeletons';
 import { LoadingMessage } from '@/components/ui/CenteredLoading';
 import { DailyRewardModal } from '@/components/game/DailyRewardModal';
 import { GameHeader } from '@/components/game/game-header';
@@ -93,19 +95,19 @@ function DashboardContent() {
   const { user, loading: authLoading } = useAuth();
   const router = useRouter();
   const quests = useQuestOverview();
-  const { data: userData, isPending: loading, refetch } = usePlayerData<UserData>();
+  const { data: userData, isPending: loading, error: loadError, refetch } = usePlayerData<UserData>();
 
   useEffect(() => {
     if (!authLoading && !user) router.replace('/login');
   }, [authLoading, user, router]);
 
-  if (authLoading || loading) {
-    return <AppShell><RouteSkeleton shape="dashboard" message="Preparing your quest…" devotional="learning" /></AppShell>;
+  if (authLoading || (user && loading)) {
+    return <AppShell><main className="page-container"><ComponentSkeleton kind="dashboard" message="Preparing your quest…" /></main></AppShell>;
   }
 
   if (!userData) {
     return <AppShell><main className="page-container"><div className={styles.panel} role="alert">
-      <p>Could not load your dashboard.</p>
+      <p>{loadError ? 'Could not load your dashboard.' : 'Your session is being restored.'}</p>
       <button className={styles.secondary} onClick={() => void refetch()}>Try again</button>
     </div></main></AppShell>;
   }
@@ -176,7 +178,7 @@ function DashboardContent() {
             {quests.isPending && <LoadingMessage message="Loading saved games…" />}
             {quests.isError && <p role="alert">Could not load saved games. <button className="underline" onClick={() => void quests.refetch()}>Try again</button></p>}
           </div>
-          <Image className={styles.guideHero} src="/assets/illustrations/jesus-guide.webp" alt="" width={480} height={720} sizes="(max-width: 767px) 30vw, 260px" loading="eager" />
+          <Image className={styles.guideHero} src={publicImage("/assets/illustrations/jesus-guide.webp")} alt="" width={480} height={720} sizes="(max-width: 767px) 30vw, 260px" loading="eager" />
         </section>
 
         <div className={styles.dashGrid}>

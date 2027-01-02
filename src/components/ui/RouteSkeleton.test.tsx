@@ -8,12 +8,11 @@ afterEach(cleanup);
 
 describe('loading states', () => {
   it('announces the functional status once and hides decorative placeholders and devotional text', () => {
-    const { container } = render(<RouteSkeleton shape="game" message="Preparing your questions…" devotional="learning" />);
+    const { container } = render(<RouteSkeleton shape="game" message="Preparing your questions…" />);
     expect(screen.getByRole('status')).toHaveTextContent('Preparing your questions…');
     expect(container.querySelector('[data-loading-shape="game"]')).toBeInTheDocument();
     expect(container.querySelector('[data-loading-scene="game"]')).toBeInTheDocument();
-    expect(screen.getByText('Growing in Scripture.')).toHaveAttribute('aria-hidden', 'true');
-    expect(container.querySelector('.ui-skeleton')).not.toBeInTheDocument();
+    expect(container.querySelector('[aria-busy=true] [aria-hidden=true]')).toBeInTheDocument();
   });
 
   it('selects the account page scenery for route loading', () => {

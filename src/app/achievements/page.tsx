@@ -1,6 +1,6 @@
 'use client';
 
-import { CenteredLoading } from '@/components/ui/CenteredLoading';
+import { ComponentSkeleton } from '@/components/ui/Skeletons';
 import Link from 'next/link';
 import { CheckCircle2 } from 'lucide-react';
 import { BibleEmblem, LevelEmblem, TrophyEmblem } from '@/components/icons/game-icons';
@@ -31,7 +31,7 @@ export default function AchievementsPage() {
       <main className="page-container space-y-5" data-card-theme="achievements">
         <CollectionHero eyebrow="Player collection" title="Achievements" description="Your earned badges and milestones, collected in one place." icon={LevelEmblem} image="/assets/illustrations/scripture-reward.webp" />
         {isPending ? (
-          <CenteredLoading message="Loading achievements…" />
+          <ComponentSkeleton kind="collection" message="Loading achievements…" />
         ) : error && !data ? (
           <div className={styles.empty} role="alert">
             <p>Achievements could not be loaded.</p>

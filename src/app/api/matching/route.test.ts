@@ -12,7 +12,7 @@ const sessionId = '00000000-0000-4000-8000-000000000001';
 const leftId = '00000000-0000-4000-8000-000000000002';
 const rightId = '00000000-0000-4000-8000-000000000003';
 const request = () => new Request('http://localhost/api/matching', {
-  method: 'PATCH', body: JSON.stringify({ sessionId, leftId, rightId }),
+  method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sessionId, leftId, rightId }),
 }) as Parameters<typeof PATCH>[0];
 
 describe('matching feedback', () => {

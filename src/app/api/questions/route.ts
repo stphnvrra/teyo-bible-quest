@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createAdminSupabaseClient } from '@/lib/supabase/server';
 import { z } from 'zod';
 import { requireAdmin } from '@/lib/supabase/server';
+import { rejectCrossOriginMutation } from '@/lib/security/same-origin';
+import { createQuestionSchema } from '@/lib/game/question-schema';
 
 // Query schema for filtering questions
 const questionsQuerySchema = z.object({
@@ -14,45 +16,6 @@ const questionsQuerySchema = z.object({
   limit: z.coerce.number().min(1).max(100).default(20),
   offset: z.coerce.number().min(0).default(0),
   random: z.coerce.boolean().default(false),
-});
-
-// Admin-only question creation schema
-const createQuestionSchema = z.object({
-  type: z.enum(['multiple_choice', 'true_false', 'match_pairs', 'fill_blank']),
-  testament: z.enum(['old', 'new']),
-  book: z.string().min(1).max(100),
-  topic: z.string().min(1).max(100),
-  difficulty: z.enum(['easy', 'medium', 'hard']),
-  question: z.string().min(10).max(1000),
-  options: z.array(z.object({
-    id: z.string().min(1),
-    text: z.string().min(1).max(500),
-  })).min(2).max(6).optional(),
-  correctOptionId: z.string().optional(),
-  matchPairs: z.array(z.object({
-    left: z.string().min(1).max(200),
-    right: z.string().min(1).max(200),
-  })).min(3).max(10).optional(),
-  fillBlankOptions: z.array(z.string()).min(2).max(6).optional(),
-  correctFillBlankIndex: z.number().int().min(0).optional(),
-  explanation: z.string().min(20).max(2000),
-  scriptureReference: z.string().min(3).max(100),
-  translation: z.string().max(50).optional(),
-  reviewStatus: z.enum(['draft', 'pending', 'approved', 'rejected']).default('pending'),
-  tags: z.array(z.string().max(50)).max(10).default([]),
-}).refine((q) => {
-  if (q.type === 'multiple_choice' || q.type === 'true_false') {
-    return q.options && q.options.length >= 2 && q.correctOptionId && q.options.some(o => o.id === q.correctOptionId);
-  }
-  if (q.type === 'match_pairs') {
-    return q.matchPairs && q.matchPairs.length >= 3;
-  }
-  if (q.type === 'fill_blank') {
-    return q.fillBlankOptions && q.fillBlankOptions.length >= 2 && q.correctFillBlankIndex !== undefined;
-  }
-  return true;
-}, {
-  message: 'Question format invalid for its type',
 });
 
 export async function GET(request: NextRequest) {
@@ -172,6 +135,8 @@ export async function GET(request: NextRequest) {
 }
 
 export async function POST(request: NextRequest) {
+  const rejected = rejectCrossOriginMutation(request);
+  if (rejected) return rejected;
   try {
     // Require admin
     await requireAdmin();

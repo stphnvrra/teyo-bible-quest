@@ -1,5 +1,7 @@
 'use client';
 
+import { publicImage } from '@/lib/public-image';
+
 import { useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -38,7 +40,7 @@ export function BibleIntroduction({ onStart, loginHref = '/login' }: { onStart: 
       <div className={styles.art}>
         <div className={styles.halo} aria-hidden="true" />
         <div className={styles.guideImage}>
-          <Image src="/assets/illustrations/jesus-guide.webp" alt="" fill sizes="(max-width: 760px) 130px, 300px" className={styles.image} priority />
+          <Image src={publicImage("/assets/illustrations/jesus-guide.webp")} alt="" fill sizes="(max-width: 760px) 130px, 300px" className={styles.image} priority />
         </div>
         <div className={styles.guideMessage} key={step}>
           <span><Sparkles size={15} aria-hidden="true" /> Bible guide</span>

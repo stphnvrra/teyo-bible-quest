@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { LevelEmblem } from '@/components/icons/game-icons';
 import { XpIndicator } from './XpIndicator';
-import { CenteredLoading } from '@/components/ui/CenteredLoading';
+import { ComponentSkeleton, SkeletonText } from '@/components/ui/Skeletons';
 import styles from './play.module.css';
 
 export function PlayFrame({
@@ -56,9 +56,9 @@ export function PlayFrame({
             <ArrowLeft size={19} aria-hidden="true" />
           </Link>
           <div className={styles.levelHeader}>
-            <span className={styles.levelBadge} aria-label={level === undefined ? 'Loading game level' : `${title}, Level ${level}`}><LevelEmblem size={16} aria-hidden="true" /> {level === undefined ? 'Loading level…' : `Level ${level}`}</span>
+            <span className={styles.levelBadge} role="group" aria-label={level === undefined ? 'Loading game level' : `${title}, Level ${level}`}>{level === undefined ? <SkeletonText width="5rem" /> : <><LevelEmblem size={16} aria-hidden="true" /> Level {level}</>}</span>
           </div>
-          <div className={styles.headerStats}><XpIndicator total={xp} reward={reward} /><span className={styles.counter} aria-label={total ? `${current} of ${total}` : 'Preparing game'}>
+          <div className={styles.headerStats}><XpIndicator total={xp} reward={reward} /><span className={styles.counter} aria-hidden="true">
             {total ? `${current} / ${total}` : '—'}
           </span></div>
         </div>
@@ -74,7 +74,7 @@ export function PlayFrame({
         <dialog ref={dialog} className={styles.dialog} aria-labelledby={dialogTitle} aria-describedby={dialogDescription}>
           <p className={styles.eyebrow}>Leave game</p>
           <h2 id={dialogTitle} className={styles.dialogTitle}>Save and exit?</h2>
-          <p id={dialogDescription}>{title} · Level {level}{total > 0 && (kind === 'quiz' ? ` · Question ${current}/${total}` : ` · ${current}/${total} pairs`)}. Confirmed progress is saved and can be resumed anytime.</p>
+          <p id={dialogDescription}>Confirmed progress is saved and can be resumed anytime.</p>
           <div className={styles.dialogActions}>
             <button ref={cancel} className={styles.secondary} onClick={() => dialog.current?.close()}>Keep playing</button>
             <button className={styles.action} onClick={() => {
@@ -91,7 +91,7 @@ export function PlayFrame({
 export function PlayLoading({ kind }: { kind: 'quiz' | 'matching' }) {
   return (
     <PlayFrame kind={kind}>
-      <CenteredLoading message={kind === 'quiz' ? 'Preparing your questions…' : 'Arranging your pairs…'} />
+      <ComponentSkeleton kind={kind === 'quiz' ? 'trivia' : 'matching'} message={kind === 'quiz' ? 'Preparing your questions…' : 'Arranging your pairs…'} />
     </PlayFrame>
   );
 }

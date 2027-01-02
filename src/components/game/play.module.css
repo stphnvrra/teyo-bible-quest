@@ -2,7 +2,7 @@
   min-height: 100dvh;
   color: #17264a;
   background-color: #eef2f7;
-  background-image: linear-gradient(180deg, rgba(238, 242, 247, .76), #eef2f7 23rem), url('/assets/illustrations/quest-world.webp');
+  background-image: linear-gradient(180deg, rgba(238, 242, 247, .76), #eef2f7 23rem), var(--image-quest-world);
   background-position: center top;
   background-repeat: no-repeat;
   background-size: auto, max(100%, 44rem) auto;
@@ -581,4 +581,33 @@
 .frame[data-card-theme="matching"] .gameFooter { position: static; padding: 0; background: transparent; }
 @media (max-width: 767px) {
   .frame[data-card-theme="matching"]:not([data-results-frame]):not([data-unavailable-frame]) .body { align-content: safe center; }
+}
+
+/* Keep the game controls on one line on phones, including narrow screens. */
+@media (max-width: 540px) {
+  .frame .header { padding-inline: max(.5rem, env(safe-area-inset-left)); }
+  .frame .nav, .frame[data-results-frame] .nav {
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    gap: .35rem;
+  }
+  .frame .levelHeader { flex-direction: row; flex-wrap: nowrap; justify-self: center; }
+  .frame .levelBadge { padding: .25rem .45rem; font-size: .75rem; }
+  .frame .headerStats { flex-direction: row; align-items: center; gap: .3rem; }
+  .frame .xpBadge, .frame .counter { min-height: 32px; font-size: .75rem; }
+  .frame .xpBadge { padding: .25rem .4rem; gap: .2rem; }
+  .frame .counter { padding: .2rem .4rem; }
+}
+@media (max-width: 360px) {
+  .frame .nav, .frame[data-results-frame] .nav { gap: .2rem; }
+  .frame .levelBadge { padding-inline: .3rem; }
+  .frame .headerStats { gap: .2rem; }
+  .frame .xpBadge, .frame .counter { padding-inline: .25rem; }
+  .frame .xpBadge > svg, .frame .levelBadge > svg { width: 14px; height: 14px; }
+}
+
+/* Balance the side controls so the level stays on the viewport centerline. */
+@media (min-width: 375px) {
+  .frame .nav {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
 }

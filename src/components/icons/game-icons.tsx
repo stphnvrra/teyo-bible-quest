@@ -15,6 +15,17 @@ function Home() {
     <path d="M9 52h46" stroke={ink} strokeWidth="3"/>
   </g>;
 }
+function Logout() {
+  return <g {...stroke}>
+    <path d="M10 56V24a17 17 0 0 1 34 0v32Z" fill={bronze}/>
+    <path d="M14 51V24a13 13 0 0 1 26 0v27Z" fill={light}/>
+    <path d="M20 51V24q0-9 8-12l8 5v34Z" fill={gold}/>
+    <path d="M26 21v26m6-24v24" stroke={bronze} strokeWidth="1.8"/>
+    <circle cx="32" cy="34" r="2" fill={cream} strokeWidth="1.5"/>
+    <path d="M38 31h12v-7l11 12-11 11v-7H38Z" fill="#c85a47"/>
+    <path d="M8 56h39" stroke={ink} strokeWidth="3"/>
+  </g>;
+}
 function Journal() {
   return <g {...stroke}>
     <path d="M16 9h34v43H16q-7 0-7-7V17q0-8 7-8Z" fill={bronze}/>
@@ -145,7 +156,7 @@ function Manuscripts() {
 }
 
 const art = {
-  'home': Home, 'history': Journal, 'profile': Profile,
+  'home': Home, 'history': Journal, 'profile': Profile, 'logout': Logout,
   'bible-trivia': Book, 'match-pairs': Tiles, 'daily-challenge': Calendar,
   'practice-mistakes': Scroll, 'level': Shield,
   'level-completed': () => <Shield state="completed" />, 'level-locked': () => <Shield state="locked" />,
@@ -176,6 +187,7 @@ function icon(name: GameIconName) {
 
 export const BibleEmblem = icon('bible-trivia');
 export const HomeGameIcon = icon('home');
+export const LogoutEmblem = icon('logout');
 export const HistoryGameIcon = icon('history');
 export const ProfileGameIcon = icon('profile');
 export const MatchingEmblem = icon('match-pairs');

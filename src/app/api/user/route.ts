@@ -1,8 +1,8 @@
-import { connection, NextRequest, NextResponse } from 'next/server';
+import { connection, NextResponse } from 'next/server';
 import { createServerSupabaseClient, createAdminSupabaseClient, requireAuth } from '@/lib/supabase/server';
-import { calculateLevel, xpForNextLevel } from '@/lib/utils';
+import { xpForNextLevel } from '@/lib/utils';
 
-export async function GET(request: NextRequest) {
+export async function GET() {
   await connection();
   try {
     const user = await requireAuth();
@@ -15,6 +15,7 @@ export async function GET(request: NextRequest) {
       .eq('id', user.id)
       .single();
 
+    if (profileError && profileError.code !== 'PGRST116') throw profileError;
     if (profileError || !profile) {
       const adminSupabase = createAdminSupabaseClient();
       const fallbackUsername =
@@ -29,7 +30,7 @@ export async function GET(request: NextRequest) {
           email: user.email || null,
           is_admin: false,
         },
-        { onConflict: 'id' }
+        { onConflict: 'id', ignoreDuplicates: true }
       );
 
       const retry = await adminSupabase
@@ -55,6 +56,8 @@ export async function GET(request: NextRequest) {
       .select('*')
       .eq('user_id', user.id)
       .single();
+
+    if (statsError && statsError.code !== 'PGRST116') throw statsError;
 
     // Get recent quiz sessions
     const { data: recentSessions } = await supabase
@@ -90,7 +93,6 @@ export async function GET(request: NextRequest) {
     // Calculate level progress
     const currentXp = stats?.total_xp || 0;
     const level = stats?.level || 1;
-    const nextLevel = level + 1;
     const xpProgress = xpForNextLevel(currentXp);
 
     return NextResponse.json({

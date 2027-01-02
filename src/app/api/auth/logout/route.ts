@@ -1,7 +1,10 @@
 import { NextResponse } from 'next/server';
 import { createServerSupabaseClient } from '@/lib/supabase/server';
+import { rejectCrossOriginMutation } from '@/lib/security/same-origin';
 
-export async function POST() {
+export async function POST(request: Request) {
+  const rejected = rejectCrossOriginMutation(request);
+  if (rejected) return rejected;
   try {
     const supabase = await createServerSupabaseClient();
 

@@ -23,8 +23,9 @@ vi.mock('next/navigation', () => ({ useRouter: () => ({ replace: mocks.replace }
 vi.mock('@/lib/cache/player-snapshot', () => ({ clearPlayerSnapshot: mocks.clear }));
 
 function Controls() {
-  const { user, signOut, refreshUser } = useAuth();
+  const { user, signOut, refreshUser, initializationError, retryInitialization } = useAuth();
   return <><p>{user?.id ?? 'signed out'}</p>
+    {initializationError && <button onClick={() => void retryInitialization()}>Retry session</button>}
     <button onClick={() => void signOut().catch(() => {})}>Log out</button>
     <button onClick={() => void refreshUser()}>Refresh session</button></>;
 }
@@ -68,5 +69,17 @@ describe('authentication cache privacy', () => {
     render(<AuthProvider><Controls /></AuthProvider>);
     fireEvent.click(screen.getByRole('button', { name: 'Refresh session' }));
     expect(await screen.findByText('account-b')).toBeInTheDocument();
+  });
+
+  it('recovers when initial session discovery never completes', async () => {
+    vi.useFakeTimers();
+    try {
+      mocks.getSession.mockResolvedValue({ data: { session: { user: { id: 'recovered' } } }, error: null });
+      render(<AuthProvider><Controls /></AuthProvider>);
+      act(() => { vi.advanceTimersByTime(15000); });
+      expect(screen.getByRole('button', { name: 'Retry session' })).toBeInTheDocument();
+      await act(async () => { screen.getByRole('button', { name: 'Retry session' }).click(); });
+      expect(screen.getByText('recovered')).toBeInTheDocument();
+    } finally { cleanup(); vi.useRealTimers(); }
   });
 });

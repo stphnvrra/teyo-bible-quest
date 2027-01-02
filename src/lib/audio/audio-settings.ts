@@ -4,10 +4,6 @@
  * Manages audio preferences persistence and default settings.
  */
 
-// Storage keys
-const AUDIO_ENABLED_KEY = 'bible-quest-audio-enabled';
-const VOLUME_KEY = 'bible-quest-volume';
-
 // Default settings
 export const DEFAULT_AUDIO_SETTINGS = {
   enabled: true,

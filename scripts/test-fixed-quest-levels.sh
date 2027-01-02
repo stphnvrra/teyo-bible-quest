@@ -35,6 +35,10 @@ sql -f supabase/tests/fixed_levels_high.sql
 sql -f supabase/tests/matching_hearts.sql
 sql -f supabase/tests/daily_login_rewards.sql
 sql -f supabase/tests/quest_rls.sql
+sql -f supabase/tests/security_roles.sql
+sql -f supabase/tests/leaderboard_participation.sql
+sql -f supabase/tests/launch_quiz_corrections.sql
+sql -v review="$(cat content/bible-quest/launch-matching-review.json)" -f supabase/tests/launch_matching_review.sql
 # Use installed pgTAP or a generated pgTAP SQL file without modifying the host installation.
 if [ -n "${PGTAP_SQL:-}" ] || [ "$(sql -At -c "SELECT count(*) FROM pg_available_extensions WHERE name='pgtap'")" = 1 ]; then
   sql -c 'CREATE SCHEMA tap' >/dev/null
@@ -47,6 +51,11 @@ if [ -n "${PGTAP_SQL:-}" ] || [ "$(sql -At -c "SELECT count(*) FROM pg_available
   cat "$tmp/tap.log"
   if grep -q '^not ok' "$tmp/tap.log" || ! grep -q '^1\.\.10$' "$tmp/tap.log" || [ "$(grep -c '^ok [0-9]' "$tmp/tap.log")" != 10 ]; then
     echo 'pgTAP assertions failed' >&2; exit 1
+  fi
+  sql -At -f supabase/tests/security_roles_pgtap.sql > "$tmp/security-tap.log"
+  cat "$tmp/security-tap.log"
+  if grep -q '^not ok' "$tmp/security-tap.log" || ! grep -q '^1\.\.8$' "$tmp/security-tap.log" || [ "$(grep -c '^ok [0-9]' "$tmp/security-tap.log")" != 8 ]; then
+    echo 'Security pgTAP assertions failed' >&2; exit 1
   fi
 else
   echo 'pgTAP unavailable; set PGTAP_SQL to a generated pgTAP SQL file to run TAP assertions.'

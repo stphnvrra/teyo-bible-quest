@@ -449,13 +449,6 @@
     text-transform: uppercase;
     white-space: nowrap;
   }
-  .teyo-wordmark-subtitle::before {
-    content: '';
-    width: .9rem;
-    height: 2px;
-    border-radius: 2px;
-    background: #c49013;
-  }
 }
 
 @layer utilities {
@@ -524,7 +517,7 @@
   min-height: 100dvh;
   color: #17264a;
   background-color: #f7edcf;
-  background-image: linear-gradient(180deg, rgba(255,249,232,.12), rgba(247,237,207,.88) 65%), url('/assets/illustrations/quest-world.webp');
+  background-image: linear-gradient(180deg, rgba(255,249,232,.12), rgba(247,237,207,.88) 65%), var(--image-quest-world);
   background-position: center top;
   background-size: cover;
   background-attachment: scroll;
@@ -566,7 +559,7 @@
   .quest-celebrate, .quest-option, .quest-progress span { animation: none !important; transition: none !important; }
 }
 .quest-lobby-hero {
-  background: linear-gradient(90deg, rgba(255,253,245,.97) 15%, rgba(255,253,245,.88) 60%, rgba(255,253,245,.68)), url('/assets/illustrations/quest-world.webp') center 42% / cover;
+  background: linear-gradient(90deg, rgba(255,253,245,.97) 15%, rgba(255,253,245,.88) 60%, rgba(255,253,245,.68)), var(--image-quest-world) center 42% / cover;
 }
 .quest-reward-pop { animation: quest-reward-pop .45s ease-out both; }
 @keyframes quest-reward-pop {
@@ -639,8 +632,20 @@
 }
 .ui-nav-link:active, .ui-bottom-link:active { transform: scale(.97); }
 .ui-sidebar-footer { padding: .65rem; border-top: 1px solid var(--color-border-light); }
-.ui-logout { color: #a42638; width: 100%; }
-.ui-logout:hover { color: #982036; background: #fff0f2; }
+.ui-nav-link.ui-logout {
+  color: #8c2631;
+  width: 100%;
+  border: 1px solid #d9a9a3;
+  background: linear-gradient(110deg, #fff4ec, #fce8e2);
+  font-weight: 800;
+  gap: .65rem;
+}
+.ui-nav-link.ui-logout:hover {
+  color: #78202b;
+  background: #f9ddd5;
+  border-color: #b97e77;
+}
+.ui-nav-link.ui-logout:focus-visible { outline: 3px solid #9b3441; outline-offset: 2px; }
 .ui-nav-error { color: #a42638; font-size: .8rem; padding: .5rem; }
 .ui-bottom-nav {
   position: fixed;
@@ -762,7 +767,7 @@
 .quest-progress span { background: linear-gradient(90deg, #246bc2, #55a0ea); }
 .quest-letter { background: #e3efff; border-color: #c4d9f5; }
 .quest-lobby-hero {
-  background: linear-gradient(90deg, #fff 10%, rgb(255 255 255 / .95) 52%, rgb(255 255 255 / .65)), url('/assets/illustrations/quest-world.webp') center 42% / cover;
+  background: linear-gradient(90deg, #fff 10%, rgb(255 255 255 / .95) 52%, rgb(255 255 255 / .65)), var(--image-quest-world) center 42% / cover;
 }
 @media (prefers-reduced-motion: reduce) {
   .ui-enter, .ui-skeleton { animation: none !important; }
@@ -787,7 +792,7 @@
 body {
   background-color: #fff3c9;
   background-image: linear-gradient(180deg, rgb(255 246 214 / .86), rgb(255 248 226 / .96) 36rem),
-    url('/assets/illustrations/golden-trail.webp');
+    var(--image-golden-trail);
   background-size: cover, min(100%, 100rem) auto;
   background-position: center top;
   background-repeat: no-repeat;
@@ -840,7 +845,7 @@ body:has([data-results-frame]) .quest-atmosphere { display: none; }
 @media (prefers-reduced-motion: reduce) { .quest-loading-star { animation: none; } }
 .quest-lobby-hero {
   background: linear-gradient(90deg, rgb(255 249 227 / .98) 15%, rgb(255 249 227 / .9) 60%, rgb(255 249 227 / .67)),
-    url('/assets/illustrations/golden-scripture.webp') center / cover;
+    var(--image-golden-scripture) center / cover;
 }
 :focus-visible { outline-color: #805507; }
 
@@ -912,19 +917,19 @@ svg[data-game-icon][data-compact="true"] [data-detail] { display: none; }
 :root {
   --app-scene: #fbebc6 url('/assets/backgrounds/quest-parchment.svg') center top / 1200px 800px repeat;
   --login-scene: linear-gradient(rgb(32 39 45 / 22%), rgb(32 39 45 / 30%)),
-    url('/assets/backgrounds/login-galilee.webp') 62% center / cover no-repeat;
+    var(--image-login-galilee) 62% center / cover no-repeat;
   --signup-scene: linear-gradient(rgb(32 39 45 / 22%), rgb(32 39 45 / 30%)),
-    url('/assets/backgrounds/signup-judea.webp') 58% center / cover no-repeat;
-  --game-scene-image: url('/assets/backgrounds/jerusalem-desktop.webp');
+    var(--image-signup-judea) 58% center / cover no-repeat;
+  --game-scene-image: var(--image-jerusalem-desktop);
   --game-scene: linear-gradient(rgb(255 246 220 / .12), rgb(255 246 220 / .12)),
     var(--game-scene-image) center / cover no-repeat;
 }
 .ui-loader-page { background: var(--app-scene); }
 @media (max-width: 1199px) {
-  :root { --game-scene-image: url('/assets/backgrounds/jerusalem-tablet.webp'); }
+  :root { --game-scene-image: var(--image-jerusalem-tablet); }
 }
 @media (max-width: 767px) {
-  :root { --game-scene-image: url('/assets/backgrounds/jerusalem-mobile.webp'); }
+  :root { --game-scene-image: var(--image-jerusalem-mobile); }
 }
 
 /* Only the page backdrop is translucent. Navigation and cards stay solid. */
@@ -973,10 +978,12 @@ svg[data-game-icon][data-compact="true"] [data-detail] { display: none; }
 .ui-more-nav .ui-nav-link[aria-current="page"] { background: #ffe598; }
 .ui-more-inner > .ui-logout {
   margin-top: .5rem;
-  color: #942337;
-  border-color: #d8a3a7;
-  background: #fff1f1;
 }
+.ui-more-inner > .ui-nav-link.ui-logout {
+  background: linear-gradient(110deg, #fff4ec, #fce8e2);
+  border-color: #d9a9a3;
+}
+.ui-more-inner > .ui-nav-link.ui-logout:hover { background: #f9ddd5; }
 .ui-more-inner :is(button, a):focus-visible {
   outline: 3px solid #805507;
   outline-offset: 2px;

@@ -1,5 +1,7 @@
 'use client';
 
+import { fetchWithTimeout } from '@/lib/network-request';
+
 import { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
@@ -27,7 +29,7 @@ type Match = { matched: boolean; xpEarned?: number; totalXp?: number; explanatio
 type Result = ConfirmedQuestRewards & { nextLevel?: number; passed?: boolean; totalXp?: number; score: number; pairsMatched: number; totalPairs: number; xpEarned: number; achievementXp?: number };
 
 async function request(url: string, method: string, body: unknown) {
-  const response = await fetch(url, { method, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const response = await fetchWithTimeout(url, { method, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   const result = await response.json();
   if (!response.ok || !result.success) throw new GameRequestError(result.error?.message || 'Could not save your game. Please try again.', result.error?.code);
   return result.data;
@@ -37,8 +39,7 @@ function Matching() {
   const params = useSearchParams();
   const router = useRouter();
   const attemptId = params.get('attempt');
-  const rawCount = Number(params.get('count') || 6);
-  const pairCount = Number.isInteger(rawCount) && rawCount >= 3 && rawCount <= 10 ? rawCount : 6;
+  const pairCount = 6;
   const topic = params.get('topic') || '';
   const levelParam = params.get('level');
   const level = levelParam === null ? undefined : parseQuestLevel(levelParam);

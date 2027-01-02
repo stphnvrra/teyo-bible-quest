@@ -1,0 +1,8 @@
+Final local regression
+npm run typecheck: exit 0
+npm run lint: exit 0, 0 errors, 29 warnings
+npm run test:unit: exit 0, 43 files and 234 tests passed
+npm ci --dry-run --ignore-scripts --no-audit --no-fund: exit 0, peer dependency warnings
+npm audit fix --ignore-scripts --no-fund: reported 0 vulnerabilities after compatible transitive updates
+TEYO_QA=1 npm run check:css: exit 0
+Vitest reported jsdom scrollTo and Vite configuration warnings.

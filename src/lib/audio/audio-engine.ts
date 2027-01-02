@@ -5,10 +5,6 @@
  * Handles AudioContext lifecycle, gain control, and sound effect scheduling.
  */
 
-// Audio settings keys
-const AUDIO_ENABLED_KEY = 'bible-quest-audio-enabled';
-const VOLUME_KEY = 'bible-quest-volume';
-
 // Check if Web Audio API is available
 const isAudioSupported = typeof window !== 'undefined' && 
   !! (window.AudioContext || (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext);
@@ -248,7 +244,7 @@ export function scheduleGainCleanup(gainNode: GainNode, delay: number): void {
   setTimeout(() => {
     try {
       gainNode.disconnect();
-    } catch (e) {
+    } catch {
       // Ignore cleanup errors
     }
   }, delay * 1000 + 100);
@@ -288,10 +284,7 @@ export function playTone(
   if (!audioContext || audioContext.state === 'closed') return null;
 
   const {
-    type = 'sine',
     volume = 0.5,
-    attackTime = 0.01,
-    releaseTime = 0.1,
     detune = 0,
   } = options;
 
@@ -302,7 +295,6 @@ export function playTone(
   oscillator.frequency.value = frequency;
   oscillator.detune.value = detune;
 
-  const now = audioContext.currentTime;
   gainNode.gain.setValueAtTime(0, audioContext.currentTime);
   gainNode.gain.linearRampToValueAtTime(volume, audioContext.currentTime + 0.01);
   gainNode.gain.linearRampToValueAtTime(0, audioContext.currentTime + duration);
@@ -320,7 +312,7 @@ export function playTone(
     try {
       oscillator.disconnect();
       gainNode.disconnect();
-    } catch (e) {
+    } catch {
       // Ignore cleanup errors
     }
   }, (duration + 0.1) * 1000);
@@ -343,7 +335,7 @@ export function playChord(
 ): OscillatorNode[] {
   if (!audioContext || audioContext.state === 'closed') return [];
 
-  const { volume = 0.3, attackTime = 0.02, releaseTime = 0.15 } = options;
+  const { volume = 0.3 } = options;
   const oscillators: OscillatorNode[] = [];
 
   frequencies.forEach((freq, index) => {
@@ -369,7 +361,7 @@ export function playChord(
     setTimeout(() => {
       try {
         oscillator.disconnect();
-      } catch (e) {
+      } catch {
         // Ignore cleanup errors
       }
     }, (duration + 0.1) * 1000);

@@ -1,5 +1,7 @@
 'use client';
 
+import { fetchWithTimeout } from '@/lib/network-request';
+
 import { useEffect } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useAuth } from '@/components/providers/AuthProvider';
@@ -13,7 +15,7 @@ export function usePlayerData<T>() {
     queryKey: ['user', userId],
     enabled: !!userId,
     queryFn: async ({ signal }) => {
-      const response = await fetch('/api/user', { signal });
+      const response = await fetchWithTimeout('/api/user', { signal });
       const result = await response.json();
       if (!response.ok || !result.success || result.data?.profile?.id !== userId) {
         throw new Error('Could not load player data.');
