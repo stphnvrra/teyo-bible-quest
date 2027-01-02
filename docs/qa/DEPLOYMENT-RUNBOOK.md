@@ -2,7 +2,7 @@
 
 ## Current state
 
-The five launch migrations were applied to the hosted project on January 2 after explicit production-only approval and a scoped local rehearsal. Supabase assigned the versions shown below. The local filenames now match those versions. The production application deployment remains subject to the separate merge approval and verification steps.
+The five launch migrations were applied to the hosted project on January 2 after explicit production-only approval and a scoped local rehearsal. Supabase assigned the versions shown below. The local filenames now match those versions. PR #20 was merged at `042a8a1` and the production alias was verified against a READY deployment. CI and the authorized hosted smoke test passed on January 2. See the [launch audit](./LAUNCH-AUDIT.md) for remaining manual checks.
 
 The preflight found three valid daily claims and matching content identical to the scoped snapshot. The snapshot is not a full production backup. Hosted postflight verified claim timestamps, ranking and scoring grants, published level validation and matching feedback.
 
@@ -19,7 +19,7 @@ The preflight found three valid daily claims and matching content identical to t
 1. Verify the PR head and successful CI. Obtain separate approval before merging.
 2. Check that the production deployment is READY and its alias resolves to the merged commit. Verify CSP, the image worker, health endpoint and authenticated navigation.
 3. Use explicitly authorized test accounts to check hosted username sign-in, sign-out, game completion, daily claims, duplicate rejection and rankings. Confirm the uptime workflow and alert recipients.
-4. Complete manual screen-reader, zoom and physical-device checks.
+4. Complete manual screen-reader and physical-device checks. Verify zoom on the affected routes when layouts change.
 
 Earlier numbered local migrations and some historical hosted versions differ. Review the entire migration list before using the CLI. Do not run an unrestricted `supabase db push` against this project.
 

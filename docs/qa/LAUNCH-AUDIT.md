@@ -2,17 +2,17 @@
 
 ## Decision
 
-**Production migrations applied. Application deployment and manual launch checks remain open.** The approved production-only procedure used a scoped snapshot and a disposable rehearsal. No full production backup or staging branch was verified. Hosted sign-in and role-isolation tests with dedicated accounts remain unverified.
+**Production deployment and automated launch checks passed for PR #20.** The remaining human checks and alert-recipient confirmation are listed below. The approved production-only migration procedure used a scoped snapshot and a disposable rehearsal. No full production backup or staging branch was verified.
 
-## January 2 verification
+## January 2 production verification
 
-- The production alias last resolved to READY commit `809816e`. Before deployment, landing, login and registration returned 200, and the dashboard redirected to login. The new health endpoint and image worker returned 404. The new CSP was not yet deployed.
-- GitHub CI passed on `eb6d2fa` after fixing the centered game header and scoping the navigation test to visible elements.
-- Supabase recorded all five approved migrations at versions `20270102043245` through `20270102043332`. Local filenames now match the recorded versions.
-- Hosted postflight found zero null claim timestamps, 114 matching feedback records with zero source mismatches, three corrected quiz items and valid published levels. Anonymous ranking execution and direct authenticated scoring writes were denied. Authenticated ranking execution was allowed.
-- The security advisor now reports intentional executable definers for `is_admin`, guarded `admin_adjust_xp` and the ranking RPCs. Eight RLS-enabled tables have no policies and remain server-owned. Leaked-password protection remains disabled. No billing changes were made. [Supabase password security](https://supabase.com/docs/guides/auth/password-security)
-- The scoped snapshot covered 54 source records, 20 levels and 124 published items. The five migrations passed a disposable PostgreSQL rehearsal, including existing-round preservation and new matching feedback. The snapshot is not a full database backup.
-- Manual screen-reader, browser zoom and physical-device checks remain open.
+- GitHub main commit `042a8a1` passed CI (run 53250154998). The production Vercel deployment was READY and the production alias resolved to that commit.
+- Supabase recorded all five approved migrations at versions `20270102043245` through `20270102043332`. Local filenames match the recorded versions. Hosted postflight found zero null claim timestamps and zero matching source mismatches across 114 feedback records. Anonymous ranking execution and direct authenticated scoring writes were denied.
+- Two authorized temporary players tested registration, daily claims and duplicate rejection, quiz and matching completion, incorrect-match heart loss, rankings, password change and sign-in. Cross-account access returned 404. Both test accounts were deleted and their profiles verified absent.
+- The deployed health endpoint and image worker returned 200. Protected routes redirected unauthenticated visitors. CSP, HSTS and other security headers were present. The uptime workflow passed (run 53250550128).
+- Live public landing, login and registration axe checks found no violations at 390, 768 and 1440 pixels. No broken images or horizontal overflow were observed. Chrome zoom checks at 200% and 400% passed on public routes. These checks do not replace human screen-reader or physical-device testing.
+- The security advisor reports intentional executable definers for `is_admin`, guarded `admin_adjust_xp` and ranking RPCs. Eight RLS-enabled tables have no policies and remain server-owned. Leaked-password protection remains disabled; no billing changes were made.
+- Runtime logs showed an expected unauthenticated request logged as an error. The local follow-up changes its logging and adds a regression test. Verify the follow-up deployment separately.
 
 ## Product decisions
 
@@ -23,30 +23,27 @@
 
 ## Verification
 
+- The local follow-up passed TypeScript, ESLint, all 264 unit tests, the production build and the compiled CSS check. It changes only expected-401 logging and adds regression coverage.
 - TypeScript and ESLint passed with zero lint warnings. Next.js uses the current proxy convention.
 - 262 unit tests passed in 50 files on the clean serial rerun. A concurrent run timed out under browser load, so its results were discarded.
 - The production build and compiled CSS check passed.
-- 105 browser tests passed against the production test build, including Chromium, Firefox, WebKit, responsive layouts, keyboard navigation, axe checks, reduced motion and offline image persistence. Axe scanned 11 routes at 390, 768 and 1440 pixels. Fixture tests block service workers to preserve request interception. The dedicated cache test enables them.
+- 114 browser tests passed against the production test build, including Chromium, Firefox, WebKit, responsive layouts, keyboard navigation, axe checks, reduced motion and offline image persistence. Axe scanned 11 routes at 390, 768 and 1440 pixels. Fixture tests block service workers to preserve request interception. The dedicated cache test enables them.
 - The responsive route matrix also passed at 320 CSS pixels, covering narrow reflow. A focused offline test passed for Next.js optimized artwork. These checks do not replace manual browser zoom or screen-reader testing.
 - Disposable PostgreSQL migration replay, role isolation, leaderboard inclusion and concurrent scoring checks passed. All 18 pgTAP assertions passed.
 - The production-mode local browser workload passed three scenarios with up to 10 simultaneous browser contexts. The database audit found zero duplicate rewards and zero XP mismatches.
 - The five-minute local k6 workload reached 10 virtual users and completed 506 iterations and 6,600 HTTP requests with zero HTTP failures. Overall p95 was 77.69 ms and p99 was 579.78 ms. The post-run database audit found zero duplicate rewards and zero XP mismatches. These are local results and do not establish hosted capacity.
 - The full npm dependency audit reported zero vulnerabilities at the time of testing.
 - Local content validation passed with 12,890 approved items, 116 pending items and zero unresolved duplicate-review flags. A small manual comparison of sample answers against the bundled public-domain WEBP passages found the sampled answers supported. This does not establish independent accuracy for every question.
-- Hosted read-only checks returned HTTP 200 for Supabase Auth health and a zero-row PostgREST request. The live Vercel alias returned 200 for the landing and login pages and 307 for an unauthenticated dashboard. Existing edge headers included HSTS, nosniff and frame denial. The current live deployment did not return the new CSP or serve the new image worker.
-- Read-only Chrome checks of the current live landing, login, registration and dashboard redirect passed at 390, 768 and 1440 pixels with no observed horizontal overflow or broken images. Live landing axe scans reported color contrast, ARIA attribute and accessible-name findings. The proposed local build passed the expanded scans after a sidebar wordmark correction. Verify the live results again after deployment.
-- Vercel runtime error/fatal logs were checked for the available 30-minute window and returned no groups. The account's log retention limits longer checks.
+- Hosted capacity is not established by local load tests. The production smoke test was deliberately limited to two temporary accounts.
 
-## Deployment gates
+## Remaining launch checks
 
-The three corrected Level 2 prompts use the bundled WEB text. All 114 matching pairs now have pair-specific references and explanations. The source and published snapshots agree. Thematic associations still involve editorial judgment.
+1. Complete human screen-reader and real-device checks, including game play and navigation. Public-route zoom and automated accessibility checks are recorded above.
+2. Obtain independent editorial sign-off for any question batches requiring it. The source validation and sample checks do not establish accuracy for every question.
+3. Confirm who receives uptime alerts and that their notification settings are enabled. The scheduled workflow checks the health endpoint every 15 minutes, and a hosted run passed.
+4. Review the local expected-401 logging fix after its separately approved release.
 
-1. Merge the reviewed pull request only after separate approval. Verify the production Vercel deployment is READY and the alias points to the merged commit.
-2. Verify CSP, the image worker, health endpoint and authenticated navigation on the deployed application. Run the uptime workflow and confirm alert recipients.
-3. Verify hosted username sign-in, sign-out, game completion, daily claim and duplicate rejection, rankings and password change with explicitly authorized test accounts. Local SQL tests and catalog checks do not establish hosted Auth behavior.
-4. Complete manual screen-reader, browser zoom and physical-device checks. Have an independent reviewer sign off on any question batches requiring editorial review.
-
-The `production-uptime.yml` workflow checks the health endpoint every 15 minutes once on the default branch. The endpoint performs bounded Auth and zero-row database checks with short-lived coalescing. Its hosted execution remains to be verified.
+The three corrected Level 2 prompts use the bundled WEB text. All 114 matching pairs have pair-specific references and explanations. The source and published snapshots agree. Thematic associations still involve editorial judgment.
 
 ## References
 
