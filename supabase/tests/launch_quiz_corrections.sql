@@ -15,7 +15,7 @@ INSERT INTO public.game_rounds(session_id,user_id,kind,payload)
 SELECT '30000000-0000-4000-8000-000000000002','30000000-0000-4000-8000-000000000001','quiz',jsonb_agg(content ORDER BY position)
 FROM public.fixed_quest_items WHERE mode='quiz' AND level=2;
 
-\ir ../migrations/20270101150300_clarify_launch_quiz_prompts.sql
+\ir ../migrations/20270102043327_clarify_launch_quiz_prompts.sql
 
 DO $$
 BEGIN

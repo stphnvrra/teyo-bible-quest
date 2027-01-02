@@ -20,7 +20,7 @@ INSERT INTO public.game_rounds(session_id,user_id,kind,payload)
 VALUES ('30000000-0000-4000-8000-000000000004','30000000-0000-4000-8000-000000000003','matching',
   '[{"left":"Old","right":"Old","reference":"John 1","explanation":"Old group explanation"}]');
 
-\ir ../migrations/20270101150400_review_matching_feedback.sql
+\ir ../migrations/20270102043332_review_matching_feedback.sql
 
 DO $$
 DECLARE board jsonb;
