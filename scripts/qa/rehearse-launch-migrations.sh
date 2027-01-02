@@ -31,7 +31,7 @@ GRANT USAGE ON SCHEMA auth TO authenticated,anon,service_role;
 SQL
 for migration in supabase/migrations/*.sql; do
   case "$migration" in
-    *20270101150000_*|*20270101150100_*|*20270101150200_*|*20270101150300_*|*20270101150400_*) continue ;;
+    *20270102043245_*|*20270102043316_*|*20270102043322_*|*20270102043327_*|*20270102043332_*) continue ;;
   esac
   sql -f "$migration" >/dev/null
 done
@@ -46,7 +46,7 @@ DO $$ BEGIN
 END $$;
 CREATE TABLE public.rehearsal_rounds AS SELECT session_id,payload FROM public.game_rounds;
 SQL
-for migration in supabase/migrations/20270101150{0,1,2,3,4}00_*.sql; do
+for migration in supabase/migrations/20270102043245_*.sql supabase/migrations/202701020433{16,22,27,32}_*.sql; do
   sql -f "$migration" >/dev/null
 done
 sql <<'SQL'

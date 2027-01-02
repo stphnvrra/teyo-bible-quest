@@ -1,6 +1,6 @@
 # Security review
 
-Scope is source review, read-only hosted catalog inspection and isolated local SQL testing. No intrusive tests or writes were run against production. This is a targeted review, not a penetration-test certification.
+Scope is source review, read-only hosted catalog inspection and isolated local SQL testing. No intrusive tests were run against production. The five approved launch migrations were subsequently applied to production. This is a targeted review, not a penetration-test certification.
 
 Authentication throttling accepts the Vercel-overwritten `x-forwarded-for` header only when running on Vercel. Other hosts share a fallback bucket, which can throttle unrelated users. Configure a trusted proxy integration before deploying elsewhere. Verify the deployed edge behavior in staging. [Vercel request headers](https://vercel.com/docs/headers/request-headers) describe the platform guarantee.
 
@@ -18,7 +18,7 @@ The existing leaderboard migration enables automatic participation and overwrite
 | Configuration | Verified hosted RLS is enabled on all 20 public tables. The authenticated role cannot update `profiles.is_admin` or execute protected gameplay RPCs. Service-role credentials remain server-side in the reviewed client module. |
 | Browser security / headers / dependencies | Origin rejection and safe return paths have focused tests. No application-wide CSP or other browser security headers were configured in `next.config.ts` during review. Cross-origin mutation guards have focused tests. A full automated XSS scan and deployed header review remain outstanding. The npm advisory audit initially found two moderate transitive advisories. Compatible lockfile updates resolved them and the subsequent audit reported zero vulnerabilities. |
 
-The search-path reproduction required direct SQL access and the ability to create temporary tables. No route providing arbitrary SQL was identified, and the finding is defense in depth. The production project was not changed. Apply `20270101150000_harden_security_definers.sql` through the normal authorized migration process after review.
+The search-path reproduction required direct SQL access and the ability to create temporary tables. No route providing arbitrary SQL was identified, and the finding is defense in depth. The approved `20270102043245_harden_security_definers.sql` migration was applied to production on January 2. Catalog checks confirmed the expected grant restrictions.
 
 Run the isolated checks with `npm run test:fixed-level-db`. See [DATABASE-AUDIT.md](./DATABASE-AUDIT.md) for prerequisites. The test includes a malicious temporary relation, invalid avatar input, attempted privilege escalation and cross-account update checks.
 

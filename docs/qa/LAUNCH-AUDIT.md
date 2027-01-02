@@ -2,17 +2,17 @@
 
 ## Decision
 
-**Locally validated. Hosted launch approval remains open.** The production deployment and database have not been changed. Supabase declined the requested staging-branch creation, and no existing staging branch was available. Hosted sign-in with a test player and staging role isolation remain unverified.
+**Production migrations applied. Application deployment and manual launch checks remain open.** The approved production-only procedure used a scoped snapshot and a disposable rehearsal. No full production backup or staging branch was verified. Hosted sign-in and role-isolation tests with dedicated accounts remain unverified.
 
 ## January 2 verification
 
-- The production alias still resolves to READY commit `809816e`. Hosted migration history ends at `20270101133622`. The five pending migrations have not been applied.
-- Live landing, login and registration returned 200 and the dashboard redirected to login. The new health endpoint and image worker returned 404. HSTS, nosniff and frame denial were present. The new CSP remains undeployed.
-- Read-only hosted fingerprints matched a restored local snapshot of 47 source questions, 20 level records and 117 published items. The snapshot is scoped to affected content and is not a full database backup.
-- A fresh snapshot covering the complete affected quiz level and all matching levels contained 54 questions and 124 published items. All five migrations passed the disposable PostgreSQL rehearsal, including existing-round preservation and new matching feedback. The full local role, leaderboard and scoring suite and 18 pgTAP assertions passed.
-- The pending security migration now also pins the shared timestamp trigger search path. The hosted advisor reported six mutable search paths and executable security-definer warnings. The migration restricts legacy functions and preserves the intentionally authenticated ranking and administrator APIs.
-- Supabase reports leaked-password protection disabled. Its hosted feature requires Pro or above. No plan or billing changes were made. [Supabase password security](https://supabase.com/docs/guides/auth/password-security)
-- The latest navigation changes passed seven responsive browser checks, 262 unit tests, lint, type checking, the production build and the compiled CSS check. Manual screen-reader and physical-device checks remain open.
+- The production alias last resolved to READY commit `809816e`. Before deployment, landing, login and registration returned 200, and the dashboard redirected to login. The new health endpoint and image worker returned 404. The new CSP was not yet deployed.
+- GitHub CI passed on `eb6d2fa` after fixing the centered game header and scoping the navigation test to visible elements.
+- Supabase recorded all five approved migrations at versions `20270102043245` through `20270102043332`. Local filenames now match the recorded versions.
+- Hosted postflight found zero null claim timestamps, 114 matching feedback records with zero source mismatches, three corrected quiz items and valid published levels. Anonymous ranking execution and direct authenticated scoring writes were denied. Authenticated ranking execution was allowed.
+- The security advisor now reports intentional executable definers for `is_admin`, guarded `admin_adjust_xp` and the ranking RPCs. Eight RLS-enabled tables have no policies and remain server-owned. Leaked-password protection remains disabled. No billing changes were made. [Supabase password security](https://supabase.com/docs/guides/auth/password-security)
+- The scoped snapshot covered 54 source records, 20 levels and 124 published items. The five migrations passed a disposable PostgreSQL rehearsal, including existing-round preservation and new matching feedback. The snapshot is not a full database backup.
+- Manual screen-reader, browser zoom and physical-device checks remain open.
 
 ## Product decisions
 
@@ -39,20 +39,14 @@
 
 ## Deployment gates
 
-Read-only review of the first two hosted quiz levels identified three ambiguous Level 2 prompts. A local migration clarifies Jude 24–25, Philemon 10–16 and Philippians 4:6–7 using the bundled WEB text. A PostgreSQL regression test verifies the corrected snapshots and unchanged existing round payloads. The corrections are not yet hosted.
+The three corrected Level 2 prompts use the bundled WEB text. All 114 matching pairs now have pair-specific references and explanations. The source and published snapshots agree. Thematic associations still involve editorial judgment.
 
-All 114 hosted matching pairs inherited their source group's explanation and reference. The local matching review assigns pair-specific explanations and references using the bundled WEB index, and clarifies two labels. The generated migration preserves existing round payloads. A disposable database test verifies synchronization for all 114 pairs. Reference existence is checked by the generator. These thematic associations still involve editorial judgment.
+1. Merge the reviewed pull request only after separate approval. Verify the production Vercel deployment is READY and the alias points to the merged commit.
+2. Verify CSP, the image worker, health endpoint and authenticated navigation on the deployed application. Run the uptime workflow and confirm alert recipients.
+3. Verify hosted username sign-in, sign-out, game completion, daily claim and duplicate rejection, rankings and password change with explicitly authorized test accounts. Local SQL tests and catalog checks do not establish hosted Auth behavior.
+4. Complete manual screen-reader, browser zoom and physical-device checks. Have an independent reviewer sign off on any question batches requiring editorial review.
 
-The five pending migrations also passed a disposable PostgreSQL rehearsal against a read-only snapshot of the actual hosted matching and Level 2 quiz records. The rehearsal covered 54 source records, 124 published items and their grouping, verified level integrity and scored a new match. The temporary snapshot was removed. This does not verify hosted Auth, permissions or the full production schema.
-
-1. Obtain authorization for a staging environment or explicitly approve an alternative deployment procedure. Supabase staging creation was declined. No production database writes were made.
-2. Review the five pending migrations in order, reconcile the hosted migration history and test anonymous, player and administrator isolation in staging. They harden legacy functions and grants, include daily rewards in rankings, align the legacy leaderboard RPC with universal participation, and clarify quiz and matching feedback.
-3. Verify real hosted username sign-in, sign-out, game completion, daily claims, and password change with dedicated test accounts. Email delivery is not part of this product.
-4. Verify the preview's CSP, browser console, image cache, and authenticated routes. The new CSP allows inline scripts and styles for Next.js and permits HTTPS images. Tighten it further with nonces if the application adopts a compatible rendering strategy.
-5. Complete manual screen-reader, browser zoom and real-device checks. Automated axe, keyboard and viewport checks cover a subset of this work. Have an independent reviewer check any question batches requiring editorial sign-off.
-6. Push, create a pull request and merge only after the separate approvals required by AGENTS.md. Verify the production deployment commit and alias. Run the health workflow and confirm alert recipients after deployment.
-
-The `production-uptime.yml` workflow checks the new health endpoint every 15 minutes after it reaches the default branch. The endpoint performs bounded Auth and zero-row database checks with short-lived coalescing. The workflow has not run against production yet. Hosted Supabase still reports leaked-password protection disabled. Review availability and cost of that provider setting before enabling it. Existing password validation accepts eight or more characters.
+The `production-uptime.yml` workflow checks the health endpoint every 15 minutes once on the default branch. The endpoint performs bounded Auth and zero-row database checks with short-lived coalescing. Its hosted execution remains to be verified.
 
 ## References
 

@@ -66,7 +66,7 @@ $review$::jsonb) AS r(level integer, position integer, l text, r text,
 END
 $migration$;
 `;
-const target = 'supabase/migrations/20270101150400_review_matching_feedback.sql';
+const target = 'supabase/migrations/20270102043332_review_matching_feedback.sql';
 if (process.argv.includes('--check')) {
   assert.equal(readFileSync(target, 'utf8'), sql, 'Generated matching review migration is stale');
 } else {

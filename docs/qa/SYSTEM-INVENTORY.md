@@ -66,8 +66,8 @@ Core data includes profiles, user stats, questions, fixed levels, game rounds, s
 - supabase/migrations/20270101125526_matching_hearts.sql
 - supabase/migrations/20270101125552_matching_hearts_legacy_clients.sql
 - supabase/migrations/20270101133622_daily_login_rewards.sql
-- supabase/migrations/20270101150000_harden_security_definers.sql
-- supabase/migrations/20270101150100_include_daily_login_leaderboard.sql
+- supabase/migrations/20270102043245_harden_security_definers.sql
+- supabase/migrations/20270102043316_include_daily_login_leaderboard.sql
 
 ### Runtime environment variable names
 
