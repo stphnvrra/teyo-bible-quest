@@ -29,10 +29,10 @@ test('brand and illustrated logout work in sidebar and mobile menu', async ({ co
   await launchFixture(context, page);
   await page.setViewportSize({ width: 1191, height: 950 });
   await page.goto('/dashboard');
-  const subtitle = page.locator('.ui-sidebar .teyo-wordmark-subtitle');
+  const subtitle = page.locator('.ui-sidebar .teyo-wordmark-subtitle:visible');
   await expect(subtitle).toBeVisible();
   expect(await subtitle.evaluate(el => getComputedStyle(el, '::before').content)).toBe('none');
-  const logout = page.locator('.ui-sidebar').getByRole('button', { name: 'Log out' });
+  const logout = page.locator('.ui-sidebar:visible').getByRole('button', { name: 'Log out' });
   await expect(logout.locator('[data-game-icon="logout"]')).toBeVisible();
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByRole('button', { name: 'More' }).click();

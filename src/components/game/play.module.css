@@ -604,3 +604,10 @@
   .frame .xpBadge, .frame .counter { padding-inline: .25rem; }
   .frame .xpBadge > svg, .frame .levelBadge > svg { width: 14px; height: 14px; }
 }
+
+/* Balance the side controls so the level stays on the viewport centerline. */
+@media (min-width: 375px) {
+  .frame .nav {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+}
