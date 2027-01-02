@@ -23,6 +23,8 @@
 
 ## Verification
 
+- The production uptime workflow was active and its manual run passed, but no scheduled runs appeared during the observed window. The follow-up staggers its 15-minute schedule to reduce scheduling contention. Verify a successful scheduled run after release and confirm alert recipients separately. [GitHub documents scheduling delays and dropped jobs](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
+
 - A follow-up cross-translation review checked the 114 matching references and identified three that needed clearer support. A local forward migration refines them and preserves existing rounds. The isolated PostgreSQL suite and a scoped snapshot rehearsal passed. This follow-up migration has not been applied to production. See the [question cross-check](./QUESTION-CROSSCHECK.md).
 
 - The current local follow-up passed TypeScript, ESLint, all 264 unit tests, the production build, compiled CSS checks and 117 browser tests.
