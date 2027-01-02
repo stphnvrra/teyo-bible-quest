@@ -156,13 +156,13 @@ export async function GET() {
       },
     });
   } catch (error) {
-    console.error('Get user error:', error);
     if (error instanceof Error && error.message === 'UNAUTHORIZED') {
       return NextResponse.json(
         { success: false, error: { code: 'UNAUTHORIZED', message: 'Authentication required' } },
         { status: 401 }
       );
     }
+    console.error('Get user error:', error);
     return NextResponse.json(
       { success: false, error: { code: 'SERVER_ERROR', message: 'An unexpected error occurred' } },
       { status: 500 }
